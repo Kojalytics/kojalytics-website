@@ -316,8 +316,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             <div className="sw-hero-inner mx-auto max-w-[1440px] px-5 pb-12 pt-6 md:px-10 lg:py-8">
               <div className="sw-hero-copy">
                 <h1 className="sw-hero-title display w-full text-[clamp(1.75rem,3.6vw,2.9rem)]">
-                  <span className="sw-hero-mark rise-in flex items-center gap-[0.25em] whitespace-nowrap uppercase tracking-[-0.02em]"><img src="/office/koja-office-icon.png" alt="" width={256} height={256} className="h-[0.95em] w-[0.95em] max-sm:hidden shadow-[0_6px_18px_-6px_rgba(81,69,229,0.45)] rounded-[22%]" />Koja Office</span>{" "}
-                  <span className="sw-hero-line rise-in block [--i:1]">
+                  <span className="sw-hero-mark flex items-center gap-[0.25em] whitespace-nowrap uppercase tracking-[-0.02em]"><img src="/office/koja-office-icon.png" alt="" width={256} height={256} className="h-[0.95em] w-[0.95em] max-sm:hidden shadow-[0_6px_18px_-6px_rgba(81,69,229,0.45)] rounded-[22%]" />Koja Office</span>{" "}
+                  <span className="sw-hero-line block">
                     {/* Fixed line breaks, so the lines stay put when the headline font replaces its fallback (no layout shift) */}
                     <span className="block">{t.heroA}</span>{" "}
                     <span className="whitespace-nowrap max-sm:block max-sm:whitespace-normal">{t.heroB(<LifetimePrice />)}</span>{" "}
@@ -325,15 +325,15 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                   </span>
                 </h1>
                 <div className="sw-hero-cta flex w-full flex-col items-center lg:items-start">
-                  <div className="rise-in flex w-full flex-col justify-center gap-3 [--i:2] sm:w-auto sm:flex-row lg:mt-8 lg:flex-col xl:flex-row">
+                  <div className="flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row lg:mt-8 lg:flex-col xl:flex-row">
                     <BuyButton source="software-hero" />
                     <WebTestButton />
                   </div>
                   <ActiveDiscountNote />
-                  <p className="rise-in mt-6 max-w-xl text-[17px] leading-relaxed text-muted [--i:3] md:text-lg">
+                  <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted md:text-lg">
                     {t.heroText(monthly)}
                   </p>
-                  <p className="hud rise-in mt-5 [--i:4]">{t.heroHud}</p>
+                  <p className="hud mt-5">{t.heroHud}</p>
                 </div>
               </div>
               <SolarSystem apps={APPS.map((a) => ({ slug: a.slug, name: a.name, kind: a.kind }))} lang={lang} />
