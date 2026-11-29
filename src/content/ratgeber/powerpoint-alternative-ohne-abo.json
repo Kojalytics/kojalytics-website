@@ -1,0 +1,331 @@
+{
+  "slug": "powerpoint-alternative-ohne-abo",
+  "navTitle": "PowerPoint-Alternative ohne Abo",
+  "h1": "PowerPoint-Alternative ohne Abo: 6 Wege im Vergleich (2026)",
+  "metaTitle": "PowerPoint-Alternative ohne Abo: 6 Wege im Vergleich",
+  "metaDescription": "PowerPoint-Alternative ohne Abo: Keynote, Google Präsentationen, LibreOffice Impress und PowerPoint im Web gratis, Office Home 2024 oder DeckKoja.",
+  "primaryKeyword": "powerpoint alternative ohne abo",
+  "updated": "2026-11-29",
+  "readingMinutes": 10,
+  "intro": [
+    "Eine PowerPoint-Alternative ohne Abo bekommst du kostenlos und zum Kaufen. Gratis sind Apples Keynote, Google Präsentationen, LibreOffice Impress und PowerPoint im Browser. Wer echtes PowerPoint will, kauft Office Home 2024 für 149 € einmalig für einen PC oder Mac. Dazu gibt es Apps wie unser DeckKoja, das PPTX-Dateien direkt öffnet und wieder als PPTX speichert. Welche Lösung passt, hängt vor allem davon ab, ob du offline arbeiten willst und wie aufwendig deine Folien sind.",
+    "In diesem Ratgeber vergleichen wir alle sechs Wege mit Preisen (Stand 29. November 2026), zeigen dir Schritt für Schritt, wie du PowerPoint-Dateien öffnest und zurück ins PowerPoint-Format bringst, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei DeckKoja."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "PowerPoint-Alternative ohne Abo: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Diese Möglichkeiten hast du, wenn du Präsentationen erstellen oder PowerPoint-Dateien bearbeiten willst, ohne Microsoft 365 zu abonnieren."
+        },
+        {
+          "type": "table",
+          "head": ["Option", "Kosten", "PowerPoint-Dateien (PPTX)", "Größter Haken"],
+          "rows": [
+            ["Apple Keynote", "kostenlos", "öffnet PPTX, exportiert als PPTX", "App nur für Mac, iPhone und iPad, Darstellung kann abweichen"],
+            ["Google Präsentationen", "kostenlos mit Google-Konto", "öffnet PPTX aus Google Drive, Download als PowerPoint", "läuft im Browser, Dateien liegen in Google Drive"],
+            ["LibreOffice Impress", "kostenlos", "lädt und speichert PPTX", "AutoFormen, Abstände, Master-Hintergründe und Gruppen brauchen oft Nacharbeit"],
+            ["PowerPoint im Web", "kostenlos mit Microsoft-Konto", "PowerPoint im Browser", "nur online, zum Teilen müssen Dateien auf OneDrive liegen"],
+            ["Office Home 2024", "149 € einmalig", "echtes PowerPoint, dazu Word, Excel, OneNote", "1 Gerät, keine neuen Funktionen, Support bis Oktober 2029"],
+            ["DeckKoja", "79 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "öffnet und speichert PPTX", "englische Oberfläche, kein Drucken, kein Videoexport, kein PPT oder ODP"]
+          ],
+          "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 29. November 2026."
+        },
+        {
+          "type": "p",
+          "text": "Zum Vergleich: Microsoft 365 Single mit PowerPoint kostet regulär 99 € im Jahr oder 10 € im Monat, Microsoft 365 Family für bis zu 6 Personen 129 € im Jahr oder 13 € im Monat. Aktuell zeigt Microsoft für Single einen niedrigeren Preis im ersten Jahr bzw. ersten Monat an, danach gilt der reguläre Preis."
+        }
+      ]
+    },
+    {
+      "id": "keynote",
+      "h2": "Kostenlos von Apple: Keynote",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Keynote ist Apples Präsentations-App für Mac, iPhone und iPad. Laut Apple bleiben Keynote, Pages und Numbers für alle kostenlos. Nur Premium-Vorlagen, eine Bibliothek mit lizenzfreien Fotos und Grafiken sowie KI-Funktionen gehören zum Abo Apple Creator Studio (12,99 € im Monat oder 129 € im Jahr). Für normale Präsentationen brauchst du das nicht."
+        },
+        {
+          "type": "p",
+          "text": "Keynote öffnet laut Apple PowerPoint-Dateien im Format PPTX. Exportieren kannst du unter anderem nach PPTX, PDF, als Bilder, als animiertes GIF und als Film (MOV, auf dem Mac auch M4V). Auf einem Windows-PC nutzt du Keynote nur im Browser über iCloud.com, dafür brauchst du einen Apple Account."
+        },
+        {
+          "type": "h3",
+          "text": "PowerPoint-Datei in Keynote öffnen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Klick im Finder mit gedrückter Ctrl-Taste auf die PowerPoint-Datei.",
+            "Wähle „Öffnen mit“ und dann „Keynote“.",
+            "Alternativ öffnest du in Keynote „Ablage“ > „Öffnen …“, wählst die Datei aus und klickst auf „Öffnen“. Ist eine Datei grau dargestellt, liegt sie nicht in einem kompatiblen Format vor."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Präsentation als PowerPoint-Datei weitergeben"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Klick in der Symbolleiste auf die Teilen-Taste und dann auf „Exportieren und senden“.",
+            "Wähle „PowerPoint“ als Format.",
+            "Klick auf „Sichern“ und wähle einen Speicherort. Mit „Kopie senden“ verschickst du die Datei direkt."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Der Export erstellt eine Kopie, deine Keynote-Datei bleibt erhalten. Apple weist darauf hin, dass beim Öffnen eine Meldung zu fehlenden Schriften erscheinen oder die Datei anders dargestellt werden kann. Das alte Format PPT nennt Apple weder zum Öffnen noch als Exportziel. Wer PPT braucht, exportiert nach PPTX und speichert die Datei in PowerPoint um."
+        }
+      ]
+    },
+    {
+      "id": "google-praesentationen",
+      "h2": "Kostenlos im Browser: Google Präsentationen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google Präsentationen läuft im Browser, also auf Mac, Windows-PC und Linux gleichermaßen. Laut Google kann jede Person mit einem Google-Konto damit Präsentationen erstellen. Einige Funktionen wie die Aufzeichnung oder „Sprecher im Fokus“ gibt es nur mit einem Google-Workspace-Abo."
+        },
+        {
+          "type": "h3",
+          "text": "PowerPoint-Datei in Google Präsentationen bearbeiten"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Lade die PowerPoint-Datei in Google Drive hoch.",
+            "Klick in Google Drive doppelt auf die Datei. Eine Vorschau öffnet sich.",
+            "Klick oben auf „Mit Google Präsentationen öffnen“. Laut Google werden deine Änderungen dann in der Microsoft-Office-Datei gespeichert.",
+            "Brauchst du eine Kopie auf deinem Computer, klickst du auf „Datei“ > „Herunterladen“ und wählst den Dateityp PowerPoint."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Der Haken: Deine Präsentationen liegen in Google Drive, und du arbeitest im Browser. Offline geht es laut Google nur mit der Chrome-Erweiterung „Google Docs Offline“ und eingeschaltetem Offline-Modus in den Drive-Einstellungen. Für Teamarbeit in Echtzeit ist Google Präsentationen dagegen sehr praktisch."
+        }
+      ]
+    },
+    {
+      "id": "libreoffice-impress",
+      "h2": "Kostenlos und quelloffen: LibreOffice Impress",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LibreOffice ist ein freies Office-Paket für Windows, macOS (Apple Silicon und Intel) und Linux, Impress ist darin das Präsentationsprogramm. Laut LibreOffice-Hilfe laden und speichern die aktuellen Versionen das PowerPoint-Format PPTX."
+        },
+        {
+          "type": "p",
+          "text": "Die Hilfe sagt aber auch offen, dass manche Layouts und Formatierungen in komplexen Office-Dokumenten anders oder gar nicht unterstützt werden und dann Handarbeit nötig ist, je mehr, desto komplexer die Datei. Bei PowerPoint nennt sie als typische Problemstellen:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "AutoFormen",
+            "Abstände von Tabulatoren, Zeilen und Absätzen",
+            "Hintergrundgrafiken im Folienmaster",
+            "gruppierte Objekte",
+            "einige Multimedia-Effekte"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Für Präsentationen, die du selbst erstellst und als PDF weitergibst, ist Impress oft völlig ausreichend. Wenn du Firmenvorlagen im PPTX-Format bearbeitest und zurückschickst, prüfe das Ergebnis vor dem Versenden."
+        }
+      ]
+    },
+    {
+      "id": "powerpoint-im-web",
+      "h2": "Kostenlos von Microsoft: PowerPoint im Browser",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Microsoft bietet Word, Excel und PowerPoint im Web kostenlos an. Du meldest dich mit einem Microsoft-Konto an und bekommst 5 GB Cloud-Speicher in OneDrive dazu. Die Apps laufen im Browser und auf iOS- und Android-Geräten."
+        },
+        {
+          "type": "p",
+          "text": "Der Haken: Du arbeitest online, und zum Teilen müssen die Dateien laut Microsoft auf OneDrive gespeichert sein. Für kleine Änderungen an einer PowerPoint-Datei reicht das oft. Wer offline vortragen oder große Präsentationen mit vielen Videos bearbeiten will, ist mit einer installierten App besser bedient."
+        }
+      ]
+    },
+    {
+      "id": "office-home-2024",
+      "h2": "Echtes PowerPoint ohne Abo: Office Home 2024",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wenn du echtes PowerPoint brauchst, aber kein Abo willst, bleibt Office Home 2024. Microsoft verkauft es für 149 € als einmaligen Kauf für 1 PC oder Mac, für die nicht kommerzielle Verwendung. Enthalten sind die klassischen 2024-Versionen von Word, Excel, PowerPoint und OneNote. Für Installation und Aktivierung brauchst du Internet und ein Microsoft-Konto, danach laufen die Apps offline."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Ein Upgrade auf die nächste Hauptversion ist nicht enthalten. Die müsstest du laut Microsoft zum vollen Preis neu kaufen.",
+            "Office 2024 folgt der Modern-Lifecycle-Richtlinie, der Support endet am 10. Oktober 2029.",
+            "Die Lizenz gilt für ein Gerät. Für einen zweiten Computer brauchst du eine zweite Lizenz.",
+            "Für die geschäftliche Nutzung ist Office Home 2024 laut Microsoft nicht gedacht."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Office Home 2024 ist die richtige Wahl, wenn Arbeitgeber, Kunden oder Schule exakt PowerPoint erwarten oder deine Präsentationen Makros enthalten. Mehr zu allen Office-Varianten steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+        }
+      ]
+    },
+    {
+      "id": "deckkoja",
+      "h2": "DeckKoja: PPTX mit Morph und Referentenansicht für 79 € einmalig",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[DeckKoja](/software/deck-koja) ist unser Präsentationsprogramm für macOS und Windows. Der Aufbau ist dir aus PowerPoint vertraut: ein Menüband mit Registern, eine Folienleiste mit Abschnitten, eine Notizleiste und ein Formatbereich für Formen. DeckKoja öffnet PPTX-Dateien direkt und speichert sie auch wieder als PPTX, damit du sie mit Leuten austauschen kannst, die PowerPoint nutzen."
+        },
+        {
+          "type": "app",
+          "app": "deck-koja",
+          "text": "Folienmaster mit elf Layouts, über 150 Formen mit Verbindern, Diagramme, Tabellen, eingebettetes Audio und Video, Übergänge inklusive Morph, 64 Animationseffekte und eine Referentenansicht mit Notizen, Vorschau und Zeit. Export als PDF, PNG, JPEG und animiertes GIF."
+        },
+        {
+          "type": "p",
+          "text": "Vorlagen (POTX) und Bildschirmpräsentationen (PPSX) öffnet DeckKoja ebenfalls, speichert sie aber als normales PPTX. Layout und Umbrüche können von PowerPoint abweichen. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video und das Zurückspulen von Animationen verloren."
+        },
+        {
+          "type": "h3",
+          "text": "Was DeckKoja nicht kann"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Ältere PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet DeckKoja nicht. Speichere sie als PPTX, solange du PowerPoint noch hast.",
+            "Drucken und ein Export als MP4- oder MOV-Video sind nicht enthalten, das animierte GIF zeigt keine Übergänge.",
+            "Die Oberfläche ist auf Englisch, eine Grammatikprüfung, Add-ins, VBA-Makros und Copilot gibt es nicht.",
+            "SmartArt gibt es mit 15 Layouts, der Formatbereich bietet weniger Optionen als PowerPoint.",
+            "Schließt du eine geänderte Präsentation, verwirft DeckKoja die Änderungen ohne Nachfrage, nur beim Beenden der App wird gefragt. Speichere also regelmäßig."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Preis und Bedingungen"
+        },
+        {
+          "type": "p",
+          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [WordKoja](/software/word-koja) für Texte und [GridKoja](/software/grid-koja) für Tabellen. Alle Details stehen auf der [Preisseite](/software#preise)."
+        }
+      ]
+    },
+    {
+      "id": "kostenvergleich",
+      "h2": "Kostenvergleich über 3 und 5 Jahre",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Option", "Preis", "Nach 3 Jahren", "Nach 5 Jahren"],
+          "rows": [
+            ["Microsoft 365 Single (Jahresabo)", "99 € pro Jahr", "297 €", "495 €"],
+            ["Microsoft 365 Single (Monatsabo)", "10 € pro Monat", "360 €", "600 €"],
+            ["Office Home 2024", "149 € einmalig", "149 €", "149 € plus Nachfolger*"],
+            ["DeckKoja (monatlich, alle 13 Apps)", "19,99 € pro Monat", "719,64 €", "1.199,40 €"],
+            ["DeckKoja (einmalig, alle 13 Apps)", "79 € einmalig", "79 €", "79 €"],
+            ["Keynote, Google Präsentationen, LibreOffice Impress, PowerPoint im Web", "kostenlos", "0 €", "0 €"]
+          ],
+          "caption": "* Office 2024 bekommt nur bis 10. Oktober 2029 Updates. Reguläre Preise inkl. MwSt., ohne Einführungsrabatte und mögliche Preiserhöhungen, Stand: 29. November 2026."
+        },
+        {
+          "type": "p",
+          "text": "Das Monatsabo von DeckKoja lohnt sich, wenn du nur für ein paar Monate eine Präsentations-App brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger: Office Home 2024 für echtes PowerPoint auf einem Gerät, die Koja-Lizenz für 79 € für alle 13 Apps auf bis zu 3 Geräten."
+        }
+      ]
+    },
+    {
+      "id": "welche-loesung-passt",
+      "h2": "Welche PowerPoint-Alternative passt zu dir?",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Du hast einen Mac und gestaltest Präsentationen meist selbst: Keynote kostet nichts und exportiert bei Bedarf als PPTX.",
+            "Du arbeitest mit anderen gleichzeitig an Folien: Google Präsentationen oder PowerPoint im Web.",
+            "Du willst nichts bezahlen, aber eine installierte App auf Windows, Mac oder Linux: Nimm LibreOffice Impress und prüf wichtige Dateien vor dem Versenden.",
+            "Deine Präsentationen enthalten Makros oder müssen bei anderen exakt gleich aussehen: Kauf Office Home 2024 für 149 €.",
+            "Du willst PPTX offline bearbeiten, mit Menüband, Morph und Referentenansicht, auf Mac und Windows-PC: Teste DeckKoja 3 Tage kostenlos."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "So prüfst du eine Alternative mit deinen eigenen Folien"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Leg Kopien von zwei, drei typischen Präsentationen an, idealerweise eine mit Firmenvorlage und eine mit Diagrammen und Video.",
+            "Öffne die Kopien in der Alternative und vergleiche Schriften, Folienmaster, Diagramme und Animationen mit dem Original.",
+            "Ändere etwas, speichere als PPTX und öffne die Datei bei jemandem mit PowerPoint oder in PowerPoint im Web.",
+            "Probe einen kurzen Vortrag mit Referentenansicht am zweiten Bildschirm oder Beamer, bevor es ernst wird."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Kündige ein laufendes Microsoft-365-Abo erst, wenn deine wichtigsten Präsentationen in der neuen App funktionieren. Bis dahin kannst du in PowerPoint gegenprüfen und alte PPT-Dateien noch als PPTX speichern."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es PowerPoint ohne Abo?",
+      "a": "Ja. Office Home 2024 kostet bei Microsoft 149 € einmalig und enthält PowerPoint, Word, Excel und OneNote für einen PC oder Mac, für die nicht kommerzielle Verwendung. Der Support endet am 10. Oktober 2029, ein Upgrade auf die nächste Version ist nicht enthalten. Kostenlos geht PowerPoint im Browser mit einem Microsoft-Konto."
+    },
+    {
+      "q": "Welche PowerPoint-Alternative ist kostenlos?",
+      "a": "Apples Keynote, Google Präsentationen, LibreOffice Impress und PowerPoint im Web kosten nichts. Keynote und Impress sind installierte Apps, Keynote allerdings nur für Mac, iPhone und iPad. Google Präsentationen und PowerPoint im Web laufen im Browser und brauchen ein Google- bzw. Microsoft-Konto."
+    },
+    {
+      "q": "Kann Keynote PowerPoint-Dateien öffnen und speichern?",
+      "a": "Keynote öffnet PPTX-Dateien und exportiert über „Exportieren und senden“ > „PowerPoint“ wieder als PPTX. Laut Apple können Schriften fehlen oder die Datei anders aussehen. Das alte PPT-Format nennt Apple nicht, exportiere in dem Fall nach PPTX und speichere die Datei in PowerPoint um."
+    },
+    {
+      "q": "Kann ich mit einer Alternative alte PPT-Dateien öffnen?",
+      "a": "Keynote und DeckKoja öffnen nur das neuere PPTX-Format. LibreOffice öffnet laut seiner Hilfe auch ältere Microsoft-Office-Dokumente, komplexe Folien brauchen dann aber oft Nacharbeit. Am sichersten speicherst du alte PPT-Dateien als PPTX, solange du PowerPoint noch hast."
+    },
+    {
+      "q": "Was kostet DeckKoja?",
+      "a": "Du kannst DeckKoja 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+    }
+  ],
+  "apps": ["deck-koja", "word-koja", "grid-koja"],
+  "sources": [
+    {
+      "label": "Microsoft: Microsoft 365-Pläne und -Preise vergleichen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+      "label": "Microsoft Store: Office Home 2024",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/p/office-home-2024/cfq7ttc0pqvj"
+    },
+    {
+      "label": "Microsoft Lifecycle: Office 2024",
+      "url": "https://learn.microsoft.com/de-de/lifecycle/products/office-2024"
+    },
+    {
+      "label": "Microsoft: Microsoft 365 für das Web kostenlos nutzen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web"
+    },
+    {
+      "label": "Apple Support: Office-Dateien mit Pages, Numbers und Keynote umwandeln",
+      "url": "https://support.apple.com/de-de/105050"
+    },
+    {
+      "label": "Apple: Apple Creator Studio",
+      "url": "https://www.apple.com/de/apple-creator-studio/"
+    },
+    {
+      "label": "Google Docs-Editoren-Hilfe: Von Microsoft PowerPoint zu Google Präsentationen wechseln",
+      "url": "https://support.google.com/docs/answer/9310378?hl=de"
+    },
+    {
+      "label": "LibreOffice-Hilfe: Hinweise zur Konvertierung von Microsoft-Office-Dokumenten",
+      "url": "https://help.libreoffice.org/latest/de/text/shared/guide/ms_import_export_limitations.html"
+    }
+  ]
+}
