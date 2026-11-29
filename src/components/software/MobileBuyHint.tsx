@@ -23,7 +23,7 @@ const subscribe = () => () => {};
 const onPhone = () => !/Windows NT/.test(navigator.userAgent) && !(/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints < 2);
 
 /** Under the hero buttons on phones and tablets: buying works there, installing happens on the computer. */
-export default function MobileBuyHint({ source }: { source: string }) {
+export default function MobileBuyHint({ source, dark = false }: { source: string; dark?: boolean }) {
   const lang = useLang();
   const t = T[lang];
   const phone = useSyncExternalStore(subscribe, onPhone, () => false);
@@ -32,8 +32,8 @@ export default function MobileBuyHint({ source }: { source: string }) {
   if (!phone) return null;
   return (
     <div className="mt-4 w-full max-w-xl text-left">
-      <p className="flex gap-2.5 text-[15px] leading-snug text-muted">
-        <Smartphone size={18} className="mt-0.5 shrink-0 text-accent" aria-hidden />
+      <p className={`flex gap-2.5 text-[15px] leading-snug ${dark ? "text-white/80" : "text-muted"}`}>
+        <Smartphone size={18} className={`mt-0.5 shrink-0 ${dark ? "text-[#b9b3ff]" : "text-accent"}`} aria-hidden />
         {t.hint}
       </p>
       <button
@@ -41,7 +41,7 @@ export default function MobileBuyHint({ source }: { source: string }) {
         type="button"
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
-        className="hud mt-2 inline-flex min-h-11 items-center gap-2 pl-[28px] text-foreground underline-offset-4 hover:underline"
+        className={`hud mt-2 inline-flex min-h-11 items-center gap-2 pl-[28px] underline-offset-4 hover:underline ${dark ? "!text-white" : "text-foreground"}`}
       >
         <Send size={13} aria-hidden />
         {t.send}

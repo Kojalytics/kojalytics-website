@@ -171,7 +171,7 @@ export default function Reviews({ lang, initial = null }: { lang: Lang; initial?
 
   // Reviews in the page's language first, the others after them.
   const reviews = data ? [...data.reviews].sort((a, b) => Number(b.lang === lang) - Number(a.lang === lang)) : [];
-  const shown = all ? reviews : reviews.slice(0, 6);
+  const shown = all ? reviews : reviews.slice(0, 4);
   const count = data?.count ?? 0;
 
   return (

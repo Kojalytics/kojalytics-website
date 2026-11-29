@@ -1,39 +1,46 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import OfferDiscount from "@/components/software/OfferDiscount";
 import { isOfferRunning } from "@/lib/offer";
-import AppIcon from "@/components/ui/app-icon";
-import DownloadButton from "@/components/software/DownloadButton";
 import WebTestButton from "@/components/software/WebTestButton";
 import BuyButton from "@/components/software/BuyButton";
 import MobileBuyHint from "@/components/software/MobileBuyHint";
+import ReplaceGrid from "@/components/home/ReplaceGrid";
 import LifetimePrice, { ActiveDiscountNote } from "@/components/software/LifetimePrice";
 import PricingCards from "@/components/software/PricingCards";
 import AfterPurchase from "@/components/software/AfterPurchase";
 import RunNumbers from "@/components/software/RunNumbers";
-import NoMoreBills from "@/components/software/NoMoreBills";
 import TrackView from "@/components/software/TrackView";
-import Reviews from "@/components/reviews/Reviews";
+import Reviews, { Stars } from "@/components/reviews/Reviews";
 import { configured, publishedSummary, type ReviewSummary } from "@/lib/reviews";
 import SectionBar from "@/components/instrument/SectionBar";
-import RowArrows from "@/components/instrument/RowArrows";
-import EdgeArrows from "@/components/instrument/EdgeArrows";
-import SolarSystem from "@/components/instrument/SolarSystem";
-import { appInk, appsFor } from "@/lib/apps";
+import { appsFor } from "@/lib/apps";
 import { PLANS, TRIAL_DAYS, planText } from "@/lib/pricing";
 import { SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
-import { currencyFor, money } from "@/lib/currency";
+import { currencyFor } from "@/lib/currency";
 import compareDe from "@/content/software-compare.json";
 import compareEn from "@/content/software-compare.en.json";
 
 const de = {
   ldDescription:
     "13 Apps für Mac und Windows: Bildbearbeitung, RAW-Fotos, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, PDF und CAD.",
+  heroReplaces: "Koja Office ersetzt",
+  heroPrice: (price: ReactNode) => <>Einmal {price}. Kein Abo.</>,
+  heroChips: ["Mac", "Windows", "Bis zu 3 Geräte", "Sofort per E-Mail"],
+  heroRating: (avg: string, n: number) => `${avg} von 5 · ${n} Bewertungen`,
+  replaceLabel: "Das ersetzt du",
+  replaceMeta: "11 Programme · 1 Preis",
+  replaceTitle: (
+    <>
+      Jedes Programm hat sein <span className="text-highlight">Koja</span>-Gegenstück.
+    </>
+  ),
+  replaceText: "Statt Abos bei Adobe und Microsoft: Koja-Apps für Mac und Windows, einmal bezahlt. Tippe auf eine App für Details.",
+  replaceMore: "Dazu FigKoja (Interface-Design) und CADKoja (2D-CAD): 13 Apps im Paket.",
+  replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft und die Programmnamen sind Marken ihrer Inhaber.",
   heroA: "13 Apps für Mac und Windows.",
   heroB: (price: ReactNode) => <>Einmal {price},</>,
   heroC: "kein Abo.",
@@ -114,6 +121,20 @@ const de = {
 const en: typeof de = {
   ldDescription:
     "13 apps for Mac and Windows: photo editing, RAW photos, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, PDF and CAD.",
+  heroReplaces: "Koja Office replaces",
+  heroPrice: (price: ReactNode) => <>{price} once. No subscription.</>,
+  heroChips: ["Mac", "Windows", "Up to 3 devices", "Instant email delivery"],
+  heroRating: (avg: string, n: number) => `${avg} out of 5 · ${n} reviews`,
+  replaceLabel: "What it replaces",
+  replaceMeta: "11 programs · 1 price",
+  replaceTitle: (
+    <>
+      Every program has its <span className="text-highlight">Koja</span> counterpart.
+    </>
+  ),
+  replaceText: "Instead of Adobe and Microsoft subscriptions: Koja apps for Mac and Windows, paid once. Tap an app for details.",
+  replaceMore: "Plus FigKoja (interface design) and CADKoja (2D CAD): 13 apps in the bundle.",
+  replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft and the program names are trademarks of their owners.",
   heroA: "13 apps for Mac and Windows.",
   heroB: (price: ReactNode) => <>{price} once,</>,
   heroC: "no subscription.",
@@ -258,7 +279,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const compare = lang === "de" ? compareDe : compareEn;
   // The price comparison quotes the competitors' list prices in the page's currency (src/content/software-compare*.json).
   // Section numbers run on without gaps.
-  const sections = ["overview", "compare", "pricing", "bills", "after", "apps", "reviews"];
+  const sections = ["replace", "compare", "reviews", "pricing", "after"];
   const num = (id: string) => two(sections.indexOf(id) + 1);
 
   return (
@@ -269,80 +290,83 @@ export default async function HomeView({ lang }: { lang: Lang }) {
         <Navigation cta="buy" />
 
         <main className="koja-office pt-12">
-          {/* Hero: "Koja Office" and the headline, the solar system (the 3D box as the sun, the 13 app icons on its orbits) on its own stage, the buttons (layout: .sw-hero in globals.css) */}
-          <section className="sw-hero relative overflow-hidden border-b border-border">
-            <div className="sw-hero-inner mx-auto max-w-[1440px] px-5 pb-12 pt-6 md:px-10 lg:py-8">
-              <div className="sw-hero-copy">
-                <h1 className="sw-hero-title display w-full text-[clamp(1.75rem,3.6vw,2.9rem)]">
-                  <span className="sw-hero-mark flex items-center gap-[0.25em] whitespace-nowrap uppercase tracking-[-0.02em]"><img src="/office/koja-office-icon.png" alt="" width={256} height={256} className="h-[0.95em] w-[0.95em] max-sm:hidden shadow-[0_6px_18px_-6px_rgba(81,69,229,0.45)] rounded-[22%]" />Koja Office</span>{" "}
-                  <span className="sw-hero-line block">
-                    {/* Fixed line breaks, so the lines stay put when the headline font replaces its fallback (no layout shift) */}
-                    <span className="block">{t.heroA}</span>{" "}
-                    <span className="whitespace-nowrap max-sm:block max-sm:whitespace-normal">{t.heroB(<LifetimePrice />)}</span>{" "}
-                    <span className="whitespace-nowrap max-sm:block">{t.heroC}</span>
+          {/* Hero in the look of the ads: "Koja Office ersetzt [Adobe CC] + [Microsoft Office]", the price, the box */}
+          <section className="relative overflow-hidden border-b border-border bg-[#0b0a16] text-white">
+            <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_650px_at_75%_60%,rgba(81,69,229,0.55),transparent_70%),radial-gradient(700px_500px_at_0%_0%,rgba(155,147,255,0.16),transparent_70%)]" />
+            <div aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(900px_700px_at_50%_40%,#000_25%,transparent_80%)]" />
+            <div className="relative mx-auto grid max-w-[1440px] items-center gap-8 px-5 pb-12 pt-8 md:px-10 lg:min-h-[calc(100svh-3rem)] lg:grid-cols-[1.25fr_0.75fr] lg:py-12">
+              <div>
+                <h1 className="display text-[clamp(2.3rem,6vw,4.6rem)] leading-[0.95]">
+                  {t.heroReplaces}
+                  <span className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3 text-[clamp(1.25rem,2.6vw,2.1rem)] leading-tight">
+                    <span className="inline-flex items-center gap-3 whitespace-nowrap">
+                      <img src="/brands/cc.svg" alt="" width={44} height={44} className="h-[1.35em] w-[1.35em]" />
+                      Adobe Creative Cloud
+                    </span>
+                    <span className="text-white/50">+</span>
+                    <span className="inline-flex items-center gap-3 whitespace-nowrap">
+                      <span aria-hidden className="grid h-[1.15em] w-[1.15em] grid-cols-2 gap-[6%]">
+                        <i className="bg-[#F25022]" />
+                        <i className="bg-[#7FBA00]" />
+                        <i className="bg-[#00A4EF]" />
+                        <i className="bg-[#FFB900]" />
+                      </span>
+                      Microsoft Office
+                    </span>
                   </span>
+                  <span className="mt-5 block text-[clamp(1.9rem,4.6vw,3.6rem)] text-[#b9b3ff]">{t.heroPrice(<LifetimePrice />)}</span>
                 </h1>
-                <div className="sw-hero-cta flex w-full flex-col items-center lg:items-start">
-                  <div className="flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row lg:mt-8 lg:flex-col xl:flex-row">
-                    <BuyButton source="software-hero" />
-                    <WebTestButton />
-                  </div>
-                  <ActiveDiscountNote />
-                  <MobileBuyHint source="software-hero-phone" />
-                  <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted md:text-lg">
-                    {t.heroText}
-                  </p>
-                  <p className="hud mt-5">{t.heroHud}</p>
+                <ul className="mt-6 flex flex-wrap gap-2">
+                  {t.heroChips.map((c) => (
+                    <li key={c} className="border border-white/20 bg-white/[0.06] px-3 py-1.5 text-[14px] font-semibold">
+                      {c}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+                  <BuyButton source="software-hero" />
+                  <WebTestButton className="!border-white/30" />
                 </div>
+                <ActiveDiscountNote />
+                {reviews && reviews.count > 0 && (
+                  <a href="#bewertungen" className="mt-5 inline-flex items-center gap-2.5 text-[15px] text-white/85 hover:text-white">
+                    <span className="text-[#ffd166]">
+                      <Stars value={reviews.average} size={17} />
+                    </span>
+                    {t.heroRating(reviews.average.toLocaleString(lang === "de" ? "de-DE" : "en-US"), reviews.count)}
+                  </a>
+                )}
+                <MobileBuyHint source="software-hero-phone" dark />
               </div>
-              <SolarSystem apps={APPS.map((a) => ({ slug: a.slug, name: a.name, kind: a.kind }))} lang={lang} />
+              <div className="flex justify-center lg:justify-end">
+                <Image
+                  src={lang === "de" ? "/office/box-3d-de.webp" : "/office/box-3d-en.webp"}
+                  alt={lang === "de" ? "Koja Office 2026 Box: Einmalkauf, bis zu 3 Geräte, kein Abo" : "Koja Office 2026 box: one-time purchase, up to 3 devices, no subscription"}
+                  width={555}
+                  height={667}
+                  priority
+                  sizes="(max-width: 1024px) 70vw, 480px"
+                  className="h-auto w-[min(70vw,480px)]"
+                />
+              </div>
             </div>
           </section>
 
-          {/* 01 Overview: all apps and the price at a glance */}
-          <section className="rail">
-            <SectionBar index={num("overview")} label={t.s1Label} meta="13 Apps · macOS · Windows" />
-            <div className={`grid gap-12 py-14 md:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:items-center ${pad}`}>
-              <div>
-                <h2 className="display text-[clamp(2rem,4.6vw,4rem)]" data-reveal>
-                  {t.s1Title}
-                </h2>
-                <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted" data-reveal>
-                  {t.s1Text(monthly, once)}
-                </p>
-                <div className="mt-9 flex flex-col gap-3 sm:flex-row" data-reveal>
-                  <BuyButton source="software-overview" />
-                  <WebTestButton label={t.webApps} />
-                </div>
-                <p className="hud mt-5" data-reveal>{t.s1Hud}</p>
-                <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted" data-reveal>
-                  {t.s1Launcher}
-                </p>
+          {/* What it replaces: each Adobe / Microsoft program next to its Koja app (the core message of the ads) */}
+          <section id="apps" className="rail scroll-mt-12">
+            <SectionBar index={num("replace")} label={t.replaceLabel} meta={t.replaceMeta} />
+            <div className={`py-14 md:py-20 ${pad}`}>
+              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]">{t.replaceTitle}</h2>
+              <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{t.replaceText}</p>
+              <div className="mt-10">
+                <ReplaceGrid apps={APPS.map((a) => ({ slug: a.slug, name: a.name, kind: a.kind }))} lang={lang} />
               </div>
-
-              <div data-reveal>
-                <ul className="cells grid-cols-4 border border-border" aria-label={t.allApps}>
-                  {APPS.map((a) => (
-                    <li key={a.slug}>
-                      <Link
-                        href={href(lang, `/software/${a.slug}`)}
-                        prefetch={false}
-                        title={`${a.name}: ${a.kind}`}
-                        className="group flex flex-col items-center gap-2 px-1 py-4 transition-colors hover:bg-surface"
-                      >
-                        <span className="transition-transform group-hover:-translate-y-0.5">
-                          <AppIcon slug={a.slug} name={a.name} size={52} lang={lang} />
-                        </span>
-                        <span className="text-center text-[11.5px] leading-tight text-muted">{a.name}</span>
-                      </Link>
-                    </li>
-                  ))}
-                  <li className="col-span-3 flex flex-col justify-center gap-1 px-4 py-4">
-                    <span className="hud text-foreground">{t.onePrice}</span>
-                    <span className="hud">{t.priceLine(monthly, once)}</span>
-                  </li>
-                </ul>
+              <p className="mt-5 text-[15px] text-muted">{t.replaceMore}</p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <BuyButton source="software-replace" />
+                <WebTestButton label={t.webApps} />
               </div>
+              <p className="mt-6 text-xs leading-relaxed text-muted">{t.replaceNote}</p>
             </div>
           </section>
 
@@ -378,6 +402,25 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             </div>
           </section>
 
+          {/* Customer reviews: average, the published reviews, write one (src/components/reviews) */}
+          <section id="bewertungen" className="rail crosshairs scroll-mt-12">
+            <SectionBar index={num("reviews")} label={lang === "de" ? "Bewertungen" : "Reviews"} meta={lang === "de" ? "Erfahrungen von Kunden" : "What customers say"} />
+            <div className={`py-14 md:py-20 ${pad}`}>
+              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
+                {lang === "de" ? (
+                  <>
+                    Was Kunden über Koja Office <span className="text-highlight">sagen</span>.
+                  </>
+                ) : (
+                  <>
+                    What customers <span className="text-highlight">say</span> about Koja Office.
+                  </>
+                )}
+              </h2>
+            </div>
+            <Reviews lang={lang} initial={reviews} />
+          </section>
+
           {/* 03 Pricing */}
           <section id="preise" className="rail crosshairs scroll-mt-12">
             <SectionBar index={num("pricing")} label={t.s3Label} meta={t.s3Meta} />
@@ -390,19 +433,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
               </p>
               <div className="mt-12">
                 <PricingCards source="software-pricing" />
-              </div>
-            </div>
-          </section>
-
-          {/* Ongoing costs: a receipt of zeros next to the 3D box */}
-          <section className="rail crosshairs">
-            <SectionBar index={num("bills")} label={t.billsLabel} meta={t.billsMeta} />
-            <div className={`py-14 md:py-20 ${pad}`}>
-              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
-                {t.billsTitle}
-              </h2>
-              <div className="mt-12">
-                <NoMoreBills lang={lang} zero={money(0, cur, lang, true)} />
               </div>
             </div>
           </section>
@@ -421,99 +451,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <AfterPurchase lang={lang} film />
               </div>
             </div>
-          </section>
-
-          {/* 04 Lineup */}
-          <section id="apps" className="rail crosshairs scroll-mt-12">
-            <SectionBar index={num("apps")} label={t.s4Label} meta={t.s4Meta} />
-            {/* Phones: a swipe row that only moves sideways (overflow-y hidden: the cards' reveal offset must not make it scroll up and down).
-                No scroll snapping: it pulled short swipes back to the first card; the next card peeks in instead. */}
-            <div className="relative">
-            <div id="apps-row" className="cells -mx-0 border-b border-border max-sm:flex max-sm:overflow-x-auto max-sm:overflow-y-hidden max-sm:overscroll-x-contain sm:grid-cols-2 lg:grid-cols-4">
-              {APPS.map((app, i) => {
-                const ink = appInk(app.color);
-                return (
-                  <Link
-                    key={app.slug}
-                    href={href(lang, `/software/${app.slug}`)}
-                    prefetch={false}
-                    data-reveal
-                    style={{ ["--i" as string]: i % 4 }}
-                    className="group flex shrink-0 flex-col max-sm:w-[78%]"
-                  >
-                    <div className="flex items-center justify-between gap-3 px-5 py-3">
-                      <span className="grid h-6 min-w-8 place-items-center px-1.5 font-mono text-[11px] font-semibold text-white" style={{ background: ink }}>
-                        {two(i + 1)}
-                      </span>
-                      <span className="hud truncate">{app.kind}</span>
-                    </div>
-                    <div data-row-anchor className="relative aspect-[16/10] overflow-hidden border-y border-border bg-surface">
-                      <Image
-                        src={app.card.src}
-                        alt={app.card.alt}
-                        fill
-                        sizes="(max-width: 640px) 84vw, (max-width: 1024px) 50vw, 320px"
-                        className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                      />
-                    </div>
-                    <div className="flex flex-1 flex-col px-5 pb-6">
-                      <div className="relative z-10 -mt-7 mb-4">
-                        <AppIcon slug={app.slug} name={app.name} size={56} lang={lang} />
-                      </div>
-                      <h3 className="display text-[1.55rem]">
-                        {app.name.slice(0, -4)}
-                        <span style={{ color: ink }}>Koja</span>
-                      </h3>
-                      <p className="mt-3 flex-1 text-[15px] leading-relaxed text-muted">{app.benefit}</p>
-                      <div className="mt-5 flex flex-wrap gap-1.5">
-                        <span className="tag">macOS</span>
-                        <span className="tag">Windows</span>
-                      </div>
-                      <span className="link-hud mt-6">
-                        {t.more(app.name)} <ArrowUpRight size={14} aria-hidden />
-                      </span>
-                    </div>
-                  </Link>
-                );
-              })}
-              <div className="hidden flex-col justify-between gap-6 p-6 sm:flex lg:col-span-3 lg:p-8">
-                <p className="hud">{t.next}</p>
-                <div>
-                  <p className="display text-3xl">
-                    {t.tryTitle}
-                  </p>
-                  <p className="mt-3 max-w-lg text-muted">{t.tryText}</p>
-                </div>
-                <div>
-                  <DownloadButton source="software-mid" label={t.download} />
-                </div>
-              </div>
-            </div>
-              <EdgeArrows target="apps-row" prev={t.prevApp} next={t.nextApp} />
-            </div>
-            <div className={`flex flex-col gap-4 py-8 sm:hidden ${pad}`}>
-              <RowArrows target="apps-row" count={APPS.length} prev={t.prevApp} next={t.nextApp} />
-              <DownloadButton source="software-mid" label={t.download} />
-            </div>
-          </section>
-
-          {/* Customer reviews: average, the published reviews, write one (src/components/reviews) */}
-          <section id="bewertungen" className="rail crosshairs scroll-mt-12">
-            <SectionBar index={num("reviews")} label={lang === "de" ? "Bewertungen" : "Reviews"} meta={lang === "de" ? "Erfahrungen von Kunden" : "What customers say"} />
-            <div className={`py-14 md:py-20 ${pad}`}>
-              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
-                {lang === "de" ? (
-                  <>
-                    Was Kunden über Koja Office <span className="text-highlight">sagen</span>.
-                  </>
-                ) : (
-                  <>
-                    What customers <span className="text-highlight">say</span> about Koja Office.
-                  </>
-                )}
-              </h2>
-            </div>
-            <Reviews lang={lang} initial={reviews} />
           </section>
 
         </main>
