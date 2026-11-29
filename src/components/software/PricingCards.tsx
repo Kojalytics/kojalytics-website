@@ -11,7 +11,7 @@ import { discountLabel } from "@/lib/discount-text";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 import { track, hasTrackingConsent } from "@/lib/track";
-import { isOfferCode, isOfferRunning, offerText } from "@/lib/offer";
+import { isOfferCode, isOfferRunning, lowest30Text, offerText } from "@/lib/offer";
 import DownloadButton from "./DownloadButton";
 
 // The one-time price pays off after this many months of the subscription.
@@ -116,6 +116,8 @@ export default function PricingCards({ source }: { source: string }) {
   const [codeOpen, setCodeOpen] = useState(false);
   // Shared with the other buy buttons; an ad link (?code=X) fills it on its own.
   const discount = useDiscount();
+  // The public offer shows no struck-through regular price, but the lowest price of the last 30 days (§ 11 PAngV).
+  const offerOn = isOfferCode(discount?.code);
 
   // Coming back from Stripe with the Back button restores this page from the back/forward cache: unlock it again.
   useEffect(() => {
@@ -214,7 +216,7 @@ export default function PricingCards({ source }: { source: string }) {
                     <span className="text-foreground">{o.name}</span>
                   </span>
                   <span className="mt-4 flex flex-wrap items-baseline gap-x-2">
-                    {r !== undefined && <span className="display whitespace-nowrap text-lg text-faint line-through decoration-2">{o.label}</span>}
+                    {r !== undefined && !offerOn && <span className="display whitespace-nowrap text-lg text-faint line-through decoration-2">{o.label}</span>}
                     <span className="display whitespace-nowrap text-[clamp(1.65rem,7vw,2.6rem)] leading-none">{r !== undefined ? money(r, cur, lang) : o.label}</span>
                   </span>
                   <span className="hud mt-2">{o.per}</span>
@@ -230,7 +232,7 @@ export default function PricingCards({ source }: { source: string }) {
         {/* The chosen option */}
         <div className="flex flex-col p-5 sm:p-8">
           <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            {reduced !== undefined && <span className="display whitespace-nowrap text-2xl text-faint line-through decoration-2">{p.label}</span>}
+            {reduced !== undefined && !offerOn && <span className="display whitespace-nowrap text-2xl text-faint line-through decoration-2">{p.label}</span>}
             <span className="display whitespace-nowrap text-5xl sm:text-6xl">{reduced !== undefined ? money(reduced, cur, lang) : p.label}</span>
             <span className="hud">{firstMonthOnly ? (discount?.duration === "repeating" && discount.months ? t.firstMonths(discount.months) : t.firstMonth) : p.per}</span>
           </p>
@@ -273,7 +275,12 @@ export default function PricingCards({ source }: { source: string }) {
                     {t.applied[0]}
                     <span className="font-mono font-semibold tracking-[0.06em]">{discount.code}</span>
                     {t.applied[1]} <span className="whitespace-nowrap font-semibold">{discountLabel(discount.label, lang)}</span>
-                    {isOfferCode(discount.code) && <span className="block text-muted">{t.introUntil}{offerText(lang, cur).endLong}</span>}
+                    {isOfferCode(discount.code) && (
+                      <>
+                        <span className="block text-muted">{t.introUntil}{offerText(lang, cur).endLong}</span>
+                        <span className="block text-muted">{lowest30Text(lang, cur)}</span>
+                      </>
+                    )}
                   </span>
                 </p>
                 <button

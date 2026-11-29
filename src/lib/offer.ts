@@ -87,5 +87,15 @@ export const OFFER_DISCOUNT = {
   prices: { lifetime: offerCents },
 };
 
+/**
+ * The lowest price of the last 30 days before the offer (§ 11 PAngV): the 50 % introductory offer sold the licence for
+ * 39,50 € / $39.50 until 27 Nov 2026. Every offer price names it; none shows the regular price struck through as the
+ * reference (the reduction would have to be measured against this lowest price). Update it with every new offer.
+ */
+export const LOWEST_30_DAYS_CENTS = 3950;
+/** "Niedrigster Preis der letzten 30 Tage: 39,50 €" / "Lowest price in the last 30 days: $39.50" */
+export const lowest30Text = (lang: Lang, cur: Currency = "EUR") =>
+  `${lang === "de" ? "Niedrigster Preis der letzten 30 Tage" : "Lowest price in the last 30 days"}: ${money(LOWEST_30_DAYS_CENTS, cur, lang)}`;
+
 /** Whether a code (from a link or the price section) is this offer's code. Stripe codes ignore case. */
 export const isOfferCode = (code: string | null | undefined) => !!code && code.trim().toUpperCase() === OFFER_CODE;

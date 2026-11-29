@@ -13,7 +13,7 @@ import RevealManager from "@/components/instrument/RevealManager";
 import ScrollRuler from "@/components/instrument/ScrollRuler";
 import { useDiscount } from "@/lib/discount-store";
 import { planText } from "@/lib/pricing";
-import { OFFER_CODE, OFFER_HREF, isOfferRunning, offerText } from "@/lib/offer";
+import { OFFER_CODE, OFFER_HREF, isOfferRunning, lowest30Text, offerText } from "@/lib/offer";
 import { href, switchPath, type Lang } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 
@@ -213,8 +213,9 @@ function MenuOffer({ onClose }: { onClose: () => void }) {
       <span className="mt-2 block text-[16px] leading-snug text-[#d6d6dc]">
         {t.menuOffer}{" "}
         <span className="whitespace-nowrap">
-          <b className="font-semibold text-white">{offer.price}</b> {t.instead} <s>{regular}</s>
+          <b className="font-semibold text-white">{offer.price}</b>
         </span>
+        <span className="mt-1 block text-[14px]">{lowest30Text(lang, cur)}</span>
       </span>
       <span className="mt-5 flex flex-wrap items-center justify-between gap-3">
         <span className="flex items-center gap-2.5 text-[16px] text-[#d6d6dc]">
