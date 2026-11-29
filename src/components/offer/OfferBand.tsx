@@ -13,7 +13,7 @@ const T = {
     meta: "Software ohne Abo",
     fig: "Abb. · Koja Office 2026",
     license: "13 Apps · 1 Lizenz",
-    intro: "Einführungspreis bis",
+    intro: "Cyber-Monday-Preis bis",
     title: (
       <>
         13&nbsp;Apps für Mac und Windows. <span className="whitespace-nowrap">Einmal zahlen,</span>{" "}
@@ -34,7 +34,7 @@ const T = {
     meta: "Software without a subscription",
     fig: "Fig. · Koja Office 2026",
     license: "13 apps · 1 license",
-    intro: "Introductory price until",
+    intro: "Cyber Monday price until",
     title: (
       <>
         13&nbsp;apps for Mac and Windows. <span className="whitespace-nowrap">Pay once,</span>{" "}

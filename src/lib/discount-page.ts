@@ -1,7 +1,7 @@
 import Stripe from 'stripe';
 import { headers } from 'next/headers';
 import { findDiscount } from '@/lib/discounts';
-import { isOfferCode, isOfferRunning } from '@/lib/offer';
+import { isOfferCode, isOfferRunning, isOldOfferCode } from '@/lib/offer';
 import { clientIp, limiter } from '@/lib/form-guard';
 import type { Discount } from '@/lib/discount-store';
 import type { Currency } from '@/lib/currency';
@@ -21,6 +21,8 @@ export async function discountForPage(raw: string | string[] | undefined, cur: C
 
   // The introductory code ends at its date, even while an earlier answer is still in the cache.
   if (isOfferCode(code) && !isOfferRunning()) return null;
+  // While an offer runs, the earlier public code from old ad links must not undercut it.
+  if (isOldOfferCode(code) && isOfferRunning()) return null;
 
   const key = `${code}|${cur}`;
   const hit = cache.get(key);

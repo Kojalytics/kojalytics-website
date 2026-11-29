@@ -4,21 +4,30 @@ import { PRICES, money, type Currency } from "@/lib/currency";
 
 /**
  * The one public offer for Koja Office, used by the header, the phone menu, the Koja Office band above the footer and
- * the teasers: the code KOJA50-B7RT takes 50 % off the one-time licence. It is an introductory offer with a fixed end
- * (owner decision, Nov 2026): it runs until the end of 30 November 2026, Berlin time, and is never extended
- * automatically. After the end the site shows the regular price, links to /software without a code, and findDiscount
- * (src/lib/discounts.ts) no longer accepts the code.
+ * the teasers. Cyber Monday 2026 (owner decision, 29 Nov 2026): the code CYBER49 brings the one-time licence from
+ * 79 € / $79 to 49 € / $49 (Stripe coupon "Cyber Monday 2026: Koja Office 49": 37.98 %, once, lifetime only via
+ * metadata koja_plans, redeemable until 2 Dec 2026 23:59 CET). It runs until the end of 2 December 2026, Berlin time,
+ * and is never extended automatically. After the end the site shows the regular price, links to /software without a
+ * code, and findDiscount (src/lib/discounts.ts) no longer accepts the code.
  */
-export const OFFER_CODE = "KOJA50-B7RT";
-export const OFFER_PERCENT = 50;
+export const OFFER_CODE = "CYBER49";
+/** 79 → 49: Stripe rounds the 30,0042 € discount to 30,00 €, and Math.round below gives 4900 as well. */
+export const OFFER_PERCENT = 37.98;
+/**
+ * The earlier introductory code (50 %, paused since 27 Nov 2026). Ad links still carry it; while CYBER49 runs, a link
+ * with it must not undercut the offer, so links ignore it (typed in by hand it still works, for codes given out by
+ * support).
+ */
+export const OLD_OFFER_CODES = ["KOJA50-B7RT"];
+export const isOldOfferCode = (code: string | null | undefined) => !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase());
 /** Linked with a plain <a> (a full page load), so /software reads the code from the URL even when coming from /software. */
 export const OFFER_HREF = `/?code=${OFFER_CODE}`;
 /** The last day of the offer (ISO date). It runs until the end of this day, Berlin time. */
-export const OFFER_LAST_DAY = "2026-11-30";
+export const OFFER_LAST_DAY = "2026-12-02";
 
 const [year, month, day] = OFFER_LAST_DAY.split("-").map(Number);
 const MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
-// Midnight after the last day in Berlin. Late November is winter time there (CET, UTC+1): 23:00 UTC.
+// Midnight after the last day in Berlin. Winter time there (CET, UTC+1): 23:00 UTC.
 const endsMs = Date.UTC(year, month - 1, day + 1) - 60 * 60 * 1000;
 
 /** "30. November 2026" */
@@ -27,11 +36,11 @@ export const OFFER_END_LONG = `${day}. ${MONTHS[month - 1]} ${year}`;
 export const OFFER_END_SHORT = `${String(day).padStart(2, "0")}.${String(month).padStart(2, "0")}.`;
 
 /**
- * Paused (owner decision, 27 Nov 2026): the site shows the regular price everywhere (79 € / $79), no offer band, teaser
- * or pre-applied code, and ad links with ?code= no longer apply it. Typed into the price section or Stripe's code field,
- * the code still works (findDiscount), as long as Stripe accepts it.
+ * true pauses the offer: the site shows the regular price everywhere (79 € / $79), no offer band, teaser or pre-applied
+ * code, and ad links with ?code= no longer apply it. Typed into the price section or Stripe's code field, the code still
+ * works (findDiscount), as long as Stripe accepts it.
  */
-export const OFFER_PAUSED = true;
+export const OFFER_PAUSED = false;
 
 /** Whether the offer still runs (and is shown) at `now` (ms since 1970). */
 export const isOfferRunning = (now: number = Date.now()) => !OFFER_PAUSED && now < endsMs;
@@ -43,17 +52,17 @@ const euro = (cents: number) =>
   (cents / 100).toLocaleString("de-DE", { minimumFractionDigits: cents % 100 ? 2 : 0, maximumFractionDigits: 2 }) + " €";
 
 const offerCents = Math.round((PLANS.lifetime.cents * (100 - OFFER_PERCENT)) / 100);
-/** "39,50 €": the one-time price with the code, from PLANS.lifetime. */
+/** "49 €": the one-time price with the code, from PLANS.lifetime. */
 export const OFFER_PRICE = euro(offerCents);
-/** "−50 %" */
-export const OFFER_LABEL = `−${OFFER_PERCENT} %`;
+/** "Cyber Monday": the tag next to the offer price (a percentage like −37,98 % reads oddly). */
+export const OFFER_LABEL = "Cyber Monday";
 
-/** The offer's words in a language: price "39,50 €" / "€39.50", label "−50 %" / "−50%", end "30. November 2026" / "30 November 2026". */
+/** The offer's words in a language: price "49 €" / "$49", label "Cyber Monday", end "2. Dezember 2026" / "2 December 2026". */
 export const offerText = (lang: Lang, cur: Currency = "EUR") => {
   const words =
     lang === "de"
       ? { price: OFFER_PRICE, label: OFFER_LABEL, endLong: OFFER_END_LONG, endShort: OFFER_END_SHORT }
-      : { price: euroIn(offerCents, "en"), label: `−${OFFER_PERCENT}%`, endLong: longDate(OFFER_LAST_DAY, "en"), endShort: longDate(OFFER_LAST_DAY, "en").replace(/ \d{4}$/, "") };
+      : { price: euroIn(offerCents, "en"), label: OFFER_LABEL, endLong: longDate(OFFER_LAST_DAY, "en"), endShort: longDate(OFFER_LAST_DAY, "en").replace(/ \d{4}$/, "") };
   return cur === "EUR" ? words : { ...words, price: money(offerCentsIn(cur), cur, lang) };
 };
 
@@ -67,7 +76,7 @@ export const offerDiscount = (cur: Currency): typeof OFFER_DISCOUNT =>
 
 /**
  * The offer as a discount, already applied on the Koja pages (/software, app pages) while it runs, so their prices and
- * buy buttons show 39,50 € from the first paint, without a code in the link. Lifetime licence only; the checkout gets
+ * buy buttons show 49 € from the first paint, without a code in the link. Lifetime licence only; the checkout gets
  * the code and Stripe checks it there.
  */
 export const OFFER_DISCOUNT = {
