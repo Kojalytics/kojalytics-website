@@ -1,6 +1,6 @@
 import { createContext, useContext, useSyncExternalStore } from "react";
 import type { Plan } from "@/lib/pricing";
-import { OFFER_PAUSED, isOfferCode, isOfferRunning } from "@/lib/offer";
+import { OFFER_PAUSED, isOfferCode, isOfferRunning, isOldOfferCode } from "@/lib/offer";
 import { euro as euroIn, langOf, type Lang } from "@/lib/i18n";
 
 /** A discount code checked with Stripe, as /api/license/discount returns it. */
@@ -88,6 +88,11 @@ async function applyStoredCode() {
         if (discount && isOfferCode(discount.code)) set(null);
         return;
       }
+    }
+    // While an offer runs, the earlier public code from old ad links (or kept from an earlier visit) must not undercut it.
+    if (isOldOfferCode(code) && isOfferRunning()) {
+      sessionStorage.removeItem(KEY);
+      return;
     }
     if (code) sessionStorage.setItem(KEY, code);
   } catch {}

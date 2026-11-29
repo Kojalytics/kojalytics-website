@@ -28,7 +28,7 @@ const de = {
   ldDescription:
     "13 Apps für Mac und Windows: Bildbearbeitung, RAW-Fotos, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, PDF und CAD.",
   heroReplaces: "Koja Office ersetzt",
-  heroPrice: (price: ReactNode) => <>Einmal {price}. Kein Abo.</>,
+  heroPrice: (price: ReactNode) => <>Einmal <span className="whitespace-nowrap">{price}.</span> Kein Abo.</>,
   heroChips: ["Mac", "Windows", "Bis zu 3 Geräte", "Sofort per E-Mail"],
   heroRating: (avg: string, n: number) => `${avg} von 5 · ${n} Bewertungen`,
   replaceLabel: "Das ersetzt du",
@@ -122,7 +122,7 @@ const en: typeof de = {
   ldDescription:
     "13 apps for Mac and Windows: photo editing, RAW photos, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, PDF and CAD.",
   heroReplaces: "Koja Office replaces",
-  heroPrice: (price: ReactNode) => <>{price} once. No subscription.</>,
+  heroPrice: (price: ReactNode) => <><span className="whitespace-nowrap">{price}</span> once. No subscription.</>,
   heroChips: ["Mac", "Windows", "Up to 3 devices", "Instant email delivery"],
   heroRating: (avg: string, n: number) => `${avg} out of 5 · ${n} reviews`,
   replaceLabel: "What it replaces",
@@ -327,7 +327,9 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                   <BuyButton source="software-hero" />
                   <WebTestButton className="!border-white/30" />
                 </div>
-                <ActiveDiscountNote />
+                <div className="text-left [&_.text-muted]:!text-white/70 [&_p]:!justify-start">
+                  <ActiveDiscountNote />
+                </div>
                 {reviews && reviews.count > 0 && (
                   <a href="#bewertungen" className="mt-5 inline-flex items-center gap-2.5 text-[15px] text-white/85 hover:text-white">
                     <span className="text-[#ffd166]">
