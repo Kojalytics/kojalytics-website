@@ -30,7 +30,7 @@ export default function DatenschutzPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Datenschutzerklärung
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Stand: 13. November 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Stand: 30. November 2026</p>
             <p className="rise-in mt-6 max-w-3xl text-lg leading-relaxed text-muted [--i:2]">
               Hier erfährst du, welche personenbezogenen Daten wir verarbeiten,
               wenn du kojalytics.com besuchst, die Koja-Apps kaufst und nutzt oder
@@ -126,8 +126,8 @@ export default function DatenschutzPage() {
             <Section title="3. Einwilligung und Speicherung deiner Auswahl">
               <P>
                 Beim ersten Besuch fragen wir dich in einem Banner, ob du Google
-                Ads, das Meta-Pixel und Microsoft Clarity erlaubst (Abschnitte 4
-                bis 6). Solange du nicht auf „Akzeptieren“ geklickt hast, laden
+                Ads, das Meta-Pixel, das TikTok-Pixel und Microsoft Clarity
+                erlaubst (Abschnitte 4 bis 6). Solange du nicht auf „Akzeptieren“ geklickt hast, laden
                 wir keinen dieser Dienste, und sie können keine Cookies setzen.
               </P>
               <P>
@@ -187,7 +187,7 @@ export default function DatenschutzPage() {
               />
             </Section>
 
-            <Section title="5. Meta-Pixel">
+            <Section title="5. Meta-Pixel und TikTok-Pixel">
               <Facts
                 items={[
                   ["Anbieter", "Meta Platforms Ireland Limited, Irland („Meta“)."],
@@ -214,6 +214,36 @@ export default function DatenschutzPage() {
                   [
                     "Drittland",
                     "Meta kann Daten an die Meta Platforms, Inc. in den USA übermitteln. " + USA_TRANSFER,
+                  ],
+                ]}
+              />
+              <h3 className="mt-8 text-[1.05rem] font-semibold">TikTok-Pixel</h3>
+              <Facts
+                items={[
+                  ["Anbieter", "TikTok Technology Limited, Irland („TikTok“)."],
+                  [
+                    "Zweck",
+                    "Nach deiner Einwilligung laden wir das TikTok-Pixel. Damit messen wir, wie erfolgreich unsere Anzeigen auf TikTok sind, und können Besuchern unserer Website dort passende Werbung zeigen (Retargeting) und Zielgruppen für unsere Anzeigen bilden.",
+                  ],
+                  [
+                    "Daten",
+                    "IP-Adresse, Angaben zu Browser und Gerät, aufgerufene Seiten und Referrer, Zeitpunkt, Cookie-Kennungen (z. B. _ttp) und diese Ereignisse: Seitenaufruf, ViewContent (Ansicht einer App-Seite), Download (Klick auf einen Download-Button), InitiateCheckout (Beginn des Bezahlvorgangs mit Tarif und Preis) sowie CompletePayment oder Subscribe (abgeschlossener Kauf oder abgeschlossenes Abo mit Betrag, Währung und Bestellnummer). Bist du bei TikTok angemeldet, kann TikTok die Daten deinem Konto zuordnen.",
+                  ],
+                  [
+                    "Gemeinsame Verantwortung",
+                    "Für die Erhebung der Daten auf unserer Website und ihre Übermittlung an TikTok sind wir gemeinsam mit TikTok verantwortlich (Art. 26 DSGVO). Dafür gilt die Vereinbarung über gemeinsame Verantwortlichkeit in den Geschäftsbedingungen von TikTok for Business. TikTok ist für Anfragen zu den bei TikTok gespeicherten Daten zuständig; du kannst dich aber auch an uns wenden. Die weitere Verarbeitung bei TikTok verantwortet TikTok allein.",
+                  ],
+                  [
+                    "Speicherdauer",
+                    "Das Cookie _ttp bleibt nach Angaben von TikTok bis zu 13 Monate gespeichert. Wie lange TikTok die Daten auf seinen Servern speichert, legt TikTok fest.",
+                  ],
+                  [
+                    "Rechtsgrundlage",
+                    "Deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Widerruf jederzeit über „Cookie-Einstellungen“ im Footer.",
+                  ],
+                  [
+                    "Drittland",
+                    "TikTok kann Daten an Unternehmen seiner Gruppe außerhalb der EU übermitteln, unter anderem in die USA, nach Singapur und Malaysia; Mitarbeitende der Gruppe in weiteren Ländern, auch in China, können nach Angaben von TikTok darauf zugreifen. Grundlage dafür sind nach Angaben von TikTok die Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO).",
                   ],
                 ]}
               />
@@ -363,7 +393,8 @@ export default function DatenschutzPage() {
                 DSGVO) und, wenn du die Apps gekauft hast, die Erfüllung des
                 Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Hast du in die
                 Werbedienste eingewilligt, wird der Klick außerdem als „Lead“ an
-                Google und Meta gemeldet (Abschnitte 4 und 5).
+                Google und Meta und als „Download“ an TikTok gemeldet
+                (Abschnitte 4 und 5).
               </P>
               <P>
                 <B>Download-Link per E-Mail:</B> Auf Smartphones und Tablets

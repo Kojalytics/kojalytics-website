@@ -31,7 +31,7 @@ export default function PrivacyPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Privacy policy
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Last updated: 13 November 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Last updated: 30 November 2026</p>
             <p className="rise-in mt-8 max-w-3xl border border-border border-t-2 border-t-foreground p-4 text-sm leading-relaxed text-muted [--i:2]">
               This English version is a courtesy translation. Only the{" "}
               <Link href="/datenschutz" className="text-foreground underline underline-offset-4">
@@ -124,8 +124,8 @@ export default function PrivacyPage() {
 
             <Section title="3. Consent and storage of your choice">
               <P>
-                On your first visit, we ask you in a banner whether you allow Google Ads, the Meta Pixel and Microsoft
-                Clarity (sections 4 to 6). Until you have clicked “Allow all cookies”, we do not load any of these
+                On your first visit, we ask you in a banner whether you allow Google Ads, the Meta Pixel, the TikTok
+                Pixel and Microsoft Clarity (sections 4 to 6). Until you have clicked “Allow all cookies”, we do not load any of these
                 services, and they cannot set cookies.
               </P>
               <P>
@@ -179,7 +179,7 @@ export default function PrivacyPage() {
               />
             </Section>
 
-            <Section title="5. Meta Pixel">
+            <Section title="5. Meta Pixel and TikTok Pixel">
               <Facts
                 items={[
                   ["Provider", "Meta Platforms Ireland Limited, Ireland (“Meta”)."],
@@ -206,6 +206,36 @@ export default function PrivacyPage() {
                   [
                     "Third country",
                     "Meta may transfer data to Meta Platforms, Inc. in the USA. " + USA_TRANSFER,
+                  ],
+                ]}
+              />
+              <h3 className="mt-8 text-[1.05rem] font-semibold">TikTok Pixel</h3>
+              <Facts
+                items={[
+                  ["Provider", "TikTok Technology Limited, Ireland (“TikTok”)."],
+                  [
+                    "Purpose",
+                    "With your consent, we load the TikTok Pixel. We use it to measure how successful our ads on TikTok are, and we can show visitors to our website relevant ads there (retargeting) and build audiences for our ads.",
+                  ],
+                  [
+                    "Data",
+                    "IP address, browser and device information, pages visited and referrer, time, cookie identifiers (e.g. _ttp) and these events: page view, ViewContent (view of an app page), Download (click on a download button), InitiateCheckout (start of checkout with plan and price) and CompletePayment or Subscribe (completed purchase or completed subscription with amount, currency and order number). If you are logged in to TikTok, TikTok may link the data to your account.",
+                  ],
+                  [
+                    "Joint controllership",
+                    "We and TikTok are joint controllers for the collection of the data on our website and its transmission to TikTok (Art. 26 GDPR). The joint controller agreement in the TikTok for Business terms applies to this. TikTok is responsible for requests concerning the data stored at TikTok; however, you can also contact us. TikTok alone is responsible for the further processing at TikTok.",
+                  ],
+                  [
+                    "Retention period",
+                    "According to TikTok, the cookie _ttp remains stored for up to 13 months. TikTok determines how long it stores the data on its servers.",
+                  ],
+                  [
+                    "Legal basis",
+                    "Your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw it at any time via “Cookie settings” in the footer.",
+                  ],
+                  [
+                    "Third country",
+                    "TikTok may transfer data to companies in its group outside the EU, including the USA, Singapore and Malaysia; according to TikTok, group employees in further countries, including China, may access it. According to TikTok, the basis for this is the European Commission's standard contractual clauses (Art. 46(2)(c) GDPR).",
                   ],
                 ]}
               />
@@ -323,7 +353,7 @@ export default function PrivacyPage() {
               <P>
                 The legal basis is our legitimate interest in providing the download reliably (Art. 6(1)(f) GDPR) and, if
                 you have bought the apps, the performance of the contract (Art. 6(1)(b) GDPR). If you have consented to
-                the advertising services, the click is also reported to Google and Meta as a “Lead” (sections 4 and 5).
+                the advertising services, the click is also reported to Google and Meta as a “Lead” and to TikTok as a “Download” (sections 4 and 5).
               </P>
               <P>
                 <B>Download link by email:</B> On smartphones and tablets, you can have the download link sent to you by
