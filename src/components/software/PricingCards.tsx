@@ -11,7 +11,7 @@ import { discountLabel } from "@/lib/discount-text";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 import { track, hasTrackingConsent } from "@/lib/track";
-import { isOfferCode, isOfferRunning, lowest30Text, offerText } from "@/lib/offer";
+import { isOfferCode, isOfferRunning, offerText } from "@/lib/offer";
 import DownloadButton from "./DownloadButton";
 
 // The one-time price pays off after this many months of the subscription.
@@ -116,7 +116,7 @@ export default function PricingCards({ source }: { source: string }) {
   const [codeOpen, setCodeOpen] = useState(false);
   // Shared with the other buy buttons; an ad link (?code=X) fills it on its own.
   const discount = useDiscount();
-  // The public offer shows no struck-through regular price, but the lowest price of the last 30 days (§ 11 PAngV).
+  // The public offer shows no struck-through regular price (src/lib/offer.ts).
   const offerOn = isOfferCode(discount?.code);
 
   // Coming back from Stripe with the Back button restores this page from the back/forward cache: unlock it again.
@@ -275,12 +275,7 @@ export default function PricingCards({ source }: { source: string }) {
                     {t.applied[0]}
                     <span className="font-mono font-semibold tracking-[0.06em]">{discount.code}</span>
                     {t.applied[1]} <span className="whitespace-nowrap font-semibold">{discountLabel(discount.label, lang)}</span>
-                    {isOfferCode(discount.code) && (
-                      <>
-                        <span className="block text-muted">{t.introUntil}{offerText(lang, cur).endLong}</span>
-                        <span className="block text-muted">{lowest30Text(lang, cur)}</span>
-                      </>
-                    )}
+                    {isOfferCode(discount.code) && <span className="block text-muted">{t.introUntil}{offerText(lang, cur).endLong}</span>}
                   </span>
                 </p>
                 <button

@@ -1,7 +1,7 @@
 "use client";
 
 import { planText } from "@/lib/pricing";
-import { lowest30Text, offerText } from "@/lib/offer";
+import { offerText } from "@/lib/offer";
 import { vatIncluded } from "@/lib/currency";
 import { useCurrency } from "@/lib/use-currency";
 import type { Lang } from "@/lib/i18n";
@@ -24,7 +24,7 @@ export function BandOfferPrice({ lang }: { lang: Lang }) {
     <div className="mt-7 flex flex-wrap items-end gap-x-4 gap-y-1">
       <p className={num}>{offerText(lang, cur).price}</p>
       <p className="pb-1 text-[16px] text-muted">
-        {t.once(vatIncluded(cur))} · {lowest30Text(lang, cur)}
+        {t.once(vatIncluded(cur))}
       </p>
     </div>
   );

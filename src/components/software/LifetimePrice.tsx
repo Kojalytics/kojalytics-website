@@ -7,7 +7,7 @@ import { planText } from "@/lib/pricing";
 import { useDiscount } from "@/lib/discount-store";
 import { discountLabel } from "@/lib/discount-text";
 import { useLang } from "@/lib/use-lang";
-import { isOfferCode, lowest30Text, offerText } from "@/lib/offer";
+import { isOfferCode, offerText } from "@/lib/offer";
 
 const de = { active: ["Rabattcode ", " ist aktiv:"], introUntil: "Cyber-Monday-Preis bis " };
 const en: typeof de = { active: ["Discount code ", " is active:"], introUntil: "Cyber Monday price until " };
@@ -20,7 +20,7 @@ export default function LifetimePrice() {
   const reduced = discount?.prices.lifetime;
   const full = planText("lifetime", lang, cur).label;
   if (reduced === undefined) return <span className="text-highlight">{full}</span>;
-  // The public offer names the lowest price of the last 30 days (ActiveDiscountNote), never a struck-through reference.
+  // The public offer shows no struck-through regular price (src/lib/offer.ts).
   if (isOfferCode(discount?.code)) return <span className="text-highlight">{money(reduced, cur, lang)}</span>;
   return (
     <>
@@ -44,10 +44,7 @@ export function ActiveDiscountNote() {
         {t.active[0]}<span className="font-mono font-semibold tracking-[0.06em]">{discount.code}</span>{t.active[1]}{" "}
         <span className="whitespace-nowrap font-semibold">{discountLabel(discount.label, lang)}</span>
         {isOfferCode(discount.code) && (
-          <>
-            <span className="block text-muted">{t.introUntil}{offerText(lang, cur).endLong}</span>
-            <span className="block text-muted">{lowest30Text(lang, cur)}</span>
-          </>
+          <span className="block text-muted">{t.introUntil}{offerText(lang, cur).endLong}</span>
         )}
       </span>
     </p>
