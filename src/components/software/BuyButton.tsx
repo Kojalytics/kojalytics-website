@@ -8,7 +8,7 @@ import { PRICES, money } from "@/lib/currency";
 import { useCurrency } from "@/lib/use-currency";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
-import { track } from "@/lib/track";
+import { hasTrackingConsent, track } from "@/lib/track";
 
 const de = {
   busy: "Checkout öffnet sich …",
@@ -69,7 +69,7 @@ export default function BuyButton({
       const res = await fetch("/api/license/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ plan, lang, ...(from ? { from } : {}), ...(discount && reduced !== undefined ? { code: discount.code } : {}) }),
+        body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(from ? { from } : {}), ...(discount && reduced !== undefined ? { code: discount.code } : {}) }),
       });
       const data = await res.json();
       if (!res.ok || !data.url) throw new Error();

@@ -23,10 +23,14 @@ export type ReviewRow = {
   verified: boolean;
   purchase_match: boolean;
   source: string;
+  /** Koja Office's public answer under the review (column added by 20261129120000_koja_reviews_reply.sql). */
+  reply: string | null;
+  reply_on: string | null;
 };
 
 /** What the public API returns: no e-mail, no status. */
-export type PublicReview = Pick<ReviewRow, 'id' | 'reviewed_on' | 'name' | 'rating' | 'title' | 'body' | 'lang' | 'verified' | 'source'>;
+export type PublicReview = Pick<ReviewRow, 'id' | 'reviewed_on' | 'name' | 'rating' | 'title' | 'body' | 'lang' | 'verified' | 'source'> &
+  Partial<Pick<ReviewRow, 'reply' | 'reply_on'>>;
 
 export type ReviewSummary = { count: number; average: number; stars: [number, number, number, number, number]; reviews: PublicReview[] };
 
@@ -61,9 +65,12 @@ export async function hasPurchase(email: string): Promise<boolean> {
 
 /** All published reviews with the average and the count per star (index 0 = 1 star). */
 export async function publishedSummary(): Promise<ReviewSummary> {
-  const { data, error } = await db().from('koja_reviews').select(PUBLIC_COLUMNS).eq('status', 'published').order('reviewed_on', { ascending: false }).order('id').limit(500);
+  const query = (columns: string) => db().from('koja_reviews').select(columns).eq('status', 'published').order('reviewed_on', { ascending: false }).order('id').limit(500);
+  let { data, error } = await query(`${PUBLIC_COLUMNS}, reply, reply_on`);
+  // 42703: the reply columns don't exist yet (migration not run): show the reviews without answers.
+  if (error?.code === '42703') ({ data, error } = await query(PUBLIC_COLUMNS));
   if (error) throw error;
-  const reviews = (data ?? []) as PublicReview[];
+  const reviews = (data ?? []) as unknown as PublicReview[];
   const stars: ReviewSummary['stars'] = [0, 0, 0, 0, 0];
   for (const r of reviews) stars[r.rating - 1]++;
   const average = reviews.length ? Math.round((reviews.reduce((s, r) => s + r.rating, 0) / reviews.length) * 10) / 10 : 0;

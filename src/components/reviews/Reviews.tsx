@@ -21,6 +21,7 @@ const T = {
     write: "Bewertung schreiben",
     more: "Weitere Bewertungen",
     verified: "Verifizierter Kauf",
+    reply: "Antwort von Koja Office",
     verifiedTip: "Die E-Mail-Adresse gehört zu einer Lizenz, die auf kojalytics.com gekauft wurde.",
     source: "Quelle",
     stars: (n: number) => `${n} von 5 Sternen`,
@@ -55,6 +56,7 @@ const T = {
     write: "Write a review",
     more: "More reviews",
     verified: "Verified purchase",
+    reply: "Reply from Koja Office",
     verifiedTip: "The email address belongs to a licence bought on kojalytics.com.",
     source: "Source",
     stars: (n: number) => `${n} out of 5 stars`,
@@ -126,6 +128,15 @@ function ReviewCard({ r, t }: { r: PublicReview; t: (typeof T)["de"] }) {
       </div>
       {r.title && <h3 className="mt-4 text-[17px] font-semibold leading-snug">{r.title}</h3>}
       <p className={`${r.title ? "mt-2" : "mt-4"} flex-1 whitespace-pre-line text-[15px] leading-relaxed text-muted`}>{r.body}</p>
+      {r.reply && (
+        <div className="mt-4 border-l-2 border-accent bg-surface/60 py-2 pl-4 pr-3">
+          <p className="hud flex flex-wrap items-center gap-x-2">
+            <span className="text-foreground">{t.reply}</span>
+            {r.reply_on && <time dateTime={r.reply_on}>{dateText(r.reply_on, t.locale)}</time>}
+          </p>
+          <p className="mt-1.5 whitespace-pre-line text-[14px] leading-relaxed text-muted">{r.reply}</p>
+        </div>
+      )}
       <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-border pt-4">
         <span className="text-sm font-semibold">{r.name}</span>
         {r.verified && (

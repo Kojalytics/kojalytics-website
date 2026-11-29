@@ -49,17 +49,22 @@ export async function GET(request: NextRequest) {
   return NextResponse.json({ reviews: data }, { headers: { 'Cache-Control': 'no-store' } });
 }
 
-/** { id, status?, verified?, reviewed_on? (JJJJ-MM-TT) } */
+/** { id, status?, verified?, reviewed_on? (JJJJ-MM-TT), reply? (empty text removes the answer) } */
 export async function PATCH(request: NextRequest) {
   const denied = guard(request);
   if (denied) return denied;
   const body = await request.json().catch(() => ({}));
-  const change: { status?: ReviewStatus; verified?: boolean; reviewed_on?: string } = {};
+  const change: { status?: ReviewStatus; verified?: boolean; reviewed_on?: string; reply?: string | null; reply_on?: string | null } = {};
   if (STATUSES.includes(body?.status)) change.status = body.status;
   if (typeof body?.verified === 'boolean') change.verified = body.verified;
   if (body?.reviewed_on !== undefined) {
     if (!validDate(body.reviewed_on)) return NextResponse.json({ error: 'Ungültiges Datum (nicht in der Zukunft, ab 2020).' }, { status: 400 });
     change.reviewed_on = body.reviewed_on;
+  }
+  if (typeof body?.reply === 'string') {
+    const reply = clean(body.reply, 1500, true);
+    change.reply = reply || null;
+    change.reply_on = reply ? new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' }) : null;
   }
   if (typeof body?.id !== 'string' || !Object.keys(change).length) return NextResponse.json({ error: 'Ungültige Änderung.' }, { status: 400 });
   const { data, error } = await db().from('koja_reviews').update(change).eq('id', body.id).select('*').single();

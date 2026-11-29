@@ -20,6 +20,15 @@ const GOOGLE_NAMES: Record<Event, string> = {
   SendToMac: "share",
 };
 
+/** Whether the visitor accepted tracking in the cookie banner (Consent.tsx). */
+export function hasTrackingConsent(): boolean {
+  try {
+    return localStorage.getItem("kj-consent-v1") === "granted";
+  } catch {
+    return false;
+  }
+}
+
 export function track(
   event: Event,
   params: { value?: number; currency?: string; content_name?: string; transaction_id?: string } = {},
