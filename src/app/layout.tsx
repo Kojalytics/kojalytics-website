@@ -55,9 +55,7 @@ export default function RootLayout({
     <html lang="de" className={`${heading.variable} ${body.variable} ${mono.variable}`} suppressHydrationWarning>
       <body className="antialiased">
         {/* Marks JS as available (for scroll reveals), hides the server-rendered cookie banner before the
-            first paint for visitors who already chose, and plays the 2-second logo intro once per visit
-            (not when coming from another page of this site, not on the ad landing page /office, not for bots or with
-            reduced motion). It sets lang="en" on English pages (/en …). Once the Koja Office offer has ended (src/lib/offer.ts), it sets data-offer-over, so pages built
+            first paint for visitors who already chose. It sets lang="en" on English pages (/en …). Once the Koja Office offer has ended (src/lib/offer.ts), it sets data-offer-over, so pages built
             before the end show the regular price from the first paint (.offer-live / .offer-over in globals.css). */}
         <script
           dangerouslySetInnerHTML={{
@@ -66,10 +64,7 @@ export default function RootLayout({
               // English pages (/en …) share this root layout: mark the document English before anything is shown.
               "if(/^\\/en(\\/|$)/.test(location.pathname))d.lang='en';" +
               `if(Date.now()>=${OFFER_ENDS_MS})d.setAttribute('data-offer-over','');` +
-              "try{if(localStorage.getItem('kj-consent-v1'))d.setAttribute('data-kj-consent','')}catch(e){}" +
-              "try{var r=document.referrer,s=false;try{s=!!r&&new URL(r).host===location.host}catch(e){}" +
-              "if(!sessionStorage.getItem('kj-intro')&&!s&&location.pathname!=='/office'&&location.pathname!=='/en/office'&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)){d.classList.add('kj-intro');setTimeout(function(){d.classList.remove('kj-intro')},2250)}" +
-              "sessionStorage.setItem('kj-intro','1')}catch(e){}})()",
+              "try{if(localStorage.getItem('kj-consent-v1'))d.setAttribute('data-kj-consent','')}catch(e){}})()",
           }}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ORGANIZATION_JSON_LD)} />

@@ -80,29 +80,13 @@ const T = {
 export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?: Lang }) {
   return (
     <Link href={href(lang, "/")} className="flex items-center gap-2.5" title={T[lang].home}>
-      <span aria-hidden className="kj-logo-k grid h-7 w-7 place-items-center bg-foreground font-[family-name:var(--font-display)] text-[14px] font-extrabold text-white">
+      <span aria-hidden className="grid h-7 w-7 place-items-center bg-foreground font-[family-name:var(--font-display)] text-[14px] font-extrabold text-white">
         K
       </span>
-      <span className={`kj-logo-word display text-[17px] tracking-[-0.01em] ${header ? "max-[379px]:text-[14px] max-[359px]:hidden" : ""}`}>
+      <span className={`display text-[17px] tracking-[-0.01em] ${header ? "max-[379px]:text-[14px] max-[359px]:hidden" : ""}`}>
         Koja Office
       </span>
     </Link>
-  );
-}
-
-/** The first-visit logo intro (see .kj-intro-layer in globals.css); hidden unless html.kj-intro is set. */
-function IntroLogo() {
-  return (
-    <div aria-hidden className="kj-intro-layer">
-      <div className="kj-intro-mark">
-        <div className="kj-intro-row">
-          <span className="kj-intro-k">K</span>
-          <span className="kj-intro-word">
-            <span className="display tracking-[-0.01em]">Koja Office</span>
-          </span>
-        </div>
-      </div>
-    </div>
   );
 }
 
@@ -271,7 +255,6 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
 
   return (
     <>
-      <IntroLogo />
       <RevealManager />
       <ScrollRuler />
       <header className="fixed inset-x-0 top-0 z-50 h-12 border-b border-border bg-white/95 backdrop-blur-md">
