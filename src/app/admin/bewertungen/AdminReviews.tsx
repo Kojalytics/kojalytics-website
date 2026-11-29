@@ -170,7 +170,7 @@ export default function AdminReviews() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  async function change(r: ReviewRow, patch: { status?: ReviewStatus; verified?: boolean; reviewed_on?: string }) {
+  async function change(r: ReviewRow, patch: { status?: ReviewStatus; verified?: boolean; reviewed_on?: string; reply?: string }) {
     if (patch.verified && !r.purchase_match && !confirm("Diese E-Mail-Adresse passt zu keinem Kauf auf kojalytics.com. Trotzdem als „Verifizierter Kauf“ markieren? Nur wenn du den Kauf anders belegen kannst (z. B. Rechnung).")) return;
     setBusy(r.id);
     try {
@@ -325,6 +325,19 @@ export default function AdminReviews() {
               {r.purchase_match ? "✓ E-Mail passt zu einem Kauf auf kojalytics.com" : "E-Mail passt zu keinem Kauf auf kojalytics.com"}
               {r.verified && " · auf der Seite als „Verifizierter Kauf“ markiert"}
             </p>
+            <label className="mt-4 block">
+              <span className="hud">Antwort von Koja Office {r.reply_on && `· ${r.reply_on}`} (öffentlich unter der Bewertung, leer = keine Antwort)</span>
+              <textarea
+                defaultValue={r.reply ?? ""}
+                key={r.reply ?? ""}
+                rows={r.reply ? 3 : 2}
+                maxLength={1500}
+                disabled={busy === r.id}
+                placeholder="z. B. Danke für den Hinweis! Schreib uns an support@kojalytics.com, wir kümmern uns sofort."
+                onBlur={(e) => e.target.value.trim() !== (r.reply ?? "") && change(r, { reply: e.target.value })}
+                className="mt-1 w-full resize-y border border-border-strong bg-white px-3 py-2 text-[15px] text-foreground focus:border-foreground focus:outline-none"
+              />
+            </label>
             <div className="mt-4 flex flex-wrap gap-2">
               {r.status !== "published" ? (
                 <button type="button" className="btn-primary !min-h-10" disabled={busy === r.id} onClick={() => change(r, { status: "published" })}>

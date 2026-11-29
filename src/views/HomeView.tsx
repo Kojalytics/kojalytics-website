@@ -10,6 +10,7 @@ import AppIcon from "@/components/ui/app-icon";
 import DownloadButton from "@/components/software/DownloadButton";
 import WebTestButton from "@/components/software/WebTestButton";
 import BuyButton from "@/components/software/BuyButton";
+import MobileBuyHint from "@/components/software/MobileBuyHint";
 import LifetimePrice, { ActiveDiscountNote } from "@/components/software/LifetimePrice";
 import PricingCards from "@/components/software/PricingCards";
 import AfterPurchase from "@/components/software/AfterPurchase";
@@ -17,9 +18,6 @@ import RunNumbers from "@/components/software/RunNumbers";
 import NoMoreBills from "@/components/software/NoMoreBills";
 import TrackView from "@/components/software/TrackView";
 import Reviews from "@/components/reviews/Reviews";
-import VideoTestimonials from "@/components/software/VideoTestimonials";
-import { posterSrc, videoSrc, type TestimonialVideo } from "@/lib/testimonial-videos";
-import voices from "@/content/testimonial-videos.json";
 import { configured, publishedSummary, type ReviewSummary } from "@/lib/reviews";
 import SectionBar from "@/components/instrument/SectionBar";
 import RowArrows from "@/components/instrument/RowArrows";
@@ -39,12 +37,7 @@ const de = {
   heroA: "13 Apps für Mac und Windows.",
   heroB: (price: ReactNode) => <>Einmal {price},</>,
   heroC: "kein Abo.",
-  heroText: (monthly: string) => (
-    <>
-      Office, PDF, Bildbearbeitung, Video, Audio und CAD: echte Desktop-Apps, die offline laufen und kein Konto brauchen. Oder für{" "}
-      <span className="whitespace-nowrap">{monthly}</span> im Monat, jederzeit online kündbar.
-    </>
-  ),
+  heroText: "Office, PDF, Bildbearbeitung, Video, Audio und CAD: echte Desktop-Apps, die offline laufen und kein Konto brauchen.",
   heroHud: "Für macOS und Windows · Kojalytics Launcher",
   s1Label: "Koja-Apps für Mac und Windows",
   s1Title: (
@@ -124,12 +117,7 @@ const en: typeof de = {
   heroA: "13 apps for Mac and Windows.",
   heroB: (price: ReactNode) => <>{price} once,</>,
   heroC: "no subscription.",
-  heroText: (monthly: string) => (
-    <>
-      Office, PDF, photo editing, video, audio and CAD: real desktop apps that work offline and need no account. Or{" "}
-      <span className="whitespace-nowrap">{monthly}</span> a month, cancel online any time.
-    </>
-  ),
+  heroText: "Office, PDF, photo editing, video, audio and CAD: real desktop apps that work offline and need no account.",
   heroHud: "For macOS and Windows · Kojalytics Launcher",
   s1Label: "Koja apps for Mac and Windows",
   s1Title: (
@@ -255,35 +243,6 @@ const productJsonLd = (lang: Lang, reviews: ReviewSummary | null) => ({
 
 const pad = "px-5 md:px-10";
 
-// The customer-voices clips as an ItemList of VideoObjects. Honest about what they are: AI re-enactments of real
-// customer quotes. Deliberately no Review markup (the reviews section carries the real, published reviews).
-const VOICES = voices.videos as TestimonialVideo[];
-const voicesJsonLd = (lang: Lang) => ({
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  name: lang === "de" ? "Kundenstimmen zu Koja Office" : "Customer voices about Koja Office",
-  itemListElement: VOICES.map((v, i) => {
-    const quote = v.cues.map((c) => c.en).join(" ");
-    return {
-      "@type": "ListItem",
-      position: i + 1,
-      item: {
-        "@type": "VideoObject",
-        name: lang === "de" ? `Kundenstimme zu Koja Office: ${v.role.de}` : `Customer voice on Koja Office: ${v.role.en}`,
-        description:
-          lang === "de"
-            ? `Mit KI nachgestellte Kundenstimme auf Basis einer echten Kundenaussage: „${v.cues.map((c) => c.de).join(" ")}“`
-            : `Customer voice re-enacted with AI, based on a real customer quote: “${quote}”`,
-        thumbnailUrl: `${SITE_URL}${posterSrc(v)}`,
-        contentUrl: `${SITE_URL}${videoSrc(v)}`,
-        uploadDate: voices.uploadDate,
-        duration: `PT${voices.duration}S`,
-        inLanguage: "en",
-        transcript: quote,
-      },
-    };
-  }),
-});
 const two = (n: number) => String(n).padStart(2, "0");
 
 /** The Koja Office homepage (/ and /en). */
@@ -299,14 +258,13 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const compare = lang === "de" ? compareDe : compareEn;
   // The price comparison quotes the competitors' list prices in the page's currency (src/content/software-compare*.json).
   // Section numbers run on without gaps.
-  const sections = ["overview", "compare", "pricing", "bills", "after", "apps", "voices", "reviews"];
+  const sections = ["overview", "compare", "pricing", "bills", "after", "apps", "reviews"];
   const num = (id: string) => two(sections.indexOf(id) + 1);
 
   return (
     <>
       <OfferDiscount running={isOfferRunning()} currency={cur}>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(productJsonLd(lang, reviews))} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(voicesJsonLd(lang))} />
         <TrackView name={lang === "de" ? "software" : "software-en"} />
         <Navigation cta="buy" />
 
@@ -330,8 +288,9 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     <WebTestButton />
                   </div>
                   <ActiveDiscountNote />
+                  <MobileBuyHint source="software-hero-phone" />
                   <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-muted md:text-lg">
-                    {t.heroText(monthly)}
+                    {t.heroText}
                   </p>
                   <p className="hud mt-5">{t.heroHud}</p>
                 </div>
@@ -535,49 +494,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             <div className={`flex flex-col gap-4 py-8 sm:hidden ${pad}`}>
               <RowArrows target="apps-row" count={APPS.length} prev={t.prevApp} next={t.nextApp} />
               <DownloadButton source="software-mid" label={t.download} />
-            </div>
-          </section>
-
-          {/* Customer voices: AI re-enactments of real customer quotes, a sideways row of silent vertical clips (owner request, Nov 2026) */}
-          <section id="stimmen" className="rail crosshairs scroll-mt-12">
-            <SectionBar
-              index={num("voices")}
-              label={lang === "de" ? "Kundenstimmen" : "Customer voices"}
-              meta={lang === "de" ? "Nachgestellt mit KI · echte Aussagen" : "Re-enacted with AI · real quotes"}
-            />
-            <div className={`py-14 md:py-20 ${pad}`}>
-              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
-                {lang === "de" ? (
-                  <>
-                    Warum Leute zu Koja <span className="text-highlight">wechseln</span>.
-                  </>
-                ) : (
-                  <>
-                    Why people <span className="text-highlight">switch</span> to Koja.
-                  </>
-                )}
-              </h2>
-              <p className="mt-5 max-w-2xl leading-relaxed text-muted" data-reveal>
-                {lang === "de"
-                  ? "Echte Aussagen unserer Kunden, gekürzt und mit KI nachgestellt: Die Personen im Video sind nicht die Kunden selbst. Gesprochen wird Englisch, die Untertitel sind auf Deutsch."
-                  : "Real quotes from our customers, shortened and re-enacted with AI: the people in the clips are not the customers themselves."}
-              </p>
-            </div>
-            <div className="relative">
-              <VideoTestimonials videos={VOICES} lang={lang} rowId="voices-row" />
-              <EdgeArrows
-                target="voices-row"
-                prev={lang === "de" ? "Vorherige Kundenstimme" : "Previous customer voice"}
-                next={lang === "de" ? "Nächste Kundenstimme" : "Next customer voice"}
-              />
-            </div>
-            <div className={`py-8 ${pad}`}>
-              <RowArrows
-                target="voices-row"
-                count={VOICES.length}
-                prev={lang === "de" ? "Vorherige Kundenstimme" : "Previous customer voice"}
-                next={lang === "de" ? "Nächste Kundenstimme" : "Next customer voice"}
-              />
             </div>
           </section>
 

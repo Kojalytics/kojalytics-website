@@ -68,7 +68,7 @@ export async function GET(request: NextRequest) {
   return NextResponse.redirect(to, 303);
 }
 
-async function checkout(request: NextRequest, body: { plan?: string; lang?: string; code?: string; from?: string }) {
+async function checkout(request: NextRequest, body: { plan?: string; lang?: string; code?: string; from?: string; track?: boolean }) {
   if (!process.env.STRIPE_SECRET_KEY || process.env.STRIPE_SECRET_KEY.includes('REPLACE')) {
     return NextResponse.json({ error: 'Stripe is not configured yet' }, { status: 503 });
   }
@@ -95,7 +95,17 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
     const rawOrigin = request.headers.get('origin') || request.nextUrl.origin;
     const origin = ALLOWED_ORIGINS.has(rawOrigin) || LOCAL_ORIGIN.test(rawOrigin) ? rawOrigin : SITE_URL;
     // koja_lang: the language of the license email (src/lib/license-sales.ts); missing or "de" means German.
-    const metadata = { product: LICENSE_PRODUCT, koja_plan: plan, koja_lang: lang, koja_currency: cur, ...(discount ? { koja_code: discount.code } : {}) };
+    // track: the buyer accepted tracking on our page. Then the webhook reports the purchase to Meta from the server
+    // (src/app/api/stripe/webhook), with what the browser would have sent, so it counts even if the thank-you page never loads.
+    const tracking = body?.track === true
+      ? {
+          koja_track: '1',
+          ...(request.cookies.get('_fbp')?.value && { koja_fbp: request.cookies.get('_fbp')!.value.slice(0, 200) }),
+          ...(request.cookies.get('_fbc')?.value && { koja_fbc: request.cookies.get('_fbc')!.value.slice(0, 400) }),
+          koja_ua: (request.headers.get('user-agent') ?? '').slice(0, 450),
+        }
+      : {};
+    const metadata = { product: LICENSE_PRODUCT, koja_plan: plan, koja_lang: lang, koja_currency: cur, ...(discount ? { koja_code: discount.code } : {}), ...tracking };
     // From the old ad landing page (/office, now the home page) or the browser apps: Checkout uses the Koja Office
     // product name, and "Back" returns to the home page with the code.
     const fromOffice = (body?.from === 'office' || body?.from === 'web') && plan === 'lifetime';

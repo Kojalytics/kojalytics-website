@@ -10,8 +10,8 @@ import { useCurrency } from "@/lib/use-currency";
 import { discountLabel } from "@/lib/discount-text";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
-import { track } from "@/lib/track";
-import { isOfferCode, offerText } from "@/lib/offer";
+import { track, hasTrackingConsent } from "@/lib/track";
+import { isOfferCode, isOfferRunning, offerText } from "@/lib/offer";
 import DownloadButton from "./DownloadButton";
 
 // The one-time price pays off after this many months of the subscription.
@@ -159,7 +159,7 @@ export default function PricingCards({ source }: { source: string }) {
       const res = await fetch("/api/license/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ plan, lang, ...(discount && discount.prices[plan] !== undefined ? { code: discount.code } : {}) }),
+        body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(discount && discount.prices[plan] !== undefined ? { code: discount.code } : {}) }),
       });
       const data = await res.json();
       if (!res.ok || !data.url) throw new Error(data.error || "checkout failed");
@@ -263,7 +263,8 @@ export default function PricingCards({ source }: { source: string }) {
               </p>
             )}
 
-            {/* Discount code: small, for people who have one; an applied code shows its status here */}
+            {/* Discount code: small, for people who have one; an applied code shows its status here. Without a running
+                offer the field stays hidden, so nobody leaves to hunt for a code (Stripe's page still takes one). */}
             {discount ? (
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-sm" role="status">
                 <p className="flex items-center gap-2">
@@ -287,7 +288,7 @@ export default function PricingCards({ source }: { source: string }) {
                   {t.remove}
                 </button>
               </div>
-            ) : !codeOpen ? (
+            ) : !isOfferRunning() ? null : !codeOpen ? (
               <button type="button" onClick={() => setCodeOpen(true)} className="hud inline-flex min-h-11 items-center gap-1.5 justify-self-start hover:text-foreground">
                 <Tag size={13} aria-hidden />
                 {t.haveCode}

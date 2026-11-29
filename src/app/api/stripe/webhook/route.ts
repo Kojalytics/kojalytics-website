@@ -2,6 +2,38 @@ import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 import { createClient } from '@supabase/supabase-js';
 import { LICENSE_PRODUCT, issueLicenseForSession, revokeLicenseForSubscription } from '@/lib/license-sales';
+import { sendMetaEvent } from '@/lib/meta';
+import { SITE_URL } from '@/lib/site';
+
+/**
+ * A paid Koja order whose buyer accepted tracking (koja_track, set by /api/license/checkout): report it to Meta from
+ * here, so it counts even when the thank-you page never loads. The event id is the order id the thank-you page uses
+ * too, so Meta counts it once. Never fails the webhook.
+ */
+async function reportPurchase(session: Stripe.Checkout.Session) {
+  const m = session.metadata ?? {};
+  if (m.koja_track !== '1' || session.payment_status !== 'paid' || !session.amount_total) return;
+  const subscription = typeof session.subscription === 'string' ? session.subscription : session.subscription?.id;
+  const paymentIntent = typeof session.payment_intent === 'string' ? session.payment_intent : session.payment_intent?.id;
+  const orderId = session.mode === 'subscription' ? subscription : paymentIntent;
+  if (!orderId) return;
+  try {
+    await sendMetaEvent({
+      eventName: session.mode === 'subscription' ? 'Subscribe' : 'Purchase',
+      eventId: orderId,
+      value: session.amount_total / 100,
+      currency: (session.currency ?? 'eur').toUpperCase(),
+      email: session.customer_details?.email ?? session.customer_email ?? null,
+      ip: '',
+      userAgent: m.koja_ua ?? '',
+      fbp: m.koja_fbp,
+      fbc: m.koja_fbc,
+      sourceUrl: `${SITE_URL}${m.koja_lang === 'en' ? '/en' : '/'}`,
+    });
+  } catch (err) {
+    console.error('Webhook: Meta purchase event failed', err);
+  }
+}
 
 export const maxDuration = 30;
 
@@ -56,6 +88,7 @@ export async function POST(request: NextRequest) {
         console.error('Webhook: failed to issue license', err);
         return NextResponse.json({ error: 'License error' }, { status: 500 });
       }
+      await reportPurchase(session);
     }
     return NextResponse.json({ received: true });
   }
@@ -74,6 +107,7 @@ export async function POST(request: NextRequest) {
         console.error('Webhook: failed to issue license', err);
         return NextResponse.json({ error: 'License error' }, { status: 500 });
       }
+      await reportPurchase(session);
       return NextResponse.json({ received: true });
     }
 
