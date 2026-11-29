@@ -1,9 +1,10 @@
 // Conversion events for ads. Nothing is sent unless the visitor accepted tracking:
-// the Meta Pixel and Google tag only exist on window after consent (see Consent.tsx).
+// the Meta Pixel, TikTok Pixel and Google tag only exist on window after consent (see Consent.tsx).
 
 declare global {
   interface Window {
     fbq?: (...args: unknown[]) => void;
+    ttq?: { page: () => void; track: (...args: unknown[]) => void };
   }
 }
 
@@ -18,6 +19,16 @@ const GOOGLE_NAMES: Record<Event, string> = {
   Subscribe: "purchase",
   Purchase: "purchase",
   SendToMac: "share",
+};
+
+// TikTok's standard event names for the same moments; SendToMac is not sent there.
+const TIKTOK_NAMES: Record<Event, string | null> = {
+  ViewContent: "ViewContent",
+  Lead: "Download",
+  InitiateCheckout: "InitiateCheckout",
+  Subscribe: "Subscribe",
+  Purchase: "CompletePayment",
+  SendToMac: null,
 };
 
 /** Whether the visitor accepted tracking in the cookie banner (Consent.tsx). */
@@ -37,4 +48,9 @@ export function track(
   if (typeof window === "undefined") return;
   window.fbq?.(event === "SendToMac" ? "trackCustom" : "track", event, params, options);
   window.gtag?.("event", GOOGLE_NAMES[event], params);
+  const tiktok = TIKTOK_NAMES[event];
+  if (tiktok) {
+    const { transaction_id, ...rest } = params;
+    window.ttq?.track(tiktok, { ...rest, content_type: "product", ...(transaction_id ? { order_id: transaction_id } : {}) }, options.eventID ? { event_id: options.eventID } : {});
+  }
 }
