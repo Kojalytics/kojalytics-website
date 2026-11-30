@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Archivo, Geist, Geist_Mono } from "next/font/google";
 import Consent from "@/components/Consent";
 import { ORGANIZATION_JSON_LD, SITE_NAME, SITE_URL, jsonLd } from "@/lib/site";
@@ -43,6 +43,14 @@ export const metadata: Metadata = {
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "Koja Office auf dem Mac" }],
   },
   twitter: { card: "summary_large_image" },
+};
+
+/** Phones: the dark header's colour for the status bar (updated while scrolling in Navigation.tsx); wide screens: white. */
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(max-width: 1023px)", color: "#0e0e10" },
+    { media: "(min-width: 1024px)", color: "#ffffff" },
+  ],
 };
 
 export default function RootLayout({

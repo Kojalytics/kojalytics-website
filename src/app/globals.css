@@ -824,53 +824,63 @@ html:not([data-offer-over]) .offer-over {
     white-space: nowrap;
   }
 
-  /* Header: the offer button on the right, ink like the primary buttons, full header height. */
-  .offer-btn {
+  /* Header: the offer, quietly. A small caption line above the yellow discount (the yellow of the ads), the offer price
+     and the struck regular price. No box: it takes the header's own colour (white on the dark phone header). */
+  .offer-chip {
     display: inline-flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: stretch;
     justify-content: center;
-    gap: 9px;
+    gap: 4px;
     min-height: 100%;
-    padding: 0 14px;
-    background: var(--color-foreground);
-    color: #fff;
     font-family: var(--font-mono);
-    font-size: 11px;
-    font-weight: 600;
-    line-height: 1.2;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  /* Phones: caption and price line share the left edge and form one block. */
+  .offer-chip-cap {
+    font-size: 8.5px;
+    font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    white-space: nowrap;
+    opacity: 0.62;
+  }
+  .offer-chip-row {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+  /* Wide screens: everything on one line. */
+  @media (min-width: 1024px) {
+    .offer-chip {
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
+    }
+    .offer-chip-cap {
+      letter-spacing: 0.16em;
+    }
+  }
+  .offer-chip-pct {
+    padding: 3px 5px;
+    background: #ffd84d;
+    color: #0e0e10;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
     transition: background 0.2s ease;
   }
-  .offer-btn:hover {
-    background: #2a2a2f;
+  .offer-chip:hover .offer-chip-pct {
+    background: #ffe27a;
   }
-  .offer-btn .offer-code {
-    padding: 3px 6px;
-    border-color: rgba(255, 255, 255, 0.35);
-    color: #fff;
-    font-size: 11px;
-  }
-  .nav-offer-row .offer-code {
-    border-color: rgba(255, 255, 255, 0.35);
-  }
-  .offer-btn-sub {
-    color: #b4b4bc;
-  }
-  @media (max-width: 399px) {
-    .offer-btn {
-      gap: 7px;
-      padding: 0 12px;
-      letter-spacing: 0.08em;
-    }
-  }
-  @media (min-width: 1024px) {
-    .offer-btn {
-      gap: 11px;
-      padding: 0 20px;
-      font-size: 11.5px;
-    }
+  .offer-chip-was {
+    font-weight: 500;
+    opacity: 0.45;
   }
 
   /* Phone menu: the offer as its first row. */
@@ -965,4 +975,20 @@ html:not([data-offer-over]) .offer-over {
 }
 @media (prefers-reduced-motion: reduce) {
   .edge-arrow-nudge { animation: none; }
+}
+
+/*
+ * Phones and tablets: the dark header (src/components/Navigation.tsx). Its two colours shift while scrolling
+ * (useHeaderTint), and the theme colour follows, so the status bar above the page matches. Outside the layers, so it
+ * wins over the header's white utility classes.
+ */
+@media (max-width: 1023px) {
+  .site-header {
+    background: linear-gradient(100deg, var(--hdr-a, #0e0e10), var(--hdr-b, #1a1538));
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+    color: #fff;
+  }
+  .site-header .border-border {
+    border-color: rgba(255, 255, 255, 0.1);
+  }
 }
