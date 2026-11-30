@@ -7,6 +7,7 @@ import WebTestButton from "@/components/software/WebTestButton";
 import BuyButton from "@/components/software/BuyButton";
 import MobileBuyHint from "@/components/software/MobileBuyHint";
 import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
+import BoxSpinner from "@/components/office/BoxSpinner";
 import ReplaceGrid from "@/components/home/ReplaceGrid";
 import LifetimePrice, { ActiveDiscountNote } from "@/components/software/LifetimePrice";
 import PricingCards from "@/components/software/PricingCards";
@@ -340,13 +341,20 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 )}
                 <MobileBuyHint source="software-hero-phone" dark />
               </div>
-              {/* The box as a real 3D object (sharp artwork planes, server-rendered, swaying by CSS only) */}
+              {/* The box as a real 3D object: sharp artwork planes, server-rendered, swaying by CSS; a drag turns it all the way round */}
               <div className="flex justify-center py-6 lg:justify-end lg:py-0 lg:pr-10">
-                <OfficeBoxStatic
-                  width="clamp(190px, 50vw, 330px)"
-                  sizes="(min-width: 1024px) 330px, 50vw"
-                  lang={lang}
-                />
+                <BoxSpinner hint={lang === "de" ? "Zum Drehen ziehen" : "Drag to turn"}>
+                  <OfficeBoxStatic
+                    width="clamp(190px, 50vw, 330px)"
+                    sizes="(min-width: 1024px) 330px, 50vw"
+                    lang={lang}
+                    back={{
+                      title: lang === "de" ? "13 Programme inklusive" : "13 apps included",
+                      apps: APPS.map((a) => ({ name: a.name, color: a.color })),
+                      footer: lang === "de" ? "Einmalkauf · Kein Abo · Mac + Windows" : "One-time purchase · No subscription · Mac + Windows",
+                    }}
+                  />
+                </BoxSpinner>
               </div>
             </div>
           </section>
