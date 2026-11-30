@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import Image from "next/image";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import OfferDiscount from "@/components/software/OfferDiscount";
@@ -7,6 +6,7 @@ import { isOfferRunning } from "@/lib/offer";
 import WebTestButton from "@/components/software/WebTestButton";
 import BuyButton from "@/components/software/BuyButton";
 import MobileBuyHint from "@/components/software/MobileBuyHint";
+import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
 import ReplaceGrid from "@/components/home/ReplaceGrid";
 import LifetimePrice, { ActiveDiscountNote } from "@/components/software/LifetimePrice";
 import PricingCards from "@/components/software/PricingCards";
@@ -340,15 +340,12 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 )}
                 <MobileBuyHint source="software-hero-phone" dark />
               </div>
-              <div className="flex justify-center lg:justify-end">
-                <Image
-                  src={lang === "de" ? "/office/box-3d-de.webp" : "/office/box-3d-en.webp"}
-                  alt={lang === "de" ? "Koja Office 2026 Box: Einmalkauf, bis zu 3 Geräte, kein Abo" : "Koja Office 2026 box: one-time purchase, up to 3 devices, no subscription"}
-                  width={555}
-                  height={667}
-                  priority
-                  sizes="(max-width: 1024px) 70vw, 480px"
-                  className="h-auto w-[min(70vw,480px)]"
+              {/* The box as a real 3D object (sharp artwork planes, server-rendered, swaying by CSS only) */}
+              <div className="flex justify-center py-6 lg:justify-end lg:py-0 lg:pr-10">
+                <OfficeBoxStatic
+                  width="clamp(190px, 50vw, 330px)"
+                  sizes="(min-width: 1024px) 330px, 50vw"
+                  lang={lang}
                 />
               </div>
             </div>
