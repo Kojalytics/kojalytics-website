@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useCurrency } from "@/lib/use-currency";
 import { PRICES, money } from "@/lib/currency";
 import { ArrowRight, Menu, X } from "lucide-react";
@@ -30,6 +30,7 @@ const T = {
     ],
     home: "Koja Office Startseite",
     buy: "Kaufen",
+    offerCaption: "Cyber Monday · Rabattaktion",
     buyHead: "Einmalkauf · kein Abo",
     buyLong: (price: string) => `Koja Office kaufen · ${price}`,
     menuPlain: (price: string) => `13 Apps für Mac und Windows, einmal ${price}, kein Abo.`,
@@ -54,6 +55,7 @@ const T = {
     ],
     home: "Koja Office home",
     buy: "Buy",
+    offerCaption: "Cyber Monday · Sale",
     buyHead: "One-time purchase · no subscription",
     buyLong: (price: string) => `Buy Koja Office · ${price}`,
     menuPlain: (price: string) => `13 apps for Mac and Windows, ${price} once, no subscription.`,
@@ -74,7 +76,10 @@ const T = {
 export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?: Lang }) {
   return (
     <Link href={href(lang, "/")} className="flex items-center gap-2.5" title={T[lang].home}>
-      <span aria-hidden className="grid h-7 w-7 place-items-center bg-foreground font-[family-name:var(--font-display)] text-[14px] font-extrabold text-white">
+      <span
+        aria-hidden
+        className={`grid h-7 w-7 place-items-center bg-foreground font-[family-name:var(--font-display)] text-[14px] font-extrabold text-white ${header ? "max-lg:bg-white max-lg:text-foreground" : ""}`}
+      >
         K
       </span>
       <span className={`display text-[17px] tracking-[-0.01em] ${header ? "max-[379px]:text-[14px] max-[359px]:hidden" : ""}`}>
@@ -85,13 +90,15 @@ export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?:
 }
 
 /**
- * While the offer runs: a small ink chip "−38 % · 49 € ~~79 €~~" (from lg with the offer name), on phones and desktops. A click opens Stripe
+ * While the offer runs: a small line "Cyber Monday · Rabattaktion" above the yellow "−38 %", the offer price and the struck
+ * regular price, on phones and desktops. A click opens Stripe
  * Checkout straight away with the offer code (or an active discount code). After the end the inline script in
  * layout.tsx hides it (.offer-live) and the regular buy button (.offer-over) shows, so cached pages switch over too.
  */
 function OfferCheckout() {
   const lang = useLang();
   const cur = useCurrency();
+  const t = T[lang];
   const offer = offerText(lang, cur);
   const reduced = useDiscount()?.prices.lifetime;
   const regular = PRICES[cur].lifetime;
@@ -101,10 +108,15 @@ function OfferCheckout() {
     <div className="grid max-[359px]:flex-1 [&>*]:[grid-area:1/1]">
       <div className="offer-live flex items-center px-2.5 sm:px-4">
         <BuyButton source="nav-offer" code={OFFER_CODE} base="offer-chip" className="max-[359px]:w-full">
-          <span className="offer-chip-pct">{lang === "de" ? `−${pct} %` : `−${pct}%`}</span>
-          <span className="hidden text-[#d6d6dc] lg:inline">{offer.label}</span>
-          <span>{reduced !== undefined ? money(reduced, cur, lang) : offer.price}</span>
-          <s className="offer-chip-was max-sm:hidden">{money(regular, cur, lang)}</s>
+          <span className="offer-chip-cap">
+            <span className="max-[399px]:hidden">{t.offerCaption}</span>
+            <span className="min-[400px]:hidden">{offer.label}</span>
+          </span>
+          <span className="offer-chip-row">
+            <span className="offer-chip-pct">{lang === "de" ? `−${pct} %` : `−${pct}%`}</span>
+            <span>{reduced !== undefined ? money(reduced, cur, lang) : offer.price}</span>
+            <s className="offer-chip-was max-sm:hidden">{money(regular, cur, lang)}</s>
+          </span>
         </BuyButton>
       </div>
       <div className="offer-over flex">
@@ -188,6 +200,59 @@ function MenuOffer({ onClose }: { onClose: () => void }) {
 }
 
 /**
+ * Phones and tablets: the header is dark and its two-tone gradient slowly shifts from ink through indigo and violet to
+ * navy as the page scrolls. The same colour goes into the phone theme colour, so the status bar above the page (the
+ * clock on an iPhone) matches the header. Wide screens keep the white header.
+ */
+const TINTS: [number, string, string][] = [
+  [0, "#0e0e10", "#1a1538"],
+  [0.35, "#141233", "#2b1b5f"],
+  [0.7, "#0f1b3c", "#1d3678"],
+  [1, "#121018", "#2a1d4a"],
+];
+const rgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+const mix = (a: string, b: string, f: number) => {
+  const [x, y] = [rgb(a), rgb(b)];
+  return `#${x.map((v, i) => Math.round(v + (y[i] - v) * f).toString(16).padStart(2, "0")).join("")}`;
+};
+function tintAt(p: number): [string, string] {
+  const i = Math.max(0, TINTS.findIndex(([at]) => at >= p) - 1);
+  const [a, b] = [TINTS[i], TINTS[Math.min(i + 1, TINTS.length - 1)]];
+  const f = b[0] > a[0] ? (p - a[0]) / (b[0] - a[0]) : 0;
+  return [mix(a[1], b[1], f), mix(a[2], b[2], f)];
+}
+
+function useHeaderTint(header: React.RefObject<HTMLElement | null>) {
+  useEffect(() => {
+    const phone = window.matchMedia("(max-width: 1023px)");
+    const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"][media*="max-width"]');
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      if (!phone.matches || !header.current) return;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const [from, to] = tintAt(max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0);
+      header.current.style.setProperty("--hdr-a", from);
+      header.current.style.setProperty("--hdr-b", to);
+      meta?.setAttribute("content", from);
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    phone.addEventListener("change", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      phone.removeEventListener("change", onScroll);
+      cancelAnimationFrame(frame);
+    };
+  }, [header]);
+}
+
+/**
  * `cta`: the right side of the header. "download" (default), "contact" and "buy" all show the black offer button while the
  * offer runs (src/lib/offer.ts), straight to checkout, otherwise the buy button. "buy-ds24" (the Digistore24 partner page) keeps its own setup: "Preise" to the price section of that page, the
  * Digistore24 buy button, the trial button on phones and no site links, so partner buyers stay on that page.
@@ -206,6 +271,8 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
   const other = ds24 || otherHref === pathname ? null : { href: otherHref, hrefLang: lang === "de" ? "en" : "de" };
   const home = href(lang, "/");
   const [openFor, setOpenFor] = useState<string | null>(null);
+  const headerRef = useRef<HTMLElement>(null);
+  useHeaderTint(headerRef);
   // The menu closes on its own when the route changes.
   const mobileOpen = openFor === pathname;
 
@@ -215,7 +282,7 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
     <>
       <RevealManager />
       <ScrollRuler />
-      <header className="fixed inset-x-0 top-0 z-50 h-12 border-b border-border bg-white/95 backdrop-blur-md">
+      <header ref={headerRef} className="site-header fixed inset-x-0 top-0 z-50 h-12 border-b border-border bg-white/95 backdrop-blur-md">
         <nav className="flex h-full items-stretch" aria-label={t.nav}>
           <div className={`flex items-center border-r border-border md:px-5 ${ds24 ? "px-4" : "px-3 min-[400px]:px-4"}`}>
             <Logo header={!ds24} lang={lang} />
@@ -274,7 +341,7 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
             )}
             <button
               onClick={() => setOpenFor(mobileOpen ? null : pathname)}
-              className="grid w-12 place-items-center border-l border-border text-foreground lg:hidden"
+              className="grid w-12 place-items-center border-l border-border text-foreground max-lg:text-white lg:hidden"
               aria-label={mobileOpen ? t.close : t.open}
               aria-expanded={mobileOpen}
             >

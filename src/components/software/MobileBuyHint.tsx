@@ -9,12 +9,14 @@ const SendLinkDialog = dynamic(() => import("./SendLinkDialog"), { ssr: false })
 
 const T = {
   de: {
-    hint: "Am Handy? Du kannst hier kaufen: Der Lizenzschlüssel kommt sofort per E-Mail, installiert wird später am Mac oder PC.",
-    send: "Oder Link an meinen Computer senden",
+    title: "Am Handy? Du kannst direkt hier kaufen.",
+    hint: "Der Lizenzschlüssel kommt sofort per E-Mail, installiert wird später am Mac oder PC.",
+    send: "Link an meinen Computer senden",
   },
   en: {
-    hint: "On your phone? You can buy right here: your license key arrives by email at once, you install later on your Mac or PC.",
-    send: "Or send the link to my computer",
+    title: "On your phone? You can buy right here.",
+    hint: "Your license key arrives by email at once; you install later on your Mac or PC.",
+    send: "Send the link to my computer",
   },
 };
 
@@ -31,19 +33,29 @@ export default function MobileBuyHint({ source, dark = false }: { source: string
   const triggerRef = useRef<HTMLButtonElement>(null);
   if (!phone) return null;
   return (
-    <div className="mt-4 w-full max-w-xl text-left">
-      <p className={`flex gap-2.5 text-[15px] leading-snug ${dark ? "text-white/80" : "text-muted"}`}>
-        <Smartphone size={18} className={`mt-0.5 shrink-0 ${dark ? "text-[#b9b3ff]" : "text-accent"}`} aria-hidden />
-        {t.hint}
-      </p>
+    <div className={`mt-5 w-full max-w-xl border p-4 text-left ${dark ? "border-white/15 bg-white/[0.05]" : "border-border bg-surface"}`}>
+      <div className="flex gap-3">
+        <span
+          aria-hidden
+          className={`grid h-9 w-9 shrink-0 place-items-center ${dark ? "bg-white/10 text-[#b9b3ff]" : "bg-accent/10 text-accent"}`}
+        >
+          <Smartphone size={18} />
+        </span>
+        <div className="min-w-0">
+          <p className={`text-[15px] font-semibold leading-snug ${dark ? "text-white" : "text-foreground"}`}>{t.title}</p>
+          <p className={`mt-1 text-[14px] leading-snug ${dark ? "text-white/70" : "text-muted"}`}>{t.hint}</p>
+        </div>
+      </div>
       <button
         ref={triggerRef}
         type="button"
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
-        className={`hud mt-2 inline-flex min-h-11 items-center gap-2 pl-[28px] underline-offset-4 hover:underline ${dark ? "!text-white" : "text-foreground"}`}
+        className={`mt-3.5 inline-flex min-h-11 w-full items-center justify-center gap-2 border font-mono text-[11px] font-semibold uppercase tracking-[0.12em] transition-colors ${
+          dark ? "border-white/30 text-white hover:bg-white/10" : "border-foreground text-foreground hover:bg-foreground hover:text-white"
+        }`}
       >
-        <Send size={13} aria-hidden />
+        <Send size={14} aria-hidden />
         {t.send}
       </button>
       {open && (

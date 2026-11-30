@@ -824,36 +824,50 @@ html:not([data-offer-over]) .offer-over {
     white-space: nowrap;
   }
 
-  /* Header: the offer as a small ink chip, the discount in the yellow of the ads, the old price struck through. */
+  /* Header: the offer, quietly. A small caption line above the yellow discount (the yellow of the ads), the offer price
+     and the struck regular price. No box: it takes the header's own colour (white on the dark phone header). */
   .offer-chip {
     display: inline-flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-end;
     justify-content: center;
-    gap: 8px;
-    height: 30px;
-    padding: 0 10px;
-    background: var(--color-foreground);
-    color: #fff;
+    gap: 4px;
+    min-height: 100%;
     font-family: var(--font-mono);
-    font-size: 10.5px;
-    font-weight: 600;
     line-height: 1;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     white-space: nowrap;
-    transition: background 0.2s ease;
+    cursor: pointer;
   }
-  .offer-chip:hover {
-    background: #2a2a2f;
+  .offer-chip-cap {
+    font-size: 8.5px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.62;
+  }
+  .offer-chip-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
   }
   .offer-chip-pct {
-    color: #ffd84d;
-    letter-spacing: 0.04em;
+    padding: 3px 5px;
+    background: #ffd84d;
+    color: #0e0e10;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    transition: background 0.2s ease;
+  }
+  .offer-chip:hover .offer-chip-pct {
+    background: #ffe27a;
   }
   .offer-chip-was {
-    color: #8e8e96;
     font-weight: 500;
-    letter-spacing: 0.04em;
+    opacity: 0.45;
   }
 
   /* Phone menu: the offer as its first row. */
@@ -948,4 +962,20 @@ html:not([data-offer-over]) .offer-over {
 }
 @media (prefers-reduced-motion: reduce) {
   .edge-arrow-nudge { animation: none; }
+}
+
+/*
+ * Phones and tablets: the dark header (src/components/Navigation.tsx). Its two colours shift while scrolling
+ * (useHeaderTint), and the theme colour follows, so the status bar above the page matches. Outside the layers, so it
+ * wins over the header's white utility classes.
+ */
+@media (max-width: 1023px) {
+  .site-header {
+    background: linear-gradient(100deg, var(--hdr-a, #0e0e10), var(--hdr-b, #1a1538));
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+    color: #fff;
+  }
+  .site-header .border-border {
+    border-color: rgba(255, 255, 255, 0.1);
+  }
 }
