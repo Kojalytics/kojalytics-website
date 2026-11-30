@@ -19,6 +19,7 @@ export default function OfficeBoxStatic({
   priority = true,
   className = "",
   lang = "de",
+  back,
 }: {
   /** Width of the front, any CSS length; height and depth follow. */
   width: string;
@@ -30,6 +31,11 @@ export default function OfficeBoxStatic({
   className?: string;
   /** Language of the accessible label (a server component cannot read it from the path). */
   lang?: Lang;
+  /**
+   * For a box that turns all the way round (BoxSpinner): the back as sharp text (the 13 apps) and the right side as a
+   * second spine. Without it the back and the right side are plain.
+   */
+  back?: { title: string; apps: { name: string; color: string }[]; footer: string };
 }) {
   const { props: front } = getImageProps({
     src: lang === "en" ? "/office/box-front-en.webp" : "/office/box-front.webp",
@@ -56,8 +62,30 @@ export default function OfficeBoxStatic({
           <img className="kbox-face kbox-spine" src="/office/box-spine.webp" alt="" width={248} height={1170} loading={priority ? undefined : "lazy"} decoding="async" draggable={false} />
           <img className="kbox-face kbox-top" src="/office/box-top.webp" alt="" width={900} height={248} loading={priority ? undefined : "lazy"} decoding="async" draggable={false} />
           {/* eslint-enable @next/next/no-img-element */}
-          <i className="kbox-face kbox-right" />
-          <i className="kbox-face kbox-back" />
+          {back ? (
+            <>
+              {/* eslint-disable-next-line @next/next/no-img-element -- the spine again as the right side */}
+              <img className="kbox-face kbox-right" src="/office/box-spine.webp" alt="" width={248} height={1170} loading={priority ? undefined : "lazy"} decoding="async" draggable={false} />
+              <div className="kbox-face kbox-back kbox-back-art">
+                <span className="kbox-back-k">K</span>
+                <span className="kbox-back-title">{back.title}</span>
+                <ul className="kbox-back-apps">
+                  {back.apps.map((a) => (
+                    <li key={a.name}>
+                      <i style={{ background: a.color }} />
+                      {a.name}
+                    </li>
+                  ))}
+                </ul>
+                <span className="kbox-back-foot">{back.footer}</span>
+              </div>
+            </>
+          ) : (
+            <>
+              <i className="kbox-face kbox-right" />
+              <i className="kbox-face kbox-back" />
+            </>
+          )}
           <i className="kbox-face kbox-bottom" />
         </div>
       </div>
