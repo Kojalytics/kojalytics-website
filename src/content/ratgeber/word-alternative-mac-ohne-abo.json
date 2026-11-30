@@ -1,0 +1,304 @@
+{
+  "slug": "word-alternative-mac-ohne-abo",
+  "navTitle": "Word-Alternative für Mac ohne Abo",
+  "h1": "Word-Alternative für Mac ohne Abo: 6 Wege im Vergleich (2026)",
+  "metaTitle": "Word-Alternative für Mac ohne Abo: 6 Wege (2026)",
+  "metaDescription": "Word-Alternative für Mac ohne Abo: Pages, TextEdit, LibreOffice und Word im Web kostenlos, Office Home 2024 für 149 € oder WordKoja. Preise und Grenzen.",
+  "primaryKeyword": "word alternative mac ohne abo",
+  "updated": "2026-11-30",
+  "readingMinutes": 10,
+  "intro": [
+    "Eine Word-Alternative für Mac ohne Abo bekommst du kostenlos oder zum Einmalpreis. Gratis sind Apples Pages, das vorinstallierte TextEdit, LibreOffice Writer und Word im Browser. Wer echtes Word ohne Abo will, kauft Office Home 2024 für 149 € einmalig für einen Mac. Dazu kommen Apps wie unser WordKoja, das .docx-Dateien direkt öffnet und speichert. Welche Lösung passt, hängt vor allem davon ab, wie aufwendig deine Dokumente formatiert sind und mit wem du sie austauschst.",
+    "In diesem Ratgeber vergleichen wir alle sechs Wege mit Preisen (Stand 30. November 2026), zeigen dir Schritt für Schritt, wie du Word-Dateien am Mac öffnest und wieder als .docx weitergibst, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei WordKoja."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "Word-Alternative für Mac ohne Abo: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Diese Möglichkeiten hast du, wenn du am Mac Word-Dokumente schreiben und bearbeiten willst, ohne Microsoft 365 zu abonnieren."
+        },
+        {
+          "type": "table",
+          "head": ["Option", "Kosten", "Word-Dateien (.docx)", "Größter Haken"],
+          "rows": [
+            ["Apple Pages", "kostenlos", "öffnet DOCX, exportiert als DOCX", "eigene Bedienung, Schriften und Darstellung können abweichen"],
+            ["TextEdit", "kostenlos, auf jedem Mac", "öffnet und sichert Word-Format", "nur für einfache Texte, kein Inhaltsverzeichnis, keine Kommentare"],
+            ["LibreOffice Writer", "kostenlos", "lädt und speichert DOCX", "Änderungsverfolgung, Verzeichnisse, Tabellen und Spalten brauchen oft Nacharbeit"],
+            ["Word im Web", "kostenlos", "Word im Browser", "nur online, Microsoft-Konto nötig, zum Teilen Dateien auf OneDrive"],
+            ["Office Home 2024", "149 € einmalig", "echtes Word, dazu Excel, PowerPoint, OneNote", "1 Gerät, Support nur bis 10. Oktober 2029"],
+            ["WordKoja", "79 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "DOCX lesen und speichern", "keine deutsche Rechtschreibprüfung, Umbrüche können abweichen"]
+          ],
+          "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 30. November 2026."
+        },
+        {
+          "type": "p",
+          "text": "Zum Vergleich: Microsoft 365 Single mit Word kostet regulär 99 € im Jahr oder 10 € im Monat, Microsoft 365 Family für bis zu 6 Personen 129 € im Jahr oder 13 € im Monat. Für Neukunden zeigt Microsoft teils einen günstigeren Preis im ersten Jahr oder Monat, danach gilt der reguläre Preis."
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "h2": "Kostenlos von Apple: Pages",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pages ist Apples Textverarbeitung und Layout-App. Laut Apple bleiben Keynote, Pages, Numbers und Freeform für alle kostenlos. Nur Extras wie Premium-Vorlagen, eine Bibliothek mit lizenzfreien Fotos und Grafiken und KI-Funktionen gehören zum Abo Apple Creator Studio (12,99 € im Monat oder 129 € im Jahr). Für normale Briefe und Berichte brauchst du das nicht."
+        },
+        {
+          "type": "p",
+          "text": "Pages öffnet laut Apple Word-Dateien im Format DOCX sowie RTF- und Textdateien. Exportieren kannst du nach DOCX, PDF, EPUB, RTF, TXT und als Bild."
+        },
+        {
+          "type": "h3",
+          "text": "Word-Datei in Pages öffnen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Klick im Finder mit gedrückter Ctrl-Taste auf die Word-Datei.",
+            "Wähle „Öffnen mit“ und dann „Pages“.",
+            "Alternativ wählst du in Pages „Ablage“ > „Öffnen …“, wählst die Datei aus und klickst auf „Öffnen“. Ist eine Datei grau dargestellt, liegt sie nicht in einem kompatiblen Format vor."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Dokument als Word-Datei weitergeben"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Klick in der Symbolleiste auf die Teilen-Taste und dann auf „Exportieren und senden“.",
+            "Wähle „Word“ als Format.",
+            "Klick auf „Sichern“ und wähle einen Speicherort. Mit „Kopie senden“ verschickst du die Datei direkt."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Der Export erstellt eine Kopie, dein Pages-Dokument bleibt erhalten. Apple weist darauf hin, dass beim Öffnen eine Meldung zu fehlenden Schriften erscheinen oder die Datei anders dargestellt werden kann. Das alte Format DOC nennt Apple nicht als Exportziel. Wer DOC braucht, exportiert nach DOCX und speichert die Datei in Word um."
+        }
+      ]
+    },
+    {
+      "id": "textedit",
+      "h2": "Schon auf deinem Mac: TextEdit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TextEdit ist auf jedem Mac vorinstalliert. Laut Apple öffnet und sichert es Dokumente im Format Microsoft Word, dazu OpenDocument, HTML, RTF und reinen Text. Ein PDF erstellst du über „Ablage“ > „Als PDF exportieren“."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne TextEdit und wähle „Ablage“ > „Öffnen“.",
+            "Wähle das Word-Dokument aus und klick auf „Öffnen“.",
+            "Zum Speichern als Word-Datei wählst du „Ablage“ > „Sichern“, stellst im Einblendmenü „Dateiformat“ das Word-Format ein und klickst auf „Sichern“."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Für einen kurzen Brief oder eine Notiz reicht das. Für Dokumente mit Inhaltsverzeichnis, Kommentaren oder Formatvorlagen ist TextEdit nicht gedacht. Apple verweist für mehr Funktionen selbst auf Pages."
+        }
+      ]
+    },
+    {
+      "id": "libreoffice-writer",
+      "h2": "Kostenlos und quelloffen: LibreOffice Writer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LibreOffice ist ein freies Office-Paket, Writer ist darin die Textverarbeitung. Die aktuellen Versionen laden und speichern laut LibreOffice-Hilfe das Word-Format DOCX."
+        },
+        {
+          "type": "p",
+          "text": "Die Hilfe sagt aber auch offen, dass manche Layouts und Formatierungen in komplexen Office-Dokumenten anders oder gar nicht unterstützt werden und dann Handarbeit nötig ist, umso mehr, je komplexer das Dokument ist. Bei Word nennt sie als typische Problemstellen:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "aufgezeichnete Änderungen",
+            "Inhalts- und andere Verzeichnisse",
+            "Tabellen, Rahmen und mehrspaltige Formatierungen",
+            "Hyperlinks und Lesezeichen",
+            "AutoFormen, WordArt, OLE-Objekte und manche Formularfunktionen"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Visual-Basic-Makros kann LibreOffice laden, damit du sie ansehen kannst, aber nicht ausführen. Wenn du Dokumente mit „Änderungen nachverfolgen“ hin und her schickst, prüf das Ergebnis vor dem Versenden besonders genau."
+        }
+      ]
+    },
+    {
+      "id": "word-im-web",
+      "h2": "Kostenlos von Microsoft: Word im Browser",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Microsoft bietet Word, Excel und PowerPoint im Web kostenlos an. Du meldest dich mit einem kostenlosen Microsoft-Konto an und bekommst 5 GB Cloud-Speicher auf OneDrive dazu. Du schreibst im Browser und kannst online in Echtzeit mit anderen an einem Dokument arbeiten."
+        },
+        {
+          "type": "p",
+          "text": "Der Haken: Du arbeitest online, und zum Teilen müssen die Dateien laut Microsoft auf OneDrive gespeichert sein. Für gelegentliche Änderungen an einer Word-Datei reicht das oft. Wer viel offline schreibt oder seine Dokumente nicht in der Cloud haben will, ist mit einer installierten App besser bedient."
+        }
+      ]
+    },
+    {
+      "id": "office-home-2024",
+      "h2": "Echtes Word ohne Abo: Office Home 2024",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wenn du echtes Word brauchst, aber kein Abo willst, bleibt Office Home 2024. Microsoft verkauft es für 149 € als einmaligen Kauf für 1 PC oder Mac. Enthalten sind Word, Excel, PowerPoint und OneNote. Am Mac verlangt Microsoft ein aktuelles macOS, 4 GB Arbeitsspeicher und 10 GB freien Speicherplatz."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Office 2024 folgt der Modern-Lifecycle-Richtlinie, der Support endet am 10. Oktober 2029.",
+            "Die Lizenz gilt für ein Gerät. Für einen zweiten Mac brauchst du eine zweite Lizenz."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Office Home 2024 ist die richtige Wahl, wenn Arbeitgeber, Schule oder Kunden exakt Word erwarten, deine Dokumente Makros enthalten oder die Seitenumbrüche genau stimmen müssen. Mehr zu allen Office-Varianten steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+        }
+      ]
+    },
+    {
+      "id": "wordkoja",
+      "h2": "WordKoja: .docx mit Menüband für 79 € einmalig",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[WordKoja](/software/word-koja) ist unsere Textverarbeitung für macOS und Windows. Sie hat ein Menüband mit Registerkarten, eine Galerie für Formatvorlagen und einen Navigationsbereich, also vieles an den Stellen, die du aus Word kennst. WordKoja öffnet und speichert .docx direkt, ohne Umweg über ein anderes Format. Dazu kommen .odt, .rtf, HTML, Markdown, LaTeX und reiner Text."
+        },
+        {
+          "type": "app",
+          "app": "word-koja",
+          "text": "Formatvorlagen, Tabellen, „Änderungen nachverfolgen“ mit Kommentaren, Inhaltsverzeichnis, Fuß- und Endnoten, Literaturverzeichnis nach APA, MLA, Chicago oder IEEE und Serienbriefe aus CSV-Dateien. Native Mac-App für Apple-Chip und Intel, offline und ohne Konto."
+        },
+        {
+          "type": "p",
+          "text": "Alte Word-Dateien (.doc) öffnest du und speicherst sie als .docx. Der PDF-Export behält markierbaren Text, Links und Lesezeichen. Layout und Umbrüche können aber von Word abweichen, etwa weil es für die Schrift Aptos keinen maßgleichen Ersatz gibt."
+        },
+        {
+          "type": "h3",
+          "text": "Was WordKoja nicht kann"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Eine deutsche Rechtschreib- und Grammatikprüfung gibt es nicht. Für Deutsch beherrscht WordKoja die automatische Silbentrennung, die Oberfläche gibt es auf Deutsch.",
+            "Zeilen- und Seitenumbrüche können anders fallen als in Word.",
+            "Diagramme aus Word kannst du ansehen, aber nicht bearbeiten. Makros in .docm-Dateien werden mitgespeichert, aber nicht ausgeführt.",
+            "Alte .doc-Dateien kannst du öffnen, aber nicht wieder als .doc speichern.",
+            "Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit, Office-Add-ins und ein KI-Schreibassistent sind nicht enthalten. Eine iPad- oder Browser-Version gibt es nicht."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Preis und Bedingungen"
+        },
+        {
+          "type": "p",
+          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [GridKoja](/software/grid-koja) für Tabellen, [DeckKoja](/software/deck-koja) für Präsentationen und [PdfKoja](/software/pdf-koja) für PDFs. Alle Details stehen auf der [Preisseite](/software#preise)."
+        }
+      ]
+    },
+    {
+      "id": "welche-loesung-passt",
+      "h2": "Welche Word-Alternative passt zu dir?",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Du schreibst nur ab und zu einen Brief oder öffnest eine Word-Datei: TextEdit, Pages oder Word im Web reichen meist.",
+            "Du willst nichts bezahlen, aber eine installierte App mit vielen Funktionen: Nimm LibreOffice Writer oder Pages und prüf wichtige Dokumente vor dem Versenden.",
+            "Deine Dokumente enthalten Makros, oder die Umbrüche müssen bei anderen exakt gleich aussehen: Kauf Office Home 2024 für 149 €.",
+            "Du willst .docx direkt bearbeiten, mit vertrautem Menüband, Änderungsverfolgung und Verzeichnissen, auf Mac und Windows-PC: Teste WordKoja 3 Tage kostenlos."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "So prüfst du eine Alternative mit deinen eigenen Dateien"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Leg Kopien von drei typischen Dokumenten an, etwa einen Brief, ein langes Dokument mit Inhaltsverzeichnis und eines mit Kommentaren oder nachverfolgten Änderungen.",
+            "Öffne die Kopien in der Alternative und vergleiche Seitenzahl, Seitenumbrüche, Tabellen und Kopfzeilen mit dem Original.",
+            "Ändere etwas, speichere als .docx und öffne die Datei bei jemandem mit Word oder in Word im Web.",
+            "Exportiere zum Schluss ein PDF und prüf, ob Links und Schriften stimmen."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Kündige ein laufendes Microsoft-365-Abo erst, wenn deine wichtigsten Dokumente in der neuen App funktionieren. Bis dahin kannst du in Word gegenprüfen."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es Word für den Mac ohne Abo?",
+      "a": "Ja. Office Home 2024 kostet bei Microsoft 149 € einmalig und enthält Word, Excel, PowerPoint und OneNote für einen PC oder Mac. Der Support endet am 10. Oktober 2029, die Lizenz gilt für ein Gerät."
+    },
+    {
+      "q": "Welche Word-Alternative für den Mac ist kostenlos?",
+      "a": "Apples Pages und TextEdit, LibreOffice Writer und Word im Web kosten nichts. Pages und Writer öffnen DOCX-Dateien und speichern bzw. exportieren wieder als DOCX, TextEdit öffnet und sichert das Word-Format für einfache Texte. Word im Web läuft im Browser und braucht ein Microsoft-Konto."
+    },
+    {
+      "q": "Kann Pages Word-Dateien öffnen und speichern?",
+      "a": "Pages öffnet DOCX-Dateien und exportiert über „Exportieren und senden“ > „Word“ wieder als DOCX. Laut Apple können Schriften fehlen oder die Datei anders aussehen. Das alte DOC-Format kann Pages nicht exportieren."
+    },
+    {
+      "q": "Bleibt die Formatierung beim Wechsel erhalten?",
+      "a": "Bei einfachen Dokumenten meist ja, bei komplexen nicht immer. Layout und Umbrüche können in jeder Alternative abweichen, besonders bei Verzeichnissen, mehrspaltigem Text, Textfeldern und Schriften, die auf deinem Mac fehlen. Teste deshalb Kopien deiner wichtigsten Dateien, bevor du umsteigst."
+    },
+    {
+      "q": "Hat WordKoja eine deutsche Rechtschreibprüfung?",
+      "a": "Nein, das solltest du vorher wissen. Die Rechtschreib- und Grammatikprüfung gibt es unter anderem für Englisch und Spanisch. Für Deutsch beherrscht WordKoja die automatische Silbentrennung. Die Oberfläche selbst gibt es auf Deutsch."
+    },
+    {
+      "q": "Was kostet WordKoja?",
+      "a": "Du kannst WordKoja 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+    }
+  ],
+  "apps": ["word-koja", "grid-koja", "deck-koja"],
+  "sources": [
+    {
+      "label": "Microsoft: Microsoft 365-Pläne und -Preise vergleichen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+      "label": "Microsoft Store: Office Home 2024",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/p/office-home-2024/cfq7ttc0pqvj"
+    },
+    {
+      "label": "Microsoft Lifecycle: Office 2024",
+      "url": "https://learn.microsoft.com/de-de/lifecycle/products/office-2024"
+    },
+    {
+      "label": "Microsoft: Microsoft 365 für das Web kostenlos nutzen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web"
+    },
+    {
+      "label": "Apple Support: Office-Dateien mit Pages, Numbers und Keynote umwandeln",
+      "url": "https://support.apple.com/de-de/105050"
+    },
+    {
+      "label": "Apple Support: Dokumente in TextEdit erstellen, öffnen und konvertieren",
+      "url": "https://support.apple.com/de-de/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "label": "Apple: Apple Creator Studio",
+      "url": "https://www.apple.com/de/apple-creator-studio/"
+    },
+    {
+      "label": "LibreOffice-Hilfe: Hinweise zur Konvertierung von Microsoft-Office-Dokumenten",
+      "url": "https://help.libreoffice.org/latest/de/text/shared/guide/ms_import_export_limitations.html"
+    }
+  ]
+}
