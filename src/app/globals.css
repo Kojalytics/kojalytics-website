@@ -981,11 +981,15 @@ html:not([data-offer-over]) .offer-over {
  * Phones and tablets: the dark header (src/components/Navigation.tsx). Its two colours shift while scrolling
  * (useHeaderTint). The iPhone status bar (clock, signal, battery) follows it: Safari up to iOS 18 reads the theme
  * colour, which useHeaderTint keeps in step; Safari on iOS 26 ignores that and takes the background colour of the
- * fixed bar at the top, so the header sets a plain background-color under its gradient. Outside the layers, so it wins
+ * fixed bar at the top (full width, at the top edge, without backdrop-filter), so the header sets a plain
+ * background-color under its gradient and drops the blur of the wide-screen header. Outside the layers, so it wins
  * over the header's white utility classes.
  */
 @media (max-width: 1023px) {
   .site-header {
+    /* No blur here: any backdrop-filter on the fixed bar stops Safari 26 from taking its colour for the status bar. */
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
     background-color: var(--hdr-a, #0e0e10);
     background-image: linear-gradient(100deg, var(--hdr-a, #0e0e10), var(--hdr-b, #1a1538));
     border-bottom-color: rgba(255, 255, 255, 0.08);
