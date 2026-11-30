@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useCurrency } from "@/lib/use-currency";
-import { money } from "@/lib/currency";
+import { PRICES, money } from "@/lib/currency";
 import { ArrowRight, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -13,7 +13,7 @@ import RevealManager from "@/components/instrument/RevealManager";
 import ScrollRuler from "@/components/instrument/ScrollRuler";
 import { useDiscount } from "@/lib/discount-store";
 import { planText } from "@/lib/pricing";
-import { OFFER_CODE, OFFER_HREF, isOfferRunning, offerText } from "@/lib/offer";
+import { OFFER_CODE, OFFER_HREF, isOfferRunning, offerCentsIn, offerText } from "@/lib/offer";
 import { href, switchPath, type Lang } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 
@@ -29,7 +29,6 @@ const T = {
       { href: "/support", label: "Support" },
     ],
     home: "Koja Office Startseite",
-    until: "bis",
     buy: "Kaufen",
     buyHead: "Einmalkauf · kein Abo",
     buyLong: (price: string) => `Koja Office kaufen · ${price}`,
@@ -54,7 +53,6 @@ const T = {
       { href: "/support", label: "Support" },
     ],
     home: "Koja Office home",
-    until: "until",
     buy: "Buy",
     buyHead: "One-time purchase · no subscription",
     buyLong: (price: string) => `Buy Koja Office · ${price}`,
@@ -87,34 +85,28 @@ export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?:
 }
 
 /**
- * While the offer runs: the black button with the yellow offer tag, on phones and desktops. A click opens Stripe
+ * While the offer runs: a small ink chip "−38 % · 49 € ~~79 €~~" (from lg with the offer name), on phones and desktops. A click opens Stripe
  * Checkout straight away with the offer code (or an active discount code). After the end the inline script in
  * layout.tsx hides it (.offer-live) and the regular buy button (.offer-over) shows, so cached pages switch over too.
  */
 function OfferCheckout() {
   const lang = useLang();
   const cur = useCurrency();
-  const t = T[lang];
   const offer = offerText(lang, cur);
   const reduced = useDiscount()?.prices.lifetime;
-  const price = reduced !== undefined ? money(reduced, cur, lang) : offer.price;
+  const regular = PRICES[cur].lifetime;
+  const cents = reduced ?? offerCentsIn(cur);
+  const pct = Math.round((1 - cents / regular) * 100);
   return (
     <div className="grid max-[359px]:flex-1 [&>*]:[grid-area:1/1]">
-      <BuyButton source="nav-offer" code={OFFER_CODE} base="offer-btn offer-live" className="max-[359px]:!px-2.5">
-        <span className="offer-tag">{offer.label}</span>
-        <span>
-          <span className="max-[419px]:hidden">Koja Office · </span>
-          {price}
-        </span>
-        <span className="hidden items-center gap-2 xl:inline-flex">
-          <span className="offer-btn-sub max-[1399px]:hidden">Code</span>
-          <span className="offer-code">{OFFER_CODE}</span>
-        </span>
-        <span className="offer-btn-sub hidden font-sans text-[12.5px] normal-case tracking-normal xl:inline">
-          {t.until} {offer.endLong}
-        </span>
-        <ArrowRight size={14} strokeWidth={2.2} className="shrink-0 max-[359px]:hidden" aria-hidden />
-      </BuyButton>
+      <div className="offer-live flex items-center px-2.5 sm:px-4">
+        <BuyButton source="nav-offer" code={OFFER_CODE} base="offer-chip" className="max-[359px]:w-full">
+          <span className="offer-chip-pct">{lang === "de" ? `−${pct} %` : `−${pct}%`}</span>
+          <span className="hidden text-[#d6d6dc] lg:inline">{offer.label}</span>
+          <span>{reduced !== undefined ? money(reduced, cur, lang) : offer.price}</span>
+          <s className="offer-chip-was max-sm:hidden">{money(regular, cur, lang)}</s>
+        </BuyButton>
+      </div>
       <div className="offer-over flex">
         <HeaderBuy />
       </div>

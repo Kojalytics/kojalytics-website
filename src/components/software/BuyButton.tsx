@@ -49,7 +49,7 @@ export default function BuyButton({
   source: string;
   /** A code for the checkout when no discount is active yet (the header's offer button sends the offer code). */
   code?: string;
-  /** The button's look: the green buy button, or "offer-btn" for the black offer button in the header. */
+  /** The button's look: the green buy button, or "offer-chip" for the small offer chip in the header. */
   base?: string;
   /** Own content instead of the bag icon and the label. */
   children?: ReactNode;
