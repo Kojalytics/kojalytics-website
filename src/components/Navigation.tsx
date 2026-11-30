@@ -29,9 +29,7 @@ const T = {
       { href: "/support", label: "Support" },
     ],
     home: "Koja Office Startseite",
-    offerAria: (label: string, end: string) => `Koja Office ${label} mit Code ${OFFER_CODE}, bis ${end}`,
     until: "bis",
-    see: " ansehen",
     buy: "Kaufen",
     buyHead: "Einmalkauf · kein Abo",
     buyLong: (price: string) => `Koja Office kaufen · ${price}`,
@@ -56,9 +54,7 @@ const T = {
       { href: "/support", label: "Support" },
     ],
     home: "Koja Office home",
-    offerAria: (label: string, end: string) => `Koja Office ${label} with code ${OFFER_CODE}, until ${end}`,
     until: "until",
-    see: "",
     buy: "Buy",
     buyHead: "One-time purchase · no subscription",
     buyLong: (price: string) => `Buy Koja Office · ${price}`,
@@ -91,25 +87,25 @@ export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?:
 }
 
 /**
- * The offer button on the right of the header: Koja Office with the introductory code (src/lib/offer.ts). Both states
- * are in the markup; the inline script in layout.tsx marks <html> once the offer has ended and CSS shows the second one
- * (plain "Koja Office ansehen" to the homepage), so cached pages switch over at the end without a new build.
+ * While the offer runs: the black button with the yellow offer tag, on phones and desktops. A click opens Stripe
+ * Checkout straight away with the offer code (or an active discount code). After the end the inline script in
+ * layout.tsx hides it (.offer-live) and the regular buy button (.offer-over) shows, so cached pages switch over too.
  */
-function OfferButton({ hidden = false }: { hidden?: boolean }) {
+function OfferCheckout() {
   const lang = useLang();
   const cur = useCurrency();
   const t = T[lang];
   const offer = offerText(lang, cur);
-  // "invisible" (visibility: hidden) also takes it out of the tab order and the accessibility tree.
-  const hide = hidden ? "invisible" : "";
-  // Once the offer has ended (or while it is paused), only the plain button is in the markup, also without scripts.
-  const running = isOfferRunning();
+  const reduced = useDiscount()?.prices.lifetime;
+  const price = reduced !== undefined ? money(reduced, cur, lang) : offer.price;
   return (
-    <>
-      {running && (
-        <a href={href(lang, OFFER_HREF)} aria-label={t.offerAria(offer.label, offer.endLong)} className={`offer-btn offer-live ${hide}`}>
+    <div className="grid max-[359px]:flex-1 [&>*]:[grid-area:1/1]">
+      <BuyButton source="nav-offer" code={OFFER_CODE} base="offer-btn offer-live" className="max-[359px]:!px-2.5">
         <span className="offer-tag">{offer.label}</span>
-        <span>Koja Office</span>
+        <span>
+          <span className="max-[419px]:hidden">Koja Office · </span>
+          {price}
+        </span>
         <span className="hidden items-center gap-2 xl:inline-flex">
           <span className="offer-btn-sub max-[1399px]:hidden">Code</span>
           <span className="offer-code">{OFFER_CODE}</span>
@@ -117,40 +113,11 @@ function OfferButton({ hidden = false }: { hidden?: boolean }) {
         <span className="offer-btn-sub hidden font-sans text-[12.5px] normal-case tracking-normal xl:inline">
           {t.until} {offer.endLong}
         </span>
-        <ArrowRight size={14} strokeWidth={2.2} className="hidden shrink-0 sm:block" aria-hidden />
-        </a>
-      )}
-      <Link href={href(lang, "/")} className={`offer-btn ${running ? "offer-over" : ""} ${hide}`}>
-        <span>
-          Koja Office{t.see && <span className="max-sm:hidden">{t.see}</span>}
-        </span>
         <ArrowRight size={14} strokeWidth={2.2} className="shrink-0" aria-hidden />
-      </Link>
-    </>
-  );
-}
-
-/**
- * The Koja pages (/software, app pages): with an active discount the green buy button with the reduced price, otherwise
- * the offer button. Both sit in the same grid cell and only swap visibility, so the slot keeps its width (no jump).
- */
-function BuyOrOffer() {
-  const lang = useLang();
-  const cur = useCurrency();
-  const reduced = useDiscount()?.prices.lifetime;
-  const buy = reduced !== undefined;
-  const hide = buy ? "" : "invisible";
-  return (
-    <div className="grid max-[359px]:flex-1 [&>*]:[grid-area:1/1]">
-      <OfferButton hidden={buy} />
-      <BuyButton
-        source="nav"
-        // While hidden it already holds a reduced price, so the slot does not widen when a code arrives.
-        label={`${buy ? money(reduced, cur, lang) : isOfferRunning() ? offerText(lang, cur).price : planText("lifetime", lang, cur).label} · ${T[lang].buy}`}
-        className={`!min-h-full !gap-2 !whitespace-nowrap !border-0 !px-3.5 !text-[11px] !tracking-[0.08em] lg:!hidden ${hide}`}
-      />
-      {/* As wide as its label, at the right end of the slot (the slot is as wide as the offer button) */}
-      <BuyButton source="nav" className={`hidden !min-h-full justify-self-end !border-0 !px-6 !text-[11.5px] lg:inline-flex ${hide}`} />
+      </BuyButton>
+      <div className="offer-over flex">
+        <HeaderBuy />
+      </div>
     </div>
   );
 }
@@ -229,9 +196,8 @@ function MenuOffer({ onClose }: { onClose: () => void }) {
 }
 
 /**
- * `cta`: the right side of the header. "download" (default), "contact" and "buy" all show the Koja Office offer button
- * (src/lib/offer.ts); on "buy" (the Koja pages) it turns into the buy button with the reduced price once a discount is
- * active. "buy-ds24" (the Digistore24 partner page) keeps its own setup: "Preise" to the price section of that page, the
+ * `cta`: the right side of the header. "download" (default), "contact" and "buy" all show the black offer button while the
+ * offer runs (src/lib/offer.ts), straight to checkout, otherwise the buy button. "buy-ds24" (the Digistore24 partner page) keeps its own setup: "Preise" to the price section of that page, the
  * Digistore24 buy button, the trial button on phones and no site links, so partner buyers stay on that page.
  */
 export default function Navigation({ cta = "download" }: { cta?: "download" | "contact" | "buy" | "buy-ds24" }) {
@@ -311,12 +277,8 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
               </>
             ) : !isOfferRunning() ? (
               <HeaderBuy />
-            ) : cta === "buy" ? (
-              <BuyOrOffer />
             ) : (
-              <div className="grid max-[359px]:flex-1 [&>*]:[grid-area:1/1]">
-                <OfferButton />
-              </div>
+              <OfferCheckout />
             )}
             <button
               onClick={() => setOpenFor(mobileOpen ? null : pathname)}

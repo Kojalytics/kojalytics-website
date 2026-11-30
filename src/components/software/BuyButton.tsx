@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { ShoppingBag } from "lucide-react";
 import { planText, type Plan } from "@/lib/pricing";
 import { useDiscount } from "@/lib/discount-store";
@@ -32,6 +32,9 @@ export default function BuyButton({
   action = "kaufen",
   from,
   source,
+  code,
+  base = "btn-buy",
+  children,
   className = "",
 }: {
   plan?: Plan;
@@ -44,6 +47,12 @@ export default function BuyButton({
   from?: "office";
   /** Where on the site the click happened, for the ad reports. */
   source: string;
+  /** A code for the checkout when no discount is active yet (the header's offer button sends the offer code). */
+  code?: string;
+  /** The button's look: the green buy button, or "offer-btn" for the black offer button in the header. */
+  base?: string;
+  /** Own content instead of the bag icon and the label. */
+  children?: ReactNode;
   className?: string;
 }) {
   const lang = useLang();
@@ -52,6 +61,7 @@ export default function BuyButton({
   const [busy, setBusy] = useState(false);
   const discount = useDiscount();
   const reduced = discount?.prices[plan];
+  const sendCode = discount && reduced !== undefined ? discount.code : code;
 
   // Coming back from Stripe with the Back button restores the page from the back/forward cache: unlock it again.
   useEffect(() => {
@@ -69,7 +79,7 @@ export default function BuyButton({
       const res = await fetch("/api/license/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(from ? { from } : {}), ...(discount && reduced !== undefined ? { code: discount.code } : {}) }),
+        body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(from ? { from } : {}), ...(sendCode ? { code: sendCode } : {}) }),
       });
       const data = await res.json();
       if (!res.ok || !data.url) throw new Error();
@@ -81,9 +91,11 @@ export default function BuyButton({
   }
 
   return (
-    <button type="button" onClick={buy} disabled={busy} className={`btn-buy ${className}`}>
-      <ShoppingBag size={15} strokeWidth={2.2} aria-hidden />
-      {caption && !busy ? (
+    <button type="button" onClick={buy} disabled={busy} className={`${base} ${className}`}>
+      {!children && <ShoppingBag size={15} strokeWidth={2.2} aria-hidden />}
+      {children && !busy ? (
+        children
+      ) : caption && !busy ? (
         <span className="flex flex-col items-start leading-tight">
           <span className="text-[9.5px] font-normal normal-case tracking-[0.04em] opacity-85">{caption}</span>
           <span>{label}</span>
