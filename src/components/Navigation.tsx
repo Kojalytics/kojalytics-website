@@ -113,7 +113,7 @@ function OfferCheckout() {
         <span className="offer-btn-sub hidden font-sans text-[12.5px] normal-case tracking-normal xl:inline">
           {t.until} {offer.endLong}
         </span>
-        <ArrowRight size={14} strokeWidth={2.2} className="shrink-0" aria-hidden />
+        <ArrowRight size={14} strokeWidth={2.2} className="shrink-0 max-[359px]:hidden" aria-hidden />
       </BuyButton>
       <div className="offer-over flex">
         <HeaderBuy />
