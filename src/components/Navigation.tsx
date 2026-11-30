@@ -109,8 +109,8 @@ function OfferCheckout() {
       <div className="offer-live flex items-center px-2.5 sm:px-4">
         <BuyButton source="nav-offer" code={OFFER_CODE} base="offer-chip" className="max-[359px]:w-full">
           <span className="offer-chip-cap">
-            <span className="max-[399px]:hidden">{t.offerCaption}</span>
-            <span className="min-[400px]:hidden">{offer.label}</span>
+            <span className="lg:hidden">{offer.label}</span>
+            <span className="max-lg:hidden">{t.offerCaption}</span>
           </span>
           <span className="offer-chip-row">
             <span className="offer-chip-pct">{lang === "de" ? `−${pct} %` : `−${pct}%`}</span>

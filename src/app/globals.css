@@ -829,7 +829,7 @@ html:not([data-offer-over]) .offer-over {
   .offer-chip {
     display: inline-flex;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: stretch;
     justify-content: center;
     gap: 4px;
     min-height: 100%;
@@ -838,20 +838,33 @@ html:not([data-offer-over]) .offer-over {
     white-space: nowrap;
     cursor: pointer;
   }
+  /* Phones: caption and price line share the left edge and form one block. */
   .offer-chip-cap {
     font-size: 8.5px;
     font-weight: 500;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     opacity: 0.62;
   }
   .offer-chip-row {
     display: inline-flex;
     align-items: center;
+    justify-content: space-between;
     gap: 7px;
     font-size: 12px;
     font-weight: 600;
     letter-spacing: 0.04em;
+  }
+  /* Wide screens: everything on one line. */
+  @media (min-width: 1024px) {
+    .offer-chip {
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
+    }
+    .offer-chip-cap {
+      letter-spacing: 0.16em;
+    }
   }
   .offer-chip-pct {
     padding: 3px 5px;

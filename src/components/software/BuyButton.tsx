@@ -76,14 +76,19 @@ export default function BuyButton({
     setBusy(true);
     track("InitiateCheckout", { value: (reduced ?? PRICES[cur][plan]) / 100, currency: cur, content_name: `${plan}:${source}` });
     try {
-      const res = await fetch("/api/license/checkout", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(from ? { from } : {}), ...(sendCode ? { code: sendCode } : {}) }),
-      });
-      const data = await res.json();
-      if (!res.ok || !data.url) throw new Error();
-      window.location.href = data.url;
+      const start = async (withCode?: string) => {
+        const res = await fetch("/api/license/checkout", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(from ? { from } : {}), ...(withCode ? { code: withCode } : {}) }),
+        });
+        const data = await res.json().catch(() => ({}));
+        return res.ok && typeof data.url === "string" ? (data.url as string) : null;
+      };
+      // The header's offer code no longer accepted (offer just ended): still straight to Checkout, at the regular price.
+      const url = (await start(sendCode)) ?? (sendCode && sendCode === code ? await start() : null);
+      if (!url) throw new Error();
+      window.location.href = url;
     } catch {
       setBusy(false);
       window.location.href = href(lang, "/#preise");
