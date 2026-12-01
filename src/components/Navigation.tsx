@@ -30,12 +30,12 @@ const T = {
     ],
     home: "Koja Office Startseite",
     buy: "Kaufen",
-    offerCaption: "Cyber Monday · Rabattaktion",
+    offerCaption: "Cyber Week · Rabattaktion",
     buyHead: "Einmalkauf · kein Abo",
     buyLong: (price: string) => `Koja Office kaufen · ${price}`,
     menuPlain: (price: string) => `13 Apps für Mac und Windows, einmal ${price}, kein Abo.`,
     seeFull: "Koja Office ansehen",
-    intro: "Cyber-Monday-Preis bis",
+    intro: "Cyber-Week-Preis bis",
     menuOffer: "13 Apps für Mac und Windows, einmal",
     instead: "statt",
     toOffer: "Zum Angebot",
@@ -55,12 +55,12 @@ const T = {
     ],
     home: "Koja Office home",
     buy: "Buy",
-    offerCaption: "Cyber Monday · Sale",
+    offerCaption: "Cyber Week · Sale",
     buyHead: "One-time purchase · no subscription",
     buyLong: (price: string) => `Buy Koja Office · ${price}`,
     menuPlain: (price: string) => `13 apps for Mac and Windows, ${price} once, no subscription.`,
     seeFull: "See Koja Office",
-    intro: "Cyber Monday price until",
+    intro: "Cyber Week price until",
     menuOffer: "13 apps for Mac and Windows, once",
     instead: "instead of",
     toOffer: "See the offer",
@@ -90,7 +90,7 @@ export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?:
 }
 
 /**
- * While the offer runs: a small line "Cyber Monday · Rabattaktion" above the yellow "−38 %", the offer price and the struck
+ * While the offer runs: a small line "Cyber Week · Rabattaktion" above the yellow "−38 %", the offer price and the struck
  * regular price, on phones and desktops. A click opens Stripe
  * Checkout straight away with the offer code (or an active discount code). After the end the inline script in
  * layout.tsx hides it (.offer-live) and the regular buy button (.offer-over) shows, so cached pages switch over too.

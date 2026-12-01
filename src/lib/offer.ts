@@ -4,26 +4,26 @@ import { PRICES, money, type Currency } from "@/lib/currency";
 
 /**
  * The one public offer for Koja Office, used by the header, the phone menu, the Koja Office band above the footer and
- * the teasers. Cyber Monday 2026 (owner decision, 29 Nov 2026): the code CYBER49 brings the one-time licence from
- * 79 € / $79 to 49 € / $49 (Stripe coupon "Cyber Monday 2026: Koja Office 49": 37.98 %, once, lifetime only via
- * metadata koja_plans, redeemable until 2 Dec 2026 23:59 CET). It runs until the end of 2 December 2026, Berlin time,
+ * the teasers. Cyber Week 2026 (owner decision, 1 Dec 2026, extending Cyber Monday of 29 Nov): the code CYBERWEEK49 brings the one-time licence from
+ * 79 € / $79 to 49 € / $49 (Stripe coupon "Cyber Week 2026: Koja Office 49": 37.98 %, once, lifetime only via
+ * metadata koja_plans, redeemable until 6 Dec 2026 23:59 CET). It runs until the end of 6 December 2026, Berlin time,
  * and is never extended automatically. After the end the site shows the regular price, links to /software without a
  * code, and findDiscount (src/lib/discounts.ts) no longer accepts the code.
  */
-export const OFFER_CODE = "CYBER49";
+export const OFFER_CODE = "CYBERWEEK49";
 /** 79 → 49: Stripe rounds the 30,0042 € discount to 30,00 €, and Math.round below gives 4900 as well. */
 export const OFFER_PERCENT = 37.98;
 /**
- * The earlier introductory code (50 %, paused since 27 Nov 2026). Ad links still carry it; while CYBER49 runs, a link
+ * The earlier introductory code (50 %, paused since 27 Nov 2026). Ad links still carry it; while the offer runs, a link
  * with it must not undercut the offer, so links ignore it (typed in by hand it still works, for codes given out by
  * support).
  */
-export const OLD_OFFER_CODES = ["KOJA50-B7RT"];
+export const OLD_OFFER_CODES = ["KOJA50-B7RT", "CYBER49"];
 export const isOldOfferCode = (code: string | null | undefined) => !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase());
 /** Linked with a plain <a> (a full page load), so /software reads the code from the URL even when coming from /software. */
 export const OFFER_HREF = `/?code=${OFFER_CODE}`;
 /** The last day of the offer (ISO date). It runs until the end of this day, Berlin time. */
-export const OFFER_LAST_DAY = "2026-12-02";
+export const OFFER_LAST_DAY = "2026-12-06";
 
 const [year, month, day] = OFFER_LAST_DAY.split("-").map(Number);
 const MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
@@ -54,10 +54,10 @@ const euro = (cents: number) =>
 const offerCents = Math.round((PLANS.lifetime.cents * (100 - OFFER_PERCENT)) / 100);
 /** "49 €": the one-time price with the code, from PLANS.lifetime. */
 export const OFFER_PRICE = euro(offerCents);
-/** "Cyber Monday": the tag next to the offer price (a percentage like −37,98 % reads oddly). */
-export const OFFER_LABEL = "Cyber Monday";
+/** "Cyber Week": the tag next to the offer price (a percentage like −37,98 % reads oddly). */
+export const OFFER_LABEL = "Cyber Week";
 
-/** The offer's words in a language: price "49 €" / "$49", label "Cyber Monday", end "2. Dezember 2026" / "2 December 2026". */
+/** The offer's words in a language: price "49 €" / "$49", label "Cyber Week", end "6. Dezember 2026" / "6 December 2026". */
 export const offerText = (lang: Lang, cur: Currency = "EUR") => {
   const words =
     lang === "de"
