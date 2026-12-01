@@ -1,0 +1,340 @@
+{
+  "slug": "psd-oeffnen-ohne-photoshop-mac",
+  "navTitle": "PSD öffnen ohne Photoshop (Mac)",
+  "h1": "PSD-Datei öffnen ohne Photoshop am Mac: 6 Wege im Vergleich (2026)",
+  "metaTitle": "PSD-Datei öffnen ohne Photoshop am Mac: 6 Wege",
+  "metaDescription": "PSD-Datei öffnen ohne Photoshop am Mac: mit Vorschau ansehen, mit Photopea, GIMP oder Affinity kostenlos bearbeiten. Wege, Kosten und Grenzen im Überblick.",
+  "primaryKeyword": "psd datei öffnen ohne photoshop mac",
+  "updated": "2026-12-01",
+  "readingMinutes": 8,
+  "intro": [
+    "Eine PSD-Datei öffnest du ohne Photoshop am Mac am schnellsten mit der App „Vorschau“, die auf jedem Mac installiert ist. Sie zeigt das Bild aber nur als ein zusammengefügtes Bild ohne Ebenen. Willst du Ebenen sehen und bearbeiten, brauchst du ein anderes Programm: kostenlos sind Photopea im Browser, GIMP und Affinity. Dazu kommen die 7-tägige Testversion von Photoshop und Apps wie unser PhotoKoja, das PSD-Dateien mit Ebenen öffnet und wieder als PSD speichert.",
+    "In diesem Ratgeber vergleichen wir alle sechs Wege (Stand 1. Dezember 2026), zeigen dir Schritt für Schritt, wie du eine PSD-Datei ansiehst, als JPEG oder PNG weitergibst oder mit Ebenen bearbeitest, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei PhotoKoja."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "PSD-Datei öffnen ohne Photoshop: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "PSD ist das Dateiformat von Adobe Photoshop. Es speichert nicht nur das fertige Bild, sondern auch Ebenen, Text, Masken und Effekte. Genau diese Bestandteile machen den Unterschied: Zum Ansehen reicht fast jedes Programm, zum Bearbeiten mit Ebenen nur wenige. Diese Tabelle zeigt dir, was welcher Weg kann."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Weg",
+            "Kosten",
+            "Ebenen",
+            "PSD wieder speichern",
+            "Größter Haken"
+          ],
+          "rows": [
+            [
+              "Vorschau (macOS)",
+              "kostenlos, auf jedem Mac",
+              "nein, nur zusammengefügtes Bild",
+              "nein, Export als JPEG, PNG, TIFF, HEIC oder PDF",
+              "nur zum Ansehen; beim Bearbeiten können Ebenen verloren gehen"
+            ],
+            [
+              "Photopea",
+              "kostenlos, im Browser",
+              "ja",
+              "ja",
+              "läuft im Browser, nicht als Mac-App"
+            ],
+            [
+              "GIMP 3.2",
+              "kostenlos, Open Source",
+              "ja",
+              "ja, als PSD-Export",
+              "eigene Bedienung, Photoshop-Funktionen werden nicht alle übernommen"
+            ],
+            [
+              "Affinity",
+              "kostenlos",
+              "ja",
+              "nicht geprüft; eigenes Format .af",
+              "Canva-Konto nötig"
+            ],
+            [
+              "Photoshop-Testversion",
+              "7 Tage kostenlos, danach 25,99 € im Monat",
+              "ja, das Original",
+              "ja",
+              "Konto und Zahlungsdaten nötig, wird ohne Kündigung zum Abo"
+            ],
+            [
+              "PhotoKoja",
+              "79 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps",
+              "ja",
+              "ja, PSD und PSB",
+              "nicht alle Photoshop-Werkzeuge, Oberfläche auf Englisch"
+            ]
+          ],
+          "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 1. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Egal, welches Programm du nimmst: Programme außer Photoshop lesen PSD-Dateien unterschiedlich gut. Ebenen, Text und Effekte können anders aussehen als im Original, und Layout und Umbrüche bei Text können abweichen. Teste deshalb immer mit einer Kopie deiner Datei."
+        }
+      ]
+    },
+    {
+      "id": "vorschau",
+      "h2": "Nur ansehen: PSD mit der Vorschau am Mac öffnen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die App „Vorschau“ ist auf jedem Mac vorinstalliert und öffnet PSD-Dateien. Sie zeigt sie als ein zusammengefügtes Bild. Einzelne Ebenen siehst du nicht, und bearbeiten kannst du sie auch nicht. Für einen schnellen Blick oder um ein JPEG daraus zu machen, reicht das aber völlig."
+        },
+        {
+          "type": "h3",
+          "text": "So öffnest du die PSD-Datei in Vorschau"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne die App „Vorschau“ auf deinem Mac.",
+            "Wähle „Ablage“ > „Öffnen“ und wähle deine PSD-Datei aus.",
+            "Die Datei erscheint als einzelnes Bild ohne Ebenen."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "So machst du ein JPEG oder PNG aus der PSD-Datei"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne die PSD-Datei in Vorschau.",
+            "Wähle „Ablage“ > „Exportieren“.",
+            "Klicke auf das Einblendmenü „Format“ und wähle zum Beispiel JPEG oder PNG. Zur Auswahl stehen auch HEIC, JPEG-2000, OpenEXR, PDF und TIFF.",
+            "Bei JPEG stellst du zusätzlich die Bildqualität ein.",
+            "Gib einen neuen Namen oder Speicherort ein und klicke auf „Sichern“."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Mehrere PSD-Dateien auf einmal konvertierst du, indem du sie zusammen in einem Vorschau-Fenster öffnest, in der Seitenleiste alle auswählst und dann exportierst."
+        },
+        {
+          "type": "p",
+          "text": "Wichtig: Bearbeite eine PSD-Datei mit Ebenen nicht in Vorschau. In der Adobe Community berichtet ein Nutzer, dass seine PSD-Datei nach dem Drehen in Vorschau nur noch ein zusammengefügtes Bild war. Er konnte die Ebenen nur zurückholen, weil Vorschau die Datei auf einen früheren Stand zurücksetzen konnte. Exportiere deshalb immer eine Kopie, statt die Originaldatei zu ändern."
+        }
+      ]
+    },
+    {
+      "id": "photopea",
+      "h2": "Kostenlos im Browser: Photopea",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Photopea ist ein kostenloser Bildeditor, der im Browser läuft. Laut Hersteller unterstützt Photopea das PSD-Format beim Öffnen und beim Speichern. Die Dateien werden nicht hochgeladen: Photopea rechnet auf deinem Gerät, und deine Dateien verlassen es nicht. Du musst nichts installieren."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne photopea.com in Safari, Chrome oder einem anderen aktuellen Browser.",
+            "Öffne deine PSD-Datei in Photopea.",
+            "Die Ebenen erscheinen im Ebenen-Bedienfeld. Du kannst sie ein- und ausblenden, verschieben und bearbeiten.",
+            "Speichere das Ergebnis wieder als PSD oder exportiere es zum Beispiel als JPEG oder PNG."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Der Haken: Photopea ist eine Web-App. Du arbeitest im Browserfenster, nicht in einer eigenen Mac-App. Für gelegentliche PSD-Dateien von Kunden oder Kollegen ist Photopea trotzdem oft der schnellste kostenlose Weg zu den Ebenen."
+        }
+      ]
+    },
+    {
+      "id": "gimp",
+      "h2": "Kostenlos und quelloffen: GIMP",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "GIMP ist ein kostenloses Bildbearbeitungsprogramm. Die aktuelle Version ist GIMP 3.2.8 vom 2. November 2026. Es läuft ab macOS 11 Big Sur, auf Macs mit Apple-Chip und mit Intel-Prozessor. Lade GIMP nur von gimp.org herunter: Das GIMP-Team bietet derzeit keine Version im App Store an, Angebote dort stammen von Dritten."
+        },
+        {
+          "type": "p",
+          "text": "Mit GIMP 3.0 hat das Team den Import und Export von PSD-Dateien verbessert. Es gibt einen eigenen PSD-Export-Dialog, in dem du zum Beispiel Beschneidungspfade, CMYK-Profile und Metadaten mitspeichern kannst."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Lade GIMP von gimp.org/downloads für Apple-Chip oder Intel herunter und installiere es.",
+            "Öffne GIMP, wähle „Datei“ > „Öffnen“ und dann deine PSD-Datei.",
+            "Bearbeite das Bild. Mit „Speichern“ sichert GIMP nur im eigenen Format XCF.",
+            "Brauchst du wieder eine PSD-Datei, wähle „Datei“ > „Exportieren als“ und stelle als Dateityp PSD ein."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "GIMP ist mächtig, wird aber anders bedient als Photoshop. Plane Einarbeitungszeit ein. Prüf außerdem nach dem Öffnen, ob Text, Effekte und Einstellungsebenen so aussehen wie im Original."
+        }
+      ]
+    },
+    {
+      "id": "affinity",
+      "h2": "Kostenlos mit Canva-Konto: Affinity",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Affinity kommt inzwischen von Canva und ist für Einzelpersonen kostenlos. Die App vereint Bildbearbeitung, Vektorgrafik und Layout und ist für Macs mit Apple-Chip optimiert. Laut Hersteller importierst du PSD-Dateien mit Struktur und Ebenen. Gearbeitet wird im eigenen Affinity-Format .af."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Zum Herunterladen brauchst du ein kostenloses Canva-Konto.",
+            "Für Download und Aktivierung musst du online sein, danach geht es auch offline.",
+            "Die KI-Werkzeuge, etwa generatives Füllen, gibt es nur mit einem kostenpflichtigen Canva-Premium-Abo.",
+            "Ob Affinity PSD-Dateien auch wieder als PSD exportiert, haben wir für diesen Ratgeber nicht geprüft. Teste das mit einer Kopie, wenn du die Datei an Photoshop-Nutzer zurückgibst."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "photoshop-testversion",
+      "h2": "Das Original: Photoshop 7 Tage kostenlos testen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Brauchst du Photoshop nur für ein einziges Projekt, ist die Testversion ein legaler Weg. Adobe bietet sie 7 Tage kostenlos an, und es ist die Vollversion. Danach wird die Testversion automatisch zum kostenpflichtigen Abo, wenn du nicht vorher kündigst. Die Einzel-App Photoshop kostet dann 25,99 € im Monat im Jahres-Abo mit monatlicher Abrechnung."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Für die Testversion brauchst du ein Adobe-Konto und musst Zahlungsdaten angeben.",
+            "Die Testversion kannst du nur einmal nutzen.",
+            "Kündigst du innerhalb von 14 Tagen nach Ende der Testphase, erstattet Adobe laut eigener Seite die Abo-Gebühr voll."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Trag dir das Ende der 7 Tage gleich in den Kalender ein. Wie du ein Adobe-Abo kündigst und welche Fristen gelten, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+        }
+      ]
+    },
+    {
+      "id": "photokoja",
+      "h2": "PhotoKoja: PSD mit Ebenen öffnen und speichern, ohne Abo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wenn du regelmäßig PSD-Dateien bearbeitest und eine echte Mac-App ohne Abo suchst, ist unser PhotoKoja eine Option. PhotoKoja öffnet, bearbeitet und speichert PSD- und PSB-Dateien mit Ebenen. Textebenen, Ebenenstile und Formebenen übernimmt es beim Öffnen. In Tests sahen 307 von 309 Testdateien nach dem erneuten Speichern aus wie vorher (Stand: November 2026). Daten, die PhotoKoja nicht kennt, werden mitgespeichert statt verworfen."
+        },
+        {
+          "type": "app",
+          "app": "photo-koja",
+          "text": "Ebenen, Masken, 16 Einstellungsebenen, Ebenenstile und editierbarer Text. Öffnet und speichert PSD und PSB, liest Dateien aus GIMP, Krita und Affinity. Läuft offline und ohne Konto auf Mac und Windows."
+        },
+        {
+          "type": "p",
+          "text": "PhotoKoja kostet 79 € einmalig oder 19,99 € im Monat. Dafür bekommst du alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates sind kostenlos, und du kannst alles 3 Tage kostenlos testen."
+        },
+        {
+          "type": "h3",
+          "text": "Was PhotoKoja nicht kann"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "15 Photoshop-Werkzeuge sind nicht enthalten, dazu keine generative KI und keine Photoshop-Plug-ins.",
+            "Die Oberfläche ist englisch beschriftet (File, Edit, Image, Layer …).",
+            "Dateien aus GIMP, Krita und Affinity kann PhotoKoja lesen, aber nicht in diesen Formaten speichern.",
+            "Es gibt PhotoKoja nicht für das iPad."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Mehr zu Preisen und Alternativen für Photoshop findest du im Ratgeber [Photoshop ohne Abo](/ratgeber/photoshop-ohne-abo)."
+        }
+      ]
+    },
+    {
+      "id": "welcher-weg-passt",
+      "h2": "Welcher Weg passt zu dir?",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Du willst nur sehen, was in der Datei ist:** Vorschau. Sie ist schon auf deinem Mac.",
+            "**Du brauchst ein JPEG oder PNG für E-Mail oder Website:** Vorschau, über „Ablage“ > „Exportieren“.",
+            "**Du musst einmal kurz an die Ebenen:** Photopea im Browser, ohne Installation und ohne Konto.",
+            "**Du willst kostenlos und dauerhaft Bilder bearbeiten:** GIMP oder Affinity.",
+            "**Du brauchst für ein Projekt genau Photoshop:** die 7-tägige Testversion, mit Kündigung rechtzeitig vor Ablauf.",
+            "**Du bearbeitest regelmäßig PSD-Dateien und willst eine Mac-App ohne Abo:** PhotoKoja testen."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Teste jedes neue Programm zuerst mit der Kopie einer typischen PSD-Datei. Vergleiche Text, Ebenenstile und Farben mit dem Original, bevor du die Datei weitergibst oder überschreibst."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kann ich eine PSD-Datei am Mac ohne Photoshop öffnen?",
+      "a": "Ja. Die vorinstallierte App „Vorschau“ öffnet PSD-Dateien als zusammengefügtes Bild ohne Ebenen. Mit Ebenen öffnest du sie kostenlos in Photopea, GIMP oder Affinity, oder in Apps wie PhotoKoja."
+    },
+    {
+      "q": "Wie wandle ich eine PSD-Datei am Mac in JPEG oder PNG um?",
+      "a": "Öffne die Datei in Vorschau, wähle „Ablage“ > „Exportieren“ und stelle im Menü „Format“ JPEG oder PNG ein. Dann gibst du einen Namen ein und klickst auf „Sichern“. Mehrere Dateien exportierst du gemeinsam, wenn du sie in einem Vorschau-Fenster öffnest und in der Seitenleiste auswählst."
+    },
+    {
+      "q": "Warum sehe ich in Vorschau keine Ebenen?",
+      "a": "Vorschau zeigt PSD-Dateien nur als ein zusammengefügtes Bild. Für Ebenen brauchst du ein Bildbearbeitungsprogramm wie Photopea, GIMP, Affinity oder PhotoKoja. Bearbeite die Originaldatei nicht in Vorschau, damit keine Ebenen verloren gehen."
+    },
+    {
+      "q": "Welches kostenlose Programm öffnet PSD-Dateien mit Ebenen?",
+      "a": "Photopea im Browser, GIMP und Affinity sind kostenlos. Photopea und GIMP speichern auch wieder als PSD. Affinity braucht ein kostenloses Canva-Konto und speichert im eigenen Format .af."
+    },
+    {
+      "q": "Gibt es Photoshop kostenlos für den Mac?",
+      "a": "Nur als Testversion: Adobe bietet Photoshop 7 Tage kostenlos an. Danach wird daraus automatisch ein Abo für 25,99 € im Monat (Jahres-Abo, monatliche Abrechnung), wenn du nicht vorher kündigst."
+    },
+    {
+      "q": "Bleiben Text und Effekte beim Öffnen in anderen Programmen erhalten?",
+      "a": "Nicht immer. Jedes Programm liest PSD-Dateien etwas anders. Text, Ebenenstile oder Einstellungsebenen können abweichen, und Layout und Umbrüche bei Text können sich verschieben. Prüf deshalb eine Kopie, bevor du mit der Datei weiterarbeitest."
+    }
+  ],
+  "apps": [
+    "photo-koja"
+  ],
+  "sources": [
+    {
+      "label": "Apple Support: Ändern des Typs von Bilddateien in der Vorschau auf dem Mac",
+      "url": "https://support.apple.com/de-de/guide/preview/prvw1012/mac"
+    },
+    {
+      "label": "Adobe Community: PSD-Datei nach dem Öffnen in Vorschau ohne Ebenen",
+      "url": "https://community.adobe.com/questions-712/how-to-restore-psd-file-accidentally-flattened-by-preview-after-closing-1102905"
+    },
+    {
+      "label": "Photopea: Online Photo Editor",
+      "url": "https://www.photopea.com/"
+    },
+    {
+      "label": "GIMP: Downloads",
+      "url": "https://www.gimp.org/downloads/"
+    },
+    {
+      "label": "GIMP 3.0 Release Notes",
+      "url": "https://www.gimp.org/release-notes/gimp-3.0.html"
+    },
+    {
+      "label": "GIMP-Handbuch: Bild exportieren",
+      "url": "https://docs.gimp.org/3.0/de/gimp-export-dialog.html"
+    },
+    {
+      "label": "Affinity: Get Affinity",
+      "url": "https://www.affinity.studio/get-affinity"
+    },
+    {
+      "label": "Adobe: Photoshop 7 Tage kostenlos testen",
+      "url": "https://www.adobe.com/de/products/photoshop/free-trial-download.html"
+    }
+  ]
+}
