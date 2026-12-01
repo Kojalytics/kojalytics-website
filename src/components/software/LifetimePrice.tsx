@@ -9,8 +9,8 @@ import { discountLabel } from "@/lib/discount-text";
 import { useLang } from "@/lib/use-lang";
 import { isOfferCode, offerText } from "@/lib/offer";
 
-const de = { active: ["Rabattcode ", " ist aktiv:"], introUntil: "Cyber-Monday-Preis bis " };
-const en: typeof de = { active: ["Discount code ", " is active:"], introUntil: "Cyber Monday price until " };
+const de = { active: ["Rabattcode ", " ist aktiv:"], introUntil: "Cyber-Week-Preis bis " };
+const en: typeof de = { active: ["Discount code ", " is active:"], introUntil: "Cyber Week price until " };
 
 /** The one-time price in a headline: with an active discount code the reduced price, the normal one struck through. */
 export default function LifetimePrice() {
