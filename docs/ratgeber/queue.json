@@ -34,8 +34,8 @@
    "apps": [
     "photo-koja"
    ],
-   "done": false,
-   "published": null
+   "done": true,
+   "published": "2026-12-01"
   },
   {
    "slug": "pdf-unterschreiben-mac",
