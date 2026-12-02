@@ -22,7 +22,7 @@ export async function discountForPage(raw: string | string[] | undefined, cur: C
   // The introductory code ends at its date, even while an earlier answer is still in the cache.
   if (isOfferCode(code) && !isOfferRunning()) return null;
   // While an offer runs, the earlier public code from old ad links must not undercut it.
-  if (isOldOfferCode(code) && isOfferRunning()) return null;
+  if (isOldOfferCode(code)) return null;
 
   const key = `${code}|${cur}`;
   const hit = cache.get(key);

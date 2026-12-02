@@ -3,9 +3,9 @@
   "benefit": "Manage your photos and develop RAW files locally on your Mac or PC, without your originals being changed.",
   "keyword": "Lightroom alternative Mac",
   "metaTitle": "Lightroom Alternative for Mac and Windows: LightKoja",
-  "metaDescription": "LightKoja is a Lightroom alternative for Mac and Windows: manage and develop RAW photos, €79 once or €19.99 a month. Try it free for 3 days.",
+  "metaDescription": "LightKoja is a Lightroom alternative for Mac and Windows: manage and develop RAW photos, €49 once or €19.99 a month. Try it free for 3 days.",
   "h1": "Lightroom alternative for Mac and Windows: develop and manage RAW photos",
-  "lead": "LightKoja is a Lightroom alternative for Mac and Windows. The app manages your photos locally and develops RAW files with sliders for highlights and shadows, color grading and masks. Try LightKoja free for 3 days, then pay €19.99 a month or €79 once.",
+  "lead": "LightKoja is a Lightroom alternative for Mac and Windows. The app manages your photos locally and develops RAW files with sliders for highlights and shadows, color grading and masks. Try LightKoja free for 3 days, then pay €19.99 a month or €49 once.",
   "highlights": [
     "RAW from Canon, Nikon, Sony, Fuji",
     "Originals stay unchanged",
@@ -70,14 +70,14 @@
       "A lot feels familiar. The library with albums, stars and flags on the left, the sliders on the right: Exposure, Contrast, Highlights, Shadows, Whites and Blacks, with Curve, Color, Color Grading and Effects below. You may already know some keyboard shortcuts too: V for black and white, \\ for the before view, Y for side-by-side comparison. The interface is in English; under “Edit > Language” you can switch it to another language.",
       "You can partly bring your edits over from Lightroom Classic. LightKoja reads and writes XMP sidecars and reads the develop settings stored in them (crs:). If you run “Save Metadata to File” in Lightroom Classic first, these XMP files sit next to your RAWs. Lightroom Classic now partly stores extensive edits in separate ACR files, so check on a few photos what comes across. Because LightKoja never changes your originals, the way back always stays open.",
       "Good to know: measured camera color profiles aren’t included. For Sony, Nikon, Panasonic, Fujifilm and Canon CR3, colors are estimated from camera JPEGs; other RAWs use a neutral color matrix. LightKoja doesn’t come with profiles for automatic lens correction, and AI denoise is in the works. Generative fill, Super Resolution, video editing and the Map and Book modules aren’t included, and you save print layouts as PDF instead of using the macOS print dialog. LightKoja is in active development: you get updates and new features automatically and free of charge.",
-      "How to test the switch in 3 days: download the Kojalytics Launcher, install LightKoja and import a copy of a recent shoot. Check that your camera RAWs open cleanly, edit a few typical photos and export them the way you need them. If it suits you, choose between €19.99 a month for all 13 apps and a [one-time purchase for €79](/software#preise). Our [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen) covers what to watch out for when ending your Adobe subscription."
+      "How to test the switch in 3 days: download the Kojalytics Launcher, install LightKoja and import a copy of a recent shoot. Check that your camera RAWs open cleanly, edit a few typical photos and export them the way you need them. If it suits you, choose between €19.99 a month for all 13 apps and a [one-time purchase for €49](/software#preise). Our [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen) covers what to watch out for when ending your Adobe subscription."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €79 as a one-time purchase",
+        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
         "other": "$11.99 a month on an annual plan (with 1 TB cloud storage), $119.88 a year paid upfront, or $17.99 on a monthly plan"
       },
       {
@@ -153,7 +153,7 @@
     },
     {
       "q": "Can I get LightKoja without a subscription?",
-      "a": "Yes. For €79 once, you get LightKoja and the 12 other Koja apps as a one-time purchase, valid on up to 3 devices. For comparison: Lightroom costs $119.88 a year on an annual plan paid upfront. If you’d rather pay monthly, take the subscription for €19.99 a month, which you can cancel online any time with no fee: [see both options](/software#preise)."
+      "a": "Yes. For €49 once, you get LightKoja and the 12 other Koja apps as a one-time purchase, valid on up to 3 devices. For comparison: Lightroom costs $119.88 a year on an annual plan paid upfront. If you’d rather pay monthly, take the subscription for €19.99 a month, which you can cancel online any time with no fee: [see both options](/software#preise)."
     },
     {
       "q": "Does LightKoja run on my Mac, and in which languages?",

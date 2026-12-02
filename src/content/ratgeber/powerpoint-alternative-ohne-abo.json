@@ -29,7 +29,7 @@
             ["LibreOffice Impress", "kostenlos", "lädt und speichert PPTX", "AutoFormen, Abstände, Master-Hintergründe und Gruppen brauchen oft Nacharbeit"],
             ["PowerPoint im Web", "kostenlos mit Microsoft-Konto", "PowerPoint im Browser", "nur online, zum Teilen müssen Dateien auf OneDrive liegen"],
             ["Office Home 2024", "149 € einmalig", "echtes PowerPoint, dazu Word, Excel, OneNote", "1 Gerät, keine neuen Funktionen, Support bis Oktober 2029"],
-            ["DeckKoja", "79 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "öffnet und speichert PPTX", "englische Oberfläche, kein Drucken, kein Videoexport, kein PPT oder ODP"]
+            ["DeckKoja", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "öffnet und speichert PPTX", "englische Oberfläche, kein Drucken, kein Videoexport, kein PPT oder ODP"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 29. November 2026."
         },
@@ -175,7 +175,7 @@
     },
     {
       "id": "deckkoja",
-      "h2": "DeckKoja: PPTX mit Morph und Referentenansicht für 79 € einmalig",
+      "h2": "DeckKoja: PPTX mit Morph und Referentenansicht für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
@@ -210,7 +210,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [WordKoja](/software/word-koja) für Texte und [GridKoja](/software/grid-koja) für Tabellen. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [WordKoja](/software/word-koja) für Texte und [GridKoja](/software/grid-koja) für Tabellen. Alle Details stehen auf der [Preisseite](/software#preise)."
         }
       ]
     },
@@ -226,14 +226,14 @@
             ["Microsoft 365 Single (Monatsabo)", "10 € pro Monat", "360 €", "600 €"],
             ["Office Home 2024", "149 € einmalig", "149 €", "149 € plus Nachfolger*"],
             ["DeckKoja (monatlich, alle 13 Apps)", "19,99 € pro Monat", "719,64 €", "1.199,40 €"],
-            ["DeckKoja (einmalig, alle 13 Apps)", "79 € einmalig", "79 €", "79 €"],
+            ["DeckKoja (einmalig, alle 13 Apps)", "49 € einmalig", "49 €", "49 €"],
             ["Keynote, Google Präsentationen, LibreOffice Impress, PowerPoint im Web", "kostenlos", "0 €", "0 €"]
           ],
           "caption": "* Office 2024 bekommt nur bis 10. Oktober 2029 Updates. Reguläre Preise inkl. MwSt., ohne Einführungsrabatte und mögliche Preiserhöhungen, Stand: 29. November 2026."
         },
         {
           "type": "p",
-          "text": "Das Monatsabo von DeckKoja lohnt sich, wenn du nur für ein paar Monate eine Präsentations-App brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger: Office Home 2024 für echtes PowerPoint auf einem Gerät, die Koja-Lizenz für 79 € für alle 13 Apps auf bis zu 3 Geräten."
+          "text": "Das Monatsabo von DeckKoja lohnt sich, wenn du nur für ein paar Monate eine Präsentations-App brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger: Office Home 2024 für echtes PowerPoint auf einem Gerät, die Koja-Lizenz für 49 € für alle 13 Apps auf bis zu 3 Geräten."
         }
       ]
     },
@@ -290,7 +290,7 @@
     },
     {
       "q": "Was kostet DeckKoja?",
-      "a": "Du kannst DeckKoja 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "a": "Du kannst DeckKoja 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["deck-koja", "word-koja", "grid-koja"],

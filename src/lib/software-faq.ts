@@ -39,7 +39,7 @@ export const SOFTWARE_FAQ: FaqItem[] = [
   },
   {
     q: "Wie funktioniert der kostenlose Test?",
-    a: `Du lädst den Kojalytics Launcher, klickst dort unter Einstellungen › Lizenz auf „${TRIAL_DAYS} Tage kostenlos testen“ und installierst die Apps, die du brauchst. ${TRIAL_DAYS} Tage lang nutzt du alle Apps kostenlos, ohne Zahlungsdaten und ohne Konto. Danach entscheidest du dich für 19,99 € im Monat oder 79 € einmalig. Wenn du nichts tust, endet der Test einfach und du zahlst nichts.`,
+    a: `Du lädst den Kojalytics Launcher, klickst dort unter Einstellungen › Lizenz auf „${TRIAL_DAYS} Tage kostenlos testen“ und installierst die Apps, die du brauchst. ${TRIAL_DAYS} Tage lang nutzt du alle Apps kostenlos, ohne Zahlungsdaten und ohne Konto. Danach entscheidest du dich für 19,99 € im Monat oder 49 € einmalig. Wenn du nichts tust, endet der Test einfach und du zahlst nichts.`,
   },
   {
     q: "Wie kündige ich?",
@@ -93,7 +93,7 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   },
   {
     q: "How does the free trial work?",
-    a: `Download the Kojalytics Launcher, click “Try free for ${TRIAL_DAYS} days” under Settings › License and install the apps you need. For ${TRIAL_DAYS} days you use all apps for free, without payment details and without an account. Then you choose €19.99 a month or €79 once. If you do nothing, the trial simply ends and you pay nothing. You can also try 10 of the apps right in your browser first, without installing anything.`,
+    a: `Download the Kojalytics Launcher, click “Try free for ${TRIAL_DAYS} days” under Settings › License and install the apps you need. For ${TRIAL_DAYS} days you use all apps for free, without payment details and without an account. Then you choose €19.99 a month or €49 once. If you do nothing, the trial simply ends and you pay nothing. You can also try 10 of the apps right in your browser first, without installing anything.`,
   },
   {
     q: "How do I cancel?",

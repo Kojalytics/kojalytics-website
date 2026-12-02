@@ -69,19 +69,19 @@
       "Vieles bleibt, wie du es kennst: Zeichenstift, Direktauswahl, Pathfinder, Formerstellung, intelligente Hilfslinien, Aussehen, Farbfelder und Ebenen, dazu vertraute Menüs, Panels und Tastenkürzel. Auch Zeichenflächen, Textformate und verkettete Textrahmen sind dabei, und die Oberfläche gibt es auf Deutsch.",
       "Zu deinen Dateien: SVG und PDF importierst und exportierst du, PDF auch als PDF/X. Illustrator-Dateien öffnet VectorKoja, wenn sie PDF-kompatibel gespeichert sind, und das alte .ai-Format von Illustrator 7 wird mit Ebenen, Gruppen und Text unterstützt. Auch EPS, DXF und EMF/WMF werden unterstützt. Affinity-Dateien kannst du öffnen und platzieren, aber nicht im Affinity-Format speichern.",
       "Gut zu wissen: Beim Austausch von .ai-Dateien kommt die Ebenenstruktur echter Dateien nicht vollständig an, und Illustrator-eigene Bearbeitungsdaten werden nicht geschrieben. Bei 3D gibt es Kreiseln, Extrudieren und Materialien sind nicht enthalten. Skripte und die meisten Variablen gibt es ebenfalls nicht, generative KI auch nicht, und manche Werkzeuge verhalten sich im Detail anders als gewohnt. VectorKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher kostenlos herunter, installiere VectorKoja und öffne zwei, drei echte Dateien aus deinem Alltag, etwa ein Logo als SVG und eine .ai-Datei. Baue eine Form mit Zeichenstift und Pathfinder nach und exportiere sie. Passt es, nutzt du VectorKoja für 19,99 € im Monat weiter, [jederzeit kündbar](/kuendigen), oder holst dir die dauerhafte Lizenz für 79 € einmalig. Kündige dein Adobe-Abo erst, wenn du sicher bist, und prüfe vorher die Kosten: Beim Jahres-Abo mit monatlicher Abrechnung kostet eine Kündigung nach den ersten 14 Tagen 50 % des restlichen Vertragswerts. Mehr dazu im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+      "So testest du in 3 Tagen: Lade den Kojalytics Launcher kostenlos herunter, installiere VectorKoja und öffne zwei, drei echte Dateien aus deinem Alltag, etwa ein Logo als SVG und eine .ai-Datei. Baue eine Form mit Zeichenstift und Pathfinder nach und exportiere sie. Passt es, nutzt du VectorKoja für 19,99 € im Monat weiter, [jederzeit kündbar](/kuendigen), oder holst dir die dauerhafte Lizenz für 49 € einmalig. Kündige dein Adobe-Abo erst, wenn du sicher bist, und prüfe vorher die Kosten: Beim Jahres-Abo mit monatlicher Abrechnung kostet eine Kündigung nach den ersten 14 Tagen 50 % des restlichen Vertragswerts. Mehr dazu im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Preis",
-        "koja": "19,99 € im Monat für alle 13 Apps oder 79 € einmalig",
+        "koja": "19,99 € im Monat für alle 13 Apps oder 49 € einmalig",
         "other": "25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung, 38,98 € im Monats-Abo"
       },
       {
         "label": "Abrechnung und Kündigung",
-        "koja": "Monatlich, jederzeit online kündbar, ohne Gebühr (oder einmalig 79 €)",
+        "koja": "Monatlich, jederzeit online kündbar, ohne Gebühr (oder einmalig 49 €)",
         "other": "Jahres-Abo verlängert sich automatisch. Bei monatlicher Abrechnung kostet eine Kündigung nach 14 Tagen 50 % des restlichen Vertragswerts"
       },
       {
@@ -151,7 +151,7 @@
     },
     {
       "q": "Kann ich VectorKoja ohne Abo kaufen?",
-      "a": "Ja, neben dem Abo für 19,99 € im Monat gibt es eine dauerhafte Lizenz für 79 € einmalig. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten. Zum Vergleich: Illustrator allein kostet bei Adobe 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Alle Optionen findest du unter [Preise](/software#preise)."
+      "a": "Ja, neben dem Abo für 19,99 € im Monat gibt es eine dauerhafte Lizenz für 49 € einmalig. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten. Zum Vergleich: Illustrator allein kostet bei Adobe 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Alle Optionen findest du unter [Preise](/software#preise)."
     },
     {
       "q": "Öffnet VectorKoja auch Affinity-Dateien?",

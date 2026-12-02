@@ -76,12 +76,12 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €79 as a one-time purchase",
+        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
         "other": "$22.99 a month on an annual plan paid monthly, $34.49 on a monthly plan"
       },
       {
         "label": "Billing and cancellation",
-        "koja": "Monthly, cancel online any time, no fee (or €79 once)",
+        "koja": "Monthly, cancel online any time, no fee (or €49 once)",
         "other": "Annual plan renews automatically. If billed monthly, canceling after 14 days costs 50% of the remaining contract value"
       },
       {

@@ -10,8 +10,8 @@ export const CURRENCIES: Currency[] = ["EUR", "USD", "GBP", "CHF", "CAD", "AUD"]
 
 /** Prices in the smallest unit (cents, pence, Rappen). EUR must match PLANS in src/lib/pricing.ts. */
 export const PRICES: Record<Currency, Record<Plan, number>> = {
-  EUR: { monthly: 1999, lifetime: 7900 },
-  USD: { monthly: 1999, lifetime: 7900 },
+  EUR: { monthly: 1999, lifetime: 4900 },
+  USD: { monthly: 1999, lifetime: 4900 },
   GBP: { monthly: 1699, lifetime: 6900 },
   CHF: { monthly: 1990, lifetime: 7900 },
   CAD: { monthly: 2799, lifetime: 10900 },
@@ -44,7 +44,7 @@ export function money(cents: number, cur: Currency, lang: Lang, withCents = fals
 }
 
 /**
- * Plan prices written into texts in euros ("19,99 €", "79 €", "39,50 €" / "€19.99", "€79", "€39.50"), replaced with the
+ * Plan prices written into texts in euros ("19,99 €", "49 €", "39,50 €" / "€19.99", "€49", "€39.50"), replaced with the
  * visitor's prices. Euro texts come back unchanged. Other amounts (competitors' prices) stay as they are.
  */
 export function localizePrices(text: string, lang: Lang, cur: Currency): string {
@@ -56,12 +56,12 @@ export function localizePrices(text: string, lang: Lang, cur: Currency): string 
       ? [
           [/(?<![\d,.])19,99[\s ]?€/g, p.monthly],
           [/(?<![\d,.])39,50[\s ]?€/g, offer],
-          [/(?<![\d,.])79[\s ]?€/g, p.lifetime],
+          [/(?<![\d,.])49[\s ]?€/g, p.lifetime],
         ]
       : [
           [/€19\.99(?!\d)/g, p.monthly],
           [/€39\.50(?!\d)/g, offer],
-          [/€79(?!\d|[.,]\d)/g, p.lifetime],
+          [/€49(?!\d|[.,]\d)/g, p.lifetime],
         ];
   return swap.reduce((t, [re, cents]) => t.replace(re, money(cents, cur, lang)), text);
 }

@@ -14,11 +14,16 @@ export const OFFER_CODE = "CYBER49";
 /** 79 → 49: Stripe rounds the 30,0042 € discount to 30,00 €, and Math.round below gives 4900 as well. */
 export const OFFER_PERCENT = 37.98;
 /**
+ * Regular price since 3 Dec 2026 (owner decision, 2 Dec 2026): 49 € / $49 one-time, no strike-through price, no end
+ * date. The public offer codes below would undercut it (KOJA50-B7RT: 50 %, CYBER49 / CYBERWEEK49: 37.98 %), so they
+ * are refused everywhere: in links, in the price section and in the checkout (findDiscount). Other codes from Stripe
+ * (support, partners) keep working.
+ *
  * The earlier introductory code (50 %, paused since 27 Nov 2026). Ad links still carry it; while CYBER49 runs, a link
  * with it must not undercut the offer, so links ignore it (typed in by hand it still works, for codes given out by
  * support).
  */
-export const OLD_OFFER_CODES = ["KOJA50-B7RT"];
+export const OLD_OFFER_CODES = ["KOJA50-B7RT", "CYBER49", "CYBERWEEK49"];
 export const isOldOfferCode = (code: string | null | undefined) => !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase());
 /** Linked with a plain <a> (a full page load), so /software reads the code from the URL even when coming from /software. */
 export const OFFER_HREF = `/?code=${OFFER_CODE}`;
@@ -40,7 +45,7 @@ export const OFFER_END_SHORT = `${String(day).padStart(2, "0")}.${String(month).
  * code, and ad links with ?code= no longer apply it. Typed into the price section or Stripe's code field, the code still
  * works (findDiscount), as long as Stripe accepts it.
  */
-export const OFFER_PAUSED = false;
+export const OFFER_PAUSED = true;
 
 /** Whether the offer still runs (and is shown) at `now` (ms since 1970). */
 export const isOfferRunning = (now: number = Date.now()) => !OFFER_PAUSED && now < endsMs;

@@ -28,7 +28,7 @@
             ["LibreOffice Calc", "kostenlos", "lädt und speichert XLSX", "Pivot-Tabellen, bedingte Formatierung und manche Formeln brauchen oft Nacharbeit"],
             ["Excel im Web", "kostenlos", "Excel im Browser", "nur online, Dateien liegen auf OneDrive"],
             ["Office Home 2024", "149 € einmalig", "echtes Excel, dazu Word, PowerPoint, OneNote", "1 Gerät, keine neuen Funktionen, Support bis Oktober 2029"],
-            ["GridKoja", "79 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "XLSX als Standardformat", "keine Makros (VBA), englische Funktionsnamen, Diagramm-Optionen können verloren gehen"]
+            ["GridKoja", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "XLSX als Standardformat", "keine Makros (VBA), englische Funktionsnamen, Diagramm-Optionen können verloren gehen"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 28. November 2026."
         },
@@ -146,7 +146,7 @@
     },
     {
       "id": "gridkoja",
-      "h2": "GridKoja: XLSX mit Pivot-Tabellen für 79 € einmalig",
+      "h2": "GridKoja: XLSX mit Pivot-Tabellen für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
@@ -181,7 +181,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [WordKoja](/software/word-koja) für Texte und [DeckKoja](/software/deck-koja) für Präsentationen. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [WordKoja](/software/word-koja) für Texte und [DeckKoja](/software/deck-koja) für Präsentationen. Alle Details stehen auf der [Preisseite](/software#preise)."
         }
       ]
     },
@@ -197,14 +197,14 @@
             ["Microsoft 365 Single (Monatsabo)", "10 € pro Monat", "360 €", "600 €"],
             ["Office Home 2024", "149 € einmalig", "149 €", "149 € plus Nachfolger*"],
             ["GridKoja (monatlich, alle 13 Apps)", "19,99 € pro Monat", "719,64 €", "1.199,40 €"],
-            ["GridKoja (einmalig, alle 13 Apps)", "79 € einmalig", "79 €", "79 €"],
+            ["GridKoja (einmalig, alle 13 Apps)", "49 € einmalig", "49 €", "49 €"],
             ["Numbers, LibreOffice Calc, Excel im Web", "kostenlos", "0 €", "0 €"]
           ],
           "caption": "* Office 2024 bekommt nur bis 10. Oktober 2029 Updates. Preise inkl. MwSt., ohne mögliche Preiserhöhungen, Stand: 28. November 2026."
         },
         {
           "type": "p",
-          "text": "Das Monatsabo von GridKoja lohnt sich, wenn du nur ein paar Monate eine Tabellen-App brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger: Office Home 2024 für echtes Excel auf einem Mac, die Koja-Lizenz für 79 € für alle 13 Apps auf bis zu 3 Geräten."
+          "text": "Das Monatsabo von GridKoja lohnt sich, wenn du nur ein paar Monate eine Tabellen-App brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger: Office Home 2024 für echtes Excel auf einem Mac, die Koja-Lizenz für 49 € für alle 13 Apps auf bis zu 3 Geräten."
         }
       ]
     },
@@ -260,7 +260,7 @@
     },
     {
       "q": "Was kostet GridKoja?",
-      "a": "Du kannst GridKoja 3 Tage kostenlos testen. Danach zahlst du 79 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "a": "Du kannst GridKoja 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["grid-koja", "word-koja", "deck-koja"],

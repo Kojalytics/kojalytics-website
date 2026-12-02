@@ -64,14 +64,14 @@
       "**What stays the same:** the toolbar, Layers panel, Design panel and menus are where you’d expect them from Figma, and the keyboard shortcuts follow the same pattern. You know the terms too: frames, Auto Layout with Hug, Fill and Fixed, components with variants, variables with modes, prototype connections and Dev Mode. So you’re not learning a new way of thinking, just a few new moves.",
       "**Your files:** FigKoja opens Figma files in .fig format with limitations, so expect differences. Alternatively, you import designs as JSON from Figma’s public REST API, including prototypes and variables. You bring in SVG, PDF, PNG, JPG and WebP directly. FigKoja saves locally on your Mac or PC and exports any layer as PNG, JPG, WebP, SVG or PDF.",
       "**Good to know:** live collaboration is available as a preview, without accounts, teams or cloud. Figma plugins don’t run, because FigKoja has its own plugin system based on WebAssembly. The interface is in English. FigKoja is in active development: you get updates and new features automatically and free of charge.",
-      "**How to test in 3 days:** on day one, download the Kojalytics Launcher, install FigKoja and open one of the eight starter templates, for example for a mobile app, a dashboard or a wireframe kit. On day two, bring in a real project and rebuild your most important components. On day three, click through a prototype and check the code in Dev Mode. Then decide on [€19.99 a month or €79 once](/software#preise), both for all 13 apps; you can cancel the monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
+      "**How to test in 3 days:** on day one, download the Kojalytics Launcher, install FigKoja and open one of the eight starter templates, for example for a mobile app, a dashboard or a wireframe kit. On day two, bring in a real project and rebuild your most important components. On day three, click through a prototype and check the code in Dev Mode. Then decide on [€19.99 a month or €49 once](/software#preise), both for all 13 apps; you can cancel the monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €79 as a one-time purchase",
+        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
         "other": "Starter free (only 3 files in a team). Professional: Full seat US$16 a month, billed annually"
       },
       {
@@ -150,7 +150,7 @@
     },
     {
       "q": "How much does FigKoja cost compared to Figma?",
-      "a": "After 3 free trial days, FigKoja costs €19.99 a month, and that includes all 13 Koja apps. Alternatively, you pay €79 once as a one-time purchase; both cover up to 3 devices. With Figma, the Starter plan is free but only allows 3 files in a team; on the Professional plan, a Full seat costs US$16 a month, billed annually. You can cancel the FigKoja monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
+      "a": "After 3 free trial days, FigKoja costs €19.99 a month, and that includes all 13 Koja apps. Alternatively, you pay €49 once as a one-time purchase; both cover up to 3 devices. With Figma, the Starter plan is free but only allows 3 files in a team; on the Professional plan, a Full seat costs US$16 a month, billed annually. You can cancel the FigKoja monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
     },
     {
       "q": "What do I get for my money?",
