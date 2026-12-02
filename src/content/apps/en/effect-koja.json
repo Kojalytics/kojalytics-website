@@ -60,14 +60,14 @@
       "The layout will be familiar: Project, Composition, Timeline, Effect Controls, Graph Editor and Render Queue. Layers, keyframes, Easy Ease with F9, parenting, track mattes, adjustment layers and expressions with wiggle or loopOut work on the same principle.",
       "About your files: EffectKoja can’t open After Effects projects (.aep and .aepx), so you rebuild ongoing projects. But you can bring your material over: you import PSD, Illustrator, SVG and PDF files as footage or as a composition. You can also import videos in H.264, ProRes, HEVC and AV1, image sequences such as PNG or OpenEXR files, Lottie JSON, and 3D models as glTF, OBJ, STL or FBX (without animation). EffectKoja saves your own projects as readable JSON files.",
       "Good to know: plug-ins, .mogrt templates and .ffx presets from After Effects can’t be used; the app comes with 54 animation presets of its own. Videos are encoded without hardware acceleration, playback can stutter, and moved footage files can’t be relinked. The interface, including the effect parameters, is in English. EffectKoja is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install EffectKoja and rebuild a small project from your everyday work, such as a lower third with a text animator or a logo from an Illustrator or PSD file. Export it as ProRes or H.264 and check it in your editing app, for example in [FilmKoja](/software/film-koja). If everything fits, keep using EffectKoja for €19.99 a month, [cancel any time](/kuendigen), or pay €79 once. Only cancel your Adobe subscription once you’re sure, and check the terms first: on the annual plan billed monthly, canceling after 14 days costs a one-off fee of 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
+      "How to test in 3 days: download the Kojalytics Launcher, install EffectKoja and rebuild a small project from your everyday work, such as a lower third with a text animator or a logo from an Illustrator or PSD file. Export it as ProRes or H.264 and check it in your editing app, for example in [FilmKoja](/software/film-koja). If everything fits, keep using EffectKoja for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. Only cancel your Adobe subscription once you’re sure, and check the terms first: on the annual plan billed monthly, canceling after 14 days costs a one-off fee of 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €79 as a one-time purchase",
+        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
         "other": "$22.99 a month on an annual plan paid monthly"
       },
       {

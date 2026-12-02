@@ -1,6 +1,6 @@
 import type Stripe from 'stripe';
 import { PLANS, type Plan } from '@/lib/pricing';
-import { OFFER_PAUSED, isOfferCode, isOfferRunning } from '@/lib/offer';
+import { OFFER_PAUSED, isOfferCode, isOfferRunning, isOldOfferCode } from '@/lib/offer';
 import { PRICES, money, type Currency } from '@/lib/currency';
 
 /**
@@ -36,6 +36,8 @@ export async function findDiscount(stripe: Stripe, raw: unknown, cur: Currency =
   // The public introductory code ends with the offer (src/lib/offer.ts), whatever Stripe still says. While the offer is
   // only paused, a code someone types in still works.
   if (isOfferCode(code) && !isOfferRunning() && !OFFER_PAUSED) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
+  // Public offer codes from earlier campaigns would undercut the regular price of 49 € (src/lib/offer.ts).
+  if (isOldOfferCode(code)) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
 
   const { data } = await stripe.promotionCodes.list({ code, limit: 1, expand: ['data.promotion.coupon'] });
   const promo = data[0];

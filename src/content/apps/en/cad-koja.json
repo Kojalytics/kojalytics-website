@@ -58,19 +58,19 @@
       "A lot stays the way you know it: you work with the command line and English command names plus aliases, such as LINE, OFFSET, TRIM, FILLET, DIMSTYLE, MLEADER, BLOCK, INSERT and PLOT. There’s also object snap, polar tracking, Ortho, grips, the Layer Properties Manager, the Properties palette, and the tabs for Model and layouts.",
       "About your files: CADKoja opens DWG files from versions R13 to 2018 and DXF files from R12 to 2018, as ASCII or binary. It saves DWG and DXF in the older R2000 format. Elements that CADKoja doesn’t recognize are lost in the process. So work with copies and check saved DWG files in AutoCAD before you pass them on. CADKoja doesn’t read SHX fonts; such text appears in a substitute font. You can export as PDF, SVG and PNG.",
       "Good to know: CADKoja is a 2D program, with hardly any 3D. External references (Xrefs), the Block Editor, dynamic blocks and AutoLISP aren’t available, and neither is automatic saving and recovery. Plot styles are ignored when plotting, and there’s no object snap tracking. Some command options, for example in TRIM, OFFSET and PLINE, are incomplete, and ellipses and splines aren’t geometrically exact. The interface is in English. CADKoja is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install CADKoja and open a copy of a real DWG or DXF file from your everyday work. Redraw a room or a part with LINE, TRIM and dimensions, set up a layout and plot it to PDF. Save regularly as you go. If it suits you, continue for €19.99 a month, [cancel any time](/kuendigen), or pay €79 once. Only cancel an existing AutoCAD subscription once your most important drawings work in CADKoja."
+      "How to test in 3 days: download the Kojalytics Launcher, install CADKoja and open a copy of a real DWG or DXF file from your everyday work. Redraw a room or a part with LINE, TRIM and dimensions, set up a layout and plot it to PDF. Save regularly as you go. If it suits you, continue for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. Only cancel an existing AutoCAD subscription once your most important drawings work in CADKoja."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €79 as a one-time purchase",
+        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
         "other": "$2,095 a year or $260 on a monthly plan; AutoCAD LT: $540 a year or $70 a month"
       },
       {
         "label": "Billing and cancellation",
-        "koja": "Monthly, cancel online any time, no fee; or €79 once",
+        "koja": "Monthly, cancel online any time, no fee; or €49 once",
         "other": "Monthly, annual or 3-year plan; returns within 30 days, or within 15 days on the monthly plan"
       },
       {
@@ -138,7 +138,7 @@
     },
     {
       "q": "Is CADKoja an alternative to AutoCAD LT?",
-      "a": "In its approach, yes, because like AutoCAD LT, CADKoja focuses on 2D drawing. AutoCAD LT costs $540 a year or $70 on a monthly plan at Autodesk; CADKoja costs €19.99 a month or €79 once. Not included are, for example, Xrefs, dynamic blocks and AutoLISP. So try it for 3 days with your own drawings."
+      "a": "In its approach, yes, because like AutoCAD LT, CADKoja focuses on 2D drawing. AutoCAD LT costs $540 a year or $70 on a monthly plan at Autodesk; CADKoja costs €19.99 a month or €49 once. Not included are, for example, Xrefs, dynamic blocks and AutoLISP. So try it for 3 days with your own drawings."
     },
     {
       "q": "What language is CADKoja in?",
@@ -146,7 +146,7 @@
     },
     {
       "q": "What do I get for my money?",
-      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. On top of that, you get 12 more apps, for €19.99 a month or €79 once. You’ll find all options under [Pricing](/software#preise)."
+      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. On top of that, you get 12 more apps, for €19.99 a month or €49 once. You’ll find all options under [Pricing](/software#preise)."
     }
   ]
 }

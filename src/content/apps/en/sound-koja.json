@@ -64,14 +64,14 @@
       "A lot stays the way you know it: an Edit window for arranging and editing, a Mix window for mixing, the Shuffle, Slip, Spot and Grid modes and tools like the Smart Tool, Trim, Grabber and Pencil. Playlists, Memory Locations, AudioSuite, Beat Detective, Elastic warping and automation with Write, Touch, Latch and Trim are included too, as are single-key commands in Commands Focus mode. 482 of the 512 menu items in Pro Tools Ultimate are also in SoundKoja (as of November 2026).",
       "About your files: SoundKoja doesn’t open Pro Tools sessions (.ptx), and AAF and OMF aren’t supported either. So in Pro Tools, export your tracks as WAV files that all start at the same point, and MIDI tracks as a Standard MIDI File, then import everything into SoundKoja. SoundKoja imports WAV, BWF, RF64, AIFF, AIFC and FLAC at any sample rate and bit depth and can also write them; MP3, AAC, ALAC, Ogg Vorbis, CAF and the audio from MP4 and MOV videos are import only. You rebuild plugin settings, routing and automation.",
       "Good to know: recording uses your Mac’s default audio device with a fixed buffer size of 512 samples; you don’t select an audio interface in the app. MIDI recording via keyboard, export as MP3 or AAC and cloud collaboration aren’t included, and hardware like control surfaces is only partly supported. The interface is in English. SoundKoja is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install SoundKoja and import the tracks of a real song or podcast. Edit a passage, mix it with the built-in plugins and your AU, VST3 or CLAP plugins and bounce the result as WAV, including LUFS metering. If it suits you, keep using all 13 apps for €19.99 a month, [cancel any time](/kuendigen), or pay €79 once. It’s best to keep Pro Tools until you’re sure."
+      "How to test in 3 days: download the Kojalytics Launcher, install SoundKoja and import the tracks of a real song or podcast. Edit a passage, mix it with the built-in plugins and your AU, VST3 or CLAP plugins and bounce the result as WAV, including LUFS metering. If it suits you, keep using all 13 apps for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. It’s best to keep Pro Tools until you’re sure."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €79 as a one-time purchase",
+        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
         "other": "Intro free (up to 8 audio, instrument and MIDI tracks each). Artist US$9.99, Studio US$34.99, Ultimate US$99 a month"
       },
       {
@@ -143,7 +143,7 @@
     },
     {
       "q": "Is there a Pro Tools alternative without a subscription?",
-      "a": "Yes: you can buy SoundKoja for €79 as a one-time purchase, or use it for €19.99 a month and cancel any time. Both cover all 13 Koja apps on up to 3 devices. With Pro Tools, the Intro version is free but limited to 8 audio, instrument and MIDI tracks each; according to Avid’s price list, Artist, Studio and Ultimate cost US$99, US$299 and US$599 a year on an annual plan. You’ll find all the details under [Pricing](/software#preise)."
+      "a": "Yes: you can buy SoundKoja for €49 as a one-time purchase, or use it for €19.99 a month and cancel any time. Both cover all 13 Koja apps on up to 3 devices. With Pro Tools, the Intro version is free but limited to 8 audio, instrument and MIDI tracks each; according to Avid’s price list, Artist, Studio and Ultimate cost US$99, US$299 and US$599 a year on an annual plan. You’ll find all the details under [Pricing](/software#preise)."
     },
     {
       "q": "Can I record through my audio interface with SoundKoja?",

@@ -90,7 +90,7 @@ async function applyStoredCode() {
       }
     }
     // While an offer runs, the earlier public code from old ad links (or kept from an earlier visit) must not undercut it.
-    if (isOldOfferCode(code) && isOfferRunning()) {
+    if (isOldOfferCode(code)) {
       sessionStorage.removeItem(KEY);
       return;
     }

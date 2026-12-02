@@ -5,7 +5,7 @@ export const TRIAL_DAYS = 3;
 
 export const PLANS = {
   monthly: { cents: 1999, label: "19,99 €", per: "pro Monat", name: "Monatlich" },
-  lifetime: { cents: 7900, label: "79 €", per: "einmalig", name: "Einmalkauf" },
+  lifetime: { cents: 4900, label: "49 €", per: "einmalig", name: "Einmalkauf" },
 } as const;
 
 export type Plan = keyof typeof PLANS;
@@ -13,7 +13,7 @@ export type Plan = keyof typeof PLANS;
 /** The plans' words on English pages (PLANS keeps the German ones). Use planText(plan, lang). */
 const PLANS_EN = {
   monthly: { label: "€19.99", per: "a month", name: "Monthly" },
-  lifetime: { label: "€79", per: "one-time", name: "One-time purchase" },
+  lifetime: { label: "€49", per: "one-time", name: "One-time purchase" },
 } as const;
 
 /**
