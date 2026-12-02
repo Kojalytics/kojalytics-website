@@ -76,7 +76,7 @@ Geist Mono (`font-mono`, `.hud`).
   56px buttons. Offer facts on phones are 16px text, never 11px `.hud`.
   Everything offer-related comes from `src/lib/offer.ts` and switches to the regular price by itself at the end date (`.offer-live`/`.offer-over`).
 - /software hero (`.sw-hero` in globals.css): one h1 with two lines, the wordmark "Koja Office" and "13 Apps für Mac und
-  Windows. Einmal 79 €, kein Abo." (price from `<LifetimePrice />`), then the buttons; beside it (lg+) or between h1 and buttons
+  Windows. Einmal 49 €, kein Abo." (price from `<LifetimePrice />`), then the buttons; beside it (lg+) or between h1 and buttons
   (phones, tablets) the solar system on its own stage (`<SolarSystem />`, `.solar`): the resting 3D box (`<OfficeBoxStatic />`) as
   the sun above a tilted orbital plane, the 13 app icons on three orbits (3/4/6, laps 40/80/120 s), larger at the front and smaller
   at the back, passing below the box in front and behind it at the back. CSS only (transform/opacity), sizes in multiples of `--u`
