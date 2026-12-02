@@ -1,0 +1,312 @@
+{
+  "slug": "pdf-unterschreiben-mac",
+  "navTitle": "PDF unterschreiben am Mac",
+  "h1": "PDF unterschreiben am Mac: kostenlos mit Vorschau, ohne Drucker und ohne Upload",
+  "metaTitle": "PDF unterschreiben am Mac: gratis mit Vorschau",
+  "metaDescription": "PDF am Mac unterschreiben: Unterschrift per Trackpad, Kamera oder iPhone erfassen und einsetzen, kostenlos und ohne Upload. Plus: Wann das rechtlich reicht.",
+  "primaryKeyword": "pdf unterschreiben mac",
+  "updated": "2026-12-02",
+  "readingMinutes": 10,
+  "intro": [
+    "Ein PDF unterschreiben kannst du am Mac kostenlos mit der vorinstallierten App Vorschau: Öffne das PDF, klicke in der Werkzeugleiste auf „Unterschreiben“, erfasse deine Unterschrift einmal mit dem Trackpad, der Kamera oder deinem iPhone und ziehe sie an die richtige Stelle. Du brauchst keinen Drucker, keinen Scanner und kein Abo, und das Dokument bleibt auf deinem Mac.",
+    "Hier findest du alle Wege Schritt für Schritt, auch den schnellsten direkt aus dem Finder, dazu Tipps für eine saubere Unterschrift und die wichtigste Frage: Wann reicht eine eingesetzte Unterschrift, und wann verlangt das Gesetz eine qualifizierte elektronische Signatur?"
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "PDF unterschreiben am Mac: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Für die meisten Formulare, Angebote oder Mietunterlagen reicht Vorschau. Welche Methode zu dir passt, hängt davon ab, wie oft du unterschreibst und ob du Dateien hochladen möchtest."
+        },
+        {
+          "type": "table",
+          "head": ["Methode", "Kosten", "Upload?", "Gut für", "Grenzen"],
+          "rows": [
+            ["Vorschau (Werkzeug „Unterschreiben“)", "kostenlos, in macOS enthalten", "nein", "Formulare ausfüllen und unterschreiben, Unterschrift wiederverwenden", "eingesetztes Abbild der Unterschrift, keine qualifizierte Signatur"],
+            ["Finder: Übersicht oder Schnellaktion „Markierungen“", "kostenlos, in macOS enthalten", "nein", "schnell unterschreiben, ohne eine App zu öffnen", "nach dem Schließen nicht mehr widerrufbar"],
+            ["Adobe Acrobat Reader", "kostenlos", "nein, Desktop-App", "Werkzeug „Ausfüllen und signieren“", "eigene Installation"],
+            ["Adobe Acrobat online", "kostenlos", "ja, auf Adobe-Server", "unterschreiben im Browser, ohne Installation", "Upload deiner Dokumente, zum Speichern Anmeldung"],
+            ["PdfKoja", "19,99 € pro Monat für alle 13 Koja-Apps oder 49 € einmalig", "nein", "Formulare samt Unterschriftsfeldern ausfüllen, PDFs ordnen und schützen", "keine Signaturen per Token, keine Signaturanfragen"],
+            ["Adobe Acrobat Standard oder Pro", "17,99 € bzw. 23,79 € pro Monat im Jahres-Abo", "nein, Desktop-App", "Unterschriften von anderen anfordern und verfolgen", "Abo-Kosten, wenn du nur selbst unterschreibst"]
+          ],
+          "caption": "Preise inkl. MwSt., Stand: 2. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Willst du nur ab und zu ein Formular zurückschicken, nimm Methode 1. Für eine einzelne Unterschrift zwischendurch ist Methode 2 noch schneller."
+        }
+      ]
+    },
+    {
+      "id": "vorschau",
+      "h2": "Methode 1: PDF unterschreiben mit Vorschau",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vorschau ist auf jedem Mac vorinstalliert. Die Unterschrift legst du einmal an, danach steht sie dir in jedem PDF zur Verfügung."
+        },
+        {
+          "type": "h3",
+          "text": "Schritt 1: Unterschrift erfassen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne das PDF in Vorschau, zum Beispiel per Doppelklick.",
+            "Ist keine Werkzeugleiste zu sehen, klicke auf „Werkzeugleiste einblenden“. Klicke dann auf die Taste „Unterschreiben“.",
+            "Wähle aus, wie du unterschreiben willst: „Trackpad“, „Kamera“ oder „Gerät auswählen“ für dein iPhone oder iPad (siehe unten).",
+            "Gefällt dir das Ergebnis nicht, klicke auf „Löschen“ und versuche es noch einmal. Passt es, klicke auf „Fertig“."
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Trackpad:** Klicke auf „Trackpad“ und nach der Aufforderung auf den Text. Unterschreibe mit dem Finger auf dem Trackpad, drücke eine beliebige Taste und klicke auf „Fertig“. Mit einem Force-Touch-Trackpad wird die Linie dicker und dunkler, wenn du fester drückst.",
+            "**Kamera:** Unterschreibe auf weißem Papier und halte das Blatt so vor die eingebaute Kamera, dass die Unterschrift auf der blauen Linie liegt. Sobald sie im Fenster erscheint, klickst du auf „Fertig“.",
+            "**iPhone oder iPad:** Klicke auf „Gerät auswählen“ und wähle dein Gerät. Unterschreibe mit dem Finger oder auf dem iPad mit dem Apple Pencil und tippe auf „Fertig“. Dafür müssen deine Geräte die Voraussetzungen für Apples Integrationsfunktionen erfüllen."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Schritt 2: Unterschrift einsetzen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Klicke auf „Unterschreiben“ und wähle die gewünschte Unterschrift aus der Liste.",
+            "Ziehe sie an die richtige Stelle, meist auf die Unterschriftslinie.",
+            "Passe die Größe mit den Aktivpunkten an den Ecken an.",
+            "Sichere das Dokument. Fertig ist das unterschriebene PDF."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Vorschau sichert Änderungen automatisch in die geöffnete Datei. Willst du eine unbeschriebene Fassung behalten, unterschreibe eine Kopie (im Finder: Datei markieren, dann „Ablage“ > „Duplizieren“). Ist es schon passiert, holst du die alte Fassung über „Ablage“ > „Zurücksetzen auf“ > „Alle Versionen durchsuchen“ zurück. Mit gedrückter Wahltaste und „Eine Kopie wiederherstellen“ behältst du beide Fassungen."
+        },
+        {
+          "type": "h3",
+          "text": "Formular vorher ausfüllen"
+        },
+        {
+          "type": "p",
+          "text": "Bei ausfüllbaren PDF-Formularen klickst du in ein Feld und tippst. Unterstützt das PDF keine direkte Eingabe, blendest du die Werkzeugleiste zum Ausfüllen von Formularen ein und legst mit den Textfeldwerkzeugen ein Textfeld darüber. Bei manchen Formularen trägt Vorschau Name und Adresse aus deiner Kontaktkarte ein: Klicke dazu auf „Formular automatisch ausfüllen“ und dann auf deinen Namen. Laut Apple unterstützen das aber nicht alle PDFs."
+        },
+        {
+          "type": "h3",
+          "text": "Direkt per Mail zurückschicken"
+        },
+        {
+          "type": "p",
+          "text": "Kam das PDF als Anhang in Apple Mail, doppelklicke darauf, damit es in Vorschau öffnet. Öffnet es sich in einer anderen App, klicke bei gedrückter Control-Taste auf das Symbol und wähle „Öffnen mit“ > „Vorschau“. Nach dem Unterschreiben wählst du „Ablage“ > „Sichern“ und dann „Antwort an [Absender]“ oder „Neue E-Mail“. Mail öffnet eine Nachricht, an der das unterschriebene PDF schon hängt."
+        }
+      ]
+    },
+    {
+      "id": "finder-markierungen",
+      "h2": "Methode 2: PDF direkt im Finder unterschreiben",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Für eine schnelle Unterschrift musst du Vorschau gar nicht öffnen. Die Markierungswerkzeuge von macOS stecken auch in der Übersicht und in den Schnellaktionen des Finders."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Markiere das PDF im Finder und drücke die Leertaste. Die Übersicht öffnet sich.",
+            "Klicke auf die Taste „Markieren“. Alternativ wählst du nach einem Klick bei gedrückter Control-Taste „Schnellaktionen“ > „Markierungen“.",
+            "Klicke auf das Werkzeug „Unterschreiben“ und wähle eine gespeicherte Unterschrift. Gibt es noch keine, klicke auf „Unterschrift erstellen“ und erfasse sie wie in Methode 1.",
+            "Ziehe die Unterschrift an die richtige Stelle und passe die Größe mit den blauen Aktivpunkten an.",
+            "Klicke auf „Fertig“."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Wichtig: Laut Apple lassen sich Änderungen, die du in der Übersicht oder in den Schnellaktionen machst, nach dem Schließen des Fensters nicht mehr widerrufen. Arbeite bei wichtigen Dokumenten deshalb mit einer Kopie. Musst du mehrmals unterschreiben oder abzeichnen, hilft ein Trick aus Apples Anleitung: Halte die Wahltaste gedrückt, während du die Unterschrift bewegst. Dann entsteht ein Duplikat."
+        },
+        {
+          "type": "p",
+          "text": "Dieselben Werkzeuge gibt es laut Apple auch in anderen Apps wie Mail, Notizen, TextEdit und Fotos."
+        }
+      ]
+    },
+    {
+      "id": "unterschrift-verwalten",
+      "h2": "Gespeicherte Unterschrift verwalten und sauber aussehen lassen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ist iCloud Drive aktiv, stehen deine Unterschriften auch auf deinen anderen Macs mit iCloud Drive bereit. Das ist bequem, bedeutet aber auch: Löschst du eine Unterschrift, verschwindet sie überall."
+        },
+        {
+          "type": "h3",
+          "text": "Unterschrift löschen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne eine beliebige Datei in Vorschau und blende bei Bedarf die Werkzeugleiste ein.",
+            "Klicke auf „Unterschreiben“ und bewege den Zeiger über die Unterschrift, die weg soll.",
+            "Klicke rechts auf das „X“. Die Unterschrift wird aus allen Apps gelöscht, die die Markierungsfunktion des Mac nutzen."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "So wird die Unterschrift sauber"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Kamera:** Nimm einen dunklen Stift und reines weißes Papier und sorge für gleichmäßiges Licht ohne Schatten.",
+            "**Trackpad:** Unterschreibe langsamer als auf Papier. Mehrere Versuche sind normal.",
+            "**iPad mit Apple Pencil:** Das kommt einer Unterschrift auf Papier am nächsten.",
+            "**Mehrere Varianten:** Leg zusätzlich deine Initialen an, etwa zum Abzeichnen jeder Seite eines Vertrags. Mit VoiceOver kannst du jeder Unterschrift eine Beschreibung wie „Initialen“ geben."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rechtsgueltig",
+      "h2": "Ist eine Unterschrift im PDF rechtsgültig?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Unterschrift aus Vorschau ist ein Abbild deiner Handschrift, das du auf der Seite platzierst. Rechtlich unterscheidet die EU-Verordnung eIDAS drei Stufen der elektronischen Signatur. Die Bundesnetzagentur erklärt sie so:"
+        },
+        {
+          "type": "table",
+          "head": ["Stufe", "Was sie ausmacht", "Beispiel"],
+          "rows": [
+            ["Einfache elektronische Signatur", "Daten in elektronischer Form, die der Unterzeichner zum Unterzeichnen verwendet", "eingesetzte Unterschrift aus Vorschau, eingetippter Name"],
+            ["Fortgeschrittene elektronische Signatur", "eindeutig dem Unterzeichner zugeordnet, identifiziert ihn, unter seiner alleinigen Kontrolle erstellt, spätere Änderungen am Dokument werden erkannt", "Signatur mit digitalem Zertifikat"],
+            ["Qualifizierte elektronische Signatur (QES)", "fortgeschritten, dazu mit einer qualifizierten Signaturerstellungseinheit erstellt und auf einem qualifizierten Zertifikat beruhend", "Signatur über einen qualifizierten Vertrauensdiensteanbieter"]
+          ],
+          "caption": "Quelle: Bundesnetzagentur, Stand: 2. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Nur die qualifizierte elektronische Signatur hat ausdrücklich dieselbe Rechtswirkung wie eine handschriftliche Unterschrift (Artikel 25 eIDAS-Verordnung). Das zählt, wenn ein Gesetz die Schriftform verlangt: Dann muss der Aussteller nach § 126a BGB seinen Namen hinzufügen und das Dokument mit seiner qualifizierten elektronischen Signatur versehen. Bei einem Vertrag müssen beide Parteien ein gleichlautendes Dokument so signieren."
+        },
+        {
+          "type": "p",
+          "text": "Für viele Alltagsfälle, etwa ein Anmeldeformular, eine Auftragsbestätigung oder ein Angebot, verlangt niemand die Schriftform. Ob dein unterschriebenes PDF genügt, entscheidet am Ende der Empfänger oder das jeweilige Gesetz. Frag im Zweifel vorher nach. Bei wichtigen Verträgen hilft eine Rechtsberatung, dieser Ratgeber ersetzt sie nicht."
+        },
+        {
+          "type": "p",
+          "text": "Eine qualifizierte Signatur bekommst du nicht mit Vorschau, sondern über einen qualifizierten Vertrauensdiensteanbieter. Die Bundesnetzagentur führt eine Übersicht der Anbieter auf elektronische-vertrauensdienste.de."
+        }
+      ]
+    },
+    {
+      "id": "weitere-programme",
+      "h2": "Weitere Programme: Acrobat Reader, Acrobat online und PdfKoja",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Adobe Acrobat Reader: kostenlos, als Desktop-App"
+        },
+        {
+          "type": "p",
+          "text": "Den Acrobat Reader bietet Adobe kostenlos für Windows und macOS an. Mit dem Werkzeug „Ausfüllen und signieren“ füllst du Formulare aus und setzt deine Unterschrift ein. Laut Adobe erkennt das Werkzeug automatisch, ob ein PDF ausfüllbare Formularfelder hat. Sinnvoll ist das vor allem, wenn ein Formular in Vorschau nicht richtig funktioniert."
+        },
+        {
+          "type": "h3",
+          "text": "Adobe Acrobat online: im Browser, aber mit Upload"
+        },
+        {
+          "type": "p",
+          "text": "Mit dem kostenlosen Onlinetool von Adobe lädst du ein PDF hoch, tippst oder zeichnest deine Unterschrift oder lädst ein Foto davon hoch und lädst die Datei wieder herunter. Laut Adobe wird die Datei auf Adobe-Servern verarbeitet und gelöscht. Zum Speichern und teils zum Ausfüllen musst du dich anmelden. Für Mietverträge, Arbeitsverträge oder Dokumente mit Ausweis- und Kontodaten ist ein Upload unnötig, weil der Mac dieselbe Aufgabe lokal erledigt."
+        },
+        {
+          "type": "h3",
+          "text": "Adobe Acrobat Standard und Pro: wenn andere unterschreiben sollen"
+        },
+        {
+          "type": "p",
+          "text": "Acrobat Standard kostet 17,99 € und Acrobat Pro 23,79 € pro Monat, jeweils im Jahres-Abo mit monatlicher Abrechnung inkl. MwSt. Beide Abos bieten laut Adobe, E-Signaturen zu sammeln und Antworten zu verfolgen. Das lohnt sich, wenn du regelmäßig Unterschriften von Kunden oder Kollegen einholst. Unterschreibst du nur selbst, reicht Vorschau."
+        },
+        {
+          "type": "h3",
+          "text": "PdfKoja: PDF-Programm für Mac und Windows"
+        },
+        {
+          "type": "p",
+          "text": "[PdfKoja](/software/pdf-koja) ist die PDF-App unter den Koja-Apps. Sie arbeitet offline und ohne Konto, deine Dokumente werden nirgendwo hochgeladen. Formularfelder füllst du direkt aus, auf Wunsch farbig hervorgehoben: Kontrollkästchen, Optionsfelder, Listen und Unterschriftsfelder. Dazu kommen Seiten ordnen, PDFs zusammenfügen und Passwortschutz bis AES-256, damit ein unterschriebener Vertrag nicht ungeschützt per Mail reist."
+        },
+        {
+          "type": "app",
+          "app": "pdf-koja",
+          "text": "PDFs ausfüllen, ordnen, zusammenfügen und mit Passwort schützen, offline und ohne Konto, auf Mac und Windows-PC."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Signaturen per Token und Signaturanfragen über Acrobat Sign bietet PdfKoja nicht, und eine qualifizierte elektronische Signatur erzeugst du damit ebenso wenig wie mit Vorschau. Word-, Excel- und PowerPoint-Dateien wandelt die App nicht in PDF um. PdfKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos."
+        },
+        {
+          "type": "p",
+          "text": "PdfKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du kannst alle Apps 3 Tage kostenlos testen. Danach kostet das Paket 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC). Details stehen in der [Preisübersicht](/software#preise). Unterschreibst du nur gelegentlich ein Formular, brauchst du kein zusätzliches Programm."
+        }
+      ]
+    },
+    {
+      "id": "probleme",
+      "h2": "Häufige Probleme beim Unterschreiben und Lösungen",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Problem", "Ursache", "Lösung"],
+          "rows": [
+            ["Taste „Unterschreiben“ fehlt", "Die Werkzeugleiste ist ausgeblendet.", "In Vorschau auf „Werkzeugleiste einblenden“ klicken, dann erscheint „Unterschreiben“."],
+            ["Formularfelder lassen sich nicht anklicken", "Das PDF unterstützt keine direkte Eingabe.", "Mit den Textfeldwerkzeugen ein Textfeld über das Feld legen oder das Formular in Acrobat Reader öffnen."],
+            ["iPhone erscheint nicht unter „Gerät auswählen“", "Die Voraussetzungen für Apples Integrationsfunktionen sind nicht erfüllt.", "In Apples Support-Artikel zu den Integrationsfunktionen die Voraussetzungen prüfen oder Trackpad bzw. Kamera nutzen."],
+            ["Unterschrift ist auf dem anderen Mac verschwunden", "Sie wurde gelöscht, und iCloud Drive gleicht das auf alle Macs ab.", "Unterschrift neu erfassen."],
+            ["Original ist jetzt unterschrieben", "Vorschau sichert automatisch.", "„Ablage“ > „Zurücksetzen auf“ > „Alle Versionen durchsuchen“. In der Übersicht ist das nach dem Schließen nicht mehr möglich."],
+            ["Empfänger verlangt eine „echte“ elektronische Signatur", "Für das Dokument gilt die Schriftform oder der Empfänger will eine QES.", "Über einen qualifizierten Vertrauensdiensteanbieter signieren."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Für das Unterschreiben von PDFs am Mac reicht in den meisten Fällen Vorschau, kostenlos und ohne Upload. Wo das Gesetz die Schriftform verlangt, brauchst du eine qualifizierte elektronische Signatur. Wie du PDFs darüber hinaus bearbeitest, zeigen die Ratgeber [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac) und [PDF zusammenfügen am Mac](/ratgeber/pdf-zusammenfuegen-mac)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie unterschreibe ich ein PDF am Mac ohne Drucker?",
+      "a": "Öffne das PDF in Vorschau, klicke in der Werkzeugleiste auf „Unterschreiben“ und erfasse deine Unterschrift mit dem Trackpad, der Kamera oder deinem iPhone bzw. iPad. Danach ziehst du sie an die richtige Stelle, passt die Größe an und sicherst das Dokument."
+    },
+    {
+      "q": "Ist das Unterschreiben von PDFs am Mac kostenlos?",
+      "a": "Ja. Vorschau und die Markierungswerkzeuge im Finder sind in macOS enthalten. Du musst nichts installieren und nichts hochladen. Kostenlos ist auch der Adobe Acrobat Reader."
+    },
+    {
+      "q": "Kann ich am Mac ein PDF mit dem iPhone unterschreiben?",
+      "a": "Ja. Klicke in Vorschau auf „Unterschreiben“ und dann auf „Gerät auswählen“. Du unterschreibst auf dem iPhone mit dem Finger oder auf dem iPad mit dem Apple Pencil, die Unterschrift landet direkt auf dem Mac. Deine Geräte müssen dafür die Voraussetzungen für Apples Integrationsfunktionen erfüllen."
+    },
+    {
+      "q": "Ist eine Unterschrift mit Vorschau rechtsgültig?",
+      "a": "Sie ist eine einfache elektronische Signatur. Für viele Alltagsdokumente genügt das, wenn der Empfänger einverstanden ist. Verlangt das Gesetz die Schriftform, ersetzt nur eine qualifizierte elektronische Signatur die handschriftliche Unterschrift (§ 126a BGB). Die erzeugst du über einen qualifizierten Vertrauensdiensteanbieter, nicht mit Vorschau."
+    },
+    {
+      "q": "Wie lösche ich eine gespeicherte Unterschrift am Mac?",
+      "a": "Klicke in Vorschau auf „Unterschreiben“, bewege den Zeiger über die Unterschrift und klicke rechts auf das „X“. Ist iCloud Drive aktiv, verschwindet sie auch auf deinen anderen Macs."
+    },
+    {
+      "q": "Muss ich ein PDF zum Unterschreiben hochladen?",
+      "a": "Nein. Vorschau, die Finder-Markierungen, der Acrobat Reader und PdfKoja arbeiten lokal auf deinem Mac. Nur Onlinetools wie Acrobat online verarbeiten die Datei auf fremden Servern."
+    }
+  ],
+  "apps": ["pdf-koja"],
+  "sources": [
+    { "label": "Apple Vorschau-Handbuch: PDF-Formulare ausfüllen und unterschreiben", "url": "https://support.apple.com/de-de/guide/preview/prvw35725/mac" },
+    { "label": "Apple Mac-Benutzerhandbuch: Dateien auf dem Mac markieren", "url": "https://support.apple.com/de-de/guide/mac-help/mchl1fd88863/mac" },
+    { "label": "Apple Vorschau-Handbuch: Änderungen an PDFs zurücknehmen", "url": "https://support.apple.com/de-de/guide/preview/prvwf4697c5a/mac" },
+    { "label": "Bundesnetzagentur: Fragen und Antworten zu elektronischen Vertrauensdiensten", "url": "https://www.elektronische-vertrauensdienste.de/EVD/DE/Nutzer/Infothek/Fragen/start.html" },
+    { "label": "Gesetze im Internet: § 126a BGB Elektronische Form", "url": "https://www.gesetze-im-internet.de/bgb/__126a.html" },
+    { "label": "Adobe: Acrobat Reader", "url": "https://www.adobe.com/de/acrobat/pdf-reader.html" },
+    { "label": "Adobe: PDF online ausfüllen und unterschreiben", "url": "https://www.adobe.com/de/acrobat/online/sign-pdf.html" },
+    { "label": "Adobe: Acrobat-Tarife und Preise", "url": "https://www.adobe.com/de/acrobat/plans.html" }
+  ]
+}
