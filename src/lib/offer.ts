@@ -9,6 +9,7 @@ import {
   saleLastDay,
   salePercentIn,
   type PriceSettings,
+  CYBER_WEEK,
 } from "@/lib/price-settings";
 
 /**
@@ -23,7 +24,13 @@ import {
  * (findDiscount). Other codes from Stripe (support, partners) keep working, on top of a running sale too.
  */
 export const OLD_OFFER_CODES = ["KOJA50-B7RT", "CYBER49", "CYBERWEEK49"];
-export const isOldOfferCode = (code: string | null | undefined) => !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase());
+// CYBERWEEK49 is the code of the running Cyber Week sale while CYBER_WEEK is on (src/lib/price-settings.ts).
+export const isOldOfferCode = (code: string | null | undefined) =>
+  !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase()) && !(CYBER_WEEK.on && code.trim().toUpperCase() === CYBER_WEEK.code);
+
+/** Whether a code is the one the running sale comes with (it is never sent as an extra discount). */
+export const isSaleCode = (code: string | null | undefined, prices: PriceSettings) =>
+  !!code && !!prices.saleCode && code.trim().toUpperCase() === prices.saleCode.toUpperCase();
 
 /** Whether the sale is on at `now` (ms since 1970). */
 export const isOfferRunning = (prices: PriceSettings, now: number = Date.now()) => isSaleOn(prices, now);

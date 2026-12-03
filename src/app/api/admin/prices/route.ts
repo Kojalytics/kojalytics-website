@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { adminGuard } from '@/lib/admin-auth';
-import { DEFAULT_PRICES, checkPrices, parsePrices, type PriceHistoryEntry } from '@/lib/price-settings';
+import { CYBER_WEEK, DEFAULT_PRICES, checkPrices, parsePrices, type PriceHistoryEntry } from '@/lib/price-settings';
 import { readPriceHistory, savePrices } from '@/lib/price-store';
 
 // The admin side of the prices (/admin/preise). GET: the prices that apply now and the history. POST: check or save a
@@ -28,7 +28,7 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     const { history: h, missing } = await history();
-    return NextResponse.json({ current: h[0] ?? DEFAULT_PRICES, history: h, missing, now: Date.now() }, { headers: noStore });
+    return NextResponse.json({ current: h[0] ?? DEFAULT_PRICES, history: h, missing, now: Date.now(), cyberWeek: CYBER_WEEK.on }, { headers: noStore });
   } catch (err) {
     return fail(err);
   }

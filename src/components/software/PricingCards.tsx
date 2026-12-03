@@ -271,7 +271,7 @@ export default function PricingCards({ source }: { source: string }) {
             {discount && sale ? (
               <div className="flex flex-wrap items-center gap-2 border-t border-border pt-3 text-sm" role="status">
                 <Tag size={15} className="shrink-0 text-success" aria-hidden />
-                <SaleCoupon lang={lang} label={offerText(lang, cur, prices).label} percent={percentText(offerText(lang, cur, prices).percent, lang)} endLong={offerText(lang, cur, prices).endLong} />
+                <SaleCoupon lang={lang} label={offerText(lang, cur, prices).label} percent={percentText(offerText(lang, cur, prices).percent, lang)} endLong={offerText(lang, cur, prices).endLong} code={prices.saleCode} />
               </div>
             ) : discount ? (
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-sm" role="status">

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
-import { findDiscount } from '@/lib/discounts';
+import { findDiscount, salePromotionCode } from '@/lib/discounts';
 import { LICENSE_DEVICES, LICENSE_PRODUCT } from '@/lib/license-sales';
 import type { Plan } from '@/lib/pricing';
 import { SITE_URL } from '@/lib/site';
@@ -8,7 +8,8 @@ import { CHECKOUT_BACK_PARAM, CHECKOUT_BACK_VALUE } from '@/lib/checkout-help';
 import { discountError } from '@/lib/discount-text';
 import { href, type Lang } from '@/lib/i18n';
 import { MONTHLY, currencyFor } from '@/lib/currency';
-import { chargedIn, isSaleOn } from '@/lib/price-settings';
+import { chargedIn, isSaleOn, regularIn } from '@/lib/price-settings';
+import { isSaleCode } from '@/lib/offer';
 import { getFreshPrices } from '@/lib/price-store';
 
 const ALLOWED_ORIGINS = new Set(['https://www.kojalytics.com', 'https://kojalytics.com']);
@@ -81,11 +82,20 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
     // change; Stripe's page shows the amount before anyone pays): the sale price while a sale is on.
     const prices = await getFreshPrices();
     const now = Date.now();
-    const amount = plan === 'monthly' ? MONTHLY[cur] : chargedIn(prices, cur, now);
+    let amount = plan === 'monthly' ? MONTHLY[cur] : chargedIn(prices, cur, now);
     const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
     // A discount code entered on the page: checked again here, then attached to the session (Stripe counts the use).
     let discount: { promotionCodeId: string; code: string } | null = null;
-    if (body?.code) {
+    // A sale with its own code (Cyber Week, CYBERWEEK49): Stripe's page shows the standard price with the code taken off.
+    // If the code can't bring it exactly to the sale price, the sale price is charged without it, never the standard price.
+    const saleCode = isSaleCode(body?.code, prices) || !body?.code;
+    if (plan === 'lifetime' && isSaleOn(prices, now) && prices.saleCode && saleCode) {
+      const promotionCodeId = await salePromotionCode(stripe, prices, cur);
+      if (promotionCodeId) {
+        amount = regularIn(prices, cur);
+        discount = { promotionCodeId, code: prices.saleCode };
+      }
+    } else if (body?.code && !isSaleCode(body.code, prices)) {
       const found = await findDiscount(stripe, body.code, cur, prices);
       if (!found.ok) return NextResponse.json({ error: discountError(found.error, lang) }, { status: found.status });
       if (found.discount.prices[plan] === undefined) {

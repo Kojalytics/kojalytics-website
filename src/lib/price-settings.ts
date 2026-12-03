@@ -21,6 +21,12 @@ export type PriceSettings = {
   adsPrice: number | null;
   /** Since when this state applies (ISO time). */
   since: string;
+  /**
+   * A Stripe promotion code the sale runs with (Cyber Week: CYBERWEEK49), or none. Then the site names the code, and
+   * Stripe's page shows the standard price with the code taken off; if Stripe doesn't take the code exactly to the sale
+   * price, the checkout charges the sale price without it (src/app/api/license/checkout), never the standard price.
+   */
+  saleCode?: string | null;
 };
 
 export type PriceHistoryEntry = PriceSettings & { id?: number; note?: string | null };
@@ -42,6 +48,32 @@ export const DEFAULT_PRICES: PriceSettings = {
   adsPrice: 4900,
   since: "2026-12-02T23:00:00.000Z",
 };
+
+/**
+ * The Cyber Week sale, switched in code: `on: true` overrides the prices from /admin/preise everywhere (site, browser
+ * apps, checkout): 79 € / $79 struck through, 49 € / $49 with the code CYBERWEEK49 applied by itself, no end date.
+ * Switch off with `on: false` (and a deployment): back to the prices from the panel (49 € without a sale).
+ */
+export const CYBER_WEEK = {
+  on: true,
+  code: "CYBERWEEK49",
+  standard: 7900,
+  sale: 4900,
+  label: "Cyber Week",
+  since: "2026-12-03T12:00:00.000Z",
+} as const;
+
+/** The prices while CYBER_WEEK is on. */
+export const cyberWeekPrices = (): PriceSettings => ({
+  standard: CYBER_WEEK.standard,
+  sale: CYBER_WEEK.sale,
+  saleEndsAt: null,
+  labelDe: CYBER_WEEK.label,
+  labelEn: CYBER_WEEK.label,
+  adsPrice: 4900,
+  since: CYBER_WEEK.since,
+  saleCode: CYBER_WEEK.code,
+});
 
 /** Lowest and highest one-time price the panel accepts (1 € and 999 €). */
 export const MIN_CENTS = 100;
