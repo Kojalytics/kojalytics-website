@@ -52,8 +52,9 @@ export async function getFreshPrices(): Promise<PriceSettings> {
     const { standard, sale, saleEndsAt, labelDe, labelEn, adsPrice, since } = latest;
     return { standard, sale, saleEndsAt, labelDe, labelEn, adsPrice, since };
   } catch (err) {
-    // 42P01: the migration hasn't run yet. Anything else: log it and sell at the default price rather than not at all.
-    if ((err as { code?: string })?.code !== '42P01') console.error('Reading koja_prices failed:', err);
+    // 42P01 / PGRST205 (Postgres / PostgREST): the migration hasn't run yet. Anything else: log it and sell at the
+    // default price rather than not at all.
+    if (!['42P01', 'PGRST205'].includes((err as { code?: string })?.code ?? '')) console.error('Reading koja_prices failed:', err);
     return DEFAULT_PRICES;
   }
 }
