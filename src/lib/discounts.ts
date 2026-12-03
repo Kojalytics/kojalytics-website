@@ -1,7 +1,8 @@
 import type Stripe from 'stripe';
 import { PLANS, type Plan } from '@/lib/pricing';
-import { OFFER_PAUSED, isOfferCode, isOfferRunning, isOldOfferCode } from '@/lib/offer';
-import { PRICES, money, type Currency } from '@/lib/currency';
+import { isOldOfferCode } from '@/lib/offer';
+import { MONTHLY, money, type Currency } from '@/lib/currency';
+import { chargedIn, type PriceSettings } from '@/lib/price-settings';
 
 /**
  * Discount codes for the Koja-Apps are Stripe promotion codes (Stripe Dashboard → Produktkatalog → Gutscheine).
@@ -28,15 +29,13 @@ const euro = (cents: number) => (cents / 100).toLocaleString('de-DE', { minimumF
 
 /**
  * `cur`: the visitor's currency. Prices come back in it; a percentage code works in every currency, a fixed-amount code
- * only in its own currency (Stripe refuses it in another one).
+ * only in its own currency (Stripe refuses it in another one). `settings`: the prices from /admin/preise. A code reduces what the
+ * checkout charges, so during a sale it applies to the sale price.
  */
-export async function findDiscount(stripe: Stripe, raw: unknown, cur: Currency = 'EUR'): Promise<DiscountLookup> {
+export async function findDiscount(stripe: Stripe, raw: unknown, cur: Currency, settings: PriceSettings): Promise<DiscountLookup> {
   const code = typeof raw === 'string' ? raw.trim() : '';
   if (!code || code.length > 64) return { ok: false, status: 400, error: 'Bitte gib einen Rabattcode ein.' };
-  // The public introductory code ends with the offer (src/lib/offer.ts), whatever Stripe still says. While the offer is
-  // only paused, a code someone types in still works.
-  if (isOfferCode(code) && !isOfferRunning() && !OFFER_PAUSED) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
-  // Public offer codes from earlier campaigns would undercut the regular price of 49 € (src/lib/offer.ts).
+  // Public offer codes from earlier campaigns would undercut today's prices (src/lib/offer.ts).
   if (isOldOfferCode(code)) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
 
   const { data } = await stripe.promotionCodes.list({ code, limit: 1, expand: ['data.promotion.coupon'] });
@@ -55,7 +54,7 @@ export async function findDiscount(stripe: Stripe, raw: unknown, cur: Currency =
   const prices: Partial<Record<Plan, number>> = {};
   for (const plan of plans) {
     if (!(plan in PLANS)) continue;
-    const full = PRICES[cur][plan];
+    const full = plan === 'monthly' ? MONTHLY[cur] : chargedIn(settings, cur);
     if (coupon.percent_off) prices[plan] = Math.round((full * (100 - coupon.percent_off)) / 100);
     else if (coupon.amount_off && coupon.currency === cur.toLowerCase()) prices[plan] = Math.max(0, full - coupon.amount_off);
   }

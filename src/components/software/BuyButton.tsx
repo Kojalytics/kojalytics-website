@@ -4,7 +4,9 @@ import { useEffect, useState, type ReactNode } from "react";
 import { ShoppingBag } from "lucide-react";
 import { planText, type Plan } from "@/lib/pricing";
 import { useDiscount } from "@/lib/discount-store";
-import { PRICES, money } from "@/lib/currency";
+import { money } from "@/lib/currency";
+import { isSaleDiscount } from "@/lib/offer";
+import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
@@ -20,8 +22,9 @@ const en: typeof de = {
 };
 
 /**
- * Straight to Stripe Checkout for one plan (default: the one-time 79 € license). An active discount code (ad link or
- * price section) is shown in the label and attached to the checkout; otherwise Stripe's own page takes a code.
+ * Straight to Stripe Checkout for one plan (default: the one-time license at the price from /admin/preise). An active
+ * discount code (ad link or price section) or a running sale is shown in the label; a code is attached to the checkout
+ * (the sale needs none: the checkout charges it by itself), otherwise Stripe's own page takes a code.
  * If the checkout can't start, the visitor lands on the price section instead. On English pages (/en …) the
  * checkout opens in English and returns to the English pages.
  */
@@ -32,7 +35,6 @@ export default function BuyButton({
   action = "kaufen",
   from,
   source,
-  code,
   base = "btn-buy",
   children,
   className = "",
@@ -47,8 +49,6 @@ export default function BuyButton({
   from?: "office";
   /** Where on the site the click happened, for the ad reports. */
   source: string;
-  /** A code for the checkout when no discount is active yet (the header's offer button sends the offer code). */
-  code?: string;
   /** The button's look: the green buy button, or "offer-chip" for the small offer chip in the header. */
   base?: string;
   /** Own content instead of the bag icon and the label. */
@@ -59,9 +59,10 @@ export default function BuyButton({
   const cur = useCurrency();
   const t = lang === "de" ? de : en;
   const [busy, setBusy] = useState(false);
+  const prices = usePrices();
   const discount = useDiscount();
   const reduced = discount?.prices[plan];
-  const sendCode = discount && reduced !== undefined ? discount.code : code;
+  const sendCode = discount && reduced !== undefined && !isSaleDiscount(discount) ? discount.code : undefined;
 
   // Coming back from Stripe with the Back button restores the page from the back/forward cache: unlock it again.
   useEffect(() => {
@@ -74,7 +75,7 @@ export default function BuyButton({
 
   async function buy() {
     setBusy(true);
-    track("InitiateCheckout", { value: (reduced ?? PRICES[cur][plan]) / 100, currency: cur, content_name: `${plan}:${source}` });
+    track("InitiateCheckout", { value: (reduced ?? planText(plan, lang, cur, prices).cents) / 100, currency: cur, content_name: `${plan}:${source}` });
     try {
       const start = async (withCode?: string) => {
         const res = await fetch("/api/license/checkout", {
@@ -85,8 +86,7 @@ export default function BuyButton({
         const data = await res.json().catch(() => ({}));
         return res.ok && typeof data.url === "string" ? (data.url as string) : null;
       };
-      // The header's offer code no longer accepted (offer just ended): still straight to Checkout, at the regular price.
-      const url = (await start(sendCode)) ?? (sendCode && sendCode === code ? await start() : null);
+      const url = await start(sendCode);
       if (!url) throw new Error();
       window.location.href = url;
     } catch {
@@ -108,7 +108,7 @@ export default function BuyButton({
       ) : busy ? (
         t.busy
       ) : (
-        (label ?? t.label(reduced !== undefined ? money(reduced, cur, lang) : planText(plan, lang, cur).label, action))
+        (label ?? t.label(reduced !== undefined ? money(reduced, cur, lang) : planText(plan, lang, cur, prices).label, action))
       )}
     </button>
   );

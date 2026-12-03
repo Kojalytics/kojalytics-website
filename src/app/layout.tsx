@@ -2,7 +2,9 @@ import type { Metadata, Viewport } from "next";
 import { Archivo, Geist, Geist_Mono } from "next/font/google";
 import Consent from "@/components/Consent";
 import { ORGANIZATION_JSON_LD, SITE_NAME, SITE_URL, jsonLd } from "@/lib/site";
-import { OFFER_ENDS_MS } from "@/lib/offer";
+import { offerEndsMs } from "@/lib/offer";
+import { getPrices } from "@/lib/price-store";
+import { PricesProvider } from "@/lib/use-prices";
 import "./globals.css";
 
 // Headlines: Archivo with its width axis, set wide in globals.css (.display).
@@ -53,17 +55,24 @@ export const viewport: Viewport = {
   ],
 };
 
-export default function RootLayout({
+// Every page is rebuilt at least hourly, with the prices at most 5 minutes old (src/lib/price-store.ts), so a sale that
+// ended shows the regular price in the HTML too, not only after the inline script below; and right after a change in
+// /admin/preise or /admin/bewertungen.
+export const revalidate = 3600;
+
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // The prices from /admin/preise (src/lib/price-store.ts), for every price on every page.
+  const prices = await getPrices();
   return (
     // suppressHydrationWarning: the inline script below adds "js", data-kj-consent and data-offer-over to <html> before hydration.
     <html lang="de" className={`${heading.variable} ${body.variable} ${mono.variable}`} suppressHydrationWarning>
       <body className="antialiased">
         {/* Marks JS as available (for scroll reveals), hides the server-rendered cookie banner before the
-            first paint for visitors who already chose. It sets lang="en" on English pages (/en …). Once the Koja Office offer has ended (src/lib/offer.ts), it sets data-offer-over, so pages built
+            first paint for visitors who already chose. It sets lang="en" on English pages (/en …). Without a sale, or once it has ended (src/lib/offer.ts), it sets data-offer-over, so pages built
             before the end show the regular price from the first paint (.offer-live / .offer-over in globals.css). */}
         <script
           dangerouslySetInnerHTML={{
@@ -71,13 +80,15 @@ export default function RootLayout({
               "(function(){var d=document.documentElement;d.classList.add('js');" +
               // English pages (/en …) share this root layout: mark the document English before anything is shown.
               "if(/^\\/en(\\/|$)/.test(location.pathname))d.lang='en';" +
-              `if(Date.now()>=${OFFER_ENDS_MS})d.setAttribute('data-offer-over','');` +
+              `if(Date.now()>=${offerEndsMs(prices)})d.setAttribute('data-offer-over','');` +
               "try{if(localStorage.getItem('kj-consent-v1'))d.setAttribute('data-kj-consent','')}catch(e){}})()",
           }}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ORGANIZATION_JSON_LD)} />
-        {children}
-        <Consent />
+        <PricesProvider prices={prices}>
+          {children}
+          <Consent />
+        </PricesProvider>
       </body>
     </html>
   );

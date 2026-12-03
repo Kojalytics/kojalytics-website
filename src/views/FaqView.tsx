@@ -8,6 +8,7 @@ import BuyButton from "@/components/software/BuyButton";
 import DownloadButton from "@/components/software/DownloadButton";
 import { softwareFaq } from "@/lib/software-faq";
 import { currencyFor } from "@/lib/currency";
+import { getPrices } from "@/lib/price-store";
 import { TRIAL_DAYS } from "@/lib/pricing";
 import { jsonLd } from "@/lib/site";
 import type { Lang } from "@/lib/i18n";
@@ -44,9 +45,9 @@ const T = {
   },
 };
 
-export default function FaqView({ lang }: { lang: Lang }) {
+export default async function FaqView({ lang }: { lang: Lang }) {
   const t = T[lang];
-  const faq = softwareFaq(lang, currencyFor(lang));
+  const faq = softwareFaq(lang, currencyFor(lang), await getPrices());
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(faq))} />

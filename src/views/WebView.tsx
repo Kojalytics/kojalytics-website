@@ -9,6 +9,7 @@ import { WEB_APPS } from "@/lib/web-apps";
 import { planText } from "@/lib/pricing";
 import { href, type Lang } from "@/lib/i18n";
 import { currencyFor } from "@/lib/currency";
+import { getPrices } from "@/lib/price-store";
 import { CurrencyProvider } from "@/lib/use-currency";
 
 const de = {
@@ -59,7 +60,8 @@ const pad = "px-5 md:px-10";
 export default async function WebView({ lang }: { lang: Lang }) {
   const t = T[lang];
   const cur = currencyFor(lang);
-  const apps = appsFor(lang, cur).filter((a) => WEB_APPS.includes(a.slug));
+  const prices = await getPrices();
+  const apps = appsFor(lang, cur, prices).filter((a) => WEB_APPS.includes(a.slug));
   return (
     <CurrencyProvider currency={cur}>
       <Navigation />
@@ -99,7 +101,7 @@ export default async function WebView({ lang }: { lang: Lang }) {
                 <span className="text-foreground">{t.desktop}</span> {t.desktopText}
               </p>
               <p className="text-[15px] leading-relaxed text-muted">
-                <span className="text-foreground">{t.all}</span> {t.allText(planText("lifetime", lang, cur).label)}{" "}
+                <span className="text-foreground">{t.all}</span> {t.allText(planText("lifetime", lang, cur, prices).label)}{" "}
                 <Link href={href(lang, "/#preise")} className="text-foreground underline underline-offset-4">
                   {t.prices}
                 </Link>

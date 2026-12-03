@@ -4,19 +4,19 @@
 
 import type { Lang } from "@/lib/i18n";
 import type { Plan } from "@/lib/pricing";
+import { BASE_LIFETIME, regularIn, type PriceSettings } from "@/lib/price-settings";
 
 export type Currency = "EUR" | "USD" | "GBP" | "CHF" | "CAD" | "AUD";
 export const CURRENCIES: Currency[] = ["EUR", "USD", "GBP", "CHF", "CAD", "AUD"];
 
-/** Prices in the smallest unit (cents, pence, Rappen). EUR must match PLANS in src/lib/pricing.ts. */
-export const PRICES: Record<Currency, Record<Plan, number>> = {
-  EUR: { monthly: 1999, lifetime: 4900 },
-  USD: { monthly: 1999, lifetime: 4900 },
-  GBP: { monthly: 1699, lifetime: 6900 },
-  CHF: { monthly: 1990, lifetime: 7900 },
-  CAD: { monthly: 2799, lifetime: 10900 },
-  AUD: { monthly: 2999, lifetime: 11900 },
-};
+/** The monthly price in the smallest unit (cents, pence, Rappen). EUR must match PLANS in src/lib/pricing.ts. */
+export const MONTHLY: Record<Currency, number> = { EUR: 1999, USD: 1999, GBP: 1699, CHF: 1990, CAD: 2799, AUD: 2999 };
+
+/**
+ * A plan's regular price in a currency, in its smallest unit. The monthly price is fixed here; the one-time price is the
+ * one the owner set in /admin/preise (src/lib/price-settings.ts), the same amount in euros and dollars.
+ */
+export const planCents = (plan: Plan, cur: Currency, prices: PriceSettings) => (plan === "monthly" ? MONTHLY[cur] : regularIn(prices, cur));
 
 /**
  * The currency of a page: the German pages (Germany, Austria, Switzerland) sell in euros, the English pages (everyone
@@ -44,33 +44,32 @@ export function money(cents: number, cur: Currency, lang: Lang, withCents = fals
 }
 
 /**
- * Plan prices written into texts in euros ("19,99 €", "49 €", "39,50 €" / "€19.99", "€49", "€39.50"), replaced with the
- * visitor's prices. Euro texts come back unchanged. Other amounts (competitors' prices) stay as they are.
+ * Plan prices written into texts as they were when written ("19,99 €" and "49 €" / "€19.99" and "€49", or "$19.99"
+ * and "$49" in English texts written for dollars), replaced with
+ * the visitor's prices: the one-time price the owner set in /admin/preise, in the visitor's currency. With the prices as
+ * written the text comes back unchanged. Other amounts (competitors' prices) stay as they are.
  */
-export function localizePrices(text: string, lang: Lang, cur: Currency): string {
-  if (cur === "EUR") return text;
-  const p = PRICES[cur];
-  const offer = Math.round(p.lifetime / 2);
+export function localizePrices(text: string, lang: Lang, cur: Currency, prices: PriceSettings): string {
+  const lifetime = regularIn(prices, cur);
+  if (cur === "EUR" && lifetime === BASE_LIFETIME.EUR) return text;
   const swap: [RegExp, number][] =
     lang === "de"
       ? [
-          [/(?<![\d,.])19,99[\s ]?€/g, p.monthly],
-          [/(?<![\d,.])39,50[\s ]?€/g, offer],
-          [/(?<![\d,.])49[\s ]?€/g, p.lifetime],
+          [/(?<![\d,.])19,99[\s ]?€/g, MONTHLY[cur]],
+          [/(?<![\d,.])49[\s ]?€/g, lifetime],
         ]
       : [
-          [/€19\.99(?!\d)/g, p.monthly],
-          [/€39\.50(?!\d)/g, offer],
-          [/€49(?!\d|[.,]\d)/g, p.lifetime],
+          [/[€$]19\.99(?!\d)/g, MONTHLY[cur]],
+          [/[€$]49(?!\d|[.,]\d)/g, lifetime],
         ];
   return swap.reduce((t, [re, cents]) => t.replace(re, money(cents, cur, lang)), text);
 }
 
 /** localizePrices for every string in a JSON-like value (the app copy). */
-export function localizeAll<T>(value: T, lang: Lang, cur: Currency): T {
-  if (cur === "EUR") return value;
-  if (typeof value === "string") return localizePrices(value, lang, cur) as T;
-  if (Array.isArray(value)) return value.map((v) => localizeAll(v, lang, cur)) as T;
-  if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, localizeAll(v, lang, cur)])) as T;
+export function localizeAll<T>(value: T, lang: Lang, cur: Currency, prices: PriceSettings): T {
+  if (cur === "EUR" && regularIn(prices, cur) === BASE_LIFETIME.EUR) return value;
+  if (typeof value === "string") return localizePrices(value, lang, cur, prices) as T;
+  if (Array.isArray(value)) return value.map((v) => localizeAll(v, lang, cur, prices)) as T;
+  if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, localizeAll(v, lang, cur, prices)])) as T;
   return value;
 }

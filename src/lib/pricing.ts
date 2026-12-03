@@ -1,8 +1,13 @@
 import type { Lang } from "@/lib/i18n";
-import { PRICES, money, type Currency } from "@/lib/currency";
+import { money, planCents, type Currency } from "@/lib/currency";
+import { BASE_LIFETIME, type PriceSettings } from "@/lib/price-settings";
 
 export const TRIAL_DAYS = 3;
 
+/**
+ * The plans' German words. The one-time price here is the price as written into texts (49 €), and the Digistore24
+ * partner page's fixed price; what the site shows and Stripe charges comes from /admin/preise (planText, planCents).
+ */
 export const PLANS = {
   monthly: { cents: 1999, label: "19,99 €", per: "pro Monat", name: "Monatlich" },
   lifetime: { cents: 4900, label: "49 €", per: "einmalig", name: "Einmalkauf" },
@@ -17,13 +22,14 @@ const PLANS_EN = {
 } as const;
 
 /**
- * A plan's words and price for a page: German or English, in the visitor's currency (euros by default). `cents` is the
- * price in that currency; in euros the German label is exactly PLANS' label.
+ * A plan's words and regular price for a page: German or English, in the visitor's currency, with the one-time price
+ * from /admin/preise (`prices`). `cents` is the price in that currency; at 49 € the German label is exactly PLANS' label.
  */
-export function planText(plan: Plan, lang: Lang, cur: Currency = "EUR") {
+export function planText(plan: Plan, lang: Lang, cur: Currency, prices: PriceSettings) {
   const words = lang === "de" ? PLANS[plan] : { ...PLANS[plan], ...PLANS_EN[plan] };
-  if (cur === "EUR") return words;
-  return { ...words, cents: PRICES[cur][plan], label: money(PRICES[cur][plan], cur, lang) };
+  const cents = planCents(plan, cur, prices);
+  if (cur === "EUR" && cents === (plan === "lifetime" ? BASE_LIFETIME.EUR : PLANS.monthly.cents)) return { ...words, cents };
+  return { ...words, cents, label: money(cents, cur, lang) };
 }
 
 // The release files on GitHub. Visitors and e-mails only see the DOWNLOAD_PATH addresses: our server fetches the file

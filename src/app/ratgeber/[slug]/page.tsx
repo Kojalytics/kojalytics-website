@@ -12,7 +12,9 @@ import Faq, { faqJsonLd } from "@/components/software/Faq";
 import SectionBar from "@/components/instrument/SectionBar";
 import { ARTICLES, getArticle, type Block } from "@/lib/ratgeber";
 import { appInk, getApp, shotFor } from "@/lib/apps";
-import { PLANS, TRIAL_DAYS } from "@/lib/pricing";
+import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { getPrices } from "@/lib/price-store";
+import { localizeAll } from "@/lib/currency";
 import { OG_BASE, SITE_URL, jsonLd } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -23,8 +25,14 @@ export function generateStaticParams() {
   return ARTICLES.map((a) => ({ slug: a.slug }));
 }
 
+/** The article with Koja's prices in its text ("49 €", "19,99 €") at the prices from /admin/preise. */
+async function articleFor(slug: string) {
+  const article = getArticle(slug);
+  return article && localizeAll(article, "de", "EUR", await getPrices());
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const article = getArticle((await params).slug);
+  const article = await articleFor((await params).slug);
   if (!article) return {};
   return {
     title: article.metaTitle,
@@ -186,8 +194,9 @@ function BlockView({ block }: { block: Block }) {
 }
 
 export default async function ArticlePage({ params }: Props) {
-  const article = getArticle((await params).slug);
+  const article = await articleFor((await params).slug);
   if (!article) notFound();
+  const prices = await getPrices();
 
   const related = ARTICLES.filter((a) => a.slug !== article.slug && a.apps.some((s) => article.apps.includes(s))).slice(0, 3);
   const plainIntro = article.intro.join(" ").replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
@@ -314,7 +323,7 @@ export default async function ArticlePage({ params }: Props) {
                     Alle 13 <span className="whitespace-nowrap">Koja-Apps</span> <span className="whitespace-nowrap">{TRIAL_DAYS} Tage</span> <span className="text-highlight">kostenlos</span> testen
                   </p>
                   <p className="mt-4 leading-relaxed text-muted">
-                    Danach {PLANS.monthly.label} im Monat, jederzeit online kündbar. Oder einmalig {PLANS.lifetime.label}. Für macOS und Windows, ohne Konto.
+                    Danach {planText("monthly", "de", "EUR", prices).label} im Monat, jederzeit online kündbar. Oder einmalig {planText("lifetime", "de", "EUR", prices).label}. Für macOS und Windows, ohne Konto.
                   </p>
                   <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                     <DownloadButton source={`ratgeber-${article.slug}`} />

@@ -3,6 +3,8 @@ import AppView from "@/views/AppView";
 import { APPS, getApp } from "@/lib/apps";
 import { OG_BASE } from "@/lib/site";
 import { alternates } from "@/lib/i18n";
+import { localizePrices } from "@/lib/currency";
+import { getPrices } from "@/lib/price-store";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -13,8 +15,10 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const app = getApp((await params).slug);
-  if (!app) return {};
+  const found = getApp((await params).slug);
+  if (!found) return {};
+  // Koja's prices in the texts at the prices from /admin/preise.
+  const app = { ...found, metaDescription: localizePrices(found.metaDescription, "de", "EUR", await getPrices()) };
   return {
     title: app.metaTitle,
     description: app.metaDescription,

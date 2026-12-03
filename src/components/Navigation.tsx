@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useCurrency } from "@/lib/use-currency";
-import { PRICES, money } from "@/lib/currency";
+import { money } from "@/lib/currency";
 import { ArrowRight, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -13,7 +13,9 @@ import RevealManager from "@/components/instrument/RevealManager";
 import ScrollRuler from "@/components/instrument/ScrollRuler";
 import { useDiscount } from "@/lib/discount-store";
 import { planText } from "@/lib/pricing";
-import { OFFER_CODE, OFFER_HREF, isOfferRunning, offerCentsIn, offerText } from "@/lib/offer";
+import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
+import { roundedPercent } from "@/lib/price-settings";
+import { usePrices } from "@/lib/use-prices";
 import { href, switchPath, type Lang } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 
@@ -30,15 +32,14 @@ const T = {
     ],
     home: "Koja Office Startseite",
     buy: "Kaufen",
-    offerCaption: "Cyber Monday · Rabattaktion",
+    offerCaption: (label: string, end: string | null) => (end ? `${label} · bis ${end}` : `${label} · Rabattaktion`),
     buyHead: "Einmalkauf · kein Abo",
     buyLong: (price: string) => `Koja Office kaufen · ${price}`,
     menuPlain: (price: string) => `13 Apps für Mac und Windows, einmal ${price}, kein Abo.`,
     seeFull: "Koja Office ansehen",
-    intro: "Cyber-Monday-Preis bis",
+    intro: (end: string | null) => (end ? `Aktionspreis bis ${end}` : "Aktionspreis"),
     menuOffer: "13 Apps für Mac und Windows, einmal",
     instead: "statt",
-    toOffer: "Zum Angebot",
     prices: "Preise",
     nav: "Hauptnavigation",
     close: "Menü schließen",
@@ -55,15 +56,14 @@ const T = {
     ],
     home: "Koja Office home",
     buy: "Buy",
-    offerCaption: "Cyber Monday · Sale",
+    offerCaption: (label: string, end: string | null) => (end ? `${label} · until ${end}` : `${label} · Sale`),
     buyHead: "One-time purchase · no subscription",
     buyLong: (price: string) => `Buy Koja Office · ${price}`,
     menuPlain: (price: string) => `13 apps for Mac and Windows, ${price} once, no subscription.`,
     seeFull: "See Koja Office",
-    intro: "Cyber Monday price until",
+    intro: (end: string | null) => (end ? `Sale price until ${end}` : "Sale price"),
     menuOffer: "13 apps for Mac and Windows, once",
     instead: "instead of",
-    toOffer: "See the offer",
     prices: "Pricing",
     nav: "Main navigation",
     close: "Close menu",
@@ -90,32 +90,34 @@ export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?:
 }
 
 /**
- * While the offer runs: a small line "Cyber Monday · Rabattaktion" above the yellow "−38 %", the offer price and the struck
- * regular price, on phones and desktops. A click opens Stripe
- * Checkout straight away with the offer code (or an active discount code). After the end the inline script in
- * layout.tsx hides it (.offer-live) and the regular buy button (.offer-over) shows, so cached pages switch over too.
+ * While a sale from /admin/preise runs: a small line with its name (and last day) above the yellow percentage (rounded
+ * up), the sale price and the struck regular price, black, white and yellow, on phones and desktops. A click opens
+ * Stripe Checkout straight away at the sale price (or with an active discount code). After the end the inline script
+ * in layout.tsx hides it (.offer-live) and the regular buy button (.offer-over) shows, so cached pages switch over too.
  */
 function OfferCheckout() {
   const lang = useLang();
   const cur = useCurrency();
+  const prices = usePrices();
   const t = T[lang];
-  const offer = offerText(lang, cur);
-  const reduced = useDiscount()?.prices.lifetime;
-  const regular = PRICES[cur].lifetime;
-  const cents = reduced ?? offerCentsIn(cur);
-  const pct = Math.round((1 - cents / regular) * 100);
+  const offer = offerText(lang, cur, prices);
+  const discount = useDiscount();
+  // A discount code on top of the sale shows its own price (Stripe takes it off the sale price).
+  const code = discount && !isSaleDiscount(discount) ? discount.prices.lifetime : undefined;
+  const cents = code ?? offer.cents;
+  const pct = code !== undefined ? roundedPercent(planText("lifetime", lang, cur, prices).cents, cents) : offer.percent;
   return (
     <div className="grid max-[359px]:flex-1 [&>*]:[grid-area:1/1]">
       <div className="offer-live flex items-center px-2.5 sm:px-4">
-        <BuyButton source="nav-offer" code={OFFER_CODE} base="offer-chip" className="max-[359px]:w-full">
+        <BuyButton source="nav-offer" base="offer-chip" className="max-[359px]:w-full">
           <span className="offer-chip-cap">
             <span className="lg:hidden">{offer.label}</span>
-            <span className="max-lg:hidden">{t.offerCaption}</span>
+            <span className="max-lg:hidden">{t.offerCaption(offer.label, offer.endShort)}</span>
           </span>
           <span className="offer-chip-row">
-            <span className="offer-chip-pct">{lang === "de" ? `−${pct} %` : `−${pct}%`}</span>
-            <span>{reduced !== undefined ? money(reduced, cur, lang) : offer.price}</span>
-            <s className="offer-chip-was max-sm:hidden">{money(regular, cur, lang)}</s>
+            <span className="offer-chip-pct">{percentText(pct, lang)}</span>
+            <span>{money(cents, cur, lang)}</span>
+            <s className="offer-chip-was max-sm:hidden">{offer.regular}</s>
           </span>
         </BuyButton>
       </div>
@@ -135,8 +137,9 @@ function HeaderBuy() {
   const lang = useLang();
   const cur = useCurrency();
   const t = T[lang];
+  const prices = usePrices();
   const reduced = useDiscount()?.prices.lifetime;
-  const price = reduced !== undefined ? money(reduced, cur, lang) : planText("lifetime", lang, cur).label;
+  const price = reduced !== undefined ? money(reduced, cur, lang) : planText("lifetime", lang, cur, prices).label;
   return (
     <div className="flex max-[359px]:flex-1">
       <BuyButton
@@ -159,9 +162,10 @@ function MenuOffer({ onClose }: { onClose: () => void }) {
   const lang = useLang();
   const cur = useCurrency();
   const t = T[lang];
-  const offer = offerText(lang, cur);
-  const regular = planText("lifetime", lang, cur).label;
-  if (!isOfferRunning()) {
+  const prices = usePrices();
+  const offer = offerText(lang, cur, prices);
+  const regular = planText("lifetime", lang, cur, prices).label;
+  if (!isOfferRunning(prices)) {
     return (
       <Link href={href(lang, "/")} onClick={onClose} className="nav-offer-row">
         <span className="display block text-[1.7rem]">Koja Office</span>
@@ -173,11 +177,11 @@ function MenuOffer({ onClose }: { onClose: () => void }) {
     );
   }
   return (
-    <a href={href(lang, OFFER_HREF)} onClick={onClose} className="nav-offer-row">
+    <Link href={href(lang, "/")} onClick={onClose} className="nav-offer-row">
       <span className="flex flex-wrap items-center gap-x-3 gap-y-2">
         <span className="offer-tag">{offer.label}</span>
         <span className="text-[16px] leading-snug text-[#d6d6dc]">
-          {t.intro} {offer.endLong}
+          {percentText(offer.percent, lang)} · {t.intro(offer.endLong)}
         </span>
       </span>
       <span className="display mt-4 block text-[1.7rem]">Koja Office</span>
@@ -187,15 +191,12 @@ function MenuOffer({ onClose }: { onClose: () => void }) {
           <b className="font-semibold text-white">{offer.price}</b> {t.instead} <s>{regular}</s>
         </span>
       </span>
-      <span className="mt-5 flex flex-wrap items-center justify-between gap-3">
-        <span className="flex items-center gap-2.5 text-[16px] text-[#d6d6dc]">
-          Code <span className="offer-code text-[15px] text-white">{OFFER_CODE}</span>
-        </span>
+      <span className="mt-5 flex justify-end">
         <span className="link-hud !text-white">
-          {t.toOffer} <ArrowRight size={14} aria-hidden />
+          {t.seeFull} <ArrowRight size={14} aria-hidden />
         </span>
       </span>
-    </a>
+    </Link>
   );
 }
 
@@ -261,6 +262,7 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
   const pathname = usePathname();
   const lang = useLang();
   const t = T[lang];
+  const prices = usePrices();
   const ds24 = cta === "buy-ds24";
   const navLinks = t.links.map((l) => ({ href: href(lang, l.href), label: l.label }));
   const links = ds24 ? [] : navLinks;
@@ -334,7 +336,7 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
                   className="!min-h-full !gap-2 !border-0 !px-4 !text-[11px] lg:!hidden"
                 />
               </>
-            ) : !isOfferRunning() ? (
+            ) : !isOfferRunning(prices) ? (
               <HeaderBuy />
             ) : (
               <OfferCheckout />

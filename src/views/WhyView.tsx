@@ -24,6 +24,7 @@ import BuyButton from "@/components/software/BuyButton";
 import DownloadButton from "@/components/software/DownloadButton";
 import { TRIAL_DAYS, planText } from "@/lib/pricing";
 import { currencyFor } from "@/lib/currency";
+import { getPrices } from "@/lib/price-store";
 import { href, type Lang } from "@/lib/i18n";
 import "@/components/why/why.css";
 
@@ -180,10 +181,10 @@ const FILES = [
   { ext: ".svg", color: "#9333ea", fx: "60px", fy: "50px", fr: "-10deg" },
 ];
 
-export default function WhyView({ lang }: { lang: Lang }) {
+export default async function WhyView({ lang }: { lang: Lang }) {
   const t = lang === "de" ? de : en;
   const cur = currencyFor(lang);
-  const once = planText("lifetime", lang, cur).label;
+  const once = planText("lifetime", lang, cur, await getPrices()).label;
 
   return (
     <>

@@ -80,6 +80,8 @@ export async function issueLicenseForSession(session: Stripe.Checkout.Session): 
     note: `Stripe ${session.id}`,
     subscription: session.mode === 'subscription',
     paidCents: session.amount_total,
+    // The price before a discount code: the regular or, during a sale, the sale price from /admin/preise.
+    priceCents: session.amount_subtotal,
     code: session.metadata?.koja_code,
     name: session.customer_details?.name,
     date: new Date(session.created * 1000),
@@ -101,6 +103,8 @@ export type LicenseOrder = {
   subscription: boolean;
   /** For the license email: what the buyer paid (null if unknown), the discount code and the buyer's name. */
   paidCents: number | null;
+  /** The price before a discount code (Stripe's amount_subtotal); unknown for Digistore24. */
+  priceCents?: number | null;
   code?: string;
   name?: string | null;
   date: Date;
@@ -162,6 +166,7 @@ export async function issueLicense(order: LicenseOrder): Promise<IssuedLicense> 
           key: issued.key,
           subscription: issued.subscription,
           paidCents: order.paidCents,
+          priceCents: order.priceCents,
           code: order.code,
           name: order.name,
           email: issued.email,

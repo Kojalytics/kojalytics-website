@@ -5,7 +5,9 @@ import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
 import DownloadButton from "@/components/software/DownloadButton";
 import { TRIAL_DAYS } from "@/lib/pricing";
 import { BandOfferPrice, BandRegularPrice } from "@/components/offer/BandPrice";
-import { OFFER_CODE, OFFER_HREF, isOfferRunning, offerText } from "@/lib/offer";
+import { isOfferRunning, offerText, percentText } from "@/lib/offer";
+import { getPrices } from "@/lib/price-store";
+import { currencyFor } from "@/lib/currency";
 import { href, type Lang } from "@/lib/i18n";
 
 const T = {
@@ -13,14 +15,14 @@ const T = {
     meta: "Software ohne Abo",
     fig: "Abb. · Koja Office 2026",
     license: "13 Apps · 1 Lizenz",
-    intro: "Cyber-Monday-Preis bis",
+    intro: (end: string | null, pct: string) => (end ? `${pct} bis ${end}` : `${pct} auf den Einmalkauf`),
     title: (
       <>
         13&nbsp;Apps für Mac und Windows. <span className="whitespace-nowrap">Einmal zahlen,</span>{" "}
         <span className="text-highlight">kein&nbsp;Abo</span>.
       </>
     ),
-    applied: "wird automatisch angewendet",
+    applied: "Der Aktionspreis gilt automatisch, ohne Code.",
     see: "Koja Office ansehen",
     trial: `${TRIAL_DAYS} Tage kostenlos testen`,
     facts: (
@@ -34,14 +36,14 @@ const T = {
     meta: "Software without a subscription",
     fig: "Fig. · Koja Office 2026",
     license: "13 apps · 1 license",
-    intro: "Cyber Monday price until",
+    intro: (end: string | null, pct: string) => (end ? `${pct} until ${end}` : `${pct} on the one-time purchase`),
     title: (
       <>
         13&nbsp;apps for Mac and Windows. <span className="whitespace-nowrap">Pay once,</span>{" "}
         <span className="text-highlight">no&nbsp;subscription</span>.
       </>
     ),
-    applied: "applied automatically",
+    applied: "The sale price applies automatically, no code needed.",
     see: "See Koja Office",
     trial: `Try it free for ${TRIAL_DAYS} days`,
     facts: (
@@ -55,14 +57,15 @@ const T = {
 
 /**
  * The Koja Office band right above the footer of every content page (Footer.tsx, `offer`): box, one line on what it
- * is, the price with the introductory code and two ways forward. While the offer runs both states are in the markup
- * (.offer-live / .offer-over, switched by the inline script in layout.tsx at the end); rendered after the end, only the
- * regular price is left.
+ * is, the price (during a sale from /admin/preise the sale price, the regular one struck through) and two ways forward.
+ * While a sale runs both states are in the markup (.offer-live / .offer-over, switched by the inline script in
+ * layout.tsx at the end); rendered after the end, only the regular price is left.
  */
-export default function OfferBand({ lang = "de" }: { lang?: Lang }) {
+export default async function OfferBand({ lang = "de" }: { lang?: Lang }) {
   const t = T[lang];
-  const offer = offerText(lang);
-  const running = isOfferRunning();
+  const prices = await getPrices();
+  const offer = offerText(lang, currencyFor(lang), prices);
+  const running = isOfferRunning(prices);
   const over = running ? "offer-over" : "";
 
   return (
@@ -84,7 +87,7 @@ export default function OfferBand({ lang = "de" }: { lang?: Lang }) {
             <p className="offer-live flex flex-wrap items-center gap-x-3 gap-y-2">
               <span className="offer-tag">{offer.label}</span>
               <span className="text-[16px] text-muted">
-                {t.intro} {offer.endLong}
+                {t.intro(offer.endLong, percentText(offer.percent, lang))}
               </span>
             </p>
           )}
@@ -95,12 +98,7 @@ export default function OfferBand({ lang = "de" }: { lang?: Lang }) {
           {running && (
             <div className="offer-live">
               <BandOfferPrice lang={lang} />
-              <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-[16px] text-muted">
-                <span>
-                  Code <span className="offer-code ml-1 text-[15px] text-foreground">{OFFER_CODE}</span>
-                </span>
-                <span>{t.applied}</span>
-              </p>
+              <p className="mt-5 text-[16px] text-muted">{t.applied}</p>
             </div>
           )}
           <div className={over}>
@@ -109,9 +107,9 @@ export default function OfferBand({ lang = "de" }: { lang?: Lang }) {
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             {running && (
-              <a href={href(lang, OFFER_HREF)} className="btn-buy btn-lg offer-live">
+              <Link href={href(lang, "/")} className="btn-buy btn-lg offer-live">
                 {t.see} <ArrowRight size={16} strokeWidth={2.2} aria-hidden />
-              </a>
+              </Link>
             )}
             <Link href={href(lang, "/")} className={`btn-buy btn-lg ${over}`}>
               {t.see} <ArrowRight size={16} strokeWidth={2.2} aria-hidden />
