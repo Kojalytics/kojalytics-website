@@ -1,0 +1,259 @@
+{
+  "slug": "illustrator-alternative-ohne-abo",
+  "navTitle": "Illustrator-Alternative ohne Abo",
+  "h1": "Illustrator-Alternative ohne Abo: kostenlose und günstige Programme für Mac und PC",
+  "metaTitle": "Illustrator-Alternative ohne Abo: Optionen im Vergleich",
+  "metaDescription": "Illustrator gibt es nur im Abo. Welche Illustrator-Alternative ohne Abo zu dir passt: Affinity, Inkscape, Amadine und VectorKoja mit Preisen und Dateiformaten.",
+  "primaryKeyword": "illustrator alternative ohne abo",
+  "updated": "2026-12-03",
+  "readingMinutes": 10,
+  "intro": [
+    "Eine Illustrator-Alternative ohne Abo findest du schnell: Affinity und Inkscape sind kostenlos, Amadine bekommst du am Mac für 34,99 € einmalig, und die Koja-Apps mit VectorKoja gibt es für 49 € einmalig. Adobe selbst verkauft Illustrator nur im Abo, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder als Teil von Creative Cloud Pro. Eine Kaufversion bietet Adobe nicht an.",
+    "In diesem Ratgeber vergleichen wir die Optionen nach Preis, Plattform und Dateiformaten, Stand 3. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du deine .ai-Dateien vor dem Umstieg testest, damit du dein Abo erst kündigst, wenn alles passt."
+  ],
+  "sections": [
+    {
+      "id": "kurze-antwort",
+      "h2": "Gibt es Illustrator ohne Abo? Die kurze Antwort",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nein. Adobe schreibt auf seiner Testversion-Seite, dass Illustrator nur im Rahmen eines Creative-Cloud-Abos erhältlich ist. Du wählst zwischen einem Einzelprodukt-Abo für Illustrator und einem Abo mit allen Programmen. Eine Dauerlizenz für die aktuelle Version gibt es nicht."
+        },
+        {
+          "type": "p",
+          "text": "Die kostenlose Testversion läuft 7 Tage ab deiner Bestellung. Kündigst du nicht rechtzeitig, wandelt Adobe sie laut eigener Angabe automatisch in ein kostenpflichtiges Abo um. Das Probe-Abo kannst du nur einmal nutzen."
+        },
+        {
+          "type": "p",
+          "text": "Ohne Abo bleiben dir diese Wege:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Kostenlos: Affinity (von Canva) für Mac, Windows und iPad, oder Inkscape, ein freies Vektorprogramm für macOS, Windows und Linux.",
+            "Einmal kaufen: Amadine im Mac App Store mit einer Lifetime-Freischaltung für 34,99 €.",
+            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit VectorKoja für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "illustrator-kosten",
+      "h2": "Was Illustrator im Abo kostet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Adobe bietet Illustrator in drei Abo-Arten an. Dazu kommt Creative Cloud Pro, in dem Illustrator zusammen mit Photoshop, InDesign, Acrobat Pro und weiteren Programmen steckt."
+        },
+        {
+          "type": "table",
+          "head": ["Abo", "Preis inkl. MwSt.", "Kündigung"],
+          "rows": [
+            ["Illustrator, Jahres-Abo mit monatlicher Abrechnung", "25,99 € pro Monat", "Nach 14 Tagen fallen Gebühren an"],
+            ["Illustrator, Jahres-Abo mit Zahlung im Voraus", "311,73 € pro Jahr", "Keine Erstattung nach 14 Tagen"],
+            ["Illustrator, Monats-Abo", "38,98 € pro Monat", "Jederzeit ohne Zusatzgebühr"],
+            ["Creative Cloud Pro, Jahres-Abo mit monatlicher Abrechnung", "77,99 € pro Monat (Neukunden: 38,98 € in den ersten 3 Monaten)", "Nach 14 Tagen fallen Gebühren an"],
+            ["Creative Cloud Pro, Monats-Abo", "116,99 € pro Monat", "Jederzeit ohne Zusatzgebühr"]
+          ],
+          "caption": "Preise laut adobe.com/de, Stand: 3. Dezember 2026"
+        },
+        {
+          "type": "p",
+          "text": "Im Einzel-Abo sind neben Illustrator auch Adobe Express, Adobe Firefly, 100 GB Cloud-Speicher, Adobe Fonts und 25 Credits für generative KI pro Monat enthalten. Über ein Jahr gerechnet zahlst du im Jahres-Abo 311,88 €, im Monats-Abo 467,76 €."
+        },
+        {
+          "type": "h3",
+          "text": "Das Kleingedruckte bei der Kündigung"
+        },
+        {
+          "type": "p",
+          "text": "Kündigst du innerhalb von 14 Tagen nach der ursprünglichen Bestellung, bekommst du laut Adobes Abo-Bedingungen alles zurück. Kündigst du ein Jahres-Abo mit monatlicher Abrechnung später, wird eine einmalige Gebühr von 50 % des restlichen Vertragswerts fällig. Sind bei 25,99 € im Monat noch 8 Monate offen, sind das rund 104 €. Wie du ohne unnötige Gebühr aus dem Vertrag kommst, erklärt der Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+        }
+      ]
+    },
+    {
+      "id": "vergleich",
+      "h2": "Illustrator-Alternative ohne Abo: alle Optionen im Vergleich",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Tabelle zeigt die wichtigsten Programme für Vektorgrafik, die du ohne Adobe-Abo nutzen kannst. Die Kosten über 3 Jahre helfen beim Vergleich mit dem Illustrator-Abo."
+        },
+        {
+          "type": "table",
+          "head": ["Programm", "Kosten über 3 Jahre", "Plattformen", ".ai-Dateien", "Haken"],
+          "rows": [
+            ["Adobe Illustrator (Jahres-Abo)", "935,64 €", "macOS, Windows, iPad", "Originalformat", "Abo, Gebühr bei vorzeitiger Kündigung"],
+            ["Affinity (Canva)", "0 €", "macOS, Windows, iPad", "Import", "Canva-Konto nötig, KI nur mit Canva Premium"],
+            ["Inkscape", "0 €", "macOS, Windows, Linux", "Export als AI", "Eigene Bedienung, Einarbeitung nötig"],
+            ["Amadine", "34,99 € (Lifetime-Kauf)", "macOS, iPad, iPhone", "Laut App Store unterstützt", "Oberfläche nicht auf Deutsch"],
+            ["Koja-Apps mit VectorKoja", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "PDF-kompatible .ai mit Einschränkungen", "Keine Skripte, 3D nur Kreiseln"]
+          ],
+          "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 3. Dezember 2026"
+        },
+        {
+          "type": "p",
+          "text": "Wichtig bei allen Alternativen: Dateien aus Illustrator lassen sich öffnen, aber Layout und Umbrüche können abweichen. Effekte, Ebenen und Text kommen je nach Programm und Datei unterschiedlich gut an. Teste deshalb immer mit Kopien deiner eigenen Dateien."
+        }
+      ]
+    },
+    {
+      "id": "kostenlos",
+      "h2": "Kostenlos: Affinity und Inkscape",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Affinity: Vektor, Pixel und Layout in einer App"
+        },
+        {
+          "type": "p",
+          "text": "Affinity gehört inzwischen zu Canva und ist für Einzelpersonen kostenlos, ohne Einschränkungen bei den Werkzeugen für Vektor, Pixel und Layout. Zum Herunterladen brauchst du ein kostenloses Canva-Konto. Nach der Aktivierung musst du laut Hersteller nicht mehr online sein. Affinity läuft auf macOS, Windows und iPad, ist laut Hersteller für Macs mit Apple-Chip optimiert, und die Oberfläche gibt es auf Deutsch."
+        },
+        {
+          "type": "p",
+          "text": "Für Vektorarbeit bringt Affinity Zeichenstift, Knoten- und Bleistiftwerkzeug, boolesche Operationen, einen Shape Builder und das Nachzeichnen von Pixelbildern mit. Laut Canva importiert Affinity PSD-, AI-, PDF-, SVG- und IDML-Dateien. Die KI-Werkzeuge wie generatives Füllen oder Vektoren erzeugen gibt es nur mit einem kostenpflichtigen Canva-Premium-Abo."
+        },
+        {
+          "type": "h3",
+          "text": "Inkscape: frei und quelloffen"
+        },
+        {
+          "type": "p",
+          "text": "Inkscape ist ein freies Vektorprogramm für macOS, Windows und Linux. Für den Mac gibt es eigene Downloads für Intel und für Apple-Chips. Die aktuelle stabile Version ist Inkscape 1.4.4 vom Mai 2026, seit Dezember 2026 gibt es eine Alpha-Testversion von 1.5. Das Heimatformat ist SVG. Laut Inkscape exportierst du unter anderem nach PNG, PDF, AI, EPS und DXF."
+        },
+        {
+          "type": "p",
+          "text": "Zu den Werkzeugen gehören Zeichenstift mit Bézier- und Spiro-Kurven, Kalligrafie-Werkzeug, boolesche Operationen und das Nachzeichnen von Bitmaps in Farbe oder Schwarzweiß. Die Bedienung unterscheidet sich deutlich von Illustrator, plane also etwas Einarbeitungszeit ein. Laut Release Notes funktionieren Erweiterungen am Mac nicht, wenn du Inkscape über die Kommandozeile startest. Im normalen Betrieb per Doppelklick betrifft dich das nicht."
+        },
+        {
+          "type": "tip",
+          "text": "Willst du nur ab und zu ein Logo als SVG anpassen oder eine einfache Grafik zeichnen, reicht oft eines der kostenlosen Programme. Ein Abo lohnt sich erst, wenn du regelmäßig mit Illustrator-Dateien von Kunden oder Agenturen arbeitest."
+        }
+      ]
+    },
+    {
+      "id": "einmal-kaufen",
+      "h2": "Einmal kaufen: Amadine für den Mac",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Amadine von BeLight Software ist ein Vektorprogramm für Mac, iPad und iPhone. Im deutschen Mac App Store ist der Download kostenlos, die Vollversion schaltest du per In-App-Kauf frei: 2,99 € im Monat, 9,99 € im Jahr oder 34,99 € als Lifetime-Kauf. Für „ohne Abo“ ist der Lifetime-Kauf der richtige Weg."
+        },
+        {
+          "type": "p",
+          "text": "Voraussetzung ist macOS 11 oder neuer. Laut App Store unterstützt Amadine AI, PDF, SVG und EPS. Die Oberfläche gibt es allerdings nur auf Englisch, Russisch und Ukrainisch, nicht auf Deutsch. Laut Hersteller gibt es Amadine für Mac, iPad und iPhone, eine Windows-Version nennt er nicht."
+        }
+      ]
+    },
+    {
+      "id": "vectorkoja",
+      "h2": "VectorKoja: Illustrator-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wir bei Kojalytics bieten mit [VectorKoja](/software/vector-koja) eine weitere Option an und wollen sie ehrlich einordnen. VectorKoja ist ein Vektorprogramm für macOS und Windows, das sich an Illustrator orientiert: Zeichenstift, Direktauswahl, Pathfinder, Formerstellung, intelligente Hilfslinien, Aussehen, Farbfelder und Ebenen liegen an vertrauten Stellen, mit vertrauten Menüs, Panels und Tastenkürzeln. Die Oberfläche ist auf Deutsch."
+        },
+        {
+          "type": "h3",
+          "text": "Was VectorKoja heute kann"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Live-Effekte, die editierbar bleiben: Angleichungen, Verzerrungshüllen, Verlaufsgitter, Wiederholungen, Schein und Schlagschatten.",
+            "Bilder vektorisieren: Die Nachzeichnen-Funktion macht aus Scans, Skizzen oder alten Logos Vektorpfade, mit 12 Voreinstellungen.",
+            "Zeichnen im Perspektivenraster und ein Bemaßungswerkzeug für technische Skizzen.",
+            "Mehrere Zeichenflächen, „Für Bildschirme exportieren“ in mehreren Größen, Drucken und Verpacken.",
+            "Dateien: SVG und PDF (auch PDF/X) lesen und schreiben, PDF-kompatible .ai-Dateien, EPS, DXF und EMF/WMF. Affinity-Dateien kannst du öffnen, aber nicht im Affinity-Format speichern."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Was VectorKoja nicht kann"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Beim Austausch echter .ai-Dateien kommt die Ebenenstruktur nicht vollständig an, und Illustrator-eigene Bearbeitungsdaten werden nicht geschrieben.",
+            "Bei 3D gibt es nur Kreiseln, Extrudieren und Materialien fehlen.",
+            "Skripte und die meisten Variablen gibt es nicht, generative KI auch nicht.",
+            "Manche Werkzeuge verhalten sich im Detail anders als in Illustrator."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "vector-koja",
+          "text": "Logos, Icons und Illustrationen mit Zeichenstift, Pathfinder und Formerstellung zeichnen, auf Mac und Windows-PC, ohne Konto."
+        },
+        {
+          "type": "p",
+          "text": "VectorKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [PhotoKoja](/software/photo-koja) für Bildbearbeitung und [DesignKoja](/software/design-koja) für Layout. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+        }
+      ]
+    },
+    {
+      "id": "umstieg-testen",
+      "h2": "So testest du eine Illustrator-Alternative, bevor du kündigst",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Egal, welches Programm du wählst: Prüfe es mit deinen echten Dateien, solange dein Illustrator-Abo noch läuft. So gehst du vor:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Speichere in Illustrator Kopien von zwei, drei typischen Dateien, etwa ein Logo, ein Plakat und eine Icon-Sammlung. Achte darauf, dass sie PDF-kompatibel gespeichert sind.",
+            "Exportiere dieselben Dateien zusätzlich als SVG und als PDF. Diese Formate verstehen alle genannten Programme am zuverlässigsten.",
+            "Öffne die Dateien in der Alternative und vergleiche Ebenen, Text, Schriften und Effekte mit dem Original.",
+            "Baue eine typische Aufgabe nach, zum Beispiel eine Form mit Zeichenstift und Pathfinder, und exportiere sie in das Format, das du weitergibst.",
+            "Prüfe, ob alle Schriften auf deinem Rechner installiert sind. Fehlt eine Schrift, ersetzt das Programm sie, und Text bricht anders um.",
+            "Kündige dein Adobe-Abo erst, wenn der Test passt, und beachte die Kündigungsgebühr beim Jahres-Abo mit monatlicher Abrechnung."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Arbeitest du täglich mit .ai-Dateien von Kunden oder Agenturen und müssen Ebenen exakt erhalten bleiben, bleib besser bei Illustrator. Für eigene Logos, Icons, Plakate und Illustrationen reicht eine Alternative oft aus."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kann man Illustrator ohne Abo kaufen?",
+      "a": "Nein. Adobe bietet Illustrator nur im Creative-Cloud-Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder im Paket Creative Cloud Pro. Eine Kaufversion der aktuellen Version gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa Affinity, Inkscape, Amadine oder VectorKoja."
+    },
+    {
+      "q": "Welche Illustrator-Alternative ist kostenlos?",
+      "a": "Affinity und Inkscape sind kostenlos. Affinity läuft auf Mac, Windows und iPad und braucht ein kostenloses Canva-Konto. Inkscape ist freie Software für macOS, Windows und Linux, den Download bekommst du direkt auf inkscape.org. Beide können Bitmaps nachzeichnen und mit booleschen Operationen arbeiten."
+    },
+    {
+      "q": "Kann ich .ai-Dateien ohne Illustrator öffnen?",
+      "a": "Ja, mit Einschränkungen. Affinity importiert laut Canva AI-Dateien, Amadine unterstützt AI laut App Store, und VectorKoja öffnet .ai-Dateien, wenn sie PDF-kompatibel gespeichert sind. Ebenen, Effekte und Text kommen aber nicht immer vollständig an, und Layout und Umbrüche können abweichen. Teste mit einer Kopie deiner Datei."
+    },
+    {
+      "q": "Was kostet Illustrator im Monat?",
+      "a": "Laut Adobe kostet Illustrator 25,99 € pro Monat im Jahres-Abo mit monatlicher Abrechnung, 311,73 € pro Jahr bei Vorauszahlung oder 38,98 € im jederzeit kündbaren Monats-Abo. Alle Preise gelten inklusive MwSt., Stand 3. Dezember 2026."
+    },
+    {
+      "q": "Was passiert, wenn ich das Illustrator-Jahres-Abo vorzeitig kündige?",
+      "a": "Innerhalb von 14 Tagen nach der Bestellung bekommst du dein Geld vollständig zurück. Danach berechnet Adobe beim Jahres-Abo mit monatlicher Abrechnung eine einmalige Gebühr von 50 % des restlichen Vertragswerts. Bei Vorauszahlung gibt es nach 14 Tagen keine Erstattung."
+    },
+    {
+      "q": "Gibt es eine Illustrator-Alternative ohne Abo für Windows?",
+      "a": "Ja. Affinity, Inkscape und VectorKoja laufen auch unter Windows. Amadine gibt es nur für Mac, iPad und iPhone. VectorKoja bekommst du als Teil der Koja-Apps für 49 € einmalig, nutzbar auf bis zu 3 Geräten, auch gemischt Mac und Windows-PC."
+    }
+  ],
+  "apps": ["vector-koja", "design-koja", "photo-koja"],
+  "sources": [
+    { "label": "Adobe: Illustrator-Abos vergleichen", "url": "https://www.adobe.com/de/products/illustrator/plans.html" },
+    { "label": "Adobe: Abo-Arten für Illustrator", "url": "https://www.adobe.com/de/plans-fragments/modals/individual/modals-content-rich/illustrator/master.modal.html" },
+    { "label": "Adobe: Creative Cloud Pro, Abo-Arten", "url": "https://www.adobe.com/de/plans-fragments/modals/individual/modals-content-rich/all-apps/master.modal.html" },
+    { "label": "Adobe: Illustrator kostenlos testen", "url": "https://www.adobe.com/de/products/illustrator/free-trial-download.html" },
+    { "label": "Adobe: Vertrags- und Kündigungsbedingungen für Abos", "url": "https://www.adobe.com/de/legal/subscription-terms.html" },
+    { "label": "Affinity: Herunterladen und FAQ", "url": "https://www.affinity.studio/get-affinity" },
+    { "label": "Inkscape: Funktionen", "url": "https://inkscape.org/about/features/" },
+    { "label": "Inkscape: Download und Release Notes 1.4.4", "url": "https://inkscape.org/release/inkscape-1.4.4/" },
+    { "label": "Mac App Store: Amadine", "url": "https://apps.apple.com/de/app/amadine-vector-design-art/id1339198386?mt=12" }
+  ]
+}

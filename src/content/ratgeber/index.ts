@@ -1,4 +1,5 @@
 // Order of the Ratgeber articles. Each entry is one JSON file in this folder.
+import illustratorAlternative from "./illustrator-alternative-ohne-abo.json";
 import pdfUnterschreibenMac from "./pdf-unterschreiben-mac.json";
 import psdOeffnenMac from "./psd-oeffnen-ohne-photoshop-mac.json";
 import wordAlternativeMac from "./word-alternative-mac-ohne-abo.json";
@@ -14,6 +15,7 @@ import pdfZusammenfuegen from "./pdf-zusammenfuegen-mac.json";
 import lightroomAlternative from "./lightroom-alternative-ohne-abo.json";
 
 export const ARTICLE_FILES: unknown[] = [
+  illustratorAlternative,
   pdfUnterschreibenMac,
   psdOeffnenMac,
   wordAlternativeMac,
