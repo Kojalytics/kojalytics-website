@@ -1,8 +1,8 @@
 import type Stripe from 'stripe';
 import { PLANS, type Plan } from '@/lib/pricing';
-import { isOldOfferCode } from '@/lib/offer';
+import { isOldOfferCode, isSaleCode } from '@/lib/offer';
 import { MONTHLY, money, type Currency } from '@/lib/currency';
-import { chargedIn, type PriceSettings } from '@/lib/price-settings';
+import { chargedIn, isSaleOn, regularIn, saleIn, salePercentIn, type PriceSettings } from '@/lib/price-settings';
 
 /**
  * Discount codes for the Koja-Apps are Stripe promotion codes (Stripe Dashboard → Produktkatalog → Gutscheine).
@@ -28,6 +28,34 @@ export type DiscountLookup = { ok: true; discount: Discount } | { ok: false; sta
 const euro = (cents: number) => (cents / 100).toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
 
 /**
+ * The Stripe promotion code a running sale comes with (PriceSettings.saleCode), if Stripe takes it right now and it
+ * brings the standard price in `cur` exactly to the sale price; else null, and the checkout charges the sale price
+ * without a code. So nobody pays the standard price because the code is switched off, expired or set up wrong.
+ */
+export async function salePromotionCode(stripe: Stripe, settings: PriceSettings, cur: Currency): Promise<string | null> {
+  if (!settings.saleCode || !isSaleOn(settings)) return null;
+  const regular = regularIn(settings, cur);
+  const target = saleIn(settings, cur);
+  try {
+    const { data } = await stripe.promotionCodes.list({ code: settings.saleCode, active: true, limit: 10, expand: ['data.promotion.coupon'] });
+    for (const promo of data) {
+      const coupon = promo.promotion.coupon;
+      if (!promo.active || !coupon || typeof coupon === 'string' || !coupon.valid) continue;
+      if (promo.expires_at !== null && promo.expires_at * 1000 <= Date.now()) continue;
+      if (promo.max_redemptions !== null && promo.times_redeemed >= promo.max_redemptions) continue;
+      if (!(coupon.metadata?.koja_plans || 'lifetime,monthly').split(',').map((p) => p.trim()).includes('lifetime')) continue;
+      // Stripe rounds the amount off to the cent: 37.98 % of 79 € is 30.0042 € → 30 €, leaving 49 €.
+      const off = coupon.percent_off ? Math.round((regular * coupon.percent_off) / 100) : coupon.amount_off && coupon.currency === cur.toLowerCase() ? coupon.amount_off : null;
+      if (off !== null && regular - off === target) return promo.id;
+    }
+    console.error(`Sale code ${settings.saleCode} not usable in ${cur}: charging the sale price without it.`);
+  } catch (err) {
+    console.error('Sale code lookup failed, charging the sale price without it:', err);
+  }
+  return null;
+}
+
+/**
  * `cur`: the visitor's currency. Prices come back in it; a percentage code works in every currency, a fixed-amount code
  * only in its own currency (Stripe refuses it in another one). `settings`: the prices from /admin/preise. A code reduces what the
  * checkout charges, so during a sale it applies to the sale price.
@@ -37,6 +65,22 @@ export async function findDiscount(stripe: Stripe, raw: unknown, cur: Currency, 
   if (!code || code.length > 64) return { ok: false, status: 400, error: 'Bitte gib einen Rabattcode ein.' };
   // Public offer codes from earlier campaigns would undercut today's prices (src/lib/offer.ts).
   if (isOldOfferCode(code)) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
+  // The code of the running sale (Cyber Week): it is the sale itself, already on every price; the checkout attaches
+  // it to the standard price by itself (salePromotionCode).
+  if (isSaleCode(code, settings)) {
+    if (!isSaleOn(settings)) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
+    return {
+      ok: true,
+      discount: {
+        code: settings.saleCode!,
+        promotionCodeId: '',
+        label: `−${salePercentIn(settings, cur)} %`,
+        duration: 'once',
+        months: null,
+        prices: { lifetime: saleIn(settings, cur)! },
+      },
+    };
+  }
 
   const { data } = await stripe.promotionCodes.list({ code, limit: 1, expand: ['data.promotion.coupon'] });
   const promo = data[0];

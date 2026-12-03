@@ -1,7 +1,7 @@
 import { cache } from 'react';
 import { revalidateTag, unstable_cache } from 'next/cache';
 import { configured, db } from '@/lib/reviews';
-import { DEFAULT_PRICES, type PriceHistoryEntry, type PriceSettings } from '@/lib/price-settings';
+import { CYBER_WEEK, DEFAULT_PRICES, cyberWeekPrices, type PriceHistoryEntry, type PriceSettings } from '@/lib/price-settings';
 
 /**
  * Reads and writes the prices the owner sets in /admin/preise (table koja_prices, src/lib/price-settings.ts).
@@ -44,6 +44,8 @@ export async function readPriceHistory(limit = 200): Promise<PriceHistoryEntry[]
 
 /** The prices that apply now, straight from the database; the defaults (49 €, no sale) without one. */
 export async function getFreshPrices(): Promise<PriceSettings> {
+  // The Cyber Week switch in code wins over the panel.
+  if (CYBER_WEEK.on) return cyberWeekPrices();
   if (!configured()) return DEFAULT_PRICES;
   try {
     const [latest] = await readPriceHistory(1);

@@ -43,7 +43,7 @@ export function ActiveDiscountNote() {
     return (
       <p className="rise-in mt-4 flex items-center justify-center gap-2 text-[15px] [--i:2]" role="status">
         <Tag size={15} className="shrink-0 text-success" aria-hidden />
-        <SaleCoupon lang={lang} label={offer.label} percent={percentText(offer.percent, lang)} />
+        <SaleCoupon lang={lang} label={offer.label} percent={percentText(offer.percent, lang)} code={prices.saleCode} />
       </p>
     );
   }

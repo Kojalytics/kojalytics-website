@@ -24,6 +24,7 @@ const T = {
       </>
     ),
     applied: "gilt automatisch, ohne Code",
+    appliedCode: "wird automatisch angewendet",
     see: "Koja Office ansehen",
     trial: `${TRIAL_DAYS} Tage kostenlos testen`,
     facts: (
@@ -45,6 +46,7 @@ const T = {
       </>
     ),
     applied: "no code needed",
+    appliedCode: "applied automatically",
     see: "See Koja Office",
     trial: `Try it free for ${TRIAL_DAYS} days`,
     facts: (
@@ -100,7 +102,7 @@ export default async function OfferBand({ lang = "de" }: { lang?: Lang }) {
             <div className="offer-live">
               <BandOfferPrice lang={lang} />
               <p className="mt-5 text-[16px] text-muted">
-                <SaleCoupon lang={lang} label={offer.label} /> · {t.applied}
+                <SaleCoupon lang={lang} label={offer.label} code={prices.saleCode} /> · {prices.saleCode ? t.appliedCode : t.applied}
               </p>
             </div>
           )}

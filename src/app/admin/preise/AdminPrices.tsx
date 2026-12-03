@@ -24,7 +24,7 @@ import {
  * here and again on the server before saving.
  */
 
-type Data = { current: PriceSettings; history: PriceHistoryEntry[]; missing: boolean; now: number };
+type Data = { current: PriceSettings; history: PriceHistoryEntry[]; missing: boolean; now: number; cyberWeek?: boolean };
 
 /** "49" → 4900, "49,90" → 4990, "" → null, anything else → NaN. */
 function toCents(text: string): number | null {
@@ -177,6 +177,14 @@ export default function AdminPrices() {
   return (
     <main className="mx-auto max-w-5xl px-5 py-12 md:px-10">
       <AdminHeader title="Preise festlegen" active="/admin/preise" onLogout={admin.logout} />
+
+      {data?.cyberWeek && (
+        <p className="mt-6 border-l-2 border-yellow-600 bg-surface px-3 py-2 text-sm text-foreground" role="status">
+          <b>Cyber Week ist an</b> (Schalter <code>CYBER_WEEK</code> in <code>src/lib/price-settings.ts</code>): Seite und Kasse zeigen 79 € / $79
+          durchgestrichen und 49 € / $49 mit dem Rabattcode CYBERWEEK49, ohne Enddatum. Was du hier speicherst, gilt erst, wenn der Schalter
+          wieder aus ist (<code>on: false</code>, dann neu deployen).
+        </p>
+      )}
 
       {data?.missing && (
         <p className="mt-6 border-l-2 border-red-700 bg-surface px-3 py-2 text-sm text-red-800" role="alert">
