@@ -77,11 +77,14 @@ export async function publishedSummary(): Promise<ReviewSummary> {
   return { count: reviews.length, average, stars, reviews };
 }
 
-/** The admin password (Vercel env REVIEWS_ADMIN_PASSWORD) without spaces or line breaks around it from copying. */
-export const adminPassword = () => (process.env.REVIEWS_ADMIN_PASSWORD ?? '').trim();
+/**
+ * The admin password (Vercel env ADMIN_PASSWORD, or REVIEWS_ADMIN_PASSWORD from before the price panel) without spaces
+ * or line breaks around it from copying.
+ */
+export const adminPassword = () => (process.env.ADMIN_PASSWORD || process.env.REVIEWS_ADMIN_PASSWORD || '').trim();
 export const ADMIN_PASSWORD_MIN = 8;
 
-/** The given password against REVIEWS_ADMIN_PASSWORD, in constant time; spaces around either are ignored. */
+/** The given password against the admin password, in constant time; spaces around either are ignored. */
 export function isAdmin(given: string | null): boolean {
   const want = adminPassword();
   if (want.length < ADMIN_PASSWORD_MIN || !given) return false;

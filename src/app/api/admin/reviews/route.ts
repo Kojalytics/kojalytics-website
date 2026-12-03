@@ -1,26 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
-import { clientIp, limiter } from '@/lib/form-guard';
-import { ADMIN_PASSWORD_MIN, EMAIL, adminPassword, clean, configured, db, hasPurchase, isAdmin, type ReviewStatus } from '@/lib/reviews';
+import { adminGuard as guard } from '@/lib/admin-auth';
+import { EMAIL, clean, db, hasPurchase, type ReviewStatus } from '@/lib/reviews';
 
-// The admin side of the reviews (/admin/bewertungen): list all, publish, hide, mark verified, delete, import.
-// Every request carries the password from REVIEWS_ADMIN_PASSWORD in the header x-admin-password.
+// The admin side of the reviews (/admin/bewertungen): list all, publish, hide, mark verified, edit, delete, import.
+// Every request carries the admin password (Vercel env ADMIN_PASSWORD) in the header x-admin-password.
 
-const wrongTries = limiter(10, 15 * 60_000);
 const STATUSES: ReviewStatus[] = ['pending', 'published', 'hidden'];
-
-function guard(request: NextRequest): NextResponse | null {
-  const set = adminPassword();
-  if (!set) return NextResponse.json({ error: 'REVIEWS_ADMIN_PASSWORD ist in Vercel nicht gesetzt.' }, { status: 503 });
-  if (set.length < ADMIN_PASSWORD_MIN) {
-    return NextResponse.json({ error: `Das Passwort in Vercel (REVIEWS_ADMIN_PASSWORD) ist kürzer als ${ADMIN_PASSWORD_MIN} Zeichen. Bitte dort ein längeres setzen und neu deployen.` }, { status: 503 });
-  }
-  if (!configured()) return NextResponse.json({ error: 'Die Datenbank ist nicht konfiguriert.' }, { status: 503 });
-  if (isAdmin(request.headers.get('x-admin-password'))) return null;
-  const ip = clientIp(request.headers) || 'unknown';
-  if (wrongTries(ip)) return NextResponse.json({ error: 'Zu viele falsche Versuche. Bitte warte 15 Minuten.' }, { status: 429 });
-  return NextResponse.json({ error: 'Falsches Passwort.' }, { status: 401 });
-}
 
 /** The home pages show the published reviews and their structured data: rebuild them after every change. */
 const refresh = () => {
@@ -49,12 +35,43 @@ export async function GET(request: NextRequest) {
   return NextResponse.json({ reviews: data }, { headers: { 'Cache-Control': 'no-store' } });
 }
 
-/** { id, status?, verified?, reviewed_on? (JJJJ-MM-TT), reply? (empty text removes the answer) } */
+/**
+ * { id, status?, verified?, reviewed_on? (JJJJ-MM-TT), reply? (empty text removes the answer), name?, rating?, title?,
+ * body?, lang? } — the last five correct the review itself (typos, formatting; never its meaning).
+ */
 export async function PATCH(request: NextRequest) {
   const denied = guard(request);
   if (denied) return denied;
   const body = await request.json().catch(() => ({}));
-  const change: { status?: ReviewStatus; verified?: boolean; reviewed_on?: string; reply?: string | null; reply_on?: string | null } = {};
+  const change: {
+    status?: ReviewStatus;
+    verified?: boolean;
+    reviewed_on?: string;
+    reply?: string | null;
+    reply_on?: string | null;
+    name?: string;
+    rating?: number;
+    title?: string | null;
+    body?: string;
+    lang?: 'de' | 'en';
+  } = {};
+  if (body?.name !== undefined) {
+    const name = clean(body.name, 60);
+    if (!name) return NextResponse.json({ error: 'Der Name darf nicht leer sein.' }, { status: 400 });
+    change.name = name;
+  }
+  if (body?.rating !== undefined) {
+    const rating = Number(body.rating);
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5) return NextResponse.json({ error: 'Sterne: 1 bis 5.' }, { status: 400 });
+    change.rating = rating;
+  }
+  if (body?.title !== undefined) change.title = clean(body.title, 120) || null;
+  if (body?.body !== undefined) {
+    const text = clean(body.body, 2000, true);
+    if (!text) return NextResponse.json({ error: 'Der Text darf nicht leer sein.' }, { status: 400 });
+    change.body = text;
+  }
+  if (body?.lang === 'de' || body?.lang === 'en') change.lang = body.lang;
   if (STATUSES.includes(body?.status)) change.status = body.status;
   if (typeof body?.verified === 'boolean') change.verified = body.verified;
   if (body?.reviewed_on !== undefined) {

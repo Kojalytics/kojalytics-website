@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import OfferDiscount from "@/components/software/OfferDiscount";
-import { isOfferRunning } from "@/lib/offer";
 import WebTestButton from "@/components/software/WebTestButton";
 import BuyButton from "@/components/software/BuyButton";
 import MobileBuyHint from "@/components/software/MobileBuyHint";
@@ -18,10 +17,12 @@ import Reviews, { Stars } from "@/components/reviews/Reviews";
 import { configured, publishedSummary, type ReviewSummary } from "@/lib/reviews";
 import SectionBar from "@/components/instrument/SectionBar";
 import { appsFor } from "@/lib/apps";
-import { PLANS, TRIAL_DAYS, planText } from "@/lib/pricing";
+import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { getPrices } from "@/lib/price-store";
+import { chargedIn, type PriceSettings } from "@/lib/price-settings";
 import { SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
-import { currencyFor } from "@/lib/currency";
+import { MONTHLY, currencyFor, localizeAll, type Currency } from "@/lib/currency";
 import compareDe from "@/content/software-compare.json";
 import compareEn from "@/content/software-compare.en.json";
 
@@ -215,7 +216,7 @@ const en: typeof de = {
 
 const T = { de, en };
 
-const productJsonLd = (lang: Lang, reviews: ReviewSummary | null) => ({
+const productJsonLd = (lang: Lang, reviews: ReviewSummary | null, cur: Currency, prices: PriceSettings) => ({
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "Koja Office",
@@ -230,18 +231,19 @@ const productJsonLd = (lang: Lang, reviews: ReviewSummary | null) => ({
   offers: [
     {
       "@type": "Offer",
-      name: planText("monthly", lang).name,
-      price: (PLANS.monthly.cents / 100).toFixed(2),
-      priceCurrency: "EUR",
+      name: planText("monthly", lang, cur, prices).name,
+      price: (MONTHLY[cur] / 100).toFixed(2),
+      priceCurrency: cur,
       url: `${SITE_URL}${href(lang, "/#preise")}`,
       availability: "https://schema.org/InStock",
-      priceSpecification: { "@type": "UnitPriceSpecification", price: (PLANS.monthly.cents / 100).toFixed(2), priceCurrency: "EUR", billingDuration: "P1M", unitCode: "MON" },
+      priceSpecification: { "@type": "UnitPriceSpecification", price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, billingDuration: "P1M", unitCode: "MON" },
     },
     {
       "@type": "Offer",
-      name: planText("lifetime", lang).name,
-      price: (PLANS.lifetime.cents / 100).toFixed(2),
-      priceCurrency: "EUR",
+      name: planText("lifetime", lang, cur, prices).name,
+      // What the checkout charges today: the sale price while a sale from /admin/preise is on.
+      price: (chargedIn(prices, cur) / 100).toFixed(2),
+      priceCurrency: cur,
       url: `${SITE_URL}${href(lang, "/#preise")}`,
       availability: "https://schema.org/InStock",
     },
@@ -274,10 +276,12 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const reviews = configured() ? await publishedSummary().catch(() => null) : null;
   // Prices in the currency of the page's language: euros in German, US dollars in English.
   const cur = currencyFor(lang);
-  const APPS = appsFor(lang, cur);
-  const monthly = planText("monthly", lang, cur).label;
-  const once = planText("lifetime", lang, cur).label;
-  const compare = lang === "de" ? compareDe : compareEn;
+  const prices = await getPrices();
+  const APPS = appsFor(lang, cur, prices);
+  const monthly = planText("monthly", lang, cur, prices).label;
+  const once = planText("lifetime", lang, cur, prices).label;
+  // Koja's own prices in it at the prices from /admin/preise.
+  const compare = localizeAll(lang === "de" ? compareDe : compareEn, lang, cur, prices);
   // The price comparison quotes the competitors' list prices in the page's currency (src/content/software-compare*.json).
   // Section numbers run on without gaps.
   const sections = ["replace", "compare", "reviews", "pricing", "after"];
@@ -285,8 +289,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
 
   return (
     <>
-      <OfferDiscount running={isOfferRunning()} currency={cur}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(productJsonLd(lang, reviews))} />
+      <OfferDiscount currency={cur}>
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(productJsonLd(lang, reviews, cur, prices))} />
         <TrackView name={lang === "de" ? "software" : "software-en"} />
         <Navigation cta="buy" />
 

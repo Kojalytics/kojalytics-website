@@ -74,7 +74,8 @@ Geist Mono (`font-mono`, `.hud`).
 - Koja Office band (`<OfferBand />`, built into `<Footer />`, off with `offer={false}` on /software and below, /office and legal pages):
   the resting box on graph paper, tag with the end date, one headline, price with code, green "Koja Office ansehen" plus `<DownloadButton>`,
   56px buttons. Offer facts on phones are 16px text, never 11px `.hud`.
-  Everything offer-related comes from `src/lib/offer.ts` and switches to the regular price by itself at the end date (`.offer-live`/`.offer-over`).
+  Everything offer-related comes from `src/lib/offer.ts`, fed by the prices the owner sets in /admin/preise (`src/lib/price-settings.ts`,
+  table `koja_prices`), and switches to the regular price by itself at the end date (`.offer-live`/`.offer-over`).
 - /software hero (`.sw-hero` in globals.css): one h1 with two lines, the wordmark "Koja Office" and "13 Apps für Mac und
   Windows. Einmal 49 €, kein Abo." (price from `<LifetimePrice />`), then the buttons; beside it (lg+) or between h1 and buttons
   (phones, tablets) the solar system on its own stage (`<SolarSystem />`, `.solar`): the resting 3D box (`<OfficeBoxStatic />`) as

@@ -7,8 +7,9 @@ import { SITE_URL } from '@/lib/site';
 import { CHECKOUT_BACK_PARAM, CHECKOUT_BACK_VALUE } from '@/lib/checkout-help';
 import { discountError } from '@/lib/discount-text';
 import { href, type Lang } from '@/lib/i18n';
-import { PRICES, currencyFor } from '@/lib/currency';
-import { OFFER_CODE, isOfferRunning } from '@/lib/offer';
+import { MONTHLY, currencyFor } from '@/lib/currency';
+import { chargedIn, isSaleOn } from '@/lib/price-settings';
+import { getFreshPrices } from '@/lib/price-store';
 
 const ALLOWED_ORIGINS = new Set(['https://www.kojalytics.com', 'https://kojalytics.com']);
 // Local dev servers on any port (never a production redirect target: only this machine can open them).
@@ -55,15 +56,12 @@ export async function POST(request: NextRequest) {
 
 /*
  * A plain link straight into Checkout: the buy button in the bar of the browser apps (public/web/*\/index.html) opens
- * /api/license/checkout?lang=en and lands on Stripe's page right away, one-time purchase, with the running offer code.
- * On any error it goes to the prices on the home page instead.
+ * /api/license/checkout?lang=en and lands on Stripe's page right away, one-time purchase, at the price from
+ * /admin/preise (the sale price while a sale is on). On any error it goes to the prices on the home page instead.
  */
 export async function GET(request: NextRequest) {
   const lang: Lang = request.nextUrl.searchParams.get('lang') === 'en' ? 'en' : 'de';
-  const body = { plan: 'lifetime', lang, from: 'web' };
-  let data = await (await checkout(request, isOfferRunning() ? { ...body, code: OFFER_CODE } : body)).json().catch(() => ({}));
-  // The offer code no longer valid (ended, used up): Checkout at the regular price, with its own code field.
-  if (typeof data?.url !== 'string' && isOfferRunning()) data = await (await checkout(request, body)).json().catch(() => ({}));
+  const data = await (await checkout(request, { plan: 'lifetime', lang, from: 'web' })).json().catch(() => ({}));
   const to = typeof data?.url === 'string' ? data.url : `${SITE_URL}${href(lang, '/#preise')}`;
   return NextResponse.redirect(to, 303);
 }
@@ -79,11 +77,16 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
   const cur = currencyFor(lang);
 
   try {
+    // The price from /admin/preise, straight from the database (a page may still show the price from just before a
+    // change; Stripe's page shows the amount before anyone pays): the sale price while a sale is on.
+    const prices = await getFreshPrices();
+    const now = Date.now();
+    const amount = plan === 'monthly' ? MONTHLY[cur] : chargedIn(prices, cur, now);
     const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
     // A discount code entered on the page: checked again here, then attached to the session (Stripe counts the use).
     let discount: { promotionCodeId: string; code: string } | null = null;
     if (body?.code) {
-      const found = await findDiscount(stripe, body.code, cur);
+      const found = await findDiscount(stripe, body.code, cur, prices);
       if (!found.ok) return NextResponse.json({ error: discountError(found.error, lang) }, { status: found.status });
       if (found.discount.prices[plan] === undefined) {
         return NextResponse.json({ error: discountError('Dieser Rabattcode gilt nicht für dieses Paket.', lang) }, { status: 400 });
@@ -105,7 +108,9 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
           koja_ua: (request.headers.get('user-agent') ?? '').slice(0, 450),
         }
       : {};
-    const metadata = { product: LICENSE_PRODUCT, koja_plan: plan, koja_lang: lang, koja_currency: cur, ...(discount ? { koja_code: discount.code } : {}), ...tracking };
+    // koja_sale: bought at the sale price from /admin/preise (for the reports; the webhook doesn't need it).
+    const sale = plan === 'lifetime' && isSaleOn(prices, now);
+    const metadata = { product: LICENSE_PRODUCT, koja_plan: plan, koja_lang: lang, koja_currency: cur, ...(discount ? { koja_code: discount.code } : {}), ...(sale ? { koja_sale: String(prices.sale) } : {}), ...tracking };
     // From the old ad landing page (/office, now the home page) or the browser apps: Checkout uses the Koja Office
     // product name, and "Back" returns to the home page with the code.
     const fromOffice = (body?.from === 'office' || body?.from === 'web') && plan === 'lifetime';
@@ -118,7 +123,7 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
         {
           price_data: {
             currency: cur.toLowerCase(),
-            unit_amount: PRICES[cur][plan],
+            unit_amount: amount,
             product_data,
             ...(plan === 'monthly' ? { recurring: { interval: 'month' as const } } : {}),
           },

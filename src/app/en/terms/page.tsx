@@ -4,6 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { getPrices } from "@/lib/price-store";
 import { alternates, href } from "@/lib/i18n";
 
 export const metadata: Metadata = {
@@ -18,7 +19,8 @@ const PROVIDER = "Farzad Khojazada, Kojalytics, Am Diggen 40i, 21077 Hamburg, Ge
 
 const pad = "px-5 md:px-10";
 
-export default function TermsPage() {
+export default async function TermsPage() {
+  const prices = await getPrices();
   const preview = process.env.VERCEL_ENV !== "production";
   return (
     <>
@@ -137,7 +139,7 @@ export default function TermsPage() {
 
             <Section title="5. Monthly subscription: term and cancellation">
               <P>
-                The monthly subscription costs {planText("monthly", "en").label} {planText("monthly", "en").per} (in other currencies, the amount shown). It runs
+                The monthly subscription costs {planText("monthly", "en", "EUR", prices).label} {planText("monthly", "en", "EUR", prices).per} (in other currencies, the amount shown). It runs
                 for one month at a time and renews automatically for a further month unless you cancel it.
               </P>
               <P>
@@ -154,7 +156,7 @@ export default function TermsPage() {
 
             <Section title="6. One-time license (dauerhafte Lizenz)">
               <P>
-                The one-time license costs {planText("lifetime", "en").label} (in other currencies, the amount shown), paid once. It has no expiry date and does
+                The one-time license costs {planText("lifetime", "en", "EUR", prices).label} (in other currencies, the amount shown), paid once. It has no expiry date and does
                 not renew; no further payments are due.
               </P>
             </Section>

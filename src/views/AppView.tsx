@@ -5,7 +5,6 @@ import { ArrowUpRight, Check, Minus } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import OfferDiscount from "@/components/software/OfferDiscount";
-import { isOfferRunning } from "@/lib/offer";
 import RichText from "@/components/RichText";
 import MacWindow from "@/components/ui/mac-window";
 import AppIcon from "@/components/ui/app-icon";
@@ -19,11 +18,13 @@ import SectionBar from "@/components/instrument/SectionBar";
 import { appInk, appsFor, shotFor } from "@/lib/apps";
 import { hasWebApp } from "@/lib/web-apps";
 import { ARTICLES } from "@/lib/ratgeber";
-import { PLANS, TRIAL_DAYS, planText } from "@/lib/pricing";
+import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { getPrices } from "@/lib/price-store";
+import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
 import { SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
-import { currencyFor } from "@/lib/currency";
+import { MONTHLY, currencyFor } from "@/lib/currency";
 
 const de = {
   offerMonthly: "Monatlich, alle 13 Koja-Apps",
@@ -227,18 +228,19 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
   const t = T[lang];
   // Prices in the currency of the page's language: euros in German, US dollars in English.
   const cur = currencyFor(lang);
-  const APPS = appsFor(lang, cur);
+  const prices = await getPrices();
+  const APPS = appsFor(lang, cur, prices);
   const app = APPS.find((a) => a.slug === slug);
   if (!app) notFound();
-  const monthly = planText("monthly", lang, cur).label;
-  const once = planText("lifetime", lang, cur).label;
+  const monthly = planText("monthly", lang, cur, prices).label;
+  const once = planText("lifetime", lang, cur, prices).label;
 
   const hero = app.shots[0];
   // Screenshots not already shown next to a feature.
   const used = new Set(app.features.map((f) => f.screenshot).filter(Boolean));
   const gallery = app.shots.slice(1).filter((s) => !used.has(s.src.split("/").pop()));
   const others = APPS.filter((a) => a.slug !== app.slug);
-  const general = softwareFaq(lang, cur);
+  const general = softwareFaq(lang, cur, prices);
   const faq = [...app.faq, general[1], general[2]];
   const featureRows = app.features.filter((f) => f.screenshot);
   const featureCards = app.features.filter((f) => !f.screenshot);
@@ -268,8 +270,8 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
     description: app.metaDescription,
     publisher: { "@type": "Organization", name: "Kojalytics", url: SITE_URL },
     offers: [
-      { "@type": "Offer", name: t.offerMonthly, price: (PLANS.monthly.cents / 100).toFixed(2), priceCurrency: "EUR", url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },
-      { "@type": "Offer", name: t.offerOnce, price: (PLANS.lifetime.cents / 100).toFixed(2), priceCurrency: "EUR", url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },
+      { "@type": "Offer", name: t.offerMonthly, price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },
+      { "@type": "Offer", name: t.offerOnce, price: (chargedIn(prices, cur) / 100).toFixed(2), priceCurrency: cur, url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },
     ],
   };
   const breadcrumb = {
@@ -283,7 +285,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
 
   return (
     <>
-      <OfferDiscount running={isOfferRunning()} currency={cur}>
+      <OfferDiscount currency={cur}>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(appJsonLd)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(faq))} />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumb)} />

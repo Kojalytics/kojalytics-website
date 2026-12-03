@@ -1,7 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { botReason, clientIp, limiter } from '@/lib/form-guard';
 import { sendEmail } from '@/lib/license-sales';
-import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS, PLANS, TRIAL_DAYS, planText } from '@/lib/pricing';
+import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS, TRIAL_DAYS, planText } from '@/lib/pricing';
+import type { PriceSettings } from '@/lib/price-settings';
+import { getPrices } from '@/lib/price-store';
 import { SITE_URL } from '@/lib/site';
 import { href, type Lang } from '@/lib/i18n';
 
@@ -16,11 +18,11 @@ const tooManyForAddress = limiter(3, DAY);
 const downloads = ['Mac:', `${SITE_URL}${DOWNLOAD_PATH}`, '', 'Windows:', `${SITE_URL}${DOWNLOAD_PATH_WINDOWS}`, ''];
 
 const de = {
-  links: [
+  links: (p: PriceSettings) => [
     ...downloads,
     `Alle Apps im Überblick: ${SITE_URL}/software`,
     '',
-    `${TRIAL_DAYS} Tage kostenlos testen, ohne Zahlungsdaten. Danach ${PLANS.monthly.label} im Monat, jederzeit online kündbar, oder einmalig ${PLANS.lifetime.label}.`,
+    `${TRIAL_DAYS} Tage kostenlos testen, ohne Zahlungsdaten. Danach ${planText('monthly', 'de', 'EUR', p).label} im Monat, jederzeit online kündbar, oder einmalig ${planText('lifetime', 'de', 'EUR', p).label}.`,
     '',
     `Windows warnt beim Installieren? So geht es weiter: ${SITE_URL}/support/windows-installation`,
   ],
@@ -41,11 +43,11 @@ const de = {
 };
 
 const en: typeof de = {
-  links: [
+  links: (p: PriceSettings) => [
     ...downloads,
     `All apps at a glance: ${SITE_URL}${href('en', '/')}`,
     '',
-    `Try them free for ${TRIAL_DAYS} days, no payment details needed. After that ${planText('monthly', 'en').label} a month, cancel online at any time, or ${planText('lifetime', 'en').label} one-time.`,
+    `Try them free for ${TRIAL_DAYS} days, no payment details needed. After that ${planText('monthly', 'en', 'EUR', p).label} a month, cancel online at any time, or ${planText('lifetime', 'en', 'EUR', p).label} one-time.`,
     '',
     `Windows shows a warning when you install? Here's what to do: ${SITE_URL}${href('en', '/support/windows-installation')}`,
   ],
@@ -93,12 +95,13 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: t.unavailable }, { status: 503 });
   }
 
+  const links = t.links(await getPrices());
   const first = [
     t.hello,
     '',
     t.first,
     '',
-    ...t.links,
+    ...links,
     '',
     ...(remind ? [t.remindNote, ''] : []),
     t.requested,
@@ -112,7 +115,7 @@ export async function POST(request: NextRequest) {
   }
 
   if (remind) {
-    const reminder = [t.hello, '', t.again, '', ...t.links, '', t.onlyReminder, ...t.footer].join('\n');
+    const reminder = [t.hello, '', t.again, '', ...links, '', t.onlyReminder, ...t.footer].join('\n');
     try {
       await sendEmail(email, t.reminderSubject, reminder, { scheduledAt: new Date(Date.now() + DAY).toISOString() });
     } catch (e) {

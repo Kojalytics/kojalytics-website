@@ -3,7 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, Minus, X } from "lucide-react";
 import { useDiscount } from "@/lib/discount-store";
-import { PRICES, money } from "@/lib/currency";
+import { money } from "@/lib/currency";
+import { regularIn } from "@/lib/price-settings";
+import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { useLang } from "@/lib/use-lang";
 import "./run-numbers.css";
@@ -86,7 +88,8 @@ export default function RunNumbers({ details }: { details: React.ReactNode }) {
   const t = lang === "de" ? de : en;
   const cur = useCurrency();
   const discount = useDiscount();
-  const koja = discount?.prices.lifetime ?? PRICES[cur].lifetime;
+  const prices = usePrices();
+  const koja = discount?.prices.lifetime ?? regularIn(prices, cur);
   const listCur = cur === "USD" ? "USD" : "EUR";
   const { adobe: ADOBE_YEAR, ms: MS_YEAR } = YEAR_PRICES[listCur];
   const eur = (c: number) => money(c, listCur, lang);

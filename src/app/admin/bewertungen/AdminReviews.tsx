@@ -1,16 +1,16 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { BadgeCheck, Download, Eye, EyeOff, FileUp, LogOut, Trash2, Upload } from "lucide-react";
+import { BadgeCheck, Download, Eye, EyeOff, FileUp, Pencil, Trash2, Upload } from "lucide-react";
 import { Stars } from "@/components/reviews/Reviews";
 import type { ReviewRow, ReviewStatus } from "@/lib/reviews";
+import { AdminHeader, AdminLogin, field, rememberPassword, savedPassword } from "../admin-client";
 
 /**
- * /admin/bewertungen: the owner manages the reviews. Password = REVIEWS_ADMIN_PASSWORD (Vercel env), kept in this tab only.
- * Publish, hide, mark "Verifizierter Kauf", delete, import.
+ * /admin/bewertungen: the owner manages the reviews. Password = ADMIN_PASSWORD (Vercel env), kept in this tab only
+ * (src/app/admin/admin-client.tsx). Publish, hide, mark "Verifizierter Kauf", correct, answer, delete, import.
  */
 
-const KEY = "kj-reviews-admin";
 const STATUS_LABEL: Record<ReviewStatus, string> = { pending: "Wartet", published: "Veröffentlicht", hidden: "Ausgeblendet" };
 const FILTERS: { id: "all" | ReviewStatus; label: string }[] = [
   { id: "pending", label: "Wartet auf Freigabe" },
@@ -18,8 +18,6 @@ const FILTERS: { id: "all" | ReviewStatus; label: string }[] = [
   { id: "hidden", label: "Ausgeblendet" },
   { id: "all", label: "Alle" },
 ];
-
-const field = "min-h-11 w-full border border-border-strong bg-white px-3 py-2 text-foreground placeholder:text-muted focus:border-foreground focus:outline-none";
 
 /** CSV with a header row (comma or semicolon), quotes allowed; or a JSON array. */
 function parseImport(text: string): Record<string, string>[] {
@@ -111,6 +109,63 @@ function downloadTemplate() {
   URL.revokeObjectURL(url);
 }
 
+type Edit = { name: string; rating: number; title: string; body: string; lang: "de" | "en" };
+
+/** Corrects a review: typos and formatting only. Changing what a customer said would mislead (UWG). */
+function EditReview({ r, busy, onCancel, onSave }: { r: ReviewRow; busy: boolean; onCancel: () => void; onSave: (patch: Edit) => void }) {
+  const [v, setV] = useState<Edit>({ name: r.name, rating: r.rating, title: r.title ?? "", body: r.body, lang: r.lang });
+  return (
+    <form
+      className="mt-4 grid gap-3 border-l-2 border-foreground pl-4"
+      onSubmit={(e) => {
+        e.preventDefault();
+        onSave(v);
+      }}
+    >
+      <p className="text-sm text-muted">Nur Tippfehler und Formatierung korrigieren. Den Inhalt einer Kundenbewertung zu verändern ist irreführend (UWG).</p>
+      <div className="grid gap-3 sm:grid-cols-[1fr_8rem_8rem]">
+        <label className="grid gap-1">
+          <span className="hud">Name</span>
+          <input value={v.name} maxLength={60} required onChange={(e) => setV({ ...v, name: e.target.value })} className={field} />
+        </label>
+        <label className="grid gap-1">
+          <span className="hud">Sterne</span>
+          <select value={v.rating} onChange={(e) => setV({ ...v, rating: Number(e.target.value) })} className={field}>
+            {[5, 4, 3, 2, 1].map((n) => (
+              <option key={n} value={n}>
+                {n}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="grid gap-1">
+          <span className="hud">Sprache</span>
+          <select value={v.lang} onChange={(e) => setV({ ...v, lang: e.target.value === "en" ? "en" : "de" })} className={field}>
+            <option value="de">Deutsch</option>
+            <option value="en">Englisch</option>
+          </select>
+        </label>
+      </div>
+      <label className="grid gap-1">
+        <span className="hud">Überschrift (optional)</span>
+        <input value={v.title} maxLength={120} onChange={(e) => setV({ ...v, title: e.target.value })} className={field} />
+      </label>
+      <label className="grid gap-1">
+        <span className="hud">Text</span>
+        <textarea value={v.body} maxLength={2000} required rows={5} onChange={(e) => setV({ ...v, body: e.target.value })} className={`${field} resize-y`} />
+      </label>
+      <div className="flex flex-wrap gap-2">
+        <button type="submit" className="btn-primary !min-h-10" disabled={busy}>
+          Speichern
+        </button>
+        <button type="button" className="btn-secondary !min-h-10" onClick={onCancel}>
+          Abbrechen
+        </button>
+      </div>
+    </form>
+  );
+}
+
 export default function AdminReviews() {
   const [password, setPassword] = useState("");
   const [authed, setAuthed] = useState(false);
@@ -120,6 +175,7 @@ export default function AdminReviews() {
   const [busy, setBusy] = useState<string | null>(null);
   const [importText, setImportText] = useState("");
   const [importMsg, setImportMsg] = useState("");
+  const [editing, setEditing] = useState<string | null>(null);
 
   const call = useCallback(
     async (method: string, body?: unknown, pw = password) => {
@@ -142,27 +198,18 @@ export default function AdminReviews() {
         const data = await call("GET", undefined, pw);
         setReviews(data.reviews ?? []);
         setAuthed(true);
-        try {
-          sessionStorage.setItem(KEY, pw);
-        } catch {}
+        rememberPassword(pw);
       } catch (err) {
         setAuthed(false);
         setError((err as Error).message);
-        if ((err as { status?: number }).status === 401) {
-          try {
-            sessionStorage.removeItem(KEY);
-          } catch {}
-        }
+        if ((err as { status?: number }).status === 401) rememberPassword(null);
       }
     },
     [call, password],
   );
 
   useEffect(() => {
-    let saved = "";
-    try {
-      saved = sessionStorage.getItem(KEY) ?? "";
-    } catch {}
+    const saved = savedPassword();
     if (saved) {
       setPassword(saved);
       load(saved);
@@ -170,14 +217,19 @@ export default function AdminReviews() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  async function change(r: ReviewRow, patch: { status?: ReviewStatus; verified?: boolean; reviewed_on?: string; reply?: string }) {
-    if (patch.verified && !r.purchase_match && !confirm("Diese E-Mail-Adresse passt zu keinem Kauf auf kojalytics.com. Trotzdem als „Verifizierter Kauf“ markieren? Nur wenn du den Kauf anders belegen kannst (z. B. Rechnung).")) return;
+  async function change(
+    r: ReviewRow,
+    patch: { status?: ReviewStatus; verified?: boolean; reviewed_on?: string; reply?: string; name?: string; rating?: number; title?: string; body?: string; lang?: "de" | "en" },
+  ): Promise<boolean> {
+    if (patch.verified && !r.purchase_match && !confirm("Diese E-Mail-Adresse passt zu keinem Kauf auf kojalytics.com. Trotzdem als „Verifizierter Kauf“ markieren? Nur wenn du den Kauf anders belegen kannst (z. B. Rechnung).")) return false;
     setBusy(r.id);
     try {
       const { review } = await call("PATCH", { id: r.id, ...patch });
       setReviews((all) => all.map((x) => (x.id === r.id ? review : x)));
+      return true;
     } catch (err) {
       alert((err as Error).message);
+      return false;
     } finally {
       setBusy(null);
     }
@@ -234,55 +286,20 @@ export default function AdminReviews() {
   const shown = filter === "all" ? reviews : reviews.filter((r) => r.status === filter);
 
   if (!authed) {
-    return (
-      <main className="mx-auto max-w-md px-5 py-24">
-        <p className="hud">Kojalytics · Admin</p>
-        <h1 className="display mt-4 text-[1.8rem]">Bewertungen verwalten</h1>
-        <form
-          className="mt-8 grid gap-3"
-          onSubmit={(e) => {
-            e.preventDefault();
-            load();
-          }}
-        >
-          <label htmlFor="pw" className="text-sm font-semibold">
-            Admin-Passwort
-          </label>
-          <input id="pw" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} className={field} />
-          {error && (
-            <p className="border-l-2 border-red-700 pl-3 text-sm font-medium text-red-700" role="alert">
-              {error}
-            </p>
-          )}
-          <button type="submit" className="btn-primary">
-            Anmelden
-          </button>
-        </form>
-      </main>
-    );
+    return <AdminLogin title="Bewertungen verwalten" password={password} setPassword={setPassword} error={error} onSubmit={() => load()} />;
   }
 
   return (
     <main className="mx-auto max-w-6xl px-5 py-12 md:px-10">
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-6">
-        <div>
-          <p className="hud">Kojalytics · Admin</p>
-          <h1 className="display mt-3 text-[clamp(1.6rem,3vw,2.2rem)]">Bewertungen verwalten</h1>
-        </div>
-        <button
-          type="button"
-          className="btn-secondary"
-          onClick={() => {
-            try {
-              sessionStorage.removeItem(KEY);
-            } catch {}
-            setAuthed(false);
-            setPassword("");
-          }}
-        >
-          <LogOut size={15} aria-hidden /> Abmelden
-        </button>
-      </div>
+      <AdminHeader
+        title="Bewertungen verwalten"
+        active="/admin/bewertungen"
+        onLogout={() => {
+          rememberPassword(null);
+          setAuthed(false);
+          setPassword("");
+        }}
+      />
 
       <div className="mt-6 flex flex-wrap gap-2">
         {FILTERS.map((f) => (
@@ -319,8 +336,14 @@ export default function AdminReviews() {
               </span>
               <span className={`tag ml-auto ${r.status === "published" ? "!border-success/40 !text-success" : r.status === "pending" ? "!border-accent/40 !text-accent" : ""}`}>{STATUS_LABEL[r.status]}</span>
             </div>
-            {r.title && <p className="mt-3 font-semibold">{r.title}</p>}
-            <p className="mt-1 whitespace-pre-line text-[15px] leading-relaxed text-muted">{r.body}</p>
+            {editing === r.id ? (
+              <EditReview r={r} busy={busy === r.id} onCancel={() => setEditing(null)} onSave={async (patch) => (await change(r, patch)) && setEditing(null)} />
+            ) : (
+              <>
+                {r.title && <p className="mt-3 font-semibold">{r.title}</p>}
+                <p className="mt-1 whitespace-pre-line text-[15px] leading-relaxed text-muted">{r.body}</p>
+              </>
+            )}
             <p className={`mt-3 text-sm ${r.purchase_match ? "text-success" : "text-muted"}`}>
               {r.purchase_match ? "✓ E-Mail passt zu einem Kauf auf kojalytics.com" : "E-Mail passt zu keinem Kauf auf kojalytics.com"}
               {r.verified && " · auf der Seite als „Verifizierter Kauf“ markiert"}
@@ -350,6 +373,9 @@ export default function AdminReviews() {
               )}
               <button type="button" className="btn-secondary !min-h-10" disabled={busy === r.id} onClick={() => change(r, { verified: !r.verified })}>
                 <BadgeCheck size={15} aria-hidden /> {r.verified ? "Verifiziert entfernen" : "Als verifiziert markieren"}
+              </button>
+              <button type="button" className="btn-secondary !min-h-10" disabled={busy === r.id || editing === r.id} onClick={() => setEditing(r.id)}>
+                <Pencil size={15} aria-hidden /> Bearbeiten
               </button>
               <button type="button" className="btn-secondary !min-h-10 !text-red-700" disabled={busy === r.id} onClick={() => remove(r)}>
                 <Trash2 size={15} aria-hidden /> Löschen

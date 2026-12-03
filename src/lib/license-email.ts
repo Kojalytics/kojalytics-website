@@ -1,7 +1,8 @@
 import { APPS, type AppGroup } from '@/lib/apps';
 import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS, planText } from '@/lib/pricing';
 import { href, type Lang } from '@/lib/i18n';
-import { PRICES, money, vatIncluded, type Currency } from '@/lib/currency';
+import { MONTHLY, money, vatIncluded, type Currency } from '@/lib/currency';
+import { BASE_LIFETIME, DEFAULT_PRICES } from '@/lib/price-settings';
 
 /**
  * The license email a buyer gets after checkout: an HTML version in the look of the site and the same content as
@@ -32,6 +33,8 @@ export type LicenseEmailData = {
   subscription: boolean;
   /** What the buyer actually paid (for the subscription: the first period), null if unknown. */
   paidCents: number | null;
+  /** The price before a discount code (the sale price during a sale), null or missing if unknown. */
+  priceCents?: number | null;
   code?: string;
   /** Name from the checkout, for the greeting. */
   name?: string | null;
@@ -256,8 +259,9 @@ export function licenseEmail(d: LicenseEmailData): { html: string; text: string 
   const guide = `${SITE}${href(lang, '/support/windows-installation')}`;
   const cur = d.currency ?? 'EUR';
   const vat = vatIncluded(cur);
-  const planCents = PRICES[cur][d.subscription ? 'monthly' : 'lifetime'];
-  const planLabel = planText(d.subscription ? 'monthly' : 'lifetime', lang, cur).label;
+  // The price the checkout charged before a code; unknown (Digistore24): the price as written in the texts.
+  const planCents = d.priceCents ?? (d.subscription ? MONTHLY[cur] : BASE_LIFETIME[cur]);
+  const planLabel = d.subscription ? planText('monthly', lang, cur, DEFAULT_PRICES).label : money(planCents, cur, lang);
   const discounted = d.paidCents !== null && d.paidCents !== planCents;
   const name = firstName(d.name);
   const key = esc(d.key);

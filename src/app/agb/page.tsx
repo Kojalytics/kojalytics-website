@@ -3,7 +3,8 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
-import { PLANS, TRIAL_DAYS } from "@/lib/pricing";
+import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { getPrices } from "@/lib/price-store";
 import { alternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
@@ -17,7 +18,8 @@ const PROVIDER = "Farzad Khojazada, Kojalytics, Am Diggen 40i, 21077 Hamburg, De
 
 const pad = "px-5 md:px-10";
 
-export default function TermsPage() {
+export default async function TermsPage() {
+  const prices = await getPrices();
   const preview = process.env.VERCEL_ENV !== "production";
   return (
     <>
@@ -128,7 +130,7 @@ export default function TermsPage() {
 
             <Section title="5. Monatsabo: Laufzeit und Kündigung">
               <P>
-                Das Monatsabo kostet {PLANS.monthly.label} pro Monat (in anderen Währungen den angezeigten Betrag). Es läuft jeweils einen Monat und verlängert sich
+                Das Monatsabo kostet {planText("monthly", "de", "EUR", prices).label} pro Monat (in anderen Währungen den angezeigten Betrag). Es läuft jeweils einen Monat und verlängert sich
                 automatisch um einen weiteren Monat, wenn du nicht kündigst.
               </P>
               <P>
@@ -144,7 +146,7 @@ export default function TermsPage() {
 
             <Section title="6. Dauerhafte Lizenz">
               <P>
-                Die dauerhafte Lizenz kostet einmalig {PLANS.lifetime.label} (in anderen Währungen den angezeigten Betrag). Sie hat kein Ablaufdatum und verlängert sich
+                Die dauerhafte Lizenz kostet einmalig {planText("lifetime", "de", "EUR", prices).label} (in anderen Währungen den angezeigten Betrag). Sie hat kein Ablaufdatum und verlängert sich
                 nicht; weitere Zahlungen fallen nicht an.
               </P>
             </Section>

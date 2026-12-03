@@ -5,14 +5,16 @@ import Link from "next/link";
 import { Check, ShoppingBag, Tag, X } from "lucide-react";
 import { TRIAL_DAYS, planText, type Plan } from "@/lib/pricing";
 import { applyDiscount, clearDiscount, useDiscount } from "@/lib/discount-store";
-import { PRICES, money, vatIncluded } from "@/lib/currency";
+import { MONTHLY, money, vatIncluded } from "@/lib/currency";
+import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { discountLabel } from "@/lib/discount-text";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 import { track, hasTrackingConsent } from "@/lib/track";
-import { isOfferCode, isOfferRunning, offerText } from "@/lib/offer";
+import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
 import DownloadButton from "./DownloadButton";
+import SaleCoupon from "@/components/offer/SaleCoupon";
 
 // The one-time price pays off after this many months of the subscription.
 const breakEven = (lifetimeCents: number, monthlyCents: number) => Math.ceil(lifetimeCents / monthlyCents);
@@ -36,7 +38,6 @@ const de = {
   compare: "Zum Vergleich: Adobe Creative Cloud Pro kostet 77,99 € im Monat, Microsoft 365 Single 99 € im Jahr.",
   compareAsOf: "(Stand November 2026)",
   applied: ["Rabattcode ", " angewendet:"],
-  introUntil: "Cyber-Monday-Preis bis ",
   remove: " Entfernen",
   redeemLabel: " Rabattcode einlösen",
   placeholder: "Code eingeben",
@@ -77,7 +78,6 @@ const en: typeof de = {
   compare: "For comparison: Adobe Creative Cloud Pro costs €77.99 a month, Microsoft 365 Single €99 a year.",
   compareAsOf: "(German prices, November 2026)",
   applied: ["Discount code ", " applied:"],
-  introUntil: "Cyber Monday price until ",
   remove: " Remove",
   redeemLabel: " Redeem a discount code",
   placeholder: "Enter code",
@@ -116,6 +116,8 @@ export default function PricingCards({ source }: { source: string }) {
   const [codeOpen, setCodeOpen] = useState(false);
   // Shared with the other buy buttons; an ad link (?code=X) fills it on its own.
   const discount = useDiscount();
+  const prices = usePrices();
+  const sale = isSaleDiscount(discount);
 
   // Coming back from Stripe with the Back button restores this page from the back/forward cache: unlock it again.
   useEffect(() => {
@@ -151,7 +153,7 @@ export default function PricingCards({ source }: { source: string }) {
   }
 
   async function checkout(plan: Plan) {
-    const price = discount?.prices[plan] ?? PRICES[cur][plan];
+    const price = discount?.prices[plan] ?? planText(plan, lang, cur, prices).cents;
     setBusy(plan);
     setError(null);
     track("InitiateCheckout", { value: price / 100, currency: cur, content_name: plan });
@@ -159,7 +161,8 @@ export default function PricingCards({ source }: { source: string }) {
       const res = await fetch("/api/license/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(discount && discount.prices[plan] !== undefined ? { code: discount.code } : {}) }),
+        // The sale needs no code: the checkout charges the sale price by itself.
+        body: JSON.stringify({ plan, lang, track: hasTrackingConsent(), ...(discount && !sale && discount.prices[plan] !== undefined ? { code: discount.code } : {}) }),
       });
       const data = await res.json();
       if (!res.ok || !data.url) throw new Error(data.error || "checkout failed");
@@ -172,7 +175,7 @@ export default function PricingCards({ source }: { source: string }) {
   }
 
   const plan = selected;
-  const p = planText(plan, lang, cur);
+  const p = planText(plan, lang, cur, prices);
   const recommended = plan === "lifetime";
   const reduced = discount?.prices[plan];
   const firstMonthOnly = plan === "monthly" && reduced !== undefined && discount?.duration !== "forever";
@@ -188,7 +191,7 @@ export default function PricingCards({ source }: { source: string }) {
           </p>
           <div role="radiogroup" aria-labelledby="plan-choice" className="grid grid-cols-2 gap-3 lg:grid-cols-1">
             {ORDER.map((option, i) => {
-              const o = planText(option, lang, cur);
+              const o = planText(option, lang, cur, prices);
               const on = option === selected;
               const r = discount?.prices[option];
               return (
@@ -235,7 +238,7 @@ export default function PricingCards({ source }: { source: string }) {
             <span className="hud">{firstMonthOnly ? (discount?.duration === "repeating" && discount.months ? t.firstMonths(discount.months) : t.firstMonth) : p.per}</span>
           </p>
           <p className="mt-2 text-sm text-muted">
-            {firstMonthOnly ? t.thenMonthly(p.label, vat) : t.note(plan, breakEven(reduced ?? p.cents, PRICES[cur].monthly), vat)}
+            {firstMonthOnly ? t.thenMonthly(p.label, vat) : t.note(plan, breakEven(reduced ?? p.cents, MONTHLY[cur]), vat)}
           </p>
           {/* German list prices of Adobe and Microsoft: only next to euro prices */}
           {recommended && cur === "EUR" && (
@@ -265,7 +268,12 @@ export default function PricingCards({ source }: { source: string }) {
 
             {/* Discount code: small, for people who have one; an applied code shows its status here. Without a running
                 offer the field stays hidden, so nobody leaves to hunt for a code (Stripe's page still takes one). */}
-            {discount ? (
+            {discount && sale ? (
+              <div className="flex flex-wrap items-center gap-2 border-t border-border pt-3 text-sm" role="status">
+                <Tag size={15} className="shrink-0 text-success" aria-hidden />
+                <SaleCoupon lang={lang} label={offerText(lang, cur, prices).label} percent={percentText(offerText(lang, cur, prices).percent, lang)} endLong={offerText(lang, cur, prices).endLong} />
+              </div>
+            ) : discount ? (
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-sm" role="status">
                 <p className="flex items-center gap-2">
                   <Tag size={15} className="shrink-0 text-success" aria-hidden />
@@ -273,7 +281,6 @@ export default function PricingCards({ source }: { source: string }) {
                     {t.applied[0]}
                     <span className="font-mono font-semibold tracking-[0.06em]">{discount.code}</span>
                     {t.applied[1]} <span className="whitespace-nowrap font-semibold">{discountLabel(discount.label, lang)}</span>
-                    {isOfferCode(discount.code) && <span className="block text-muted">{t.introUntil}{offerText(lang, cur).endLong}</span>}
                   </span>
                 </p>
                 <button
@@ -288,7 +295,7 @@ export default function PricingCards({ source }: { source: string }) {
                   {t.remove}
                 </button>
               </div>
-            ) : !isOfferRunning() ? null : !codeOpen ? (
+            ) : !isOfferRunning(prices) ? null : !codeOpen ? (
               <button type="button" onClick={() => setCodeOpen(true)} className="hud inline-flex min-h-11 items-center gap-1.5 justify-self-start hover:text-foreground">
                 <Tag size={13} aria-hidden />
                 {t.haveCode}

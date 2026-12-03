@@ -1,7 +1,8 @@
 import Stripe from 'stripe';
 import { headers } from 'next/headers';
 import { findDiscount } from '@/lib/discounts';
-import { isOfferCode, isOfferRunning, isOldOfferCode } from '@/lib/offer';
+import { isOldOfferCode } from '@/lib/offer';
+import { getPrices } from '@/lib/price-store';
 import { clientIp, limiter } from '@/lib/form-guard';
 import type { Discount } from '@/lib/discount-store';
 import type { Currency } from '@/lib/currency';
@@ -19,19 +20,19 @@ export async function discountForPage(raw: string | string[] | undefined, cur: C
   const stripeKey = process.env.STRIPE_SECRET_KEY;
   if (!code || code.length > 64 || !stripeKey || stripeKey.includes('REPLACE')) return null;
 
-  // The introductory code ends at its date, even while an earlier answer is still in the cache.
-  if (isOfferCode(code) && !isOfferRunning()) return null;
-  // While an offer runs, the earlier public code from old ad links must not undercut it.
+  // Codes of earlier public campaigns from old ad links would undercut today's prices.
   if (isOldOfferCode(code)) return null;
 
-  const key = `${code}|${cur}`;
+  const prices = await getPrices();
+  // The reduced price depends on the prices from /admin/preise: a change there starts a new cache entry.
+  const key = `${code}|${cur}|${prices.since}`;
   const hit = cache.get(key);
   if (hit && Date.now() - hit.at < TTL_MS) return hit.value;
 
   const ip = clientIp(await headers());
   if (ip && tooMany(ip)) return null;
   try {
-    const found = await findDiscount(new Stripe(stripeKey), code, cur);
+    const found = await findDiscount(new Stripe(stripeKey), code, cur, prices);
     const value = found.ok
       ? { code: found.discount.code, label: found.discount.label, duration: found.discount.duration, months: found.discount.months, prices: found.discount.prices }
       : null;

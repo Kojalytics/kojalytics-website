@@ -6,6 +6,7 @@ import SectionBar from "@/components/instrument/SectionBar";
 import type { Metadata } from "next";
 import { alternates, href } from "@/lib/i18n";
 import { planText } from "@/lib/pricing";
+import { getPrices } from "@/lib/price-store";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
@@ -19,7 +20,8 @@ const USA_TRANSFER =
 
 const pad = "px-5 md:px-10";
 
-export default function PrivacyPage() {
+export default async function PrivacyPage() {
+  const prices = await getPrices();
   return (
     <>
       <Navigation />
@@ -271,8 +273,8 @@ export default function PrivacyPage() {
 
             <Section title="7. Purchase of the Koja apps">
               <P>
-                When you buy a monthly subscription ({planText("monthly", "en").label}) or a one-time license (
-                {planText("lifetime", "en").label}), we process the data needed to conclude the contract, process the
+                When you buy a monthly subscription ({planText("monthly", "en", "EUR", prices).label}) or a one-time license (
+                {planText("lifetime", "en", "EUR", prices).label}), we process the data needed to conclude the contract, process the
                 payment and deliver your license key.
               </P>
               <P>

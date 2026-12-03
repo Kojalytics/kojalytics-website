@@ -1,6 +1,7 @@
 import { createContext, useContext, useSyncExternalStore } from "react";
 import type { Plan } from "@/lib/pricing";
-import { OFFER_PAUSED, isOfferCode, isOfferRunning, isOldOfferCode } from "@/lib/offer";
+import { isOfferRunning, isOldOfferCode, isSaleDiscount } from "@/lib/offer";
+import { clientPrices } from "@/lib/use-prices";
 import { euro as euroIn, langOf, type Lang } from "@/lib/i18n";
 
 /** A discount code checked with Stripe, as /api/license/discount returns it. */
@@ -23,7 +24,8 @@ export const euro = (cents: number, lang: Lang = "de") =>
  * section applies to every price and buy button. The code is kept for this browser tab (sessionStorage), so it
  * survives moving between /software and the app pages. The server renders the normal prices, except on pages that
  * checked the link's code on the server and pass it through <DiscountProvider> (the ad landing page /office): there
- * the reduced price is in the first paint, without a jump from 79 €.
+ * the reduced price is in the first paint, without a jump. A running sale (/admin/preise) is the default discount on
+ * the Koja pages (seedDiscount); a code replaces it.
  */
 const KEY = "kj-discount-code";
 
@@ -37,14 +39,15 @@ function set(next: Discount | null) {
   discount = next;
   version++;
   try {
-    if (next) sessionStorage.setItem(KEY, next.code);
+    if (next && !isSaleDiscount(next)) sessionStorage.setItem(KEY, next.code);
     else sessionStorage.removeItem(KEY);
   } catch {}
   listeners.forEach((listener) => listener());
 }
 
 export const applyDiscount = (next: Discount) => set(next);
-export const clearDiscount = () => set(null);
+/** Removes a code; a running sale applies again. */
+export const clearDiscount = () => set(seed && isOfferRunning(clientPrices()) ? seed : null);
 
 /** The discount the server checked for this page (see DiscountProvider); null on all other pages. */
 export const InitialDiscount = createContext<Discount | null>(null);
@@ -58,13 +61,14 @@ export function primeDiscount(next: Discount) {
   } catch {}
 }
 
-// The public offer (src/lib/offer.ts) applied by default on the Koja pages; a code from a link or the price section
-// replaces it, and an unknown code falls back to it.
+// The sale (src/lib/offer.ts) applied by default on the Koja pages; a code from a link or the price section replaces it,
+// and an unknown code falls back to it.
 let seed: Discount | null = null;
 
-/** Applies the running offer before the first client render (see OfferDiscount); a code checked later replaces it. */
+/** Applies the running sale before the first client render (see OfferDiscount); a code checked later replaces it. */
 export function seedDiscount(next: Discount) {
-  if (isOfferCode(next.code) && !isOfferRunning()) return;
+  // A page built while the sale was on, opened after its end: regular prices.
+  if (isSaleDiscount(next) && !isOfferRunning(clientPrices())) return;
   seed = next;
   if (!discount && !version) discount = next;
 }
@@ -74,22 +78,8 @@ async function applyStoredCode() {
   let code = "";
   try {
     const params = new URLSearchParams(window.location.search);
-    const fromLink = (params.get("code") || params.get("rabatt") || "").trim();
-    // Ad links still carry the offer's code: once the offer ended or is paused, a link no longer applies it (also in a
-    // tab kept open across the end). Typed into the price section it is kept in sessionStorage and still works.
-    if (isOfferCode(fromLink) && !isOfferRunning()) {
-      if (discount && isOfferCode(discount.code) && discount === seed) set(null);
-      code = (sessionStorage.getItem(KEY) || "").trim();
-      if (isOfferCode(code) && !OFFER_PAUSED) code = "";
-    } else {
-      code = (fromLink || sessionStorage.getItem(KEY) || "").trim();
-      if (isOfferCode(code) && !isOfferRunning() && !OFFER_PAUSED) {
-        sessionStorage.removeItem(KEY);
-        if (discount && isOfferCode(discount.code)) set(null);
-        return;
-      }
-    }
-    // While an offer runs, the earlier public code from old ad links (or kept from an earlier visit) must not undercut it.
+    code = (params.get("code") || params.get("rabatt") || sessionStorage.getItem(KEY) || "").trim();
+    // Codes of earlier public campaigns (old ad links, an earlier visit) would undercut today's prices.
     if (isOldOfferCode(code)) {
       sessionStorage.removeItem(KEY);
       return;
@@ -97,8 +87,6 @@ async function applyStoredCode() {
     if (code) sessionStorage.setItem(KEY, code);
   } catch {}
   if (!code) return;
-  // The offer is already applied from offer.ts; the checkout checks the code with Stripe.
-  if (seed && discount === seed && code.toUpperCase() === seed.code.toUpperCase()) return;
   const v = version;
   try {
     const res = await fetch("/api/license/discount", {
@@ -110,9 +98,9 @@ async function applyStoredCode() {
     const data = res.ok ? await res.json() : null;
     if (version !== v) return;
     if (data) set(data);
-    // Unknown, used up or expired: forget it without a message (back to the offer, if any). Rate limit or server
+    // Unknown, used up or expired: forget it without a message (back to the sale, if any). Rate limit or server
     // trouble: keep it for the next page.
-    else if (res.status < 500 && res.status !== 429) set(seed && code.toUpperCase() !== seed.code.toUpperCase() ? seed : null);
+    else if (res.status < 500 && res.status !== 429) set(seed);
   } catch {}
 }
 
