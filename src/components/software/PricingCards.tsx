@@ -14,6 +14,7 @@ import { useLang } from "@/lib/use-lang";
 import { track, hasTrackingConsent } from "@/lib/track";
 import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
 import DownloadButton from "./DownloadButton";
+import SaleCoupon from "@/components/offer/SaleCoupon";
 
 // The one-time price pays off after this many months of the subscription.
 const breakEven = (lifetimeCents: number, monthlyCents: number) => Math.ceil(lifetimeCents / monthlyCents);
@@ -37,7 +38,6 @@ const de = {
   compare: "Zum Vergleich: Adobe Creative Cloud Pro kostet 77,99 € im Monat, Microsoft 365 Single 99 € im Jahr.",
   compareAsOf: "(Stand November 2026)",
   applied: ["Rabattcode ", " angewendet:"],
-  until: (end: string) => ` bis ${end}`,
   remove: " Entfernen",
   redeemLabel: " Rabattcode einlösen",
   placeholder: "Code eingeben",
@@ -78,7 +78,6 @@ const en: typeof de = {
   compare: "For comparison: Adobe Creative Cloud Pro costs €77.99 a month, Microsoft 365 Single €99 a year.",
   compareAsOf: "(German prices, November 2026)",
   applied: ["Discount code ", " applied:"],
-  until: (end: string) => ` until ${end}`,
   remove: " Remove",
   redeemLabel: " Redeem a discount code",
   placeholder: "Enter code",
@@ -272,10 +271,7 @@ export default function PricingCards({ source }: { source: string }) {
             {discount && sale ? (
               <div className="flex flex-wrap items-center gap-2 border-t border-border pt-3 text-sm" role="status">
                 <Tag size={15} className="shrink-0 text-success" aria-hidden />
-                <span>
-                  <span className="font-semibold">{offerText(lang, cur, prices).label}:</span> {percentText(offerText(lang, cur, prices).percent, lang)}
-                  {offerText(lang, cur, prices).endLong && t.until(offerText(lang, cur, prices).endLong!)}
-                </span>
+                <SaleCoupon lang={lang} label={offerText(lang, cur, prices).label} percent={percentText(offerText(lang, cur, prices).percent, lang)} endLong={offerText(lang, cur, prices).endLong} />
               </div>
             ) : discount ? (
               <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-sm" role="status">

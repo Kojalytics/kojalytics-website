@@ -7,6 +7,7 @@ import { TRIAL_DAYS } from "@/lib/pricing";
 import { BandOfferPrice, BandRegularPrice } from "@/components/offer/BandPrice";
 import { isOfferRunning, offerText, percentText } from "@/lib/offer";
 import { getPrices } from "@/lib/price-store";
+import SaleCoupon from "@/components/offer/SaleCoupon";
 import { currencyFor } from "@/lib/currency";
 import { href, type Lang } from "@/lib/i18n";
 
@@ -22,7 +23,7 @@ const T = {
         <span className="text-highlight">kein&nbsp;Abo</span>.
       </>
     ),
-    applied: "Der Aktionspreis gilt automatisch, ohne Code.",
+    applied: "gilt automatisch, ohne Code",
     see: "Koja Office ansehen",
     trial: `${TRIAL_DAYS} Tage kostenlos testen`,
     facts: (
@@ -43,7 +44,7 @@ const T = {
         <span className="text-highlight">no&nbsp;subscription</span>.
       </>
     ),
-    applied: "The sale price applies automatically, no code needed.",
+    applied: "no code needed",
     see: "See Koja Office",
     trial: `Try it free for ${TRIAL_DAYS} days`,
     facts: (
@@ -98,7 +99,9 @@ export default async function OfferBand({ lang = "de" }: { lang?: Lang }) {
           {running && (
             <div className="offer-live">
               <BandOfferPrice lang={lang} />
-              <p className="mt-5 text-[16px] text-muted">{t.applied}</p>
+              <p className="mt-5 text-[16px] text-muted">
+                <SaleCoupon lang={lang} label={offer.label} /> · {t.applied}
+              </p>
             </div>
           )}
           <div className={over}>
