@@ -22,7 +22,7 @@ export type PriceSettings = {
   /** Since when this state applies (ISO time). */
   since: string;
   /**
-   * A Stripe promotion code the sale runs with (Cyber Week: CYBERWEEK49), or none. Then the site names the code, and
+   * A Stripe promotion code the sale runs with (Cyber Week: CYBER38), or none. Then the site names the code, and
    * Stripe's page shows the standard price with the code taken off; if Stripe doesn't take the code exactly to the sale
    * price, the checkout charges the sale price without it (src/app/api/license/checkout), never the standard price.
    */
@@ -51,12 +51,13 @@ export const DEFAULT_PRICES: PriceSettings = {
 
 /**
  * The Cyber Week sale, switched in code: `on: true` overrides the prices from /admin/preise everywhere (site, browser
- * apps, checkout): 79 € / $79 struck through, 49 € / $49 with the code CYBERWEEK49 applied by itself, no end date.
+ * apps, checkout): 79 € / $79 struck through, 49 € / $49 with the code CYBER38 applied by itself, no end date.
+ * Until 4 Dec 2026 the code was CYBERWEEK49; while the sale is on it still counts as the sale code (src/lib/offer.ts).
  * Switch off with `on: false` (and a deployment): back to the prices from the panel (49 € without a sale).
  */
 export const CYBER_WEEK = {
   on: true,
-  code: "CYBERWEEK49",
+  code: "CYBER38",
   standard: 7900,
   sale: 4900,
   label: "Cyber Week",

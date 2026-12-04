@@ -164,14 +164,14 @@ test('one sale continued across several saves counts from its first day', () => 
 test('Cyber Week: 79 € / $79 struck through, 49 € / $49 charged, −38 %, no end', async () => {
   const { CYBER_WEEK, cyberWeekPrices } = await import('../src/lib/price-settings.ts');
   const p = cyberWeekPrices();
-  assert.equal(p.saleCode, 'CYBERWEEK49');
+  assert.equal(p.saleCode, 'CYBER38');
   assert.equal(p.saleEndsAt, null);
   for (const cur of ['EUR', 'USD']) {
     assert.equal(regularIn(p, cur), 7900);
     assert.equal(chargedIn(p, cur, at('2027-06-01T00:00:00Z')), 4900);
     assert.equal(salePercentIn(p, cur), 38);
   }
-  // The Stripe coupon behind CYBERWEEK49 (37.98 %) takes 79 € exactly to 49 €, as Stripe rounds to the cent.
+  // The Stripe coupon behind CYBER38 (37.98 %, the same coupon as CYBERWEEK49 before) takes 79 € exactly to 49 €, as Stripe rounds to the cent.
   assert.equal(7900 - Math.round((7900 * 37.98) / 100), 4900);
   assert.equal(typeof CYBER_WEEK.on, 'boolean');
 });

@@ -23,14 +23,24 @@ import {
  * would undercut today's prices, so they are refused everywhere: in links, in the price section and in the checkout
  * (findDiscount). Other codes from Stripe (support, partners) keep working, on top of a running sale too.
  */
-export const OLD_OFFER_CODES = ["KOJA50-B7RT", "CYBER49", "CYBERWEEK49"];
-// CYBERWEEK49 is the code of the running Cyber Week sale while CYBER_WEEK is on (src/lib/price-settings.ts).
+export const OLD_OFFER_CODES = ["KOJA50-B7RT", "CYBER49", "CYBERWEEK49", "CYBER38"];
+/**
+ * CYBER38 is the code of the running Cyber Week sale while CYBER_WEEK is on (src/lib/price-settings.ts). CYBERWEEK49,
+ * its code until 4 Dec 2026, still stands for the same sale then (ads and links from before), so it gives 49 € as well.
+ * With CYBER_WEEK off, both are refused like the other old codes.
+ */
+const CYBER_WEEK_FORMER_CODES = ["CYBERWEEK49"];
+const isCyberWeekCode = (code: string) =>
+  CYBER_WEEK.on && (code === CYBER_WEEK.code || CYBER_WEEK_FORMER_CODES.includes(code));
 export const isOldOfferCode = (code: string | null | undefined) =>
-  !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase()) && !(CYBER_WEEK.on && code.trim().toUpperCase() === CYBER_WEEK.code);
+  !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase()) && !isCyberWeekCode(code.trim().toUpperCase());
 
 /** Whether a code is the one the running sale comes with (it is never sent as an extra discount). */
 export const isSaleCode = (code: string | null | undefined, prices: PriceSettings) =>
-  !!code && !!prices.saleCode && code.trim().toUpperCase() === prices.saleCode.toUpperCase();
+  !!code &&
+  !!prices.saleCode &&
+  (code.trim().toUpperCase() === prices.saleCode.toUpperCase() ||
+    (prices.saleCode.toUpperCase() === CYBER_WEEK.code && isCyberWeekCode(code.trim().toUpperCase())));
 
 /** Whether the sale is on at `now` (ms since 1970). */
 export const isOfferRunning = (prices: PriceSettings, now: number = Date.now()) => isSaleOn(prices, now);
