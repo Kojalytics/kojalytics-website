@@ -1,0 +1,267 @@
+{
+  "slug": "indesign-alternative-mac",
+  "navTitle": "InDesign-Alternative für Mac",
+  "h1": "InDesign-Alternative für Mac: Layoutprogramme ohne Adobe-Abo im Vergleich",
+  "metaTitle": "InDesign-Alternative für Mac: Programme im Vergleich",
+  "metaDescription": "Welche InDesign-Alternative für Mac passt zu dir? Affinity, Scribus, Pages und DesignKoja im Vergleich: Preise, IDML, PDF/X und Grenzen, Stand Dezember 2026.",
+  "primaryKeyword": "indesign alternative mac",
+  "updated": "2026-12-04",
+  "readingMinutes": 10,
+  "intro": [
+    "Eine InDesign-Alternative für Mac gibt es kostenlos und zum Kaufen: Affinity und Scribus kosten nichts, Pages ist bei Apple gratis, und die Koja-Apps mit DesignKoja bekommst du für 49 € einmalig oder 19,99 € im Monat. Adobe selbst bietet InDesign nur im Abo an, als Einzel-App ab 25,99 € im Monat im Jahres-Abo. Eine Kaufversion gibt es nicht.",
+    "In diesem Ratgeber vergleichen wir die Layoutprogramme nach Preis, Dateiformaten und Druckausgabe, Stand 4. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du deine InDesign-Dokumente vor dem Umstieg testest, damit du dein Abo erst kündigst, wenn alles passt."
+  ],
+  "sections": [
+    {
+      "id": "kurze-antwort",
+      "h2": "InDesign-Alternative für Mac: die kurze Antwort",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Für die meisten Flyer, Broschüren und Vereinszeitungen brauchst du kein InDesign. Musterseiten, verkettete Textrahmen, Absatzformate und ein druckfertiges PDF können auch andere Programme. Schwierig wird es bei zwei Dingen: wenn du InDesign-Dateien von Kunden oder Agenturen übernehmen musst und wenn deine Druckerei ein bestimmtes PDF-Format verlangt."
+        },
+        {
+          "type": "p",
+          "text": "Diese Wege hast du am Mac ohne Adobe-Abo:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Kostenlos mit Profi-Werkzeugen: Affinity (von Canva) für Mac, Windows und iPad. Layout, Vektor und Bildbearbeitung stecken in einer App, IDML-Dateien lassen sich importieren.",
+            "Kostenlos und quelloffen: Scribus für macOS, Windows und Linux, mit CMYK, Volltonfarben und PDF/X-Export.",
+            "Kostenlos für einfache Layouts: Pages von Apple, mit Seitenlayout-Dokumenten für Poster und Rundschreiben.",
+            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit DesignKoja für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indesign-kosten",
+      "h2": "Was InDesign am Mac kostet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Adobe verkauft InDesign als Einzelprodukt-Abo oder als Teil von Creative Cloud Pro. Im Einzel-Abo sind laut Adobe auch Adobe Express, Adobe Firefly, 100 GB Cloud-Speicher, Adobe Fonts und 25 Credits für generative KI pro Monat enthalten."
+        },
+        {
+          "type": "table",
+          "head": ["Abo", "Preis inkl. MwSt.", "Kündigung"],
+          "rows": [
+            ["InDesign, Jahres-Abo mit monatlicher Abrechnung", "25,99 € pro Monat", "Nach 14 Tagen fallen Gebühren an"],
+            ["InDesign, Jahres-Abo mit Zahlung im Voraus", "311,73 € pro Jahr", "Keine Erstattung nach 14 Tagen"],
+            ["InDesign, Monats-Abo", "38,98 € pro Monat", "Jederzeit ohne Zusatzgebühr"],
+            ["Creative Cloud Pro, Jahres-Abo mit monatlicher Abrechnung", "77,99 € pro Monat (regulärer Preis)", "Nach 14 Tagen fallen Gebühren an"]
+          ],
+          "caption": "Preise laut adobe.com/de, Stand: 4. Dezember 2026. Adobe bietet Creative Cloud Pro zeitweise mit Aktionspreisen für Neukunden an."
+        },
+        {
+          "type": "p",
+          "text": "Aufs Jahr gerechnet zahlst du im Jahres-Abo mit monatlicher Abrechnung 311,88 €, im Monats-Abo 467,76 €. Die kostenlose Testversion läuft laut Adobe 7 Tage und wird danach automatisch in ein kostenpflichtiges Abo umgewandelt, wenn du nicht vorher kündigst."
+        },
+        {
+          "type": "h3",
+          "text": "Das Kleingedruckte bei der Kündigung"
+        },
+        {
+          "type": "p",
+          "text": "Kündigst du innerhalb von 14 Tagen nach der ursprünglichen Bestellung, bekommst du laut Adobes Vertragsbedingungen alle Zahlungen zurück. Kündigst du ein Jahres-Abo mit monatlicher Abrechnung später, wird eine einmalige Gebühr von 50 % des restlichen Vertragswerts fällig. Sind bei 25,99 € im Monat noch 6 Monate offen, sind das rund 78 €. Wie du ohne unnötige Gebühr aus dem Vertrag kommst, erklärt der Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+        }
+      ]
+    },
+    {
+      "id": "vergleich",
+      "h2": "Layoutprogramme für den Mac im Vergleich",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Tabelle zeigt die wichtigsten Programme, mit denen du am Mac ohne Adobe-Abo layouten kannst. Die Kosten über 3 Jahre helfen beim Vergleich mit dem InDesign-Abo."
+        },
+        {
+          "type": "table",
+          "head": ["Programm", "Kosten über 3 Jahre", "Plattformen", "InDesign-Dateien", "Haken"],
+          "rows": [
+            ["Adobe InDesign (Jahres-Abo)", "935,64 €", "macOS, Windows", "Originalformat", "Nur im Abo, Gebühr bei vorzeitiger Kündigung"],
+            ["Affinity (Canva)", "0 €", "macOS, Windows, iPad", "IDML-Import", "Canva-Konto nötig, KI nur mit Canva Premium"],
+            ["Scribus", "0 €", "macOS, Windows, Linux", "Keine Angabe des Herstellers", "Eigene Bedienung, Einarbeitung nötig"],
+            ["Pages (Apple)", "0 €", "macOS, iPadOS, iOS", "Keine Angabe des Herstellers", "Für einfache Layouts gedacht"],
+            ["Koja-Apps mit DesignKoja", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "IDML öffnen und exportieren, INDD experimentell", "Keine deutsche Silbentrennung, kein PDF/X-1a"]
+          ],
+          "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 4. Dezember 2026"
+        },
+        {
+          "type": "p",
+          "text": "Wichtig bei allen Alternativen: InDesign-Dateien lassen sich als IDML öffnen, aber Layout und Umbrüche können abweichen. Schriften, Textfluss und verankerte Objekte kommen je nach Programm und Datei unterschiedlich gut an. Teste deshalb immer mit Kopien deiner eigenen Dokumente."
+        }
+      ]
+    },
+    {
+      "id": "kostenlos",
+      "h2": "Kostenlos: Affinity, Scribus und Pages",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Affinity: Layout, Vektor und Bild in einer App"
+        },
+        {
+          "type": "p",
+          "text": "Affinity gehört zu Canva und ist für Einzelpersonen kostenlos, mit allen Werkzeugen für Layout, Vektor und Pixel. Zum Herunterladen brauchst du ein kostenloses Canva-Konto. Nach der Aktivierung musst du laut Hersteller nicht mehr online sein. Affinity läuft auf macOS, Windows und iPad, ist für Macs mit Apple-Chip optimiert, und die Oberfläche gibt es auf Deutsch."
+        },
+        {
+          "type": "p",
+          "text": "Für Layout bringt Affinity verkettete Textrahmen mit automatischem Textfluss, Textumfluss, Musterseiten, Ligaturen, Initialen und variable Schriften mit. Für den Druck gibt es CMYK, Volltonfarben, Preflight und Beschnitt, dazu Datenzusammenführung aus CSV-Dateien. Laut Canva importiert Affinity IDML-, PSD-, AI-, PDF- und SVG-Dateien. KI-Werkzeuge wie generatives Füllen gibt es nur mit einem kostenpflichtigen Canva-Premium-Abo."
+        },
+        {
+          "type": "h3",
+          "text": "Scribus: frei, quelloffen und druckerfahren"
+        },
+        {
+          "type": "p",
+          "text": "Scribus ist ein freies Layoutprogramm für macOS, Windows und Linux. Die aktuelle stabile Version ist 1.6.7. Für den Mac gibt es eigene Downloads für Apple-Chips (ab macOS 11) und für Intel-Macs (ab macOS 13). Das Dateiformat basiert auf XML, du kannst es also notfalls mit einem Texteditor lesen."
+        },
+        {
+          "type": "p",
+          "text": "Stark ist Scribus bei Farbe und PDF: RGB, CMYK, LAB und Volltonfarben, ein Farbmanagement und fast 200 mitgelieferte Farbpaletten. Laut Projekt war Scribus das erste DTP-Programm mit PDF/X-3-Unterstützung, seit Version 1.6.0 exportiert es auch PDF/X-1a und PDF/X-4. Die Bedienung unterscheidet sich deutlich von InDesign, plane also etwas Einarbeitungszeit ein."
+        },
+        {
+          "type": "h3",
+          "text": "Pages: schon auf dem Mac, für einfache Layouts"
+        },
+        {
+          "type": "p",
+          "text": "Pages ist Apples kostenlose Textverarbeitung. Neben normalen Textdokumenten kannst du laut Apple Seitenlayout-Dokumente anlegen, etwa für Poster und Rundschreiben. Objekte positionierst du frei auf der Seite, Text fließt um Bilder, und Textfelder lassen sich verknüpfen, damit der Text von einem Feld zum nächsten läuft. Mit den Buchvorlagen erstellst du Bücher im EPUB-Format."
+        },
+        {
+          "type": "p",
+          "text": "Für eine Einladung, einen Aushang oder einen schlichten Flyer reicht das oft. Für die Druckvorstufe und für IDML-Dateien aus InDesign ist Pages nicht gedacht: Funktionen wie PDF/X-Export oder IDML-Import nennt Apple nicht."
+        },
+        {
+          "type": "tip",
+          "text": "Frag deine Druckerei vor dem Umstieg, welches PDF sie haben will. Viele nehmen PDF/X-4 an, manche verlangen PDF/X-1a oder eigene Vorgaben. Davon hängt ab, welches Programm für dich in Frage kommt."
+        }
+      ]
+    },
+    {
+      "id": "designkoja",
+      "h2": "DesignKoja: InDesign-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wir bei Kojalytics bieten mit [DesignKoja](/software/design-koja) eine weitere Option an und wollen sie ehrlich einordnen. DesignKoja ist ein Layoutprogramm für macOS und Windows, das sich an der Arbeitsweise von InDesign orientiert: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss."
+        },
+        {
+          "type": "h3",
+          "text": "Was DesignKoja heute kann"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "IDML-Dateien öffnen und wieder als IDML exportieren. INDD-Dateien lassen sich ebenfalls öffnen, IDML ist aber der zuverlässigere Weg.",
+            "PDF/X-4 und PDF/A-2b mit eingebetteten Schriften, CMYK- und Volltonfarben, Beschnitt und Schnittmarken.",
+            "Ein Absatz-Setzer nach Knuth–Plass, der alle Zeilenumbrüche eines Absatzes gemeinsam abwägt, für gleichmäßigere Wortabstände im Blocksatz.",
+            "Tabellen, Grundlinienraster, Tabulatoren und optischer Randausgleich, für lange Dokumente Fußnoten, Querverweise, Index und Bücher.",
+            "Export als bearbeitbares PPTX, als PNG und als EPUB."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Was DesignKoja nicht kann"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Eine automatische Silbentrennung gibt es für fünf Sprachen, Deutsch ist nicht dabei. Die Rechtschreibprüfung kann nur Englisch.",
+            "PDF/X-1a, PDF/X-3 und Adobe-PDF-Vorgaben (.joboptions) sind nicht enthalten, ebenso Separationen beim Drucken.",
+            "InDesign-Skripte und Plug-ins laufen nicht. Bei Tabellen gibt es weniger Optionen als in InDesign.",
+            "Beim IDML-Import gibt es bekannte Fehler, etwa Rahmen, die nicht angezeigt werden, oder Schriften, die als fehlend gemeldet werden. Auf manchen Intel-Macs stürzt die App wegen eines bekannten Grafikfehlers schon beim Start ab."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "design-koja",
+          "text": "Flyer, Broschüren und Magazine auf dem Mac oder PC layouten, mit Musterseiten, Absatzformaten, IDML und PDF/X-4-Export."
+        },
+        {
+          "type": "p",
+          "text": "DesignKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [PhotoKoja](/software/photo-koja) für Bildbearbeitung und [VectorKoja](/software/vector-koja) für Logos und Grafiken. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+        }
+      ]
+    },
+    {
+      "id": "umstieg-testen",
+      "h2": "So testest du eine InDesign-Alternative, bevor du kündigst",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Egal, welches Programm du wählst: Prüfe es mit deinen echten Dokumenten, solange dein InDesign-Abo noch läuft. So gehst du vor:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Wähle zwei, drei typische Dokumente aus, etwa einen Flyer, eine mehrseitige Broschüre und eine Vorlage, die du regelmäßig nutzt.",
+            "Exportiere sie in InDesign als IDML und zusätzlich als PDF, das dir später als Referenz dient.",
+            "Sichere alle verknüpften Bilder und notiere die verwendeten Schriften. Fehlt eine Schrift auf deinem Mac, ersetzt das Programm sie, und Text bricht anders um.",
+            "Öffne die IDML-Datei in der Alternative und vergleiche Seite für Seite mit dem Referenz-PDF: Textfluss, Umbrüche, Schriften, Farben und Bildrahmen.",
+            "Exportiere ein Druck-PDF im Format, das deine Druckerei verlangt, und prüfe Beschnitt, Farben und eingebettete Schriften.",
+            "Kündige dein Adobe-Abo erst, wenn der Test passt, und beachte die Kündigungsgebühr beim Jahres-Abo mit monatlicher Abrechnung."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Arbeitest du täglich mit InDesign-Dateien von Kunden oder Agenturen, die exakt erhalten bleiben müssen, bleib besser bei InDesign. Für eigene Flyer, Broschüren, Vereinszeitungen und Präsentationsmappen reicht eine Alternative oft aus."
+        }
+      ]
+    },
+    {
+      "id": "welches-programm",
+      "h2": "Welche Alternative passt zu dir?",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Du willst nichts bezahlen und viele Werkzeuge in einer App: Affinity, wenn dich das Canva-Konto nicht stört.",
+            "Du willst freie Software und PDF/X-1a für die Druckerei: Scribus.",
+            "Du gestaltest nur ab und zu eine Einladung oder einen Aushang: Pages.",
+            "Du willst IDML öffnen und wieder als IDML weitergeben und brauchst auch Bildbearbeitung, Vektorgrafik und PDF-Werkzeuge: die Koja-Apps mit DesignKoja, wenn du ohne deutsche Silbentrennung auskommst."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kann man InDesign ohne Abo kaufen?",
+      "a": "Nein. Adobe bietet InDesign nur als Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder im Paket Creative Cloud Pro. Eine Kaufversion gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa Affinity, Scribus, Pages oder DesignKoja."
+    },
+    {
+      "q": "Welche InDesign-Alternative für Mac ist kostenlos?",
+      "a": "Affinity, Scribus und Pages sind kostenlos. Affinity braucht ein kostenloses Canva-Konto und bietet Musterseiten, verkettete Textrahmen, CMYK und Beschnitt. Scribus ist freie Software mit PDF/X-Export. Pages von Apple eignet sich für einfache Layouts wie Poster und Rundschreiben."
+    },
+    {
+      "q": "Kann ich InDesign-Dateien am Mac ohne InDesign öffnen?",
+      "a": "Ja, über das Austauschformat IDML. Affinity importiert laut Canva IDML-Dateien, DesignKoja öffnet IDML und exportiert wieder als IDML. INDD-Dateien öffnet DesignKoja experimentell. Layout und Umbrüche können abweichen, besonders wenn Schriften fehlen. Teste mit einer Kopie deiner Datei."
+    },
+    {
+      "q": "Was kostet InDesign im Monat?",
+      "a": "Laut Adobe kostet InDesign 25,99 € pro Monat im Jahres-Abo mit monatlicher Abrechnung, 311,73 € pro Jahr bei Vorauszahlung oder 38,98 € im jederzeit kündbaren Monats-Abo. Alle Preise gelten inklusive MwSt., Stand 4. Dezember 2026."
+    },
+    {
+      "q": "Welche Alternative exportiert PDF/X für die Druckerei?",
+      "a": "Scribus exportiert PDF/X-1a, PDF/X-3 und PDF/X-4. DesignKoja exportiert PDF/X-4 und PDF/A-2b, aber kein PDF/X-1a. Affinity bietet laut Canva druckfertige Ausgabe mit CMYK, Volltonfarben, Preflight und Beschnitt. Frag deine Druckerei, welches Format sie verlangt."
+    },
+    {
+      "q": "Was passiert, wenn ich das InDesign-Jahres-Abo vorzeitig kündige?",
+      "a": "Innerhalb von 14 Tagen nach der Bestellung bekommst du dein Geld vollständig zurück. Danach berechnet Adobe beim Jahres-Abo mit monatlicher Abrechnung eine einmalige Gebühr von 50 % des restlichen Vertragswerts. Bei Vorauszahlung gibt es nach 14 Tagen keine Erstattung."
+    }
+  ],
+  "apps": ["design-koja", "photo-koja", "vector-koja"],
+  "sources": [
+    { "label": "Adobe: InDesign-Abos vergleichen", "url": "https://www.adobe.com/de/products/indesign/plans.html" },
+    { "label": "Adobe: Abo-Arten für InDesign", "url": "https://www.adobe.com/de/plans-fragments/modals/individual/modals-content-rich/indesign/master.modal.html" },
+    { "label": "Adobe: Vertrags- und Kündigungsbedingungen für Abos", "url": "https://www.adobe.com/de/legal/subscription-terms.html" },
+    { "label": "Affinity: Herunterladen und FAQ", "url": "https://www.affinity.studio/get-affinity" },
+    { "label": "Scribus: Projektseite", "url": "https://www.scribus.net/" },
+    { "label": "Scribus: Downloads und Release 1.6.7", "url": "https://wiki.scribus.net/canvas/1.6.7_Release" },
+    { "label": "Apple: Pages – Benutzerhandbuch für Mac", "url": "https://support.apple.com/de-de/guide/pages/welcome/mac" },
+    { "label": "App Store: Pages", "url": "https://apps.apple.com/de/app/pages-erstelle-dokumente/id361309726" }
+  ]
+}
