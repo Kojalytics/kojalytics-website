@@ -4,7 +4,7 @@ import type { Lang } from "@/lib/i18n";
  * The words under a price while a sale from /admin/preise runs, as during Cyber Monday when the offer was a code:
  * Coupon „Cyber Monday“ aktiviert: −21 % (with `percent`), optionally followed by the sale's last day. The name is the
  * one set in the panel; there is nothing to type in, the checkout charges the sale price by itself. A sale with its own
- * Stripe code (`code`, Cyber Week: CYBERWEEK49) names the code instead: Rabattcode CYBERWEEK49 ist aktiv: −38 %.
+ * Stripe code (`code`, Cyber Week: CYBER38) names the code instead: Rabattcode CYBER38 ist aktiv: −38 %.
  */
 const words = {
   de: { coupon: "Coupon", open: "„", close: "“", on: "aktiviert", until: "Aktionspreis bis", code: "Rabattcode", active: "ist aktiv" },

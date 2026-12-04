@@ -181,7 +181,7 @@ export default function AdminPrices() {
       {data?.cyberWeek && (
         <p className="mt-6 border-l-2 border-yellow-600 bg-surface px-3 py-2 text-sm text-foreground" role="status">
           <b>Cyber Week ist an</b> (Schalter <code>CYBER_WEEK</code> in <code>src/lib/price-settings.ts</code>): Seite und Kasse zeigen 79 € / $79
-          durchgestrichen und 49 € / $49 mit dem Rabattcode CYBERWEEK49, ohne Enddatum. Was du hier speicherst, gilt erst, wenn der Schalter
+          durchgestrichen und 49 € / $49 mit dem Rabattcode CYBER38, ohne Enddatum. Was du hier speicherst, gilt erst, wenn der Schalter
           wieder aus ist (<code>on: false</code>, dann neu deployen).
         </p>
       )}
