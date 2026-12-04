@@ -86,8 +86,10 @@ export default async function RootLayout({
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ORGANIZATION_JSON_LD)} />
         <PricesProvider prices={prices}>
-          {children}
+          {/* Before the page in the HTML (it is position: fixed, so the order changes nothing on screen): the dialog a
+              first-time visitor sees arrives with the first bytes instead of after the whole page (LCP). */}
           <Consent />
+          {children}
         </PricesProvider>
       </body>
     </html>

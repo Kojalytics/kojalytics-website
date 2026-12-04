@@ -97,7 +97,7 @@ export default function AfterPurchase({ lang, film = false }: { lang: Lang; film
               controls
               playsInline
               preload="none"
-              poster={`/office/${FILM[lang]}.jpg`}
+              poster={`/office/${FILM[lang]}-poster.webp`}
               width={1920}
               height={1080}
               aria-label={t.film}

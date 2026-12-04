@@ -8,6 +8,16 @@ import MobileBuyHint from "@/components/software/MobileBuyHint";
 import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
 import BoxSpinner from "@/components/office/BoxSpinner";
 import ReplaceGrid from "@/components/home/ReplaceGrid";
+import AppShowcase from "@/components/home/AppShowcase";
+import TrustBar from "@/components/trust/TrustBar";
+import SaleCountdown from "@/components/offer/SaleCountdown";
+import Faq, { faqJsonLd } from "@/components/software/Faq";
+import Link from "next/link";
+import { ArrowUpRight, Lock, MapPin, ShieldCheck } from "lucide-react";
+import { softwareFaq } from "@/lib/software-faq";
+import { shownActivations } from "@/lib/trust-stats";
+import { ARTICLES } from "@/lib/ratgeber";
+import { isOfferRunning, offerText, percentText } from "@/lib/offer";
 import LifetimePrice, { ActiveDiscountNote } from "@/components/software/LifetimePrice";
 import PricingCards from "@/components/software/PricingCards";
 import AfterPurchase from "@/components/software/AfterPurchase";
@@ -16,7 +26,7 @@ import TrackView from "@/components/software/TrackView";
 import Reviews, { Stars } from "@/components/reviews/Reviews";
 import { configured, publishedSummary, type ReviewSummary } from "@/lib/reviews";
 import SectionBar from "@/components/instrument/SectionBar";
-import { appsFor } from "@/lib/apps";
+import { appInk, appsFor } from "@/lib/apps";
 import { TRIAL_DAYS, planText, textPrices } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn, type PriceSettings } from "@/lib/price-settings";
@@ -33,6 +43,41 @@ const de = {
   heroPrice: (price: ReactNode) => <>Einmal <span className="whitespace-nowrap">{price}.</span> Kein Abo.</>,
   heroChips: ["Mac", "Windows", "Bis zu 3 Geräte", "Sofort per E-Mail"],
   heroRating: (avg: string, n: number) => `${avg} von 5 · ${n} Bewertungen`,
+  heroLive: (label: string, percent: string, price: string, regular: string) => `${label} läuft · ${percent} · ${price} statt ${regular}`,
+  heroTrust: ["14 Tage Widerrufsrecht", "Sichere Zahlung über Stripe", "Firma in Hamburg, Support per E-Mail und Telefon"],
+  showLabel: "In Aktion",
+  showMeta: "13 Apps · ein Showreel",
+  showTitle: (
+    <>
+      Sieh dir die Apps <span className="text-highlight">in Aktion</span> an.
+    </>
+  ),
+  showText: "So sehen die Koja-Apps aus: echte Bildschirmfotos der aktuellen Version, in Bewegung gesetzt. Tippe auf eine App, oder lass das Showreel einfach laufen.",
+  faqLabel: "Häufige Fragen",
+  faqMeta: "Kurz beantwortet",
+  faqTitle: (
+    <>
+      Noch <span className="text-highlight">Fragen</span>?
+    </>
+  ),
+  faqMore: "Alle Fragen und Antworten",
+  altLabel: "Alternative ohne Abo",
+  altMeta: "Adobe · Microsoft Office",
+  altTitle: (
+    <>
+      Die Alternative zu Adobe und Microsoft Office, <span className="text-highlight">ohne Abo</span>.
+    </>
+  ),
+  altText: (once: string) => (
+    <>
+      Koja Office ist für alle, die eine Alternative zu Adobe Creative Cloud und Microsoft Office suchen und nicht jeden Monat zahlen wollen: 13
+      Desktop-Apps für Mac und Windows, die offline laufen und gängige Dateien wie .docx, .xlsx, .pptx, .psd und PDF öffnen. Einmal{" "}
+      <span className="whitespace-nowrap">{once}</span> statt Abo. Nicht jede Profi-Funktion der großen Programme ist enthalten; teste die Apps
+      deshalb kostenlos mit deinen eigenen Dateien.
+    </>
+  ),
+  altGuides: "Ratgeber: Alternativen im Vergleich",
+  altAll: "Alle Ratgeber",
   replaceLabel: "Das ersetzt du",
   replaceMeta: "11 Programme · 1 Preis",
   replaceTitle: (
@@ -127,6 +172,41 @@ const en: typeof de = {
   heroPrice: (price: ReactNode) => <><span className="whitespace-nowrap">{price}</span> once. No subscription.</>,
   heroChips: ["Mac", "Windows", "Up to 3 devices", "Instant email delivery"],
   heroRating: (avg: string, n: number) => `${avg} out of 5 · ${n} reviews`,
+  heroLive: (label: string, percent: string, price: string, regular: string) => `${label} is on · ${percent} · ${price} instead of ${regular}`,
+  heroTrust: ["14-day right of withdrawal", "Secure payment through Stripe", "Company in Hamburg, support by email and phone"],
+  showLabel: "In action",
+  showMeta: "13 apps · one showreel",
+  showTitle: (
+    <>
+      See the apps <span className="text-highlight">in action</span>.
+    </>
+  ),
+  showText: "This is what the Koja apps look like: real screenshots of the current version, set in motion. Tap an app, or just let the showreel run.",
+  faqLabel: "FAQ",
+  faqMeta: "Short answers",
+  faqTitle: (
+    <>
+      Any <span className="text-highlight">questions</span>?
+    </>
+  ),
+  faqMore: "All questions and answers",
+  altLabel: "Alternative without a subscription",
+  altMeta: "Adobe · Microsoft Office",
+  altTitle: (
+    <>
+      The alternative to Adobe and Microsoft Office, <span className="text-highlight">no subscription</span>.
+    </>
+  ),
+  altText: (once: string) => (
+    <>
+      Koja Office is for everyone looking for an alternative to Adobe Creative Cloud and Microsoft Office who doesn&apos;t want to pay every month: 13
+      desktop apps for Mac and Windows that work offline and open common files such as .docx, .xlsx, .pptx, .psd and PDF.{" "}
+      <span className="whitespace-nowrap">{once}</span> once instead of a subscription. Not every pro feature of the big programs is included, so
+      try the apps for free with your own files first.
+    </>
+  ),
+  altGuides: "",
+  altAll: "",
   replaceLabel: "What it replaces",
   replaceMeta: "11 programs · 1 price",
   replaceTitle: (
@@ -267,6 +347,22 @@ const productJsonLd = (lang: Lang, reviews: ReviewSummary | null, cur: Currency,
 
 const pad = "px-5 md:px-10";
 
+/** Guides linked from the homepage's "alternative" section, in this order (German only). */
+const GUIDE_SLUGS = [
+  "adobe-alternative",
+  "microsoft-office-alternative",
+  "adobe-alternative-mac",
+  "office-fuer-mac-ohne-abo",
+  "photoshop-ohne-abo",
+  "word-alternative-mac-ohne-abo",
+  "excel-alternative-mac-ohne-abo",
+  "powerpoint-alternative-ohne-abo",
+  "illustrator-alternative-ohne-abo",
+  "indesign-alternative-mac",
+  "lightroom-alternative-ohne-abo",
+];
+const HERO_TRUST_ICONS = [ShieldCheck, Lock, MapPin];
+
 const two = (n: number) => String(n).padStart(2, "0");
 
 /** The Koja Office homepage (/ and /en). */
@@ -285,13 +381,32 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const compare = localizeAll(lang === "de" ? compareDe : compareEn, lang, cur, textPrices(prices));
   // The price comparison quotes the competitors' list prices in the page's currency (src/content/software-compare*.json).
   // Section numbers run on without gaps.
-  const sections = ["replace", "compare", "reviews", "pricing", "after"];
+  const sections = ["replace", "show", "compare", "reviews", "pricing", "after", "faq", "alt"];
   const num = (id: string) => two(sections.indexOf(id) + 1);
+  // Counted from the licence database; null until there are enough to show (src/lib/trust-stats.ts).
+  const activations = await shownActivations();
+  // The six questions buyers ask before paying, from the full list on /fragen (same order in both languages).
+  const allFaq = softwareFaq(lang, cur, prices);
+  const faq = [3, 1, 4, 6, 5, 7].map((i) => allFaq[i]).filter(Boolean);
+  const offer = isOfferRunning(prices) ? offerText(lang, cur, prices) : null;
+  // The guides that compare alternatives, most general first; a guide that doesn't exist (yet) is simply left out.
+  const guides = GUIDE_SLUGS.map((slug) => ARTICLES.find((a) => a.slug === slug)).filter((a) => !!a);
+  const showcase = APPS.filter((a) => a.demo).map((a) => ({
+    slug: a.slug,
+    name: a.name,
+    kind: a.kind,
+    benefit: a.benefit,
+    ink: appInk(a.color),
+    src: a.demo!.src,
+    poster: a.demo!.poster,
+    href: href(lang, `/software/${a.slug}`),
+  }));
 
   return (
     <>
       <OfferDiscount currency={cur}>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(productJsonLd(lang, reviews, cur, prices))} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(faq))} />
         <TrackView name={lang === "de" ? "software" : "software-en"} />
         <Navigation cta="buy" />
 
@@ -302,7 +417,13 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             <div aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(900px_700px_at_50%_40%,#000_25%,transparent_80%)]" />
             <div className="relative mx-auto grid max-w-[1440px] items-center gap-8 px-5 pb-12 pt-8 md:px-10 lg:min-h-[calc(100svh-3rem)] lg:grid-cols-[1.25fr_0.75fr] lg:py-12">
               <div>
-                <h1 className="display text-[clamp(2.3rem,6vw,4.6rem)] leading-[0.95]">
+                {offer && (
+                  <p className="offer-live rise-in mb-5 inline-flex items-center gap-2.5 border border-white/20 bg-white/[0.06] px-3 py-1.5 text-[14px] font-semibold [--i:0]">
+                    <span aria-hidden className="live-dot" />
+                    {t.heroLive(offer.label, percentText(offer.percent, lang), offer.price, offer.regular)}
+                  </p>
+                )}
+                <h1 className="display rise-in text-[clamp(2.3rem,6vw,4.6rem)] leading-[0.95] [--i:1]">
                   {t.heroReplaces}
                   <span className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3 text-[clamp(1.25rem,2.6vw,2.1rem)] leading-tight">
                     <span className="inline-flex items-center gap-3 whitespace-nowrap">
@@ -322,15 +443,16 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                   </span>
                   <span className="mt-5 block text-[clamp(1.9rem,4.6vw,3.6rem)] text-[#b9b3ff]">{t.heroPrice(<LifetimePrice />)}</span>
                 </h1>
-                <ul className="mt-6 flex flex-wrap gap-2">
+                <ul className="rise-in mt-6 flex flex-wrap gap-2 [--i:2]">
                   {t.heroChips.map((c) => (
                     <li key={c} className="border border-white/20 bg-white/[0.06] px-3 py-1.5 text-[14px] font-semibold">
                       {c}
                     </li>
                   ))}
                 </ul>
-                <div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-                  <BuyButton source="software-hero" />
+                <SaleCountdown dark className="rise-in mt-7 [--i:3]" />
+                <div className="rise-in mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row [--i:3]">
+                  <BuyButton source="software-hero" className="cta-shine" />
                   <WebTestButton className="!border-white/30" />
                 </div>
                 <div className="text-left [&_.text-muted]:!text-white/70 [&_p]:!justify-start">
@@ -344,6 +466,18 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     {t.heroRating(reviews.average.toLocaleString(lang === "de" ? "de-DE" : "en-US"), reviews.count)}
                   </a>
                 )}
+                {/* What makes paying safe, right where the decision is made (details in "Nach dem Kauf") */}
+                <ul className="rise-in mt-6 grid gap-2.5 text-[14.5px] text-white/85 sm:grid-cols-[auto_auto] sm:justify-start sm:gap-x-7 [--i:4]">
+                  {t.heroTrust.map((line, i) => {
+                    const Icon = HERO_TRUST_ICONS[i];
+                    return (
+                      <li key={line} className="flex items-center gap-2.5">
+                        <Icon size={17} strokeWidth={2.2} className="shrink-0 text-[#7ee2a1]" aria-hidden />
+                        {line}
+                      </li>
+                    );
+                  })}
+                </ul>
                 <MobileBuyHint source="software-hero-phone" dark />
               </div>
               {/* The box as a real 3D object: sharp artwork planes, server-rendered, swaying by CSS; a drag turns it all the way round */}
@@ -364,6 +498,9 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             </div>
           </section>
 
+          {/* The offer in figures: rating, activations (live counts), withdrawal period, devices */}
+          <TrustBar lang={lang} reviews={reviews} activations={activations} />
+
           {/* What it replaces: each Adobe / Microsoft program next to its Koja app (the core message of the ads) */}
           <section id="apps" className="rail scroll-mt-12">
             <SectionBar index={num("replace")} label={t.replaceLabel} meta={t.replaceMeta} />
@@ -382,7 +519,25 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             </div>
           </section>
 
-          {/* 02 Price comparison */}
+          {/* The apps moving: the demo loops of the app pages as one showreel */}
+          <section id="in-aktion" className="rail crosshairs scroll-mt-12">
+            <SectionBar index={num("show")} label={t.showLabel} meta={t.showMeta} />
+            <div className={`py-14 md:py-20 ${pad}`}>
+              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
+                {t.showTitle}
+              </h2>
+              <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted" data-reveal>
+                {t.showText}
+              </p>
+            </div>
+            <AppShowcase apps={showcase} lang={lang} />
+            <div className={`flex flex-col gap-3 border-t border-border py-8 sm:flex-row ${pad}`}>
+              <BuyButton source="software-showreel" />
+              <WebTestButton label={t.webApps} />
+            </div>
+          </section>
+
+          {/* Price comparison */}
           <section className="rail crosshairs">
             <SectionBar index={num("compare")} label={t.s2Label} meta={t.s2Meta} />
             <div className={`py-14 md:py-20 ${pad}`}>
@@ -433,7 +588,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             <Reviews lang={lang} initial={reviews} />
           </section>
 
-          {/* 03 Pricing */}
+          {/* Pricing */}
           <section id="preise" className="rail crosshairs scroll-mt-12">
             <SectionBar index={num("pricing")} label={t.s3Label} meta={t.s3Meta} />
             <div className={`py-14 md:py-20 ${pad}`}>
@@ -463,6 +618,59 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <AfterPurchase lang={lang} film />
               </div>
             </div>
+          </section>
+
+          {/* The questions buyers ask before paying; the full list lives on /fragen */}
+          <section id="fragen" className="rail crosshairs scroll-mt-12">
+            <SectionBar index={num("faq")} label={t.faqLabel} meta={t.faqMeta} />
+            <div className={`py-14 md:py-20 ${pad}`}>
+              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
+                {t.faqTitle}
+              </h2>
+              <div className="mt-10" data-reveal>
+                <Faq items={faq} />
+              </div>
+              <Link href={href(lang, "/fragen")} className="link-hud mt-8">
+                {t.faqMore} <ArrowUpRight size={14} aria-hidden />
+              </Link>
+            </div>
+          </section>
+
+          {/* What people search for, said plainly, with the guides that compare the alternatives; then the last buy button */}
+          <section id="alternative" className="rail crosshairs scroll-mt-12">
+            <SectionBar index={num("alt")} label={t.altLabel} meta={t.altMeta} />
+            <div className={`py-14 md:py-20 ${pad}`}>
+              <h2 className="display max-w-4xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
+                {t.altTitle}
+              </h2>
+              <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted" data-reveal>
+                {t.altText(once)}
+              </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row" data-reveal>
+                <BuyButton source="software-final" />
+                <WebTestButton label={t.webApps} />
+              </div>
+            </div>
+            {lang === "de" && guides.length > 0 && (
+              <>
+                <p className={`hud border-t border-border py-4 ${pad}`}>{t.altGuides}</p>
+                <ul className="cells grid-cols-1 border-y border-border sm:grid-cols-2 lg:grid-cols-3">
+                  {guides.map((a, i) => (
+                    <li key={a.slug} data-reveal style={{ ["--i" as string]: i % 3 }}>
+                      <Link href={`/ratgeber/${a.slug}`} prefetch={false} className="group flex min-h-[72px] items-center justify-between gap-4 px-5 py-4 md:px-8">
+                        <span className="text-[16px] font-semibold leading-snug group-hover:text-accent">{a.navTitle}</span>
+                        <ArrowUpRight size={16} className="shrink-0 text-faint group-hover:text-accent" aria-hidden />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                <div className={`py-6 ${pad}`}>
+                  <Link href="/ratgeber" className="link-hud">
+                    {t.altAll} <ArrowUpRight size={14} aria-hidden />
+                  </Link>
+                </div>
+              </>
+            )}
           </section>
 
         </main>

@@ -65,6 +65,30 @@
    "published": "2026-12-04"
   },
   {
+   "slug": "adobe-alternative",
+   "keyword": "alternative zu adobe",
+   "apps": [
+    "photo-koja",
+    "vector-koja",
+    "design-koja",
+    "film-koja",
+    "pdf-koja"
+   ],
+   "done": false,
+   "published": null
+  },
+  {
+   "slug": "microsoft-office-alternative",
+   "keyword": "alternative zu microsoft office",
+   "apps": [
+    "word-koja",
+    "grid-koja",
+    "deck-koja"
+   ],
+   "done": false,
+   "published": null
+  },
+  {
    "slug": "premiere-pro-alternative-ohne-abo",
    "keyword": "premiere pro alternative ohne abo",
    "apps": [
