@@ -1,6 +1,6 @@
 import type { Lang } from "@/lib/i18n";
 import { money, planCents, type Currency } from "@/lib/currency";
-import { BASE_LIFETIME, type PriceSettings } from "@/lib/price-settings";
+import { BASE_LIFETIME, isSaleOn, type PriceSettings } from "@/lib/price-settings";
 
 export const TRIAL_DAYS = 3;
 
@@ -31,6 +31,14 @@ export function planText(plan: Plan, lang: Lang, cur: Currency, prices: PriceSet
   if (cur === "EUR" && cents === (plan === "lifetime" ? BASE_LIFETIME.EUR : PLANS.monthly.cents)) return { ...words, cents };
   return { ...words, cents, label: money(cents, cur, lang) };
 }
+
+/**
+ * The prices as running text names them ("$49 once", the price comparison, the meta description): while a sale is on,
+ * the sale price is the price, so the text matches the ads and the checkout. The struck-through regular price stays
+ * where it is shown as such (LifetimePrice, BandPrice, Navigation), which read `prices` itself.
+ */
+export const textPrices = (prices: PriceSettings, now: number = Date.now()): PriceSettings =>
+  isSaleOn(prices, now) ? { ...prices, standard: prices.sale!, sale: null } : prices;
 
 // The release files on GitHub. Visitors and e-mails only see the DOWNLOAD_PATH addresses: our server fetches the file
 // from GitHub and streams it under kojalytics.com (src/app/download/[platform]/route.ts).

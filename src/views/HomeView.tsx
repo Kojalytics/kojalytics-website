@@ -17,7 +17,7 @@ import Reviews, { Stars } from "@/components/reviews/Reviews";
 import { configured, publishedSummary, type ReviewSummary } from "@/lib/reviews";
 import SectionBar from "@/components/instrument/SectionBar";
 import { appsFor } from "@/lib/apps";
-import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { TRIAL_DAYS, planText, textPrices } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn, type PriceSettings } from "@/lib/price-settings";
 import { SITE_URL, jsonLd } from "@/lib/site";
@@ -279,9 +279,10 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const prices = await getPrices();
   const APPS = appsFor(lang, cur, prices);
   const monthly = planText("monthly", lang, cur, prices).label;
-  const once = planText("lifetime", lang, cur, prices).label;
-  // Koja's own prices in it at the prices from /admin/preise.
-  const compare = localizeAll(lang === "de" ? compareDe : compareEn, lang, cur, prices);
+  // In running text the price a buyer pays today: the sale price while a sale is on (textPrices).
+  const once = planText("lifetime", lang, cur, textPrices(prices)).label;
+  // Koja's own prices in it at the prices from /admin/preise, the sale price while a sale is on.
+  const compare = localizeAll(lang === "de" ? compareDe : compareEn, lang, cur, textPrices(prices));
   // The price comparison quotes the competitors' list prices in the page's currency (src/content/software-compare*.json).
   // Section numbers run on without gaps.
   const sections = ["replace", "compare", "reviews", "pricing", "after"];
