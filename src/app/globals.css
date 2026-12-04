@@ -999,3 +999,59 @@ html:not([data-offer-over]) .offer-over {
     border-color: rgba(255, 255, 255, 0.1);
   }
 }
+
+/*
+ * Homepage motion (owner request, Dec 2026). CSS only, transform and opacity, off with reduced motion.
+ * .live-dot: the pulsing dot in front of a running sale. .cta-shine: one slow light sweep across the hero's buy button.
+ */
+.live-dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #46d27a;
+  flex: none;
+}
+.cta-shine {
+  position: relative;
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .live-dot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: inherit;
+    animation: live-pulse 1.8s ease-out infinite;
+  }
+  .cta-shine::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 40%;
+    background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+    transform: translateX(-120%);
+    animation: cta-shine 4.5s ease-in-out 1.6s infinite;
+    pointer-events: none;
+  }
+}
+@keyframes live-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+@keyframes cta-shine {
+  0%,
+  70% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(370%);
+  }
+}

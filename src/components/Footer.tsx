@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Facebook, Instagram, Youtube } from "lucide-react";
 import { appsFor } from "@/lib/apps";
 import { ARTICLES } from "@/lib/ratgeber";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
@@ -6,6 +7,22 @@ import SectionBar from "@/components/instrument/SectionBar";
 import { Logo } from "@/components/Navigation";
 import OfferBand from "@/components/offer/OfferBand";
 import { href, type Lang } from "@/lib/i18n";
+import { SOCIAL, type SocialId } from "@/lib/site";
+
+// The channels' marks in the site's line-icon style, 18px in a 44px square link. lucide has no TikTok mark: its
+// note shape is drawn here with the same stroke.
+const TikTok = () => (
+  <svg viewBox="0 0 24 24" width={18} height={18} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5" />
+    <path d="M14 4c.3 2.6 1.9 4.2 4.5 4.5" />
+  </svg>
+);
+const SOCIAL_ICON: Record<SocialId, React.ReactNode> = {
+  facebook: <Facebook size={18} aria-hidden />,
+  instagram: <Instagram size={18} aria-hidden />,
+  tiktok: <TikTok />,
+  youtube: <Youtube size={18} aria-hidden />,
+};
 
 // Links by their German address; href() turns them into the English ones.
 const T = {
@@ -32,6 +49,8 @@ const T = {
     helpTitle: "Hilfe & Recht",
     note: "Koja Office ist ein Angebot von Kojalytics. Genannte Produktnamen anderer Unternehmen sind Marken ihrer Inhaber.",
     other: { href: "/en", label: "English version" },
+    follow: "Kojalytics auf",
+    pay: "Sichere Zahlung über Stripe: Karte, PayPal oder Klarna. 14 Tage Widerrufsrecht.",
   },
   en: {
     office: [
@@ -56,6 +75,8 @@ const T = {
     helpTitle: "Help & legal",
     note: "Koja Office is offered by Kojalytics. Product names of other companies are trademarks of their owners.",
     other: { href: "/", label: "Deutsche Version" },
+    follow: "Kojalytics on",
+    pay: "Secure payment through Stripe: card, PayPal or Klarna. 14-day right of withdrawal.",
   },
 };
 
@@ -83,6 +104,25 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
               <a href="mailto:support@kojalytics.com" className="hud mt-6 block hover:text-foreground">
                 support@kojalytics.com
               </a>
+              {/* The official channels (src/lib/site.ts); new tab, so the shop stays open */}
+              {SOCIAL.length > 0 && (
+                <ul className="mt-6 flex flex-wrap gap-2">
+                  {SOCIAL.map((c) => (
+                    <li key={c.id}>
+                      <a
+                        href={c.url}
+                        target="_blank"
+                        rel="noopener me"
+                        aria-label={`${t.follow} ${c.label}`}
+                        title={`${t.follow} ${c.label}`}
+                        className="grid h-11 w-11 place-items-center border border-border-strong text-foreground transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+                      >
+                        {SOCIAL_ICON[c.id]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
 
             {!legalOnly && (
@@ -156,7 +196,10 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
 
           <div className="flex flex-col gap-3 px-5 py-6 text-xs leading-relaxed text-muted md:flex-row md:justify-between md:px-10">
             <p className="hud">&copy; {new Date().getFullYear()} Kojalytics</p>
-            <p className="max-w-2xl md:text-right">{t.note}</p>
+            <p className="max-w-2xl md:text-right">
+              {!legalOnly && <>{t.pay} </>}
+              {t.note}
+            </p>
           </div>
         </div>
       </footer>
