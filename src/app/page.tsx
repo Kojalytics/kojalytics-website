@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import HomeView from "@/views/HomeView";
 import { OG_BASE } from "@/lib/site";
 import { alternates } from "@/lib/i18n";
-import { planText } from "@/lib/pricing";
+import { planText, textPrices } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 
 // Rebuilt at least hourly and right after the admin changes a review (src/app/api/admin/reviews).
 export const revalidate = 3600;
 
 export async function generateMetadata(): Promise<Metadata> {
-  // The regular one-time price from /admin/preise.
-  const once = planText("lifetime", "de", "EUR", await getPrices()).label;
+  // The one-time price a buyer pays today (the sale price while a sale is on), as in the ads.
+  const once = planText("lifetime", "de", "EUR", textPrices(await getPrices())).label;
   return {
   title: { absolute: "Koja Office 2026: 13 Apps für Mac & Windows ohne Abo | Kojalytics" },
   description:
