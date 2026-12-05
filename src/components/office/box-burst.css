@@ -1,0 +1,324 @@
+/*
+ * The show around the Koja Office box (src/components/office/BoxBurst.tsx). Timeline after .is-on is set (--t0 is
+ * the moment of the flash):
+ *   0.0 s  the marks of the replaced programs appear on a circle and wander round the box, upright and slowly
+ *          enough to be recognised (about 1.8 s), then spiral into it
+ *   --t0   the box gulps, a flash and a shock ring; the 13 app icons burst out of the box onto their orbit
+ *   then   the icons orbit for good (one round in --T), paused while the box is off screen (.is-live missing),
+ *          while the pointer is on an icon, or after a tap on one (.is-held)
+ * Only transform and opacity are animated. --w is the width of the box's front (as in kbox.css).
+ */
+.bb {
+  --w: 200px;
+  --T: 30s;
+  --t0: 3s;
+  /* Half the height of the orbit, the size of an icon, the tilt of the orbit, where its centre sits on the box. */
+  --ry: calc(var(--w) * 0.36);
+  --s: clamp(30px, calc(var(--w) * 0.14), 46px);
+  --tilt: -9deg;
+  --c: 57%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: calc(var(--w) * 1.95);
+}
+.bb-box {
+  position: relative;
+  z-index: 2;
+}
+
+/* The orbit, twice: .bb-back shows only what is above its centre line (behind the box), .bb-front what is below. */
+.bb-layer {
+  position: absolute;
+  /* A little wider than the stage, so a name beside an icon at the far left or right is not cut. */
+  left: -8%;
+  right: -8%;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transform: rotate(var(--tilt)) scale(0);
+}
+.bb-back {
+  top: -25%;
+  height: calc(var(--c) + 25%);
+  z-index: 1;
+  transform-origin: 50% 100%;
+}
+.bb-front {
+  top: var(--c);
+  bottom: -25%;
+  z-index: 3;
+  transform-origin: 50% 0;
+}
+/* Left and right: a sine from one side of the stage to the other (the easing is a sine's). */
+.bb-orb {
+  position: absolute;
+  left: 6.9%;
+  right: 6.9%;
+  height: 0;
+  animation: bb-x calc(var(--T) / 2) cubic-bezier(0.37, 0, 0.63, 1) calc(var(--p) * var(--T) * -1) infinite alternate paused;
+}
+.bb-back .bb-orb {
+  bottom: 0;
+}
+.bb-front .bb-orb {
+  top: 0;
+}
+/* Up and down, a quarter round ahead: together an ellipse. Nearer (lower) is larger. */
+.bb-y {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 0;
+  height: 0;
+  animation: bb-y calc(var(--T) / 2) cubic-bezier(0.37, 0, 0.63, 1) calc(var(--p) * var(--T) * -1 - var(--T) / 4) infinite alternate paused;
+}
+/* The icon is a link to its app page (upright against the tilt of the orbit), with a larger area to hit. */
+.bb-app {
+  position: absolute;
+  left: calc(var(--s) / -2);
+  top: calc(var(--s) / -2);
+  display: block;
+  width: var(--s);
+  height: var(--s);
+  pointer-events: auto;
+  transform: rotate(calc(var(--tilt) * -1));
+  -webkit-tap-highlight-color: transparent;
+}
+.bb-app::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+}
+.bb-app img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  border-radius: 22%;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease;
+}
+/* The app's name: under the icon in front of the box, above it behind the box (each stays inside its half). */
+.bb-name {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 7px);
+  padding: 4px 8px;
+  background: #fff;
+  color: #0e0e10;
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-50%, -4px);
+  transition:
+    opacity 0.15s ease,
+    transform 0.15s ease;
+  pointer-events: none;
+}
+.bb-back .bb-name {
+  top: auto;
+  bottom: calc(100% + 7px);
+}
+.bb-app.is-sel .bb-name {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.bb-app.is-sel img {
+  transform: scale(1.18);
+}
+/* Second tap opens the app page: the name says so. */
+.bb-app.is-sel .bb-name::after {
+  content: " \2197";
+}
+.bb.is-live .bb-orb,
+.bb.is-live .bb-y {
+  animation-play-state: running;
+}
+.bb.is-held .bb-orb,
+.bb.is-held .bb-y {
+  animation-play-state: paused;
+}
+@media (hover: hover) {
+  .bb:has(.bb-app:hover) .bb-orb,
+  .bb:has(.bb-app:hover) .bb-y {
+    animation-play-state: paused;
+  }
+  .bb-app:hover .bb-name {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  .bb-app:hover img {
+    transform: scale(1.18);
+  }
+}
+.bb.is-on .bb-layer {
+  animation: bb-burst 0.95s cubic-bezier(0.2, 1.5, 0.4, 1) calc(var(--t0) + 0.1s) both;
+}
+
+/* The marks: each on its own spoke (--a). The spoke turns, slowly at first; the mark stays upright (it turns back by
+   what the spoke has turned: both keyframes share their stops and run linearly) and at last slides into the centre. */
+.bb-mark {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  z-index: 4;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  transform: rotate(var(--a));
+}
+.bb-mark > * {
+  --ms: calc(var(--s) * 1.25);
+  position: absolute;
+  left: calc(var(--ms) / -2);
+  top: calc(var(--ms) / -2);
+  width: var(--ms);
+  height: var(--ms);
+  max-width: none;
+  opacity: 0;
+}
+.bb-ms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  padding: 8%;
+}
+.bb.is-on .bb-mark {
+  animation: bb-spoke var(--t0) linear both;
+}
+.bb.is-on .bb-mark > * {
+  animation: bb-suck var(--t0) linear both;
+}
+
+.bb-flash,
+.bb-shock {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  z-index: 4;
+  width: calc(var(--w) * 1.2);
+  height: calc(var(--w) * 1.2);
+  margin: calc(var(--w) * -0.6) 0 0 calc(var(--w) * -0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+}
+.bb-flash {
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.95), rgba(185, 179, 255, 0.6) 38%, rgba(120, 110, 255, 0) 72%);
+}
+.bb-shock {
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+.bb.is-on .bb-flash {
+  animation: bb-flash 0.75s ease-out var(--t0) both;
+}
+.bb.is-on .bb-shock {
+  animation: bb-flash 0.9s cubic-bezier(0.2, 0.7, 0.3, 1) calc(var(--t0) + 0.05s) both;
+}
+.bb.is-on .bb-box {
+  animation: bb-gulp 0.75s ease-out calc(var(--t0) - 0.15s) both;
+}
+
+@keyframes bb-x {
+  from {
+    transform: translateX(-43%);
+  }
+  to {
+    transform: translateX(43%);
+  }
+}
+@keyframes bb-y {
+  from {
+    transform: translateY(calc(var(--ry) * -1)) scale(0.72);
+  }
+  to {
+    transform: translateY(var(--ry)) scale(1.12);
+  }
+}
+@keyframes bb-burst {
+  0% {
+    opacity: 0;
+    transform: rotate(var(--tilt)) scale(0);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(var(--tilt)) scale(1);
+  }
+}
+/* 0–66 %: a third of a round at walking pace; 66–100 %: the spiral into the box. */
+@keyframes bb-spoke {
+  0% {
+    transform: rotate(var(--a));
+  }
+  66% {
+    transform: rotate(calc(var(--a) + 120deg));
+  }
+  100% {
+    transform: rotate(calc(var(--a) + 420deg));
+  }
+}
+@keyframes bb-suck {
+  0% {
+    opacity: 0;
+    transform: translateX(calc(var(--w) * 0.84)) rotate(calc(var(--a) * -1)) scale(0.5);
+  }
+  9% {
+    opacity: 1;
+    transform: translateX(calc(var(--w) * 0.84)) rotate(calc(var(--a) * -1 - 16.4deg)) scale(1);
+  }
+  66% {
+    opacity: 1;
+    transform: translateX(calc(var(--w) * 0.8)) rotate(calc(var(--a) * -1 - 120deg)) scale(1);
+  }
+  93% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(0) rotate(calc(var(--a) * -1 - 420deg)) scale(0.12);
+  }
+}
+@keyframes bb-flash {
+  0% {
+    opacity: 0;
+    transform: scale(0.1);
+  }
+  22% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+@keyframes bb-gulp {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(0.93);
+  }
+  62% {
+    transform: scale(1.07);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bb-layer,
+  .bb-mark,
+  .bb-flash,
+  .bb-shock {
+    display: none;
+  }
+  .bb.is-on .bb-box {
+    animation: none;
+  }
+}
