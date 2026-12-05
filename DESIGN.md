@@ -145,7 +145,7 @@ Geist Mono (`font-mono`, `.hud`).
   and "Alternative ohne Abo" (the search phrase as h2, the last buy button, links to the comparison guides).
 - `<Consent />` is rendered before the page in layout.tsx so the dialog arrives with the first bytes (LCP).
 - `<SectionStack />` (src/components/instrument, homepage only): the chapters as two small piles on the right edge, read
-  ones under the header, coming ones at the bottom, three each at most, display face, grey with a white halo. Up only
+  ones and the current one (dark, accent dash) under the header, coming ones at the bottom, three each at most, display face, grey with a white halo. Up only
   while scrolling, gone about a second after, never over the dark first screen. Decoration (aria-hidden); touch screens
   let every tap through.
 - `<BoxBurst />` (src/components/office, around the hero box): the marks of the replaced programs spiral into the box,

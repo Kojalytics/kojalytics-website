@@ -2,14 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 
-/** How many chapters each pile shows at most (the ones nearest to the reader). */
+/** How many chapters each pile shows at most (the ones nearest to the reader); the top pile also ends with the current one. */
 const SHOWN = 3;
 
 /**
  * The chapter piles on the right edge: while the page scrolls, the chapters already read stand as a small pile under
- * the header, the ones still to come as a pile at the bottom; the chapter being read is in neither (its heading is on
- * screen). Each chapter moves from the bottom pile to the top one as it is passed. The piles appear while scrolling
- * and fade out about a second after it stops, and they stay away on the dark first screen.
+ * the header, ending with the chapter being read (dark, with an accent dash: "you are here"); the ones still to come
+ * stand as a pile at the bottom. Each chapter moves from the bottom pile to the top one as it is reached. The piles
+ * appear while scrolling and fade out about a second after it stops, and they stay away on the dark first screen.
  *
  * Decoration, not navigation (aria-hidden, no tab stops): the header menu links the same anchors. On touch screens the
  * piles let every tap through; with a mouse a chapter can be clicked. Only `opacity` and the list contents change.
@@ -54,11 +54,12 @@ export default function SectionStack({ items }: { items: { id: string; label: st
     };
   }, [items]);
 
-  const passed = items.slice(Math.max(0, current - SHOWN), current);
+  const passed = items.slice(Math.max(0, current - (SHOWN - 1)), current + 1);
   const coming = items.slice(current + 1, current + 1 + SHOWN);
+  const here = items[current]?.id;
   const pile = (list: typeof items) =>
     list.map((s) => (
-      <li key={s.id}>
+      <li key={s.id} className={s.id === here ? "is-here" : undefined}>
         <a href={`#${s.id}`} tabIndex={-1}>
           {s.label}
         </a>

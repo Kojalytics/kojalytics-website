@@ -1057,8 +1057,8 @@ html:not([data-offer-over]) .offer-over {
 }
 
 /*
- * The chapter piles on the right edge (src/components/instrument/SectionStack.tsx): chapters read on top, chapters to
- * come at the bottom, in the display face, small and grey with a white halo so they stay readable over any content.
+ * The chapter piles on the right edge (src/components/instrument/SectionStack.tsx): chapters read and the current one
+ * on top, chapters to come at the bottom, in the display face, small and grey with a white halo so they stay readable over any content.
  * Shown only while scrolling ([data-on]), never over the dark first screen ([data-first]).
  */
 .kj-stack {
@@ -1112,6 +1112,24 @@ html:not([data-offer-over]) .offer-over {
   color: inherit;
   text-decoration: none;
 }
+/* The chapter being read: dark, a little larger, an accent dash in front. */
+.kj-stack li.is-here {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--color-foreground);
+}
+.kj-stack li.is-here::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 2px;
+  margin-right: 7px;
+  vertical-align: 0.3em;
+  background: var(--color-accent);
+  box-shadow:
+    0 0 4px #fff,
+    0 0 8px #fff;
+}
 @keyframes kj-stack-in {
   from {
     opacity: 0;
@@ -1121,6 +1139,9 @@ html:not([data-offer-over]) .offer-over {
 @media (min-width: 768px) {
   .kj-stack li {
     font-size: 14px;
+  }
+  .kj-stack li.is-here {
+    font-size: 16px;
   }
   .kj-stack ol {
     right: 18px;
@@ -1145,4 +1166,13 @@ html:not([data-offer-over]) .offer-over {
   .kj-stack li {
     animation: none;
   }
+}
+
+/* The price in the homepage hero (dark stage): sale yellow with a soft glow, the struck price light enough to read. */
+.hero-price .text-highlight {
+  color: #ffd84d;
+  text-shadow: 0 0 28px rgba(255, 216, 77, 0.35);
+}
+.hero-price s {
+  color: rgba(255, 255, 255, 0.55);
 }
