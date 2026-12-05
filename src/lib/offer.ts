@@ -10,6 +10,7 @@ import {
   salePercentIn,
   type PriceSettings,
   CYBER_WEEK,
+  cyberWeekRunning,
 } from "@/lib/price-settings";
 
 /**
@@ -31,7 +32,7 @@ export const OLD_OFFER_CODES = ["KOJA50-B7RT", "CYBER49", "CYBERWEEK49", "CYBER3
  */
 const CYBER_WEEK_FORMER_CODES = ["CYBERWEEK49"];
 const isCyberWeekCode = (code: string) =>
-  CYBER_WEEK.on && (code === CYBER_WEEK.code || CYBER_WEEK_FORMER_CODES.includes(code));
+  cyberWeekRunning() && (code === CYBER_WEEK.code || CYBER_WEEK_FORMER_CODES.includes(code));
 export const isOldOfferCode = (code: string | null | undefined) =>
   !!code && OLD_OFFER_CODES.includes(code.trim().toUpperCase()) && !isCyberWeekCode(code.trim().toUpperCase());
 

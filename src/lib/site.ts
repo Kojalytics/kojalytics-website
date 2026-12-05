@@ -7,6 +7,19 @@ export const OG_BASE = { siteName: SITE_NAME, locale: "de_DE", type: "website" a
 /** Share image for pages without their own; pages that set `openGraph` must list it again (Next replaces, not merges). */
 export const DEFAULT_OG_IMAGE = { url: "/og/software.jpg", width: 1200, height: 630, alt: "Koja Office auf dem Mac" };
 
+/**
+ * The official social channels, shown in the footer (Footer.tsx) and listed as `sameAs` for search engines.
+ * A channel without a URL is left out everywhere: add the address here and it appears on every page.
+ */
+export type SocialId = "facebook" | "instagram" | "tiktok" | "youtube";
+const SOCIAL_ALL: { id: SocialId; label: string; url: string }[] = [
+  { id: "facebook", label: "Facebook", url: "https://www.facebook.com/profile.php?id=1388734660991595" },
+  { id: "instagram", label: "Instagram", url: "" },
+  { id: "tiktok", label: "TikTok", url: "" },
+  { id: "youtube", label: "YouTube", url: "" },
+];
+export const SOCIAL = SOCIAL_ALL.filter((c) => c.url);
+
 export const ORGANIZATION_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -16,7 +29,10 @@ export const ORGANIZATION_JSON_LD = {
   email: "support@kojalytics.com",
   description:
     "Kojalytics aus Hamburg entwickelt Koja Office: 13 Apps für Mac und Windows, einmal zahlen, kein Abo.",
-  address: { "@type": "PostalAddress", addressCountry: "DE" },
+  telephone: "+49 1520 1482416",
+  address: { "@type": "PostalAddress", streetAddress: "Am Diggen 40i", postalCode: "21077", addressLocality: "Hamburg", addressCountry: "DE" },
+  contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "support@kojalytics.com", telephone: "+49 1520 1482416", availableLanguage: ["de", "en"] },
+  ...(SOCIAL.length ? { sameAs: SOCIAL.map((c) => c.url) } : {}),
 };
 
 export const WEBSITE_JSON_LD = {

@@ -54,21 +54,30 @@ export const DEFAULT_PRICES: PriceSettings = {
  * apps, checkout): 79 € / $79 struck through, 49 € / $49 with the code CYBER38 applied by itself, no end date.
  * Until 4 Dec 2026 the code was CYBERWEEK49; while the sale is on it still counts as the sale code (src/lib/offer.ts).
  * Switch off with `on: false` (and a deployment): back to the prices from the panel (49 € without a sale).
+ *
+ * `endsAt`: the sale's real end (ISO time, e.g. endOfBerlinDay("2026-12-14")), or null for no end date. With an end the
+ * site counts down to it (src/components/offer/SaleCountdown.tsx), and at that moment the site and the checkout charge
+ * the standard price by themselves and the code stops working. The countdown only ever shows this date: without one
+ * there is no countdown.
  */
-export const CYBER_WEEK = {
+export const CYBER_WEEK: { on: boolean; code: string; standard: number; sale: number; label: string; since: string; endsAt: string | null } = {
   on: true,
   code: "CYBER38",
   standard: 7900,
   sale: 4900,
   label: "Cyber Week",
   since: "2026-12-03T12:00:00.000Z",
-} as const;
+  endsAt: null,
+};
+
+/** Whether the Cyber Week sale is switched on and, if it has an end, not over yet. */
+export const cyberWeekRunning = (now: number = Date.now()) => CYBER_WEEK.on && (!CYBER_WEEK.endsAt || now < Date.parse(CYBER_WEEK.endsAt));
 
 /** The prices while CYBER_WEEK is on. */
 export const cyberWeekPrices = (): PriceSettings => ({
   standard: CYBER_WEEK.standard,
   sale: CYBER_WEEK.sale,
-  saleEndsAt: null,
+  saleEndsAt: CYBER_WEEK.endsAt,
   labelDe: CYBER_WEEK.label,
   labelEn: CYBER_WEEK.label,
   adsPrice: 4900,

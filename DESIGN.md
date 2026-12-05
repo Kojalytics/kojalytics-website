@@ -103,7 +103,8 @@ Geist Mono (`font-mono`, `.hud`).
 - First-visit intro (`IntroLogo` in Navigation.tsx, `.kj-intro-*` in globals.css): the K mark turns once,
   the wordmark slides out and back, the mark flies onto the header logo. 2 s, CSS only, once per visit
   (inline script in layout.tsx). Never delay page content behind it (LCP); keep it under 2 s.
-- No other animation libraries. No parallax, no carousels except the mobile swipe row and the customer-voices row.
+- No other animation libraries. No parallax, no carousels except the mobile swipe row, the customer-voices row and the
+  homepage showreel's tab row.
 - Swipe rows get `<EdgeArrows target="…" />` (src/components/instrument/EdgeArrows.tsx) in a `relative` wrapper: square,
   translucent prev/next buttons on the picture's edges (centred on the first card's `[data-row-anchor]`), shown only
   while the row scrolls; "next" nudges twice on first view (not with reduced motion). The counter row below stays.
@@ -121,7 +122,28 @@ Geist Mono (`font-mono`, `.hud`).
   of real, shortened customer quotes and always say so (section lead, card note, JSON-LD description); never mark them
   up as reviews. Nothing loads until a card is near the screen (no poster, no bytes), clips play silently while 60 %
   visible, one sound button per card, captions are page text (German on /, English on /en), the full quote sits below
-  the clip. Reduced motion or data saver: no autoplay, player controls instead. No other autoplaying video.
+  the clip. Reduced motion or data saver: no autoplay, player controls instead. No other autoplaying video except the
+  homepage showreel (below).
+
+## Homepage: trust, showreel, countdown (owner request, Dec 2026)
+
+- Hero (dark stage): above the h1 a hairline pill with the pulsing `.live-dot` and the running sale in words
+  (`.offer-live`, gone by itself when the sale ends); under the buttons three lines with green line icons (withdrawal,
+  Stripe, Hamburg). The hero's buy button carries `.cta-shine` (one slow light sweep). Hero blocks use `rise-in`.
+- `<SaleCountdown />` (src/components/offer): counts down to the sale's **real** end only, the end date from
+  /admin/preise or `CYBER_WEEK.endsAt`. At that moment the site and the checkout charge the regular price by themselves.
+  No end date, no countdown. Never build a clock that restarts, loops or runs to a date the price doesn't change on.
+- `<TrustBar />` (src/components/trust): the `.cells` row of figures under the hero. Every figure is a fact of the offer
+  or a live count (reviews from `koja_reviews`, activations from `koja_activations` via src/lib/trust-stats.ts, rounded
+  down, shown only from 500). Never type a figure in by hand. `<CountUp />` animates them once on first view.
+- `<AppShowcase />` (src/components/home, section "In Aktion"): the app demo loops as one showreel with a tab row of the
+  13 icons. Loads nothing until near the screen, only ever the selected app's file, plays only on screen, moves on to
+  the next app when a loop ends. Reduced motion or data saver: poster and player controls.
+- Social channels: `SOCIAL` in src/lib/site.ts feeds the footer's square icon links and the organization's `sameAs`.
+  A channel without a URL is not shown.
+- Sections after "Nach dem Kauf": "Häufige Fragen" (six questions from src/lib/software-faq.ts, with FAQPage JSON-LD)
+  and "Alternative ohne Abo" (the search phrase as h2, the last buy button, links to the comparison guides).
+- `<Consent />` is rendered before the page in layout.tsx so the dialog arrives with the first bytes (LCP).
 
 ## Don'ts
 
