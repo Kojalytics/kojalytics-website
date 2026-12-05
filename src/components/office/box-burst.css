@@ -1,0 +1,247 @@
+/*
+ * The show around the Koja Office box (src/components/office/BoxBurst.tsx). Timeline after .is-on is set:
+ *   0.0 s  the marks of the replaced programs appear on a circle, turn round the box and spiral into it
+ *   1.5 s  the box gulps, a flash and a shock ring
+ *   1.6 s  the 13 app icons burst out of the box onto their orbit
+ *   then   the icons orbit for good (one round in --T), paused while the box is off screen (.is-live missing)
+ * Only transform and opacity are animated. --w is the width of the box's front (as in kbox.css).
+ */
+.bb {
+  --w: 200px;
+  --T: 30s;
+  /* Half the height of the orbit, the size of an icon, the tilt of the orbit, where its centre sits on the box. */
+  --ry: calc(var(--w) * 0.36);
+  --s: clamp(30px, calc(var(--w) * 0.14), 46px);
+  --tilt: -9deg;
+  --c: 57%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: calc(var(--w) * 1.95);
+}
+.bb-box {
+  position: relative;
+  z-index: 2;
+}
+
+/* The orbit, twice: .bb-back shows only what is above its centre line (behind the box), .bb-front what is below. */
+.bb-layer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transform: rotate(var(--tilt)) scale(0);
+}
+.bb-back {
+  top: -25%;
+  height: calc(var(--c) + 25%);
+  z-index: 1;
+  transform-origin: 50% 100%;
+}
+.bb-front {
+  top: var(--c);
+  bottom: -25%;
+  z-index: 3;
+  transform-origin: 50% 0;
+}
+/* Left and right: a sine from one side of the stage to the other (the easing is a sine's). */
+.bb-orb {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  animation: bb-x calc(var(--T) / 2) cubic-bezier(0.37, 0, 0.63, 1) calc(var(--p) * var(--T) * -1) infinite alternate paused;
+}
+.bb-back .bb-orb {
+  bottom: 0;
+}
+.bb-front .bb-orb {
+  top: 0;
+}
+/* Up and down, a quarter round ahead: together an ellipse. Nearer (lower) is larger. */
+.bb-y {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 0;
+  height: 0;
+  animation: bb-y calc(var(--T) / 2) cubic-bezier(0.37, 0, 0.63, 1) calc(var(--p) * var(--T) * -1 - var(--T) / 4) infinite alternate paused;
+}
+.bb-y img {
+  position: absolute;
+  left: calc(var(--s) / -2);
+  top: calc(var(--s) / -2);
+  width: var(--s);
+  height: var(--s);
+  max-width: none;
+  border-radius: 22%;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transform: rotate(calc(var(--tilt) * -1));
+}
+.bb.is-live .bb-orb,
+.bb.is-live .bb-y {
+  animation-play-state: running;
+}
+.bb.is-on .bb-layer {
+  animation: bb-burst 0.95s cubic-bezier(0.2, 1.5, 0.4, 1) 1.6s both;
+}
+
+/* The marks: each on its own spoke (--a), the spoke turns, the mark slides down the spoke into the centre. */
+.bb-mark {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  z-index: 4;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  transform: rotate(var(--a));
+}
+.bb-mark > * {
+  position: absolute;
+  left: calc(var(--s) / -2);
+  top: calc(var(--s) / -2);
+  width: var(--s);
+  height: var(--s);
+  max-width: none;
+  opacity: 0;
+}
+.bb-ms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  padding: 8%;
+}
+.bb.is-on .bb-mark {
+  animation: bb-spoke 1.6s cubic-bezier(0.45, 0, 0.85, 0.5) calc(var(--n) * 25ms) both;
+}
+.bb.is-on .bb-mark > * {
+  animation: bb-suck 1.6s cubic-bezier(0.5, 0, 0.9, 0.45) calc(var(--n) * 25ms) both;
+}
+
+.bb-flash,
+.bb-shock {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  z-index: 4;
+  width: calc(var(--w) * 1.2);
+  height: calc(var(--w) * 1.2);
+  margin: calc(var(--w) * -0.6) 0 0 calc(var(--w) * -0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+}
+.bb-flash {
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.95), rgba(185, 179, 255, 0.6) 38%, rgba(120, 110, 255, 0) 72%);
+}
+.bb-shock {
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+.bb.is-on .bb-flash {
+  animation: bb-flash 0.75s ease-out 1.5s both;
+}
+.bb.is-on .bb-shock {
+  animation: bb-flash 0.9s cubic-bezier(0.2, 0.7, 0.3, 1) 1.55s both;
+}
+.bb.is-on .bb-box {
+  animation: bb-gulp 0.75s ease-out 1.35s both;
+}
+
+@keyframes bb-x {
+  from {
+    transform: translateX(-43%);
+  }
+  to {
+    transform: translateX(43%);
+  }
+}
+@keyframes bb-y {
+  from {
+    transform: translateY(calc(var(--ry) * -1)) scale(0.72);
+  }
+  to {
+    transform: translateY(var(--ry)) scale(1.12);
+  }
+}
+@keyframes bb-burst {
+  0% {
+    opacity: 0;
+    transform: rotate(var(--tilt)) scale(0);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(var(--tilt)) scale(1);
+  }
+}
+@keyframes bb-spoke {
+  from {
+    transform: rotate(var(--a));
+  }
+  to {
+    transform: rotate(calc(var(--a) + 400deg));
+  }
+}
+@keyframes bb-suck {
+  0% {
+    opacity: 0;
+    transform: translateX(calc(var(--w) * 0.86)) scale(0.4);
+  }
+  14% {
+    opacity: 1;
+    transform: translateX(calc(var(--w) * 0.86)) scale(1);
+  }
+  45% {
+    opacity: 1;
+    transform: translateX(calc(var(--w) * 0.78)) scale(1);
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(0) scale(0.12);
+  }
+}
+@keyframes bb-flash {
+  0% {
+    opacity: 0;
+    transform: scale(0.1);
+  }
+  22% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+@keyframes bb-gulp {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(0.93);
+  }
+  62% {
+    transform: scale(1.07);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bb-layer,
+  .bb-mark,
+  .bb-flash,
+  .bb-shock {
+    display: none;
+  }
+  .bb.is-on .bb-box {
+    animation: none;
+  }
+}

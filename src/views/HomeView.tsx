@@ -6,6 +6,8 @@ import WebTestButton from "@/components/software/WebTestButton";
 import BuyButton from "@/components/software/BuyButton";
 import MobileBuyHint from "@/components/software/MobileBuyHint";
 import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
+import BoxBurst from "@/components/office/BoxBurst";
+import SectionStack from "@/components/instrument/SectionStack";
 import BoxSpinner from "@/components/office/BoxSpinner";
 import ReplaceGrid from "@/components/home/ReplaceGrid";
 import AppShowcase from "@/components/home/AppShowcase";
@@ -409,10 +411,24 @@ export default async function HomeView({ lang }: { lang: Lang }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(faq))} />
         <TrackView name={lang === "de" ? "software" : "software-en"} />
         <Navigation cta="buy" />
+        {/* The chapters as small piles on the right edge while scrolling: read ones on top, coming ones at the bottom */}
+        <SectionStack
+          items={[
+            { id: "start", label: "Koja Office" },
+            { id: "apps", label: t.replaceLabel },
+            { id: "in-aktion", label: t.showLabel },
+            { id: "preisvergleich", label: t.s2Label },
+            { id: "bewertungen", label: lang === "de" ? "Bewertungen" : "Reviews" },
+            { id: "preise", label: t.s3Label },
+            { id: "nach-dem-kauf", label: t.afterLabel },
+            { id: "fragen", label: t.faqLabel },
+            { id: "alternative", label: "Alternative" },
+          ]}
+        />
 
         <main className="koja-office pt-12">
           {/* Hero in the look of the ads: "Koja Office ersetzt [Adobe CC] + [Microsoft Office]", the price, the box */}
-          <section className="relative overflow-hidden border-b border-border bg-[#0b0a16] text-white">
+          <section id="start" className="relative overflow-hidden border-b border-border bg-[#0b0a16] text-white">
             <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(900px_650px_at_75%_60%,rgba(81,69,229,0.55),transparent_70%),radial-gradient(700px_500px_at_0%_0%,rgba(155,147,255,0.16),transparent_70%)]" />
             <div aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(900px_700px_at_50%_40%,#000_25%,transparent_80%)]" />
             <div className="relative mx-auto grid max-w-[1440px] items-center gap-8 px-5 pb-12 pt-8 md:px-10 lg:min-h-[calc(100svh-3rem)] lg:grid-cols-[1.25fr_0.75fr] lg:py-12">
@@ -481,7 +497,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <MobileBuyHint source="software-hero-phone" dark />
               </div>
               {/* The box as a real 3D object: sharp artwork planes, server-rendered, swaying by CSS; a drag turns it all the way round */}
-              <div className="flex justify-center py-6 lg:justify-end lg:py-0 lg:pr-10">
+              <div className="flex justify-center py-10 lg:py-0">
+                <BoxBurst apps={APPS.map((a) => a.slug)} width="clamp(190px, 50vw, 330px)">
                 <BoxSpinner hint={lang === "de" ? "Zum Drehen ziehen" : "Drag to turn"}>
                   <OfficeBoxStatic
                     width="clamp(190px, 50vw, 330px)"
@@ -494,6 +511,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     }}
                   />
                 </BoxSpinner>
+                </BoxBurst>
               </div>
             </div>
           </section>
@@ -538,7 +556,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
           </section>
 
           {/* Price comparison */}
-          <section className="rail crosshairs">
+          <section id="preisvergleich" className="rail crosshairs scroll-mt-12">
             <SectionBar index={num("compare")} label={t.s2Label} meta={t.s2Meta} />
             <div className={`py-14 md:py-20 ${pad}`}>
               <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
