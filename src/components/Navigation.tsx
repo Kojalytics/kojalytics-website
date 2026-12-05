@@ -76,11 +76,10 @@ const T = {
 export function Logo({ header = false, lang = "de" }: { header?: boolean; lang?: Lang }) {
   return (
     <Link href={href(lang, "/")} className="flex items-center gap-2.5" title={T[lang].home}>
-      <span
-        aria-hidden
-        className={`grid h-7 w-7 place-items-center bg-foreground font-[family-name:var(--font-display)] text-[14px] font-extrabold text-white ${header ? "max-lg:bg-white max-lg:text-foreground" : ""}`}
-      >
-        K
+      {/* The Koja Office mark as printed on the box (public/office/koja-k.webp); on the dark phone header it sits on a white tile */}
+      <span aria-hidden className={`grid h-7 w-7 shrink-0 place-items-center ${header ? "max-lg:bg-white" : ""}`}>
+        {/* eslint-disable-next-line @next/next/no-img-element -- a 2 KB mark at a fixed size */}
+        <img src="/office/koja-k.webp" alt="" width={28} height={28} className={header ? "max-lg:h-6 max-lg:w-6" : ""} />
       </span>
       <span className={`display text-[17px] tracking-[-0.01em] ${header ? "max-[379px]:text-[14px] max-[359px]:hidden" : ""}`}>
         Koja Office

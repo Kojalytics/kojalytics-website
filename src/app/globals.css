@@ -1168,10 +1168,11 @@ html:not([data-offer-over]) .offer-over {
   }
 }
 
-/* The price in the homepage hero (dark stage): sale yellow with a soft glow, the struck price light enough to read. */
+/* The price in the homepage hero (dark stage): mint green with a soft glow, the colour family of the buy button
+   right below it; the struck price light enough to read. */
 .hero-price .text-highlight {
-  color: #ffd84d;
-  text-shadow: 0 0 28px rgba(255, 216, 77, 0.35);
+  color: #5eeaa5;
+  text-shadow: 0 0 28px rgba(94, 234, 165, 0.35);
 }
 .hero-price s {
   color: rgba(255, 255, 255, 0.55);

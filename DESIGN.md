@@ -151,7 +151,12 @@ Geist Mono (`font-mono`, `.hud`).
 - `<BoxBurst />` (src/components/office, around the hero box): the marks of the replaced programs spiral into the box,
   a flash, the 13 app icons burst out and orbit it (behind it on top, in front of it below). CSS on transform and
   opacity only, server-rendered markup, one small script (`BurstSwitch`) that starts it when the box is on screen and
-  pauses the orbit out of sight. Reduced motion: nothing of it.
+  pauses the orbit out of sight. Reduced motion: nothing of it. The marks stay upright and take about two seconds
+  round the box before they go in, so they can be recognised. The orbiting icons are links to their app pages: hover
+  (mouse) or a first tap (touch) holds the orbit and shows the name, a click or second tap opens the page.
+- Logo (`Logo` in Navigation.tsx, header and footer): the Koja Office mark as printed on the box
+  (public/office/koja-k.webp, from koja-office-icon.png), on a white tile on the dark phone header.
+- The price in the homepage hero is mint green (`.hero-price`), not the indigo highlight.
 
 ## Don'ts
 

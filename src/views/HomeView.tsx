@@ -457,7 +457,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                       Microsoft Office
                     </span>
                   </span>
-                  {/* The price in the sale yellow of the −38 % mark: on the dark stage the indigo highlight is too dim */}
+                  {/* The price in mint green (.hero-price in globals.css): on the dark stage the indigo highlight is too dim */}
                   <span className="hero-price mt-5 block text-[clamp(1.9rem,4.6vw,3.6rem)] text-[#b9b3ff]">{t.heroPrice(<LifetimePrice />)}</span>
                 </h1>
                 <ul className="rise-in mt-6 flex flex-wrap gap-2 [--i:2]">
@@ -499,8 +499,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
               </div>
               {/* The box as a real 3D object: sharp artwork planes, server-rendered, swaying by CSS; a drag turns it all the way round */}
               <div className="flex justify-center py-10 lg:py-0">
-                <BoxBurst apps={APPS.map((a) => a.slug)} width="clamp(190px, 50vw, 330px)">
-                <BoxSpinner hint={lang === "de" ? "Zum Drehen ziehen" : "Drag to turn"}>
+                <BoxBurst apps={APPS.map((a) => ({ slug: a.slug, name: a.name, href: href(lang, `/software/${a.slug}`) }))} width="clamp(190px, 50vw, 330px)">
+                <BoxSpinner hint={lang === "de" ? "Box ziehen · App antippen" : "Drag the box · tap an app"}>
                   <OfficeBoxStatic
                     width="clamp(190px, 50vw, 330px)"
                     sizes="(min-width: 1024px) 330px, 50vw"
