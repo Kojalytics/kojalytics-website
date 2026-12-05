@@ -12,9 +12,10 @@ export async function generateMetadata(): Promise<Metadata> {
   // The one-time price a buyer pays today (the sale price while a sale is on), as in the ads.
   const once = planText("lifetime", "de", "EUR", textPrices(await getPrices())).label;
   return {
-  title: { absolute: "Koja Office 2026: 13 Apps für Mac & Windows ohne Abo | Kojalytics" },
+  // The search people type ("Alternative zu Adobe", "Alternative zu Microsoft Office") first, the brand last.
+  title: { absolute: "Alternative zu Adobe & Microsoft Office ohne Abo | Koja Office" },
   description:
-    `Koja Office: Bildbearbeitung, Video, Layout, Audio, Office, PDF und CAD für Mac und Windows. Offline, ohne Konto. Einmal ${once} statt Abo, oder 19,99 € im Monat. 3 Tage kostenlos testen.`,
+    `Koja Office ist die Alternative zu Adobe und Microsoft Office ohne Abo: 13 Apps für Mac und Windows, offline, ohne Konto. Einmal ${once} statt Abo. 3 Tage kostenlos testen.`,
   alternates: alternates("de", "/"),
   openGraph: {
     ...OG_BASE,
