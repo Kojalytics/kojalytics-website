@@ -2,10 +2,10 @@
   "kind": "Motion graphics",
   "benefit": "Create titles, animations and effects on your Mac or PC, with layers, keyframes and a timeline.",
   "keyword": "After Effects alternative Mac",
-  "metaTitle": "After Effects Alternative for Mac and Windows: EffectKoja",
-  "metaDescription": "After Effects alternative for Mac and Windows: EffectKoja with keyframes, 3D and more than 250 effects. Try it free for 3 days, then €19.99 a month.",
+  "metaTitle": "After Effects Alternative for Mac and Windows: Koja Motion",
+  "metaDescription": "After Effects alternative for Mac and Windows: Koja Motion with keyframes, 3D and more than 250 effects. Try it free for 3 days, then €19.99 a month.",
   "h1": "After Effects alternative for Mac and Windows: motion graphics and 3D",
-  "lead": "EffectKoja is an After Effects alternative for Mac and Windows, with compositions, keyframes, Graph Editor and more than 250 effects. Try the app free for 3 days with your own material.",
+  "lead": "Koja Motion is an After Effects alternative for Mac and Windows, with compositions, keyframes, Graph Editor and more than 250 effects. Try the app free for 3 days with your own material.",
   "highlights": [
     "More than 250 effects",
     "3D with cameras and lights",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Real 3D with cameras and lights",
-      "text": "EffectKoja supports 3D layers, one-node and two-node cameras with depth of field, and parallel, spot, point and ambient lights with soft, ray-traced shadows. You control the scene with orbit, pan and dolly tools and switch between front, top, side and custom views."
+      "text": "Koja Motion supports 3D layers, one-node and two-node cameras with depth of field, and parallel, spot, point and ambient lights with soft, ray-traced shadows. You control the scene with orbit, pan and dolly tools and switch between front, top, side and custom views."
     },
     {
       "title": "Layers, text and shapes",
@@ -39,28 +39,28 @@
     },
     {
       "title": "Lottie for websites and apps",
-      "text": "EffectKoja exports animations as Lottie files in .json or .lottie format and imports existing Lottie JSON. The app lists anything that Lottie can’t represent."
+      "text": "Koja Motion exports animations as Lottie files in .json or .lottie format and imports existing Lottie JSON. The app lists anything that Lottie can’t represent."
     }
   ],
   "screenshots": [
     {
       "file": "3d.webp",
-      "alt": "EffectKoja composition with a color gradient, the title “Gartenfest” and a lit 3D torus, with the timeline and four layers below",
+      "alt": "Koja Motion composition with a color gradient, the title “Gartenfest” and a lit 3D torus, with the timeline and four layers below",
       "caption": "Layers, text, 3D objects and lights in one composition, with the timeline below."
     },
     {
       "file": "effects.webp",
-      "alt": "EffectKoja Effect Controls with 4-Color Gradient: points and colors next to the preview",
+      "alt": "Koja Motion Effect Controls with 4-Color Gradient: points and colors next to the preview",
       "caption": "Every effect has its own settings, which you can animate with keyframes."
     }
   ],
   "switching": {
-    "title": "Switching from After Effects to EffectKoja: the alternative for Mac and Windows",
+    "title": "Switching from After Effects to Koja Motion: the alternative for Mac and Windows",
     "paragraphs": [
       "The layout will be familiar: Project, Composition, Timeline, Effect Controls, Graph Editor and Render Queue. Layers, keyframes, Easy Ease with F9, parenting, track mattes, adjustment layers and expressions with wiggle or loopOut work on the same principle.",
-      "About your files: EffectKoja can’t open After Effects projects (.aep and .aepx), so you rebuild ongoing projects. But you can bring your material over: you import PSD, Illustrator, SVG and PDF files as footage or as a composition. You can also import videos in H.264, ProRes, HEVC and AV1, image sequences such as PNG or OpenEXR files, Lottie JSON, and 3D models as glTF, OBJ, STL or FBX (without animation). EffectKoja saves your own projects as readable JSON files.",
-      "Good to know: plug-ins, .mogrt templates and .ffx presets from After Effects can’t be used; the app comes with 54 animation presets of its own. Videos are encoded without hardware acceleration, playback can stutter, and moved footage files can’t be relinked. The interface, including the effect parameters, is in English. EffectKoja is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install EffectKoja and rebuild a small project from your everyday work, such as a lower third with a text animator or a logo from an Illustrator or PSD file. Export it as ProRes or H.264 and check it in your editing app, for example in [FilmKoja](/software/film-koja). If everything fits, keep using EffectKoja for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. Only cancel your Adobe subscription once you’re sure, and check the terms first: on the annual plan billed monthly, canceling after 14 days costs a one-off fee of 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
+      "About your files: Koja Motion can’t open After Effects projects (.aep and .aepx), so you rebuild ongoing projects. But you can bring your material over: you import PSD, Illustrator, SVG and PDF files as footage or as a composition. You can also import videos in H.264, ProRes, HEVC and AV1, image sequences such as PNG or OpenEXR files, Lottie JSON, and 3D models as glTF, OBJ, STL or FBX (without animation). Koja Motion saves your own projects as readable JSON files.",
+      "Good to know: plug-ins, .mogrt templates and .ffx presets from After Effects can’t be used; the app comes with 54 animation presets of its own. Videos are encoded without hardware acceleration, playback can stutter, and moved footage files can’t be relinked. The interface, including the effect parameters, is in English. Koja Motion is in active development: you get updates and new features automatically and free of charge.",
+      "How to test in 3 days: download the Kojalytics Launcher, install Koja Motion and rebuild a small project from your everyday work, such as a lower third with a text animator or a logo from an Illustrator or PSD file. Export it as ProRes or H.264 and check it in your editing app, for example in [Koja Video](/software/film-koja). If everything fits, keep using Koja Motion for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. Only cancel your Adobe subscription once you’re sure, and check the terms first: on the annual plan billed monthly, canceling after 14 days costs a one-off fee of 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -129,28 +129,28 @@
   ],
   "faq": [
     {
-      "q": "Is EffectKoja a full After Effects alternative?",
-      "a": "For titles, lower thirds, logo animations and explainer videos, yes: compositions, keyframes, Graph Editor, expressions and more than 250 effects are included. EffectKoja doesn’t open After Effects projects, and plug-ins for After Effects don’t run. EffectKoja is in active development, and you get updates free of charge. Try the app free for 3 days with a small project of your own before you decide."
+      "q": "Is Koja Motion a full After Effects alternative?",
+      "a": "For titles, lower thirds, logo animations and explainer videos, yes: compositions, keyframes, Graph Editor, expressions and more than 250 effects are included. Koja Motion doesn’t open After Effects projects, and plug-ins for After Effects don’t run. Koja Motion is in active development, and you get updates free of charge. Try the app free for 3 days with a small project of your own before you decide."
     },
     {
-      "q": "Can EffectKoja open After Effects projects and my files?",
-      "a": "EffectKoja can’t read After Effects projects (.aep and .aepx). But you can bring your material over: you import PSD, Illustrator, SVG and PDF files as footage or as a composition, plus videos in H.264, ProRes, HEVC and AV1, image sequences, Lottie JSON and 3D models. You can export as ProRes 4444 with alpha, H.264, WebM, EXR sequence and Lottie, among others."
+      "q": "Can Koja Motion open After Effects projects and my files?",
+      "a": "Koja Motion can’t read After Effects projects (.aep and .aepx). But you can bring your material over: you import PSD, Illustrator, SVG and PDF files as footage or as a composition, plus videos in H.264, ProRes, HEVC and AV1, image sequences, Lottie JSON and 3D models. You can export as ProRes 4444 with alpha, H.264, WebM, EXR sequence and Lottie, among others."
     },
     {
-      "q": "Do my After Effects plug-ins and templates run in EffectKoja?",
-      "a": "No. Plug-ins for After Effects can’t be loaded, and EffectKoja can’t read .mogrt templates or .ffx presets. Instead, the app comes with more than 250 effects of its own, 9 layer styles and 54 animation presets. It has its own plug-in interface, but there are no third-party plug-ins for it."
+      "q": "Do my After Effects plug-ins and templates run in Koja Motion?",
+      "a": "No. Plug-ins for After Effects can’t be loaded, and Koja Motion can’t read .mogrt templates or .ffx presets. Instead, the app comes with more than 250 effects of its own, 9 layer styles and 54 animation presets. It has its own plug-in interface, but there are no third-party plug-ins for it."
     },
     {
-      "q": "Can I create Lottie animations with EffectKoja?",
-      "a": "Yes. You animate as usual with layers and keyframes and export the result as a Lottie file in .json or .lottie format, for example for websites and apps. EffectKoja lists anything that can’t be represented in Lottie. You can also import existing Lottie JSON files."
+      "q": "Can I create Lottie animations with Koja Motion?",
+      "a": "Yes. You animate as usual with layers and keyframes and export the result as a Lottie file in .json or .lottie format, for example for websites and apps. Koja Motion lists anything that can’t be represented in Lottie. You can also import existing Lottie JSON files."
     },
     {
-      "q": "Can I buy EffectKoja as a one-time purchase, without a subscription?",
+      "q": "Can I buy Koja Motion as a one-time purchase, without a subscription?",
       "a": "Yes, besides €19.99 a month there’s a one-time purchase for €79. Both cover all 13 Koja apps on up to 3 devices; you’ll find all options under [Pricing](/software#preise). For comparison: After Effects alone costs $22.99 a month at Adobe on an annual plan paid monthly."
     },
     {
       "q": "What do I get for my money?",
-      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. On top of that, you get 12 more apps for the same price, such as [FilmKoja](/software/film-koja) for video editing. The guide [Adobe alternative for Mac](/ratgeber/adobe-alternative-mac) gives an overview of alternatives to Adobe apps."
+      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. On top of that, you get 12 more apps for the same price, such as [Koja Video](/software/film-koja) for video editing. The guide [Adobe alternative for Mac](/ratgeber/adobe-alternative-mac) gives an overview of alternatives to Adobe apps."
     }
   ]
 }

@@ -2,10 +2,10 @@
   "kind": "Layoutprogramm",
   "benefit": "Flyer, Broschüren und Magazine auf dem Mac oder PC layouten, mit Musterseiten, Absatzformaten und PDF/X-4-Export.",
   "keyword": "indesign alternative mac",
-  "metaTitle": "InDesign-Alternative für Mac und Windows: DesignKoja",
-  "metaDescription": "DesignKoja ist eine InDesign-Alternative für Mac und Windows: Musterseiten, verkettete Textrahmen, IDML, PDF/X-4. Teste 3 Tage gratis, danach 19,99 € im Monat.",
+  "metaTitle": "InDesign-Alternative für Mac und Windows: Koja Layout",
+  "metaDescription": "Koja Layout ist eine InDesign-Alternative für Mac und Windows: Musterseiten, verkettete Textrahmen, IDML, PDF/X-4. Teste 3 Tage gratis, danach 19,99 € im Monat.",
   "h1": "InDesign-Alternative für Mac und Windows: Musterseiten, IDML und PDF/X-4",
-  "lead": "DesignKoja ist eine InDesign-Alternative für Mac und Windows, mit Doppelseiten, verketteten Textrahmen und Absatzformaten für Flyer, Broschüren und Magazine. Teste die App 3 Tage kostenlos mit deinen eigenen Layouts.",
+  "lead": "Koja Layout ist eine InDesign-Alternative für Mac und Windows, mit Doppelseiten, verketteten Textrahmen und Absatzformaten für Flyer, Broschüren und Magazine. Teste die App 3 Tage kostenlos mit deinen eigenen Layouts.",
   "highlights": [
     "Musterseiten und Doppelseiten",
     "IDML öffnen und exportieren",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Druckfertiges PDF mit Beschnitt",
-      "text": "DesignKoja exportiert PDF/X-4 und PDF/A-2b mit eingebetteten Schriften, auswählbarem Text, CMYK- und Volltonfarben, Beschnitt und Schnittmarken. Die Zeilenumbrüche im PDF stimmen genau mit der Ansicht auf dem Bildschirm überein."
+      "text": "Koja Layout exportiert PDF/X-4 und PDF/A-2b mit eingebetteten Schriften, auswählbarem Text, CMYK- und Volltonfarben, Beschnitt und Schnittmarken. Die Zeilenumbrüche im PDF stimmen genau mit der Ansicht auf dem Bildschirm überein."
     },
     {
       "title": "Doppelseiten und Musterseiten",
@@ -31,11 +31,11 @@
     },
     {
       "title": "IDML-Dateien öffnen und exportieren",
-      "text": "DesignKoja öffnet IDML-Dateien und exportiert wieder als IDML. INDD-Dateien lassen sich ebenfalls öffnen; prüfe das Ergebnis sorgfältig, IDML ist der zuverlässigere Weg. Außerdem exportierst du als bearbeitbares PPTX, als PNG und als EPUB."
+      "text": "Koja Layout öffnet IDML-Dateien und exportiert wieder als IDML. INDD-Dateien lassen sich ebenfalls öffnen; prüfe das Ergebnis sorgfältig, IDML ist der zuverlässigere Weg. Außerdem exportierst du als bearbeitbares PPTX, als PNG und als EPUB."
     },
     {
       "title": "Benannte Farbfelder in CMYK",
-      "text": "Lege benannte Farbfelder an, auch in CMYK, und nutze sie im ganzen Dokument. So bleiben deine Hausfarben auf jeder Seite gleich. Beim PDF-Export gibt DesignKoja CMYK- und Volltonfarben aus."
+      "text": "Lege benannte Farbfelder an, auch in CMYK, und nutze sie im ganzen Dokument. So bleiben deine Hausfarben auf jeder Seite gleich. Beim PDF-Export gibt Koja Layout CMYK- und Volltonfarben aus."
     },
     {
       "title": "Tabellen, Textumfluss und Feinsatz",
@@ -49,22 +49,22 @@
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "DesignKoja: A4-Seite mit platziertem Foto, Überschrift und zweispaltigem Text, rechts das Eigenschaften-Panel",
+      "alt": "Koja Layout: A4-Seite mit platziertem Foto, Überschrift und zweispaltigem Text, rechts das Eigenschaften-Panel",
       "caption": "Bildrahmen, Überschrift und Spaltentext auf einer Seite, die Eigenschaften stehen rechts."
     },
     {
       "file": "page.webp",
-      "alt": "Mit DesignKoja gesetzte Seite: Landschaftsfoto, Überschrift Herbst am Lindenhof und zweispaltiger Fließtext",
+      "alt": "Mit Koja Layout gesetzte Seite: Landschaftsfoto, Überschrift Herbst am Lindenhof und zweispaltiger Fließtext",
       "caption": "Der Text läuft in ausgeglichenen Spalten, exportiert als Bild der fertigen Seite."
     }
   ],
   "switching": {
-    "title": "Von InDesign zu DesignKoja wechseln: die Alternative für Mac und Windows",
+    "title": "Von InDesign zu Koja Layout wechseln: die Alternative für Mac und Windows",
     "paragraphs": [
-      "Die Grundbegriffe bleiben gleich: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss. Wenn du mit InDesign gearbeitet hast, kennst du das Prinzip also schon. Bilder bearbeitest du in [PhotoKoja](/software/photo-koja), Logos und Grafiken in [VectorKoja](/software/vector-koja), beide sind im Preis enthalten, ob im Monatsabo oder mit der Einmal-Lizenz.",
-      "Deine Layouts nimmst du am besten als IDML mit: Exportiere sie in InDesign als IDML und öffne sie in DesignKoja. INDD-Dateien kann DesignKoja auch direkt öffnen, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler, etwa Rahmen, die nicht angezeigt werden, oder Schriften, die als fehlend gemeldet werden. Exportiere deine wichtigen Dokumente deshalb als IDML und PDF, solange dein Adobe-Abo noch läuft. Wie du das Abo beendest, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen).",
-      "Das solltest du vor dem Wechsel kennen: Silbentrennung gibt es für fünf Sprachen, Deutsch ist nicht dabei, und die Rechtschreibprüfung kann nur Englisch. PDF/X-1a, PDF/X-3 und Adobe-PDF-Vorgaben (.joboptions) sind nicht enthalten, ebenso PostScript-Ausgabe, Druckvorgaben und Separationen beim Drucken. InDesign-Skripte und Plug-ins laufen nicht. Der automatische Textfluss über den Primärtextrahmen fügt Seiten ein, die sich nicht löschen lassen; manuelles Verketten funktioniert. Beim Speichern von Änderungen an Absatzformaten gibt es bekannte Fehler, und installierte Schriften werden nicht immer gefunden, etwa aus Benutzer-Schriftordnern oder Schriftverwaltungen. DesignKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere DesignKoja und öffne zuerst das mitgelieferte vierseitige Beispieldokument. Danach nimmst du eine IDML-Datei aus einem echten Projekt, prüfst Schriften, Umbrüche und Farben und exportierst ein PDF/X-4 für deine Druckerei. Auf manchen Intel-Macs stürzt die App wegen eines bekannten Grafikfehlers schon beim Start ab; das merkst du also sofort. Passt es nicht, zahlst du nichts."
+      "Die Grundbegriffe bleiben gleich: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss. Wenn du mit InDesign gearbeitet hast, kennst du das Prinzip also schon. Bilder bearbeitest du in [Koja Photo](/software/photo-koja), Logos und Grafiken in [Koja Vector](/software/vector-koja), beide sind im Preis enthalten, ob im Monatsabo oder mit der Einmal-Lizenz.",
+      "Deine Layouts nimmst du am besten als IDML mit: Exportiere sie in InDesign als IDML und öffne sie in Koja Layout. INDD-Dateien kann Koja Layout auch direkt öffnen, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler, etwa Rahmen, die nicht angezeigt werden, oder Schriften, die als fehlend gemeldet werden. Exportiere deine wichtigen Dokumente deshalb als IDML und PDF, solange dein Adobe-Abo noch läuft. Wie du das Abo beendest, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen).",
+      "Das solltest du vor dem Wechsel kennen: Silbentrennung gibt es für fünf Sprachen, Deutsch ist nicht dabei, und die Rechtschreibprüfung kann nur Englisch. PDF/X-1a, PDF/X-3 und Adobe-PDF-Vorgaben (.joboptions) sind nicht enthalten, ebenso PostScript-Ausgabe, Druckvorgaben und Separationen beim Drucken. InDesign-Skripte und Plug-ins laufen nicht. Der automatische Textfluss über den Primärtextrahmen fügt Seiten ein, die sich nicht löschen lassen; manuelles Verketten funktioniert. Beim Speichern von Änderungen an Absatzformaten gibt es bekannte Fehler, und installierte Schriften werden nicht immer gefunden, etwa aus Benutzer-Schriftordnern oder Schriftverwaltungen. Koja Layout wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere Koja Layout und öffne zuerst das mitgelieferte vierseitige Beispieldokument. Danach nimmst du eine IDML-Datei aus einem echten Projekt, prüfst Schriften, Umbrüche und Farben und exportierst ein PDF/X-4 für deine Druckerei. Auf manchen Intel-Macs stürzt die App wegen eines bekannten Grafikfehlers schon beim Start ab; das merkst du also sofort. Passt es nicht, zahlst du nichts."
     ]
   },
   "comparison": {
@@ -130,28 +130,28 @@
   ],
   "faq": [
     {
-      "q": "Ist DesignKoja eine vollwertige InDesign-Alternative?",
-      "a": "Für Flyer, Broschüren und eigene Layouts ja: Musterseiten, verkettete Textrahmen, Formate, Tabellen und PDF/X-4-Export sind dabei. Nicht enthalten sind deutsche Silbentrennung, PDF/X-1a, InDesign-Skripte und Plug-ins, und einige Funktionen haben bekannte Fehler. DesignKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe deine Druckaufträge im kostenlosen Test."
+      "q": "Ist Koja Layout eine vollwertige InDesign-Alternative?",
+      "a": "Für Flyer, Broschüren und eigene Layouts ja: Musterseiten, verkettete Textrahmen, Formate, Tabellen und PDF/X-4-Export sind dabei. Nicht enthalten sind deutsche Silbentrennung, PDF/X-1a, InDesign-Skripte und Plug-ins, und einige Funktionen haben bekannte Fehler. Koja Layout wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe deine Druckaufträge im kostenlosen Test."
     },
     {
       "q": "Kann ich IDML- und INDD-Dateien auf dem Mac oder PC ohne InDesign öffnen?",
-      "a": "IDML-Dateien öffnest du in DesignKoja direkt und kannst sie auch wieder als IDML exportieren. INDD-Dateien öffnet DesignKoja über eine eingebaute Import-Bibliothek, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler. Prüf deine wichtigsten Dateien deshalb im kostenlosen Test, bevor du dich darauf verlässt."
+      "a": "IDML-Dateien öffnest du in Koja Layout direkt und kannst sie auch wieder als IDML exportieren. INDD-Dateien öffnet Koja Layout über eine eingebaute Import-Bibliothek, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler. Prüf deine wichtigsten Dateien deshalb im kostenlosen Test, bevor du dich darauf verlässt."
     },
     {
-      "q": "Welche PDFs bekommt meine Druckerei aus DesignKoja?",
-      "a": "DesignKoja exportiert PDF/X-4 und PDF/A-2b mit eingebetteten Schriften, CMYK- und Volltonfarben, Beschnitt und Schnittmarken. PDF/X-1a, PDF/X-3 und Adobe-PDF-Vorgaben (.joboptions) sind nicht enthalten. Frag deine Druckerei vorher, ob sie PDF/X-4 annimmt."
+      "q": "Welche PDFs bekommt meine Druckerei aus Koja Layout?",
+      "a": "Koja Layout exportiert PDF/X-4 und PDF/A-2b mit eingebetteten Schriften, CMYK- und Volltonfarben, Beschnitt und Schnittmarken. PDF/X-1a, PDF/X-3 und Adobe-PDF-Vorgaben (.joboptions) sind nicht enthalten. Frag deine Druckerei vorher, ob sie PDF/X-4 annimmt."
     },
     {
-      "q": "Kann ich mit DesignKoja deutsche Texte setzen?",
+      "q": "Kann ich mit Koja Layout deutsche Texte setzen?",
       "a": "Ja, aber mit Einschränkungen. Eine automatische Silbentrennung gibt es für Englisch, Spanisch, Portugiesisch, Norwegisch und Griechisch, nicht für Deutsch, und die Rechtschreibprüfung kann nur Englisch. Bei Flyern, Plakaten und kurzen Texten fällt das wenig auf, bei langen Fließtexten in schmalen Spalten schon."
     },
     {
-      "q": "Was kostet DesignKoja im Vergleich zu InDesign?",
-      "a": "DesignKoja kostet 19,99 € im Monat für alle 13 Koja-Apps oder 49 € einmalig für eine dauerhafte Lizenz, jeweils für bis zu 3 Geräte. InDesign kostet als Einzel-App 25,99 € im Monat im Jahres-Abo mit monatlicher Abrechnung, aufs Jahr gerechnet 311,88 €. Kündigst du dieses Adobe-Abo nach den ersten 14 Tagen, zahlst du 50 % des restlichen Vertragswerts als Gebühr. Das Monatsabo für DesignKoja kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
+      "q": "Was kostet Koja Layout im Vergleich zu InDesign?",
+      "a": "Koja Layout kostet 19,99 € im Monat für alle 13 Koja-Apps oder 49 € einmalig für eine dauerhafte Lizenz, jeweils für bis zu 3 Geräte. InDesign kostet als Einzel-App 25,99 € im Monat im Jahres-Abo mit monatlicher Abrechnung, aufs Jahr gerechnet 311,88 €. Kündigst du dieses Adobe-Abo nach den ersten 14 Tagen, zahlst du 50 % des restlichen Vertragswerts als Gebühr. Das Monatsabo für Koja Layout kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
     },
     {
-      "q": "Gibt es DesignKoja kostenlos?",
-      "a": "Du kannst DesignKoja 3 Tage kostenlos testen, zusammen mit den anderen 12 Koja-Apps und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail."
+      "q": "Gibt es Koja Layout kostenlos?",
+      "a": "Du kannst Koja Layout 3 Tage kostenlos testen, zusammen mit den anderen 12 Koja-Apps und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail."
     }
   ]
 }

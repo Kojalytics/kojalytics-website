@@ -45,14 +45,14 @@ Geist Mono (`font-mono`, `.hud`).
 - Buttons: `.btn-primary` (black), `.btn-secondary` (white, outline). Square, mono uppercase label,
   48px tall. `<DownloadButton />` already uses `.btn-primary`. Never add `rounded-*`, `text-base`/`text-lg`
   or padding utilities to buttons.
-- `.link-hud`: mono uppercase text link with `<ArrowUpRight size={14} />` ("Mehr zu PhotoKoja ↗").
+- `.link-hud`: mono uppercase text link with `<ArrowUpRight size={14} />` ("Mehr zu Koja Photo ↗").
 - `.tag`: small bordered mono tag ("macOS", "Windows"); colour it with `style={{ color, borderColor }}`.
 - `.cells`: a grid whose children share 1px hairlines (gap-px over a border-coloured background). Use it
   for card grids, feature grids, footers: `className="cells border-y border-border md:grid-cols-3"`.
   Children need no own border. Pad cells with `p-6 md:p-8`.
 - `.icon-box`: 40px square outlined box for a lucide icon (`size={18}`), top-left of a feature cell,
   with the cell's index (`.hud text-faint`, "01") top-right.
-- `<MacWindow label="PhotoKoja" />`: screenshots in a square hairline window frame.
+- `<MacWindow label="Koja Photo" />`: screenshots in a square hairline window frame.
 - App card pictures (`app.card`, `public/apps/<slug>/karte.webp`): illustrations from `scripts/app-cards`
   (`node scripts/app-cards/render.mjs`). One rule for all: the same light window on graph paper in the app
   colour, same layout and type, the app colour as the only accent; only the canvas motif differs. Change
@@ -60,6 +60,19 @@ Geist Mono (`font-mono`, `.hud`).
 - `<AppIcon />`: the only rounded element on the site (app icons are squircles by nature).
 - `<Faq items />`: numbered accordion with hairlines.
 - `<PricingCards source="…" />`: the two plans in a `.cells` grid; do not restyle per page.
+
+## App names (owner decision, Dec 2026)
+The website has its own names for the 13 apps: the K mark of the box followed by a plain English word, on / and /en alike.
+Write, Tables, Present, PDF, Photo, Video, Audio, Layout, Interface, Vector, RAW, Motion, CAD (`word` in `src/lib/apps.ts`).
+- **As a label** (tile, heading, list, tab): `<AppName word={app.word} />` (`src/components/ui/app-name.tsx`). The mark
+  is the CSS background `.kmark` (`/office/koja-k-mark.webp`, 4 KB, one request for the whole page), sized in em, so it
+  follows any font size; `onDark` uses the light mark. Screen readers and search engines read "Koja Write".
+- **In running text, titles, meta descriptions, alt texts, JSON-LD, mono `.hud` lines**: the name in words, `app.name`
+  ("Koja Write"). German compounds get hyphens throughout: "Koja-Write-Dokument".
+- **The apps were not renamed.** Their windows, the launcher, the release feed (`/api/craft_apps/release_info`) and the
+  licence emails keep `launcherName` ("WordKoja"). App pages say so once in the hero ("Im Launcher: WordKoja"). Slugs and
+  URLs (`/software/word-koja`) stay as they are. Never use the old names anywhere else on the site.
+- The pages around the browser apps (`public/web/<app>/index.html`) are renamed by `scripts/web-names.py`.
 
 ## Layout patterns
 

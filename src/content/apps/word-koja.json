@@ -2,10 +2,10 @@
   "kind": "Textverarbeitung",
   "benefit": "Briefe, Berichte und Hausarbeiten am Mac oder PC schreiben, mit Menüband und direkter Bearbeitung von .docx-Dateien.",
   "keyword": "word alternative mac",
-  "metaTitle": "Word-Alternative für Mac und Windows: WordKoja",
-  "metaDescription": "WordKoja ist eine Word-Alternative für Mac und Windows: .docx öffnen und speichern, offline und ohne Konto. 3 Tage kostenlos testen, dann 49 € einmalig.",
+  "metaTitle": "Word-Alternative für Mac und Windows: Koja Write",
+  "metaDescription": "Koja Write ist eine Word-Alternative für Mac und Windows: .docx öffnen und speichern, offline und ohne Konto. 3 Tage kostenlos testen, dann 49 € einmalig.",
   "h1": "Word-Alternative für Mac und Windows, mit Menüband und .docx",
-  "lead": "WordKoja ist eine Word-Alternative für Mac und Windows, die .docx-Dateien direkt öffnet und speichert. Du schreibst mit Formatvorlagen, Tabellen, „Änderungen nachverfolgen“ und Inhaltsverzeichnis, offline und ohne Konto. WordKoja testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
+  "lead": "Koja Write ist eine Word-Alternative für Mac und Windows, die .docx-Dateien direkt öffnet und speichert. Du schreibst mit Formatvorlagen, Tabellen, „Änderungen nachverfolgen“ und Inhaltsverzeichnis, offline und ohne Konto. Koja Write testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
   "highlights": [
     "Öffnet und speichert .docx",
     "Menüband mit Registerkarten",
@@ -18,7 +18,7 @@
     },
     {
       "title": ".docx öffnen und speichern",
-      "text": "WordKoja liest und schreibt .docx direkt, ohne Umweg über ein anderes Format. Dazu kommen .odt, .rtf, HTML, Markdown, LaTeX und reiner Text. Alte Word-Dateien (.doc, Word 97–2003) öffnest du und speicherst sie als .docx, und der PDF-Export behält markierbaren Text, Links und Lesezeichen."
+      "text": "Koja Write liest und schreibt .docx direkt, ohne Umweg über ein anderes Format. Dazu kommen .odt, .rtf, HTML, Markdown, LaTeX und reiner Text. Alte Word-Dateien (.doc, Word 97–2003) öffnest du und speicherst sie als .docx, und der PDF-Export behält markierbaren Text, Links und Lesezeichen."
     },
     {
       "title": "Änderungen nachverfolgen und prüfen",
@@ -27,7 +27,7 @@
     },
     {
       "title": "Verzeichnisse, Fußnoten, Quellen",
-      "text": "Inhaltsverzeichnis, Fuß- und Endnoten, Beschriftungen, Abbildungsverzeichnis, Querverweise und Index fügst du über die Registerkarte für Referenzen ein. Zitate und Literaturverzeichnis formatiert WordKoja nach **APA, MLA, Chicago oder IEEE**. Das hilft bei Hausarbeiten, Abschlussarbeiten und langen Berichten.",
+      "text": "Inhaltsverzeichnis, Fuß- und Endnoten, Beschriftungen, Abbildungsverzeichnis, Querverweise und Index fügst du über die Registerkarte für Referenzen ein. Zitate und Literaturverzeichnis formatiert Koja Write nach **APA, MLA, Chicago oder IEEE**. Das hilft bei Hausarbeiten, Abschlussarbeiten und langen Berichten.",
       "screenshot": "references.webp"
     },
     {
@@ -45,38 +45,38 @@
     },
     {
       "title": "Schnell, nativ und offline",
-      "text": "WordKoja ist eine native Mac-App ohne Electron und läuft auf Macs mit Apple-Chip und mit Intel. Das Layout eines 188-seitigen Dokuments wird beim Tippen in etwa **1,4 ms** neu berechnet (Stand: November 2026). Alles funktioniert offline, und der Text deiner Dokumente landet nie in Protokolldateien."
+      "text": "Koja Write ist eine native Mac-App ohne Electron und läuft auf Macs mit Apple-Chip und mit Intel. Das Layout eines 188-seitigen Dokuments wird beim Tippen in etwa **1,4 ms** neu berechnet (Stand: November 2026). Alles funktioniert offline, und der Text deiner Dokumente landet nie in Protokolldateien."
     }
   ],
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "WordKoja: Start-Menüband mit Formatvorlagen, Navigationsbereich mit Überschriften und ein Dokument mit Tabelle",
+      "alt": "Koja Write: Start-Menüband mit Formatvorlagen, Navigationsbereich mit Überschriften und ein Dokument mit Tabelle",
       "caption": "Menüband, Formatvorlagen und Navigationsbereich: Du springst über die Überschriften direkt zum gewünschten Abschnitt."
     },
     {
       "file": "review.webp",
-      "alt": "WordKoja: Überprüfen-Menüband, im Text eine nachverfolgte Änderung und zwei Kommentare am Rand",
+      "alt": "Koja Write: Überprüfen-Menüband, im Text eine nachverfolgte Änderung und zwei Kommentare am Rand",
       "caption": "Änderungen nachverfolgen und kommentieren: Gelöschtes wird durchgestrichen, Eingefügtes unterstrichen, Kommentare stehen am Rand."
     },
     {
       "file": "references.webp",
-      "alt": "WordKoja: Verweise-Menüband und ein automatisch erzeugtes Inhaltsverzeichnis mit Seitenzahlen",
+      "alt": "Koja Write: Verweise-Menüband und ein automatisch erzeugtes Inhaltsverzeichnis mit Seitenzahlen",
       "caption": "Ein Klick unter Verweise erzeugt das Inhaltsverzeichnis aus deinen Überschriften, samt Seitenzahlen."
     },
     {
       "file": "dark.webp",
-      "alt": "WordKoja im dunklen Design mit Einfügen-Menüband, Dokument mit Kommentaren und Tabelle",
+      "alt": "Koja Write im dunklen Design mit Einfügen-Menüband, Dokument mit Kommentaren und Tabelle",
       "caption": "Das dunkle Design schont die Augen am Abend, Seite und Menüband passen sich an."
     }
   ],
   "switching": {
-    "title": "Von Word zu WordKoja: so testest du die Word-Alternative am Mac oder PC",
+    "title": "Von Word zu Koja Write: so testest du die Word-Alternative am Mac oder PC",
     "paragraphs": [
-      "Vieles kennst du schon: das Menüband mit Registerkarten für Einfügen, Layout, Referenzen und Überprüfen, die Formatvorlagen-Galerie, den Navigationsbereich und Kürzel wie ⌘B, F4 oder F7. Ab Werk bringt WordKoja 140 Tastenkürzel mit, nicht jedes Kürzel aus Word ist dabei. Die Oberfläche gibt es auf Deutsch, und sie folgt der Sprache deines Macs. Die Screenshots auf dieser Seite zeigen die englische Oberfläche.",
+      "Vieles kennst du schon: das Menüband mit Registerkarten für Einfügen, Layout, Referenzen und Überprüfen, die Formatvorlagen-Galerie, den Navigationsbereich und Kürzel wie ⌘B, F4 oder F7. Ab Werk bringt Koja Write 140 Tastenkürzel mit, nicht jedes Kürzel aus Word ist dabei. Die Oberfläche gibt es auf Deutsch, und sie folgt der Sprache deines Macs. Die Screenshots auf dieser Seite zeigen die englische Oberfläche.",
       "Deine .docx-Dateien öffnest du direkt und speicherst sie auch wieder als .docx. Teste wichtige Dateien am besten zuerst mit einer Kopie. Alte .doc-Dateien kannst du öffnen, aber nicht wieder als .doc speichern. Rechne damit, dass Zeilen- und Seitenumbrüche von Word abweichen können, etwa weil es für die Schrift Aptos keinen maßgleichen Ersatz gibt. Diagramme aus Word kannst du ansehen, aber nicht bearbeiten, und Makros in .docm-Dateien werden mitgespeichert, aber nicht ausgeführt.",
-      "Nicht enthalten sind eine deutsche Rechtschreib- und Grammatikprüfung (für Deutsch gibt es die Silbentrennung), Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit, VBA-Makros, Office-Add-ins und ein KI-Schreibassistent. Serienbriefe erstellst du aus CSV-Dateien, nicht aus Outlook-Kontakten, Access oder anderen Datenbanken, und Serien-E-Mails gibt es nicht. WordKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen, ob es für dich passt: Lade den Kojalytics Launcher, installiere WordKoja und öffne drei echte Dateien, zum Beispiel einen Brief, ein langes Dokument mit Inhaltsverzeichnis und eines mit Kommentaren. Vergleiche die Seitenumbrüche, speichere als .docx, exportiere ein PDF und arbeite dabei mit Kopien. Kündige Microsoft 365 erst, wenn du sicher bist. Welche Wege es zu Office ohne Abo gibt, steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+      "Nicht enthalten sind eine deutsche Rechtschreib- und Grammatikprüfung (für Deutsch gibt es die Silbentrennung), Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit, VBA-Makros, Office-Add-ins und ein KI-Schreibassistent. Serienbriefe erstellst du aus CSV-Dateien, nicht aus Outlook-Kontakten, Access oder anderen Datenbanken, und Serien-E-Mails gibt es nicht. Koja Write wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen, ob es für dich passt: Lade den Kojalytics Launcher, installiere Koja Write und öffne drei echte Dateien, zum Beispiel einen Brief, ein langes Dokument mit Inhaltsverzeichnis und eines mit Kommentaren. Vergleiche die Seitenumbrüche, speichere als .docx, exportiere ein PDF und arbeite dabei mit Kopien. Kündige Microsoft 365 erst, wenn du sicher bist. Welche Wege es zu Office ohne Abo gibt, steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
     ]
   },
   "comparison": {
@@ -126,7 +126,7 @@
     "du offline und ohne Konto arbeiten möchtest und neben Text auch Tabellen und Präsentationen brauchst, denn alle 13 Koja-Apps sind im Preis enthalten"
   ],
   "notFor": [
-    "du eine deutsche Rechtschreib- und Grammatikprüfung brauchst: Für Deutsch bietet WordKoja die Silbentrennung",
+    "du eine deutsche Rechtschreib- und Grammatikprüfung brauchst: Für Deutsch bietet Koja Write die Silbentrennung",
     "deine Dokumente exakt dieselben Seitenumbrüche wie in Word haben müssen: Zeilen- und Seitenumbrüche können abweichen",
     "du in Echtzeit mit anderen in der Cloud schreibst, VBA-Makros brauchst oder auf dem iPad oder im Browser arbeitest"
   ],
@@ -146,24 +146,24 @@
   ],
   "faq": [
     {
-      "q": "Ist WordKoja eine vollwertige Microsoft-Word-Alternative?",
-      "a": "Für viele Aufgaben ja: Menüband, Formatvorlagen, Tabellen, „Änderungen nachverfolgen“, Verzeichnisse und Serienbriefe sind dabei. Nicht enthalten sind unter anderem eine deutsche Rechtschreibprüfung, Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit und VBA-Makros, außerdem können Seitenumbrüche von Word abweichen. WordKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für dich reicht, prüfst du im kostenlosen Test mit deinen eigenen Dateien."
+      "q": "Ist Koja Write eine vollwertige Microsoft-Word-Alternative?",
+      "a": "Für viele Aufgaben ja: Menüband, Formatvorlagen, Tabellen, „Änderungen nachverfolgen“, Verzeichnisse und Serienbriefe sind dabei. Nicht enthalten sind unter anderem eine deutsche Rechtschreibprüfung, Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit und VBA-Makros, außerdem können Seitenumbrüche von Word abweichen. Koja Write wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für dich reicht, prüfst du im kostenlosen Test mit deinen eigenen Dateien."
     },
     {
-      "q": "Kann ich mit WordKoja .docx-Dateien auf dem Mac oder PC öffnen und bearbeiten?",
-      "a": "Ja, WordKoja öffnet und speichert .docx direkt, außerdem .odt, .rtf, HTML, Markdown, LaTeX und .txt. Alte .doc-Dateien öffnest du und speicherst sie als .docx, PDFs exportierst du mit markierbarem Text, Links und Lesezeichen. Zeilen- und Seitenumbrüche können aber anders fallen als in Word, und Diagramme aus Word lassen sich nur ansehen. Für PDFs gibt es mit [PdfKoja](/software/pdf-koja) eine eigene App im Paket."
+      "q": "Kann ich mit Koja Write .docx-Dateien auf dem Mac oder PC öffnen und bearbeiten?",
+      "a": "Ja, Koja Write öffnet und speichert .docx direkt, außerdem .odt, .rtf, HTML, Markdown, LaTeX und .txt. Alte .doc-Dateien öffnest du und speicherst sie als .docx, PDFs exportierst du mit markierbarem Text, Links und Lesezeichen. Zeilen- und Seitenumbrüche können aber anders fallen als in Word, und Diagramme aus Word lassen sich nur ansehen. Für PDFs gibt es mit [Koja PDF](/software/pdf-koja) eine eigene App im Paket."
     },
     {
-      "q": "Hat WordKoja eine deutsche Rechtschreibprüfung?",
-      "a": "Nein, das solltest du vorher wissen. Die Rechtschreib- und Grammatikprüfung gibt es unter anderem für Englisch und Spanisch, einige weitere Sprachen brauchen zusätzlich installierte Wörterbücher. Für Deutsch beherrscht WordKoja die automatische Silbentrennung. Die Oberfläche selbst gibt es auf Deutsch."
+      "q": "Hat Koja Write eine deutsche Rechtschreibprüfung?",
+      "a": "Nein, das solltest du vorher wissen. Die Rechtschreib- und Grammatikprüfung gibt es unter anderem für Englisch und Spanisch, einige weitere Sprachen brauchen zusätzlich installierte Wörterbücher. Für Deutsch beherrscht Koja Write die automatische Silbentrennung. Die Oberfläche selbst gibt es auf Deutsch."
     },
     {
-      "q": "Kann ich WordKoja ohne Abo kaufen?",
-      "a": "Ja. Du zahlst einmalig 49 € und nutzt alle 13 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [GridKoja](/software/grid-koja) für Tabellen und [DeckKoja](/software/deck-koja) für Präsentationen. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Zum Vergleich: Office Home 2024 kostet bei Microsoft 149 € einmalig für einen Mac, Microsoft 365 Single 99 € pro Jahr."
+      "q": "Kann ich Koja Write ohne Abo kaufen?",
+      "a": "Ja. Du zahlst einmalig 49 € und nutzt alle 13 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Zum Vergleich: Office Home 2024 kostet bei Microsoft 149 € einmalig für einen Mac, Microsoft 365 Single 99 € pro Jahr."
     },
     {
-      "q": "Word gibt es im Browser kostenlos. Warum WordKoja?",
-      "a": "Word für das Web kannst du mit einem kostenlosen Microsoft-Konto nutzen, dazu gibt es 5 GB OneDrive-Speicher. Es läuft aber nur im Browser mit Internetverbindung, und zum gemeinsamen Bearbeiten liegen deine Dateien auf OneDrive. WordKoja ist eine Desktop-App für Mac und Windows, die ohne Konto und offline läuft, und deine Dokumente bleiben auf deinem Mac oder PC. Wenn dir die Web-Version reicht und dich Konto und Cloud nicht stören, ist sie eine gute kostenlose Lösung."
+      "q": "Word gibt es im Browser kostenlos. Warum Koja Write?",
+      "a": "Word für das Web kannst du mit einem kostenlosen Microsoft-Konto nutzen, dazu gibt es 5 GB OneDrive-Speicher. Es läuft aber nur im Browser mit Internetverbindung, und zum gemeinsamen Bearbeiten liegen deine Dateien auf OneDrive. Koja Write ist eine Desktop-App für Mac und Windows, die ohne Konto und offline läuft, und deine Dokumente bleiben auf deinem Mac oder PC. Wenn dir die Web-Version reicht und dich Konto und Cloud nicht stören, ist sie eine gute kostenlose Lösung."
     },
     {
       "q": "Was bekomme ich für mein Geld?",

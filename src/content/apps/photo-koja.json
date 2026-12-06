@@ -2,10 +2,10 @@
   "kind": "Bildbearbeitung",
   "benefit": "Bearbeite Fotos und PSD-Dateien mit Ebenen, Masken und Einstellungsebenen.",
   "keyword": "photoshop alternative mac",
-  "metaTitle": "Photoshop-Alternative für Mac und Windows: PhotoKoja",
-  "metaDescription": "PhotoKoja ist eine Photoshop-Alternative für Mac und Windows: PSD-Dateien mit Ebenen und Masken bearbeiten. 3 Tage kostenlos testen, dann 49 € einmalig.",
+  "metaTitle": "Photoshop-Alternative für Mac und Windows: Koja Photo",
+  "metaDescription": "Koja Photo ist eine Photoshop-Alternative für Mac und Windows: PSD-Dateien mit Ebenen und Masken bearbeiten. 3 Tage kostenlos testen, dann 49 € einmalig.",
   "h1": "Photoshop-Alternative für Mac und Windows: PSD, Ebenen und Masken",
-  "lead": "PhotoKoja ist eine Photoshop-Alternative für Mac und Windows, die offline und ohne Konto läuft. Du bearbeitest Fotos und PSD-Dateien mit Ebenen, Masken, Einstellungsebenen und Ebenenstilen. PhotoKoja testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
+  "lead": "Koja Photo ist eine Photoshop-Alternative für Mac und Windows, die offline und ohne Konto läuft. Du bearbeitest Fotos und PSD-Dateien mit Ebenen, Masken, Einstellungsebenen und Ebenenstilen. Koja Photo testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
   "highlights": [
     "Öffnet und speichert PSD/PSB",
     "16 Einstellungsebenen",
@@ -18,7 +18,7 @@
     },
     {
       "title": "Korrekturen, die nichts zerstören",
-      "text": "PhotoKoja bietet **16 Einstellungsebenen**, darunter Gradationskurven pro Kanal, Tonwertkorrektur mit Live-Histogramm, Dynamik, Farbton/Sättigung, Schwarzweiß, Kanalmixer, Verlaufsumsetzung, Fotofilter, Selektive Farbkorrektur und Color Lookup mit .cube-, .3dl- und .look-Dateien. Du kannst sie maskieren, umsortieren oder ausblenden, ohne die Originalpixel anzufassen.",
+      "text": "Koja Photo bietet **16 Einstellungsebenen**, darunter Gradationskurven pro Kanal, Tonwertkorrektur mit Live-Histogramm, Dynamik, Farbton/Sättigung, Schwarzweiß, Kanalmixer, Verlaufsumsetzung, Fotofilter, Selektive Farbkorrektur und Color Lookup mit .cube-, .3dl- und .look-Dateien. Du kannst sie maskieren, umsortieren oder ausblenden, ohne die Originalpixel anzufassen.",
       "screenshot": "adjustments.webp"
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "title": "PSD und PSB mit Ebenen",
-      "text": "PhotoKoja öffnet, bearbeitet und speichert Photoshop-Dateien mit Ebenen. In Tests sahen 307 von 309 Testdateien nach dem erneuten Speichern aus wie vorher (Stand: November 2026). Daten, die PhotoKoja nicht kennt, werden mitgespeichert statt verworfen."
+      "text": "Koja Photo öffnet, bearbeitet und speichert Photoshop-Dateien mit Ebenen. In Tests sahen 307 von 309 Testdateien nach dem erneuten Speichern aus wie vorher (Stand: November 2026). Daten, die Koja Photo nicht kennt, werden mitgespeichert statt verworfen."
     },
     {
       "title": "Filter mit Live-Vorschau",
@@ -50,27 +50,27 @@
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "PhotoKoja: Landschaftsbild mit Textebene, Tonwertkorrektur als Einstellungsebene und Ebenen-Bedienfeld",
+      "alt": "Koja Photo: Landschaftsbild mit Textebene, Tonwertkorrektur als Einstellungsebene und Ebenen-Bedienfeld",
       "caption": "Ebenen, Einstellungsebenen und editierbarer Text, wie du es von professioneller Bildbearbeitung kennst."
     },
     {
       "file": "layer-styles.webp",
-      "alt": "PhotoKoja: Ebenenstil-Dialog mit Schein nach außen und Schlagschatten für die Textebene",
+      "alt": "Koja Photo: Ebenenstil-Dialog mit Schein nach außen und Schlagschatten für die Textebene",
       "caption": "Ebenenstile wie Schlagschatten und Schein nach außen bleiben editierbar, auch auf Text."
     },
     {
       "file": "adjustments.webp",
-      "alt": "PhotoKoja: Dialog Gradationskurven mit Histogramm und S-Kurve, die Vorschau zeigt mehr Kontrast",
+      "alt": "Koja Photo: Dialog Gradationskurven mit Histogramm und S-Kurve, die Vorschau zeigt mehr Kontrast",
       "caption": "Gradationskurven mit Histogramm und Live-Vorschau."
     }
   ],
   "switching": {
-    "title": "Von Photoshop zu PhotoKoja wechseln: so testest du die Alternative",
+    "title": "Von Photoshop zu Koja Photo wechseln: so testest du die Alternative",
     "paragraphs": [
       "Das meiste kennst du schon: die Werkzeugleiste links, Ebenen und Eigenschaften in Bedienfeldern, Einstellungsebenen, Masken, Smartobjekte und Ebenenstile nach demselben Prinzip. Kürzel wie ⌘J, ⇧⌘D oder ⌘Y liegen dort, wo du sie erwartest. Die Oberfläche ist englisch beschriftet (File, Edit, Image, Layer …), die Begriffe entsprechen also der englischen Photoshop-Ausgabe.",
-      "Deine PSD- und PSB-Dateien öffnest du direkt, mit Ebenen, Textebenen, Ebenenstilen und Formebenen. Dateien aus GIMP, Krita und Affinity kann PhotoKoja lesen, aber nicht in diesen Formaten speichern. Zum Weitergeben gibt es „Export As“ mit Format, Qualität, Transparenz, Skalierung, Vorschau und Schätzung der Dateigröße.",
-      "Nicht enthalten sind generative KI, Photoshop-Plug-ins und 15 Photoshop-Werkzeuge. Bei Typografie und Profi-Workflows bietet Photoshop mehr. PhotoKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen, ob es für dich reicht: Lade den Kojalytics Launcher herunter, installiere PhotoKoja und öffne zwei, drei echte PSD-Dateien aus deinen Projekten. Prüf, ob Ebenen, Text und Stile so aussehen wie in Photoshop, und mach eine typische Bearbeitung von Anfang bis Ende. Kündige dein Adobe-Abo erst, wenn du sicher bist. Wie das ohne böse Überraschung klappt, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+      "Deine PSD- und PSB-Dateien öffnest du direkt, mit Ebenen, Textebenen, Ebenenstilen und Formebenen. Dateien aus GIMP, Krita und Affinity kann Koja Photo lesen, aber nicht in diesen Formaten speichern. Zum Weitergeben gibt es „Export As“ mit Format, Qualität, Transparenz, Skalierung, Vorschau und Schätzung der Dateigröße.",
+      "Nicht enthalten sind generative KI, Photoshop-Plug-ins und 15 Photoshop-Werkzeuge. Bei Typografie und Profi-Workflows bietet Photoshop mehr. Koja Photo wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen, ob es für dich reicht: Lade den Kojalytics Launcher herunter, installiere Koja Photo und öffne zwei, drei echte PSD-Dateien aus deinen Projekten. Prüf, ob Ebenen, Text und Stile so aussehen wie in Photoshop, und mach eine typische Bearbeitung von Anfang bis Ende. Kündige dein Adobe-Abo erst, wenn du sicher bist. Wie das ohne böse Überraschung klappt, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -120,7 +120,7 @@
     "du neben der Bildbearbeitung auch Layout, Vektorgrafik oder Office-Apps brauchst, denn alle 13 Koja-Apps sind im Preis enthalten"
   ],
   "notFor": [
-    "du für deine Arbeit bestimmte Photoshop-Werkzeuge brauchst, die PhotoKoja nicht hat: 15 Photoshop-Werkzeuge sind nicht enthalten",
+    "du für deine Arbeit bestimmte Photoshop-Werkzeuge brauchst, die Koja Photo nicht hat: 15 Photoshop-Werkzeuge sind nicht enthalten",
     "du generative KI oder Photoshop-Plug-ins brauchst",
     "du auf dem iPad oder im Browser arbeitest"
   ],
@@ -140,16 +140,16 @@
   ],
   "faq": [
     {
-      "q": "Ist PhotoKoja eine vollwertige Photoshop-Alternative?",
-      "a": "Für viele Aufgaben ja: Ebenen, Masken, 16 Einstellungsebenen, Ebenenstile, Text und PSD-Dateien sind dabei. Nicht enthalten sind 15 Photoshop-Werkzeuge, generative KI und Plug-ins. PhotoKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für deine Arbeit reicht, findest du in den 3 kostenlosen Testtagen mit deinen eigenen Dateien heraus."
+      "q": "Ist Koja Photo eine vollwertige Photoshop-Alternative?",
+      "a": "Für viele Aufgaben ja: Ebenen, Masken, 16 Einstellungsebenen, Ebenenstile, Text und PSD-Dateien sind dabei. Nicht enthalten sind 15 Photoshop-Werkzeuge, generative KI und Plug-ins. Koja Photo wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für deine Arbeit reicht, findest du in den 3 kostenlosen Testtagen mit deinen eigenen Dateien heraus."
     },
     {
-      "q": "Kann ich mit PhotoKoja PSD-Dateien auf dem Mac oder PC öffnen und bearbeiten?",
-      "a": "Ja. PhotoKoja öffnet, bearbeitet und speichert PSD- und PSB-Dateien mit Ebenen; Textebenen, Ebenenstile und Formebenen übernimmt es beim Öffnen. In Tests sahen 307 von 309 Dateien nach dem erneuten Speichern aus wie vorher (Stand: November 2026). Außerdem liest PhotoKoja Dateien aus GIMP, Krita und Affinity und exportiert unter anderem PNG, JPEG, WebP und TIFF."
+      "q": "Kann ich mit Koja Photo PSD-Dateien auf dem Mac oder PC öffnen und bearbeiten?",
+      "a": "Ja. Koja Photo öffnet, bearbeitet und speichert PSD- und PSB-Dateien mit Ebenen; Textebenen, Ebenenstile und Formebenen übernimmt es beim Öffnen. In Tests sahen 307 von 309 Dateien nach dem erneuten Speichern aus wie vorher (Stand: November 2026). Außerdem liest Koja Photo Dateien aus GIMP, Krita und Affinity und exportiert unter anderem PNG, JPEG, WebP und TIFF."
     },
     {
-      "q": "Gibt es PhotoKoja ohne Abo?",
-      "a": "Ja. Nach 3 kostenlosen Testtagen zahlst du einmalig 49 € und nutzt alle 13 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [LightKoja](/software/light-koja) für deine Fotobibliothek und RAW-Dateien. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Mehr Hintergrund liefert der Ratgeber [Photoshop ohne Abo: alle Optionen](/ratgeber/photoshop-ohne-abo)."
+      "q": "Gibt es Koja Photo ohne Abo?",
+      "a": "Ja. Nach 3 kostenlosen Testtagen zahlst du einmalig 49 € und nutzt alle 13 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [Koja RAW](/software/light-koja) für deine Fotobibliothek und RAW-Dateien. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Mehr Hintergrund liefert der Ratgeber [Photoshop ohne Abo: alle Optionen](/ratgeber/photoshop-ohne-abo)."
     },
     {
       "q": "Funktionieren meine Photoshop-Tastenkürzel?",
@@ -160,8 +160,8 @@
       "a": "Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail. Dafür bekommst du gleich 13 Apps, von Bildbearbeitung über Videoschnitt bis Tabellenkalkulation."
     },
     {
-      "q": "Läuft PhotoKoja auch unter Windows oder im Browser?",
-      "a": "Unter Windows ja, und zum Ausprobieren auch im Browser. PhotoKoja gibt es für macOS und Windows, aber nicht für das iPad. Die Desktop-App läuft nativ und berechnet die Arbeitsfläche auf der Grafikkarte, ohne Electron und ohne Web-Ansicht. Im Browser kannst du PhotoKoja kostenlos testen. Eine Lizenz gilt auf bis zu 3 Geräten, Mac und Windows-PC gemischt."
+      "q": "Läuft Koja Photo auch unter Windows oder im Browser?",
+      "a": "Unter Windows ja, und zum Ausprobieren auch im Browser. Koja Photo gibt es für macOS und Windows, aber nicht für das iPad. Die Desktop-App läuft nativ und berechnet die Arbeitsfläche auf der Grafikkarte, ohne Electron und ohne Web-Ansicht. Im Browser kannst du Koja Photo kostenlos testen. Eine Lizenz gilt auf bis zu 3 Geräten, Mac und Windows-PC gemischt."
     }
   ]
 }

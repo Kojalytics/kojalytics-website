@@ -255,7 +255,7 @@
               "Quelloffen; Writer, Calc und Impress; ab macOS 11"
             ],
             [
-              "Koja-Apps (13 Apps für Mac und Windows, darunter WordKoja, GridKoja, DeckKoja)",
+              "Koja-Apps (13 Apps für Mac und Windows, darunter Koja Write, Koja Tables, Koja Present)",
               "19,99 € pro Monat oder 49 € einmalig für alle 13 Apps",
               "Laufend weiterentwickelt, Updates kostenlos; macOS und Windows; bis zu 3 Geräte; kein Konto nötig"
             ]
@@ -314,7 +314,7 @@
         },
         {
           "type": "h3",
-          "text": "Koja-Apps: WordKoja, GridKoja und DeckKoja"
+          "text": "Koja-Apps: Koja Write, Koja Tables und Koja Present"
         },
         {
           "type": "p",
@@ -323,16 +323,16 @@
         {
           "type": "app",
           "app": "word-koja",
-          "text": "WordKoja öffnet und speichert .docx, öffnet alte .doc-Dateien und exportiert PDF mit markierbarem Text. Die Oberfläche gibt es auf Deutsch, eine deutsche Rechtschreib- und Grammatikprüfung gibt es aber nicht."
+          "text": "Koja Write öffnet und speichert .docx, öffnet alte .doc-Dateien und exportiert PDF mit markierbarem Text. Die Oberfläche gibt es auf Deutsch, eine deutsche Rechtschreib- und Grammatikprüfung gibt es aber nicht."
         },
         {
           "type": "app",
           "app": "grid-koja",
-          "text": "GridKoja liest und schreibt .xlsx und bietet mehr als 500 Funktionen, PivotTables und 17 Diagrammtypen. Sehr große Arbeitsmappen öffnen nicht, Diagramme verlieren beim Speichern teils Typ und Optionen, und auf Deutsch ist vor allem das Menüband."
+          "text": "Koja Tables liest und schreibt .xlsx und bietet mehr als 500 Funktionen, PivotTables und 17 Diagrammtypen. Sehr große Arbeitsmappen öffnen nicht, Diagramme verlieren beim Speichern teils Typ und Optionen, und auf Deutsch ist vor allem das Menüband."
         },
         {
           "type": "p",
-          "text": "Für Präsentationen gibt es [DeckKoja](/software/deck-koja). Es öffnet und speichert .pptx und hat eine Referentenansicht. Die Oberfläche ist auf Englisch, und Drucken ist nicht enthalten. Mehr Details findest du auf den Seiten zu [WordKoja](/software/word-koja) und [GridKoja](/software/grid-koja)."
+          "text": "Für Präsentationen gibt es [Koja Present](/software/deck-koja). Es öffnet und speichert .pptx und hat eine Referentenansicht. Die Oberfläche ist auf Englisch, und Drucken ist nicht enthalten. Mehr Details findest du auf den Seiten zu [Koja Write](/software/word-koja) und [Koja Tables](/software/grid-koja)."
         },
         {
           "type": "p",

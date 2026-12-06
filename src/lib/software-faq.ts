@@ -27,7 +27,7 @@ const data: FaqItem = {
 
 const german: FaqItem = {
   q: "Sind die Apps auf Deutsch?",
-  a: "Teilweise. WordKoja, PdfKoja, VectorKoja und LightKoja gibt es mit deutscher Oberfläche. Bei GridKoja, CADKoja und FigKoja ist sie teilweise übersetzt, bei EffectKoja sind die Effektparameter größtenteils englisch. PhotoKoja, DeckKoja und SoundKoja sind englisch beschriftet. Prüf im kostenlosen Test, ob dich das stört.",
+  a: "Teilweise. Koja Write, Koja PDF, Koja Vector und Koja RAW gibt es mit deutscher Oberfläche. Bei Koja Tables, Koja CAD und Koja Interface ist sie teilweise übersetzt, bei Koja Motion sind die Effektparameter größtenteils englisch. Koja Photo, Koja Present und Koja Audio sind englisch beschriftet. Prüf im kostenlosen Test, ob dich das stört.",
 };
 
 const APP_LIST =
@@ -122,7 +122,7 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   },
   {
     q: "Which language are the apps in?",
-    a: "The apps are built in English, so their interface is English. Some also have translations, for example WordKoja, PdfKoja, VectorKoja and LightKoja in German. Check in the free trial whether everything is clear to you.",
+    a: "The apps are built in English, so their interface is English. Some also have translations, for example Koja Write, Koja PDF, Koja Vector and Koja RAW in German. Check in the free trial whether everything is clear to you.",
   },
 ];
 

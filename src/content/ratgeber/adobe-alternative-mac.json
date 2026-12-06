@@ -97,49 +97,49 @@
               "Photoshop",
               "Affinity, GIMP",
               "Pixelmator Pro (59,99 €)",
-              "PhotoKoja"
+              "Koja Photo"
             ],
             [
               "Lightroom",
               "darktable (nur Apple silicon)",
               "Pixelmator Pro (RAW-Bearbeitung)",
-              "LightKoja"
+              "Koja RAW"
             ],
             [
               "Illustrator",
               "Affinity, Inkscape",
               "–",
-              "VectorKoja"
+              "Koja Vector"
             ],
             [
               "InDesign",
               "Affinity, Pages für einfache Layouts",
               "–",
-              "DesignKoja"
+              "Koja Layout"
             ],
             [
               "Premiere",
               "DaVinci Resolve",
               "Final Cut Pro (349,99 €)",
-              "FilmKoja"
+              "Koja Video"
             ],
             [
               "After Effects",
               "DaVinci Resolve (Effekte, Motion Graphics)",
               "Motion (59,99 €)",
-              "EffectKoja"
+              "Koja Motion"
             ],
             [
               "Audition",
               "Audacity, GarageBand",
               "Logic Pro (229,99 €)",
-              "SoundKoja"
+              "Koja Audio"
             ],
             [
               "Acrobat",
               "Vorschau (in macOS), Acrobat Reader zum Anzeigen",
               "–",
-              "PdfKoja"
+              "Koja PDF"
             ]
           ],
           "caption": "Preise inkl. MwSt. laut Mac App Store bzw. Hersteller, Stand: 7. November 2026. Alle 13 Koja-Apps kosten zusammen 19,99 € pro Monat oder 49 € einmalig, Updates sind inklusive."
@@ -186,7 +186,7 @@
         },
         {
           "type": "p",
-          "text": "[PhotoKoja](/software/photo-koja) ist unsere Photoshop-Alternative. Menüs, Kurzbefehle und Werkzeuge liegen dort, wo Photoshop-Nutzer sie erwarten. Die App öffnet und speichert PSD- und PSB-Dateien mit Ebenen und bietet 16 nicht-destruktive Einstellungsebenen. 15 Photoshop-Werkzeuge sind nicht enthalten, generative KI und Photoshop-Plug-ins gibt es nicht."
+          "text": "[Koja Photo](/software/photo-koja) ist unsere Photoshop-Alternative. Menüs, Kurzbefehle und Werkzeuge liegen dort, wo Photoshop-Nutzer sie erwarten. Die App öffnet und speichert PSD- und PSB-Dateien mit Ebenen und bietet 16 nicht-destruktive Einstellungsebenen. 15 Photoshop-Werkzeuge sind nicht enthalten, generative KI und Photoshop-Plug-ins gibt es nicht."
         },
         {
           "type": "app",
@@ -203,7 +203,7 @@
         },
         {
           "type": "p",
-          "text": "[LightKoja](/software/light-koja) ist eine Bildverwaltung mit nicht-destruktivem RAW-Entwickler, ohne Konto und ohne Cloud. Es liest und schreibt XMP-Begleitdateien und öffnet RAW-Formate wie DNG, CR2, ARW, NEF und RAF. Eine gemessene Farbkalibrierung für die Kameras ist nicht enthalten, und einige CR3-Varianten werden nicht gelesen."
+          "text": "[Koja RAW](/software/light-koja) ist eine Bildverwaltung mit nicht-destruktivem RAW-Entwickler, ohne Konto und ohne Cloud. Es liest und schreibt XMP-Begleitdateien und öffnet RAW-Formate wie DNG, CR2, ARW, NEF und RAF. Eine gemessene Farbkalibrierung für die Kameras ist nicht enthalten, und einige CR3-Varianten werden nicht gelesen."
         }
       ]
     },
@@ -217,11 +217,11 @@
         },
         {
           "type": "p",
-          "text": "[VectorKoja](/software/vector-koja) richtet sich an Illustrator-Umsteiger: Zeichenstift, Direktauswahl, Pathfinder, Formerstellung und intelligente Hilfslinien liegen an vertrauten Stellen. Die App importiert und exportiert SVG, PDF und PDF-kompatible .ai-Dateien. Beim Austausch echter .ai-Dateien kommt die Ebenenstruktur aber nicht vollständig an."
+          "text": "[Koja Vector](/software/vector-koja) richtet sich an Illustrator-Umsteiger: Zeichenstift, Direktauswahl, Pathfinder, Formerstellung und intelligente Hilfslinien liegen an vertrauten Stellen. Die App importiert und exportiert SVG, PDF und PDF-kompatible .ai-Dateien. Beim Austausch echter .ai-Dateien kommt die Ebenenstruktur aber nicht vollständig an."
         },
         {
           "type": "p",
-          "text": "[DesignKoja](/software/design-koja) ist ein Layoutprogramm mit Musterseiten, verketteten Textrahmen, Absatz- und Zeichenformaten und Export als PDF/X-4. Es importiert IDML- und INDD-Dateien; prüfe wichtige Dateien vorab im Test. Für deutsche Texte wichtig: Eine deutsche Silbentrennung gibt es nicht."
+          "text": "[Koja Layout](/software/design-koja) ist ein Layoutprogramm mit Musterseiten, verketteten Textrahmen, Absatz- und Zeichenformaten und Export als PDF/X-4. Es importiert IDML- und INDD-Dateien; prüfe wichtige Dateien vorab im Test. Für deutsche Texte wichtig: Eine deutsche Silbentrennung gibt es nicht."
         }
       ]
     },
@@ -239,12 +239,12 @@
         },
         {
           "type": "p",
-          "text": "[FilmKoja](/software/film-koja) ist ein Schnittprogramm mit Quell- und Programmmonitor, Mehrspur-Timeline, Drei-Punkt-Schnitt, Farbkorrektur mit Scopes und Export als H.264 oder ProRes. Premiere-Projekte (.prproj) öffnet es nicht, Sequenzen übernimmst du per FCP-7-XML, AAF oder OpenTimelineIO. [EffectKoja](/software/effect-koja) bietet Kompositionen, Keyframes, Expressions, 3D-Kameras und mehr als 250 Effekte, kann aber keine After-Effects-Projekte öffnen. SoundKoja für Mehrspur-Audio und MIDI hat eine englische Oberfläche."
+          "text": "[Koja Video](/software/film-koja) ist ein Schnittprogramm mit Quell- und Programmmonitor, Mehrspur-Timeline, Drei-Punkt-Schnitt, Farbkorrektur mit Scopes und Export als H.264 oder ProRes. Premiere-Projekte (.prproj) öffnet es nicht, Sequenzen übernimmst du per FCP-7-XML, AAF oder OpenTimelineIO. [Koja Motion](/software/effect-koja) bietet Kompositionen, Keyframes, Expressions, 3D-Kameras und mehr als 250 Effekte, kann aber keine After-Effects-Projekte öffnen. Koja Audio für Mehrspur-Audio und MIDI hat eine englische Oberfläche."
         },
         {
           "type": "app",
           "app": "film-koja",
-          "text": "Für Schnitt mit vertrauter Timeline, Farbkorrektur und Untertiteln. Plug-ins unterstützt FilmKoja nicht."
+          "text": "Für Schnitt mit vertrauter Timeline, Farbkorrektur und Untertiteln. Plug-ins unterstützt Koja Video nicht."
         }
       ]
     },
@@ -258,7 +258,7 @@
         },
         {
           "type": "p",
-          "text": "[PdfKoja](/software/pdf-koja) bündelt die typischen Aufgaben in einer App: Es fügt beliebig viele PDFs zusammen, teilt sie auf, ordnet Seiten, füllt Formulare aus und schützt Dokumente mit Passwörtern bis AES-256. Alles läuft offline und ohne Konto. Office-Dateien wandelt sie nicht in PDF um, und vorhandenen Text zu bearbeiten klappt nur eingeschränkt."
+          "text": "[Koja PDF](/software/pdf-koja) bündelt die typischen Aufgaben in einer App: Es fügt beliebig viele PDFs zusammen, teilt sie auf, ordnet Seiten, füllt Formulare aus und schützt Dokumente mit Passwörtern bis AES-256. Alles läuft offline und ohne Konto. Office-Dateien wandelt sie nicht in PDF um, und vorhandenen Text zu bearbeiten klappt nur eingeschränkt."
         },
         {
           "type": "app",
@@ -357,7 +357,7 @@
     },
     {
       "q": "Kann ich PSD- und InDesign-Dateien ohne Adobe öffnen?",
-      "a": "Ja. Affinity importiert laut Hersteller PSD-, AI- und IDML-Dateien, Pixelmator Pro öffnet Photoshop-Bilder mit Ebenen. PhotoKoja öffnet und speichert PSD und PSB, DesignKoja importiert IDML und INDD. Prüfe komplexe Dateien immer, bevor du Adobe kündigst."
+      "a": "Ja. Affinity importiert laut Hersteller PSD-, AI- und IDML-Dateien, Pixelmator Pro öffnet Photoshop-Bilder mit Ebenen. Koja Photo öffnet und speichert PSD und PSB, Koja Layout importiert IDML und INDD. Prüfe komplexe Dateien immer, bevor du Adobe kündigst."
     }
   ],
   "apps": [

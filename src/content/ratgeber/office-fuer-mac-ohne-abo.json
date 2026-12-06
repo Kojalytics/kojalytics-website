@@ -9,7 +9,7 @@
   "readingMinutes": 13,
   "intro": [
     "Ja, du kannst Office für Mac ohne Abo kaufen. Microsoft verkauft Office Home 2024 für 149 € als Einmalkauf für einen Mac, mit Word, Excel, PowerPoint und OneNote. Wer zusätzlich Outlook braucht, nimmt Office Home & Business 2024 für 299 €. Beide Versionen bekommen bis Oktober 2029 Updates, aber keine neuen Funktionen. Kostenlos geht es mit Pages, Numbers und Keynote von Apple, mit LibreOffice oder mit Word, Excel und PowerPoint im Browser.",
-    "In diesem Ratgeber findest du alle Wege mit Preisen (Stand 7. November 2026), den macOS-Voraussetzungen und den Haken, die du vor dem Kauf kennen solltest. Wir stellen auch unsere eigenen Apps WordKoja, GridKoja und DeckKoja vor. Sie sind günstig, werden laufend weiterentwickelt, und wir sagen dir offen, wofür sie taugen und wo ihre Grenzen liegen."
+    "In diesem Ratgeber findest du alle Wege mit Preisen (Stand 7. November 2026), den macOS-Voraussetzungen und den Haken, die du vor dem Kauf kennen solltest. Wir stellen auch unsere eigenen Apps Koja Write, Koja Tables und Koja Present vor. Sie sind günstig, werden laufend weiterentwickelt, und wir sagen dir offen, wofür sie taugen und wo ihre Grenzen liegen."
   ],
   "sections": [
     {
@@ -29,7 +29,7 @@
             ["Microsoft 365 für das Web", "kostenlos", "Word, Excel und PowerPoint im Browser, 5 GB OneDrive", "Microsoft-Konto nötig, keine installierten Apps"],
             ["Pages, Numbers, Keynote", "kostenlos", "Apples Office-Apps mit Export als .docx, .xlsx und .pptx", "Andere Bedienung, Layout kann abweichen"],
             ["LibreOffice", "kostenlos", "Sechs quelloffene Programme, lädt und speichert .docx, .xlsx und .pptx", "Komplexe Office-Dateien brauchen oft Nacharbeit"],
-            ["WordKoja, GridKoja, DeckKoja", "19,99 € pro Monat oder 49 € einmalig", "Office-ähnliches Menüband, .docx, .xlsx und .pptx, 13 Apps auf bis zu 3 Geräten", "Nicht jede Office-Funktion, teils englische Oberfläche"]
+            ["Koja Write, Koja Tables, Koja Present", "19,99 € pro Monat oder 49 € einmalig", "Office-ähnliches Menüband, .docx, .xlsx und .pptx, 13 Apps auf bis zu 3 Geräten", "Nicht jede Office-Funktion, teils englische Oberfläche"]
           ],
           "caption": "Preise inkl. MwSt., Stand 7. November 2026."
         }
@@ -167,11 +167,11 @@
     },
     {
       "id": "koja-apps",
-      "h2": "WordKoja, GridKoja und DeckKoja: Office-Dateien für 19,99 € im Monat",
+      "h2": "Koja Write, Koja Tables und Koja Present: Office-Dateien für 19,99 € im Monat",
       "blocks": [
         {
           "type": "p",
-          "text": "Kojalytics bietet 13 Apps für macOS und Windows an, darunter drei für die Büroarbeit: [WordKoja](/software/word-koja) für Texte, [GridKoja](/software/grid-koja) für Tabellen und [DeckKoja](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband, wie du es aus Office kennst, und arbeiten mit den Microsoft-Formaten. Sie laufen als Universal-App auf Macs mit Apple-Chip und Intel."
+          "text": "Kojalytics bietet 13 Apps für macOS und Windows an, darunter drei für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband, wie du es aus Office kennst, und arbeiten mit den Microsoft-Formaten. Sie laufen als Universal-App auf Macs mit Apple-Chip und Intel."
         },
         {
           "type": "p",
@@ -185,7 +185,7 @@
         {
           "type": "app",
           "app": "grid-koja",
-          "text": "Liest und schreibt .xlsx als Standardformat, mit über 500 Funktionen, dynamischen Arrays, Pivot-Tabellen und 17 Diagrammtypen. CSV und TSV gehen ebenfalls, alte .xls-Dateien öffnet GridKoja nur eingeschränkt."
+          "text": "Liest und schreibt .xlsx als Standardformat, mit über 500 Funktionen, dynamischen Arrays, Pivot-Tabellen und 17 Diagrammtypen. CSV und TSV gehen ebenfalls, alte .xls-Dateien öffnet Koja Tables nur eingeschränkt."
         },
         {
           "type": "app",
@@ -199,9 +199,9 @@
         {
           "type": "ul",
           "items": [
-            "WordKoja hat keine deutsche Rechtschreib- und Grammatikprüfung, nur die deutsche Silbentrennung. Die Oberfläche gibt es auf Deutsch. Seitenumbrüche können von Word abweichen, und alte .doc-Dateien lassen sich öffnen, aber nicht wieder als .doc speichern. Cloud-Speicher und gemeinsames Bearbeiten in Echtzeit gibt es nicht.",
-            "In GridKoja sind vor allem die Menüs ins Deutsche übersetzt, Formeln schreibst du in englischer Schreibweise. Diagramme verlieren beim Speichern als .xlsx teils Typ und Optionen. VBA-Makros laufen nicht.",
-            "DeckKoja hat eine englische Oberfläche und druckt nicht. Alte .ppt-Dateien und das OpenDocument-Format .odp öffnet es nicht."
+            "Koja Write hat keine deutsche Rechtschreib- und Grammatikprüfung, nur die deutsche Silbentrennung. Die Oberfläche gibt es auf Deutsch. Seitenumbrüche können von Word abweichen, und alte .doc-Dateien lassen sich öffnen, aber nicht wieder als .doc speichern. Cloud-Speicher und gemeinsames Bearbeiten in Echtzeit gibt es nicht.",
+            "In Koja Tables sind vor allem die Menüs ins Deutsche übersetzt, Formeln schreibst du in englischer Schreibweise. Diagramme verlieren beim Speichern als .xlsx teils Typ und Optionen. VBA-Makros laufen nicht.",
+            "Koja Present hat eine englische Oberfläche und druckt nicht. Alte .ppt-Dateien und das OpenDocument-Format .odp öffnet es nicht."
           ]
         },
         {
@@ -214,7 +214,7 @@
         },
         {
           "type": "p",
-          "text": "Im selben Paket steckt zum Beispiel auch [PdfKoja](/software/pdf-koja), mit dem du PDFs zusammenfügen, teilen und Seiten neu ordnen kannst. Wie das am Mac auch ohne Zusatz-App geht, zeigt unser Ratgeber [PDFs am Mac zusammenfügen](/ratgeber/pdf-zusammenfuegen-mac)."
+          "text": "Im selben Paket steckt zum Beispiel auch [Koja PDF](/software/pdf-koja), mit dem du PDFs zusammenfügen, teilen und Seiten neu ordnen kannst. Wie das am Mac auch ohne Zusatz-App geht, zeigt unser Ratgeber [PDFs am Mac zusammenfügen](/ratgeber/pdf-zusammenfuegen-mac)."
         },
         {
           "type": "tip",
@@ -289,7 +289,7 @@
             "Du öffnest nur gelegentlich eine Office-Datei: Pages, Numbers und Keynote oder die kostenlose Webversion von Microsoft reichen meist aus.",
             "Du arbeitest viel mit Office-Dateien, willst aber nichts bezahlen: LibreOffice ist eine umfangreiche kostenlose Lösung zum Installieren.",
             "Du willst in Echtzeit mit anderen an Dateien arbeiten oder mehrere Personen und Geräte versorgen: Dann ist Microsoft 365 trotz Abo die passende Wahl.",
-            "Du suchst eine günstige Mac-App mit vertrautem Menüband und willst ein Paket aus 13 Apps, einmal bezahlt für 49 €: Teste WordKoja, GridKoja und DeckKoja 3 Tage kostenlos mit deinen eigenen Dateien."
+            "Du suchst eine günstige Mac-App mit vertrautem Menüband und willst ein Paket aus 13 Apps, einmal bezahlt für 49 €: Teste Koja Write, Koja Tables und Koja Present 3 Tage kostenlos mit deinen eigenen Dateien."
           ]
         },
         {
@@ -321,8 +321,8 @@
       "a": "Teilweise. Lehrkräfte und Lernende mit der E-Mail-Adresse einer berechtigten Bildungseinrichtung können Office 365 A1 kostenlos nutzen. Darin sind Word, Excel, PowerPoint, Outlook und OneNote aber nur als Webversionen enthalten. Frag bei deiner Schule oder Hochschule nach, ob sie auch Desktop-Apps anbietet."
     },
     {
-      "q": "Ersetzen WordKoja, GridKoja und DeckKoja Microsoft Office?",
-      "a": "Nicht vollständig. Die drei Apps arbeiten mit .docx, .xlsx und .pptx, Layout und Formatierung können aber abweichen. WordKoja hat zum Beispiel keine deutsche Rechtschreibprüfung. Die Apps werden laufend weiterentwickelt, Updates bekommst du kostenlos. Du kannst alle 13 Apps 3 Tage kostenlos testen und danach für 19,99 € im Monat nutzen, jederzeit ohne Gebühr kündbar."
+      "q": "Ersetzen Koja Write, Koja Tables und Koja Present Microsoft Office?",
+      "a": "Nicht vollständig. Die drei Apps arbeiten mit .docx, .xlsx und .pptx, Layout und Formatierung können aber abweichen. Koja Write hat zum Beispiel keine deutsche Rechtschreibprüfung. Die Apps werden laufend weiterentwickelt, Updates bekommst du kostenlos. Du kannst alle 13 Apps 3 Tage kostenlos testen und danach für 19,99 € im Monat nutzen, jederzeit ohne Gebühr kündbar."
     }
   ],
   "apps": ["word-koja", "grid-koja", "deck-koja", "pdf-koja"],

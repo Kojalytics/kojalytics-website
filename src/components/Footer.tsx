@@ -8,6 +8,7 @@ import { Logo } from "@/components/Navigation";
 import OfferBand from "@/components/offer/OfferBand";
 import { href, type Lang } from "@/lib/i18n";
 import { SOCIAL, type SocialId } from "@/lib/site";
+import { AppName } from "@/components/ui/app-name";
 
 // The channels' marks in the site's line-icon style, 18px in a 44px square link. lucide has no TikTok mark: its
 // note shape is drawn here with the same stroke.
@@ -133,7 +134,7 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
                     {appsFor(lang).map((app) => (
                       <li key={app.slug}>
                         <Link href={href(lang, `/software/${app.slug}`)} prefetch={false} className={linkCls}>
-                          {app.name}
+                          <AppName word={app.word} />
                           <span className="sr-only"> – {app.kind}</span>
                         </Link>
                       </li>

@@ -2,10 +2,10 @@
   "kind": "Videoschnitt",
   "benefit": "Schneide, grade und mische Videos am Mac oder PC mit Quell- und Programmmonitor, Effekteinstellungen und Mehrspur-Timeline.",
   "keyword": "premiere pro alternative mac",
-  "metaTitle": "Premiere-Pro-Alternative für Mac und Windows: FilmKoja",
-  "metaDescription": "Premiere-Pro-Alternative für Mac und Windows: FilmKoja mit Timeline, Trimmen, Farbe und Ton. 3 Tage kostenlos testen, dann 19,99 € im Monat. Jetzt laden.",
+  "metaTitle": "Premiere-Pro-Alternative für Mac und Windows: Koja Video",
+  "metaDescription": "Premiere-Pro-Alternative für Mac und Windows: Koja Video mit Timeline, Trimmen, Farbe und Ton. 3 Tage kostenlos testen, dann 19,99 € im Monat. Jetzt laden.",
   "h1": "Premiere-Pro-Alternative für Mac und Windows: schneiden, graden, mischen",
-  "lead": "FilmKoja ist eine Premiere-Pro-Alternative für Mac und Windows, mit Quell- und Programmmonitor, Mehrspur-Timeline, Farbkorrektur und Audiomischer. Sequenzen aus Premiere Pro holst du per XML oder AAF herüber. Teste die App 3 Tage kostenlos mit eigenem Material.",
+  "lead": "Koja Video ist eine Premiere-Pro-Alternative für Mac und Windows, mit Quell- und Programmmonitor, Mehrspur-Timeline, Farbkorrektur und Audiomischer. Sequenzen aus Premiere Pro holst du per XML oder AAF herüber. Teste die App 3 Tage kostenlos mit eigenem Material.",
   "highlights": [
     "Alle Trimm-Modi inkl. J/K/L",
     "Import per FCP XML, AAF, OTIO",
@@ -27,11 +27,11 @@
     },
     {
       "title": "Keyframes mit Geschwindigkeitskurve",
-      "text": "Position, Skalierung, Drehung, Ankerpunkt und Deckkraft animierst du auf jedem Clip, dazu kommen 26 Mischmodi. Keyframes gibt es linear, als Bezier, gehalten oder mit Ease, und jede Eigenschaft hat ihre eigene Spur mit Wert- und Geschwindigkeitskurve. Für aufwendige Motion Graphics gibt es [EffectKoja](/software/effect-koja)."
+      "text": "Position, Skalierung, Drehung, Ankerpunkt und Deckkraft animierst du auf jedem Clip, dazu kommen 26 Mischmodi. Keyframes gibt es linear, als Bezier, gehalten oder mit Ease, und jede Eigenschaft hat ihre eigene Spur mit Wert- und Geschwindigkeitskurve. Für aufwendige Motion Graphics gibt es [Koja Motion](/software/effect-koja)."
     },
     {
       "title": "Ton nach EBU R128",
-      "text": "FilmKoja misst Lautheit (momentan, kurzzeitig, integriert) und True Peak nach ITU-R BS.1770 und EBU R128. Dazu kommen Clip-Effekte wie parametrischer EQ, Dynamik, Limiter, Hall, DeNoise und DeHummer sowie ein Spurmischer mit fünf Insert-Slots pro Spur, Sends, Submixen und Automation. Für größere Audioprojekte gibt es [SoundKoja](/software/sound-koja)."
+      "text": "Koja Video misst Lautheit (momentan, kurzzeitig, integriert) und True Peak nach ITU-R BS.1770 und EBU R128. Dazu kommen Clip-Effekte wie parametrischer EQ, Dynamik, Limiter, Hall, DeNoise und DeHummer sowie ein Spurmischer mit fünf Insert-Slots pro Spur, Sends, Submixen und Automation. Für größere Audioprojekte gibt es [Koja Audio](/software/sound-koja)."
     },
     {
       "title": "Export im Hintergrund",
@@ -43,28 +43,28 @@
     },
     {
       "title": "Schutz vor Datenverlust",
-      "text": "FilmKoja speichert atomar, hält mehrere automatische Sicherungsversionen vor und schreibt etwa eine Sekunde nach jeder Änderung ein Wiederherstellungsprotokoll. Nach einem Absturz oder Stromausfall bekommst du ungesicherte Änderungen so zurück."
+      "text": "Koja Video speichert atomar, hält mehrere automatische Sicherungsversionen vor und schreibt etwa eine Sekunde nach jeder Änderung ein Wiederherstellungsprotokoll. Nach einem Absturz oder Stromausfall bekommst du ungesicherte Änderungen so zurück."
     }
   ],
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "FilmKoja: Effekteinstellungen, Programmmonitor, Eigenschaften, Effekte-Liste und Timeline mit sechs Clips und Musikspur",
+      "alt": "Koja Video: Effekteinstellungen, Programmmonitor, Eigenschaften, Effekte-Liste und Timeline mit sechs Clips und Musikspur",
       "caption": "Effekteinstellungen, Programmmonitor und Mehrspur-Timeline in einem Fenster."
     },
     {
       "file": "color.webp",
-      "alt": "FilmKoja Farbkorrektur: RGB-Parade, Programmmonitor und Lumetri-Farbe mit geänderter Temperatur, Kontrast und Lichtern",
+      "alt": "Koja Video Farbkorrektur: RGB-Parade, Programmmonitor und Lumetri-Farbe mit geänderter Temperatur, Kontrast und Lichtern",
       "caption": "Die RGB-Parade misst das gegradete Bild, so beurteilst du Belichtung und Farbe nach Messwerten."
     }
   ],
   "switching": {
-    "title": "Von Premiere Pro zu FilmKoja auf dem Mac oder PC wechseln",
+    "title": "Von Premiere Pro zu Koja Video auf dem Mac oder PC wechseln",
     "paragraphs": [
       "Das Grundprinzip bleibt gleich: Quell- und Programmmonitor, Bins und eine Mehrspur-Timeline mit Patch- und Ziel-Schaltern. Du setzt In- und Out-Punkte, fügst ein oder überschreibst und trimmst mit Ripple und Roll oder dynamisch mit J, K und L. Im Tastaturkürzel-Editor wählst du die Standardbelegung professioneller Schnittprogramme, Konflikte zeigt er dir direkt an.",
-      "Premiere-Projekte übernimmst du per XML oder AAF; .prproj-Dateien öffnet FilmKoja nicht direkt. Exportiere deine Sequenz in Premiere Pro also als Final-Cut-Pro-XML oder AAF und importiere sie in FilmKoja, das außerdem FCPXML, OpenTimelineIO, EDL und OMF liest. Deine Mediendateien, etwa MP4 oder MOV mit H.264, HEVC oder ProRes sowie MXF mit DNxHR, öffnest du direkt. Prüfe nach dem Import Effekte und Farbkorrekturen genau, denn Austauschformate nehmen nicht jede Einstellung mit.",
-      "Gut zu wissen: Es gibt keine Plugins (VST3, Audio Units, OpenFX), kein Kamera-RAW und keinen AV1-Export. H.265 exportierst du über den Hardware-Encoder deines Macs in 8 Bit SDR. Farbkorrektur und Export-Rendering laufen auf dem Prozessor, was bei großem Material bremst. KI-Funktionen gibt es kaum. FilmKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere FilmKoja und importiere eine Sequenz aus einem echten Projekt, am besten mit Originaldateien aus deiner Kamera oder deinem Smartphone. Schneide, grade und mische ein kurzes Stück und exportiere es in deinem Zielformat. Danach entscheidest du: 19,99 € im Monat für alle 13 Apps, jederzeit online [kündbar](/kuendigen), oder 49 € einmalig. Wie du ein laufendes Adobe-Abo beendest, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+      "Premiere-Projekte übernimmst du per XML oder AAF; .prproj-Dateien öffnet Koja Video nicht direkt. Exportiere deine Sequenz in Premiere Pro also als Final-Cut-Pro-XML oder AAF und importiere sie in Koja Video, das außerdem FCPXML, OpenTimelineIO, EDL und OMF liest. Deine Mediendateien, etwa MP4 oder MOV mit H.264, HEVC oder ProRes sowie MXF mit DNxHR, öffnest du direkt. Prüfe nach dem Import Effekte und Farbkorrekturen genau, denn Austauschformate nehmen nicht jede Einstellung mit.",
+      "Gut zu wissen: Es gibt keine Plugins (VST3, Audio Units, OpenFX), kein Kamera-RAW und keinen AV1-Export. H.265 exportierst du über den Hardware-Encoder deines Macs in 8 Bit SDR. Farbkorrektur und Export-Rendering laufen auf dem Prozessor, was bei großem Material bremst. KI-Funktionen gibt es kaum. Koja Video wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere Koja Video und importiere eine Sequenz aus einem echten Projekt, am besten mit Originaldateien aus deiner Kamera oder deinem Smartphone. Schneide, grade und mische ein kurzes Stück und exportiere es in deinem Zielformat. Danach entscheidest du: 19,99 € im Monat für alle 13 Apps, jederzeit online [kündbar](/kuendigen), oder 49 € einmalig. Wie du ein laufendes Adobe-Abo beendest, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -133,28 +133,28 @@
   ],
   "faq": [
     {
-      "q": "Ist FilmKoja eine vollwertige Premiere-Pro-Alternative?",
-      "a": "Für viele Projekte ja: Schnitt, Trimmen, Multicam, Farbkorrektur, Keyframes, Titel, Untertitel, Audiomischung und Export sind dabei. Nicht enthalten sind unter anderem Plugins, Kamera-RAW und das direkte Öffnen von .prproj-Dateien. FilmKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste FilmKoja deshalb mit deinem eigenen Material, bevor du dich festlegst."
+      "q": "Ist Koja Video eine vollwertige Premiere-Pro-Alternative?",
+      "a": "Für viele Projekte ja: Schnitt, Trimmen, Multicam, Farbkorrektur, Keyframes, Titel, Untertitel, Audiomischung und Export sind dabei. Nicht enthalten sind unter anderem Plugins, Kamera-RAW und das direkte Öffnen von .prproj-Dateien. Koja Video wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste Koja Video deshalb mit deinem eigenen Material, bevor du dich festlegst."
     },
     {
-      "q": "Kann ich meine Premiere-Pro-Projekte in FilmKoja öffnen?",
-      "a": "Nicht direkt: Premiere-Projekte übernimmst du per XML oder AAF, .prproj-Dateien öffnet FilmKoja nicht. Exportiere die Sequenz in Premiere Pro als Final-Cut-Pro-XML oder AAF und importiere sie in FilmKoja, das außerdem FCPXML, OpenTimelineIO, EDL und OMF liest. Mediendateien wie MP4, MOV und MXF mit H.264, HEVC, ProRes oder DNxHR öffnest du direkt, Kamera-RAW wird nicht unterstützt."
+      "q": "Kann ich meine Premiere-Pro-Projekte in Koja Video öffnen?",
+      "a": "Nicht direkt: Premiere-Projekte übernimmst du per XML oder AAF, .prproj-Dateien öffnet Koja Video nicht. Exportiere die Sequenz in Premiere Pro als Final-Cut-Pro-XML oder AAF und importiere sie in Koja Video, das außerdem FCPXML, OpenTimelineIO, EDL und OMF liest. Mediendateien wie MP4, MOV und MXF mit H.264, HEVC, ProRes oder DNxHR öffnest du direkt, Kamera-RAW wird nicht unterstützt."
     },
     {
-      "q": "In welche Formate exportiert FilmKoja?",
-      "a": "FilmKoja exportiert H.264 als MP4 mit AAC-Ton, Apple ProRes 422 HQ und Motion JPEG als QuickTime sowie DNxHR, ProRes oder H.264 in MXF, außerdem PNG-Sequenzen, animierte GIFs und WAV. H.265 exportierst du über den Hardware-Encoder deines Macs (8 Bit, SDR), AV1 nicht. Der Export läuft im Hintergrund, du kannst währenddessen weiterschneiden."
+      "q": "In welche Formate exportiert Koja Video?",
+      "a": "Koja Video exportiert H.264 als MP4 mit AAC-Ton, Apple ProRes 422 HQ und Motion JPEG als QuickTime sowie DNxHR, ProRes oder H.264 in MXF, außerdem PNG-Sequenzen, animierte GIFs und WAV. H.265 exportierst du über den Hardware-Encoder deines Macs (8 Bit, SDR), AV1 nicht. Der Export läuft im Hintergrund, du kannst währenddessen weiterschneiden."
     },
     {
-      "q": "Was kostet FilmKoja im Vergleich zu Premiere Pro?",
-      "a": "Adobe Premiere (früher Premiere Pro) kostet als Einzel-App 25,99 € im Monat inkl. MwSt. im Jahres-Abo mit monatlicher Zahlung, und wer nach 14 Tagen kündigt, zahlt 50 % des restlichen Vertragswerts. FilmKoja kostet nach 3 kostenlosen Testtagen 19,99 € im Monat, darin sind alle 13 Koja-Apps enthalten. Du kündigst jederzeit online ohne Gebühr oder zahlst einmalig 49 € für eine dauerhafte Lizenz, beides gilt auf bis zu 3 Geräten. Alle Details findest du bei den [Preisen](/software#preise)."
+      "q": "Was kostet Koja Video im Vergleich zu Premiere Pro?",
+      "a": "Adobe Premiere (früher Premiere Pro) kostet als Einzel-App 25,99 € im Monat inkl. MwSt. im Jahres-Abo mit monatlicher Zahlung, und wer nach 14 Tagen kündigt, zahlt 50 % des restlichen Vertragswerts. Koja Video kostet nach 3 kostenlosen Testtagen 19,99 € im Monat, darin sind alle 13 Koja-Apps enthalten. Du kündigst jederzeit online ohne Gebühr oder zahlst einmalig 49 € für eine dauerhafte Lizenz, beides gilt auf bis zu 3 Geräten. Alle Details findest du bei den [Preisen](/software#preise)."
     },
     {
       "q": "Gibt es Premiere Pro ohne Abo?",
-      "a": "Nein. Adobe bietet Premiere nur im Abo an, als Monats-Abo oder als Jahres-Abo mit monatlicher Zahlung oder Vorauszahlung, und Jahresabos verlängern sich automatisch, wenn du nicht kündigst. Für FilmKoja kannst du stattdessen einmalig 49 € zahlen und die Lizenz dauerhaft behalten. Weitere Alternativen zu Adobe-Programmen findest du im Ratgeber [Adobe-Alternativen für den Mac](/ratgeber/adobe-alternative-mac)."
+      "a": "Nein. Adobe bietet Premiere nur im Abo an, als Monats-Abo oder als Jahres-Abo mit monatlicher Zahlung oder Vorauszahlung, und Jahresabos verlängern sich automatisch, wenn du nicht kündigst. Für Koja Video kannst du stattdessen einmalig 49 € zahlen und die Lizenz dauerhaft behalten. Weitere Alternativen zu Adobe-Programmen findest du im Ratgeber [Adobe-Alternativen für den Mac](/ratgeber/adobe-alternative-mac)."
     },
     {
-      "q": "Läuft FilmKoja ohne Internet und ohne Konto?",
-      "a": "Ja. Du brauchst kein Konto, und nach Download und Aktivierung läuft FilmKoja offline auf deinem Mac oder PC. Videos dekodiert die App mit der Hardware deines Macs (VideoToolbox), Farbkorrektur und Export-Rendering laufen auf dem Prozessor und können bei großem Material bremsen. FilmKoja läuft unter macOS und Windows, eine Web-Version gibt es nicht."
+      "q": "Läuft Koja Video ohne Internet und ohne Konto?",
+      "a": "Ja. Du brauchst kein Konto, und nach Download und Aktivierung läuft Koja Video offline auf deinem Mac oder PC. Videos dekodiert die App mit der Hardware deines Macs (VideoToolbox), Farbkorrektur und Export-Rendering laufen auf dem Prozessor und können bei großem Material bremsen. Koja Video läuft unter macOS und Windows, eine Web-Version gibt es nicht."
     }
   ]
 }

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import AppIcon from "@/components/ui/app-icon";
 import { href, type Lang } from "@/lib/i18n";
+import { AppName } from "@/components/ui/app-name";
 
 /** The Adobe / Microsoft program and the Koja app that takes its place (logos in public/brands, as in the ads). */
 const SWAP: [logo: string, program: string, slug: string][] = [
@@ -18,7 +19,7 @@ const SWAP: [logo: string, program: string, slug: string][] = [
   ["ppt", "Microsoft PowerPoint", "deck-koja"],
 ];
 
-export type SwapApp = { slug: string; name: string; kind: string };
+export type SwapApp = { slug: string; name: string; word: string; kind: string };
 
 /** Each Adobe / Microsoft program next to its Koja app; every row links to the app's page. */
 export default function ReplaceGrid({ apps, lang }: { apps: SwapApp[]; lang: Lang }) {
@@ -43,8 +44,10 @@ export default function ReplaceGrid({ apps, lang }: { apps: SwapApp[]; lang: Lan
               <span className="flex min-w-0 flex-1 items-center gap-2.5">
                 <AppIcon slug={slug} name={app.name} size={40} lang={lang} />
                 <span className="min-w-0">
-                  <span className="block text-[15px] font-semibold leading-tight">{app.name}</span>
-                  <span className="block break-words text-[12.5px] leading-tight text-muted">{app.kind}</span>
+                  <span className="block text-[15px] font-semibold leading-tight">
+                    <AppName word={app.word} />
+                  </span>
+                  <span className="block hyphens-auto break-words text-[12.5px] leading-tight text-muted">{app.kind}</span>
                 </span>
               </span>
             </Link>

@@ -3,13 +3,13 @@
   "navTitle": "Word-Alternative für Mac ohne Abo",
   "h1": "Word-Alternative für Mac ohne Abo: 6 Wege im Vergleich (2026)",
   "metaTitle": "Word-Alternative für Mac ohne Abo: 6 Wege (2026)",
-  "metaDescription": "Word-Alternative für Mac ohne Abo: Pages, TextEdit, LibreOffice und Word im Web kostenlos, Office Home 2024 für 149 € oder WordKoja. Preise und Grenzen.",
+  "metaDescription": "Word-Alternative für Mac ohne Abo: Pages, TextEdit, LibreOffice und Word im Web kostenlos, Office Home 2024 für 149 € oder Koja Write. Preise und Grenzen.",
   "primaryKeyword": "word alternative mac ohne abo",
   "updated": "2026-11-30",
   "readingMinutes": 10,
   "intro": [
-    "Eine Word-Alternative für Mac ohne Abo bekommst du kostenlos oder zum Einmalpreis. Gratis sind Apples Pages, das vorinstallierte TextEdit, LibreOffice Writer und Word im Browser. Wer echtes Word ohne Abo will, kauft Office Home 2024 für 149 € einmalig für einen Mac. Dazu kommen Apps wie unser WordKoja, das .docx-Dateien direkt öffnet und speichert. Welche Lösung passt, hängt vor allem davon ab, wie aufwendig deine Dokumente formatiert sind und mit wem du sie austauschst.",
-    "In diesem Ratgeber vergleichen wir alle sechs Wege mit Preisen (Stand 30. November 2026), zeigen dir Schritt für Schritt, wie du Word-Dateien am Mac öffnest und wieder als .docx weitergibst, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei WordKoja."
+    "Eine Word-Alternative für Mac ohne Abo bekommst du kostenlos oder zum Einmalpreis. Gratis sind Apples Pages, das vorinstallierte TextEdit, LibreOffice Writer und Word im Browser. Wer echtes Word ohne Abo will, kauft Office Home 2024 für 149 € einmalig für einen Mac. Dazu kommen Apps wie unser Koja Write, das .docx-Dateien direkt öffnet und speichert. Welche Lösung passt, hängt vor allem davon ab, wie aufwendig deine Dokumente formatiert sind und mit wem du sie austauschst.",
+    "In diesem Ratgeber vergleichen wir alle sechs Wege mit Preisen (Stand 30. November 2026), zeigen dir Schritt für Schritt, wie du Word-Dateien am Mac öffnest und wieder als .docx weitergibst, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei Koja Write."
   ],
   "sections": [
     {
@@ -29,7 +29,7 @@
             ["LibreOffice Writer", "kostenlos", "lädt und speichert DOCX", "Änderungsverfolgung, Verzeichnisse, Tabellen und Spalten brauchen oft Nacharbeit"],
             ["Word im Web", "kostenlos", "Word im Browser", "nur online, Microsoft-Konto nötig, zum Teilen Dateien auf OneDrive"],
             ["Office Home 2024", "149 € einmalig", "echtes Word, dazu Excel, PowerPoint, OneNote", "1 Gerät, Support nur bis 10. Oktober 2029"],
-            ["WordKoja", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "DOCX lesen und speichern", "keine deutsche Rechtschreibprüfung, Umbrüche können abweichen"]
+            ["Koja Write", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "DOCX lesen und speichern", "keine deutsche Rechtschreibprüfung, Umbrüche können abweichen"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 30. November 2026."
         },
@@ -168,11 +168,11 @@
     },
     {
       "id": "wordkoja",
-      "h2": "WordKoja: .docx mit Menüband für 49 € einmalig",
+      "h2": "Koja Write: .docx mit Menüband für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
-          "text": "[WordKoja](/software/word-koja) ist unsere Textverarbeitung für macOS und Windows. Sie hat ein Menüband mit Registerkarten, eine Galerie für Formatvorlagen und einen Navigationsbereich, also vieles an den Stellen, die du aus Word kennst. WordKoja öffnet und speichert .docx direkt, ohne Umweg über ein anderes Format. Dazu kommen .odt, .rtf, HTML, Markdown, LaTeX und reiner Text."
+          "text": "[Koja Write](/software/word-koja) ist unsere Textverarbeitung für macOS und Windows. Sie hat ein Menüband mit Registerkarten, eine Galerie für Formatvorlagen und einen Navigationsbereich, also vieles an den Stellen, die du aus Word kennst. Koja Write öffnet und speichert .docx direkt, ohne Umweg über ein anderes Format. Dazu kommen .odt, .rtf, HTML, Markdown, LaTeX und reiner Text."
         },
         {
           "type": "app",
@@ -185,12 +185,12 @@
         },
         {
           "type": "h3",
-          "text": "Was WordKoja nicht kann"
+          "text": "Was Koja Write nicht kann"
         },
         {
           "type": "ul",
           "items": [
-            "Eine deutsche Rechtschreib- und Grammatikprüfung gibt es nicht. Für Deutsch beherrscht WordKoja die automatische Silbentrennung, die Oberfläche gibt es auf Deutsch.",
+            "Eine deutsche Rechtschreib- und Grammatikprüfung gibt es nicht. Für Deutsch beherrscht Koja Write die automatische Silbentrennung, die Oberfläche gibt es auf Deutsch.",
             "Zeilen- und Seitenumbrüche können anders fallen als in Word.",
             "Diagramme aus Word kannst du ansehen, aber nicht bearbeiten. Makros in .docm-Dateien werden mitgespeichert, aber nicht ausgeführt.",
             "Alte .doc-Dateien kannst du öffnen, aber nicht wieder als .doc speichern.",
@@ -203,7 +203,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [GridKoja](/software/grid-koja) für Tabellen, [DeckKoja](/software/deck-koja) für Präsentationen und [PdfKoja](/software/pdf-koja) für PDFs. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Tables](/software/grid-koja) für Tabellen, [Koja Present](/software/deck-koja) für Präsentationen und [Koja PDF](/software/pdf-koja) für PDFs. Alle Details stehen auf der [Preisseite](/software#preise)."
         }
       ]
     },
@@ -217,7 +217,7 @@
             "Du schreibst nur ab und zu einen Brief oder öffnest eine Word-Datei: TextEdit, Pages oder Word im Web reichen meist.",
             "Du willst nichts bezahlen, aber eine installierte App mit vielen Funktionen: Nimm LibreOffice Writer oder Pages und prüf wichtige Dokumente vor dem Versenden.",
             "Deine Dokumente enthalten Makros, oder die Umbrüche müssen bei anderen exakt gleich aussehen: Kauf Office Home 2024 für 149 €.",
-            "Du willst .docx direkt bearbeiten, mit vertrautem Menüband, Änderungsverfolgung und Verzeichnissen, auf Mac und Windows-PC: Teste WordKoja 3 Tage kostenlos."
+            "Du willst .docx direkt bearbeiten, mit vertrautem Menüband, Änderungsverfolgung und Verzeichnissen, auf Mac und Windows-PC: Teste Koja Write 3 Tage kostenlos."
           ]
         },
         {
@@ -258,12 +258,12 @@
       "a": "Bei einfachen Dokumenten meist ja, bei komplexen nicht immer. Layout und Umbrüche können in jeder Alternative abweichen, besonders bei Verzeichnissen, mehrspaltigem Text, Textfeldern und Schriften, die auf deinem Mac fehlen. Teste deshalb Kopien deiner wichtigsten Dateien, bevor du umsteigst."
     },
     {
-      "q": "Hat WordKoja eine deutsche Rechtschreibprüfung?",
-      "a": "Nein, das solltest du vorher wissen. Die Rechtschreib- und Grammatikprüfung gibt es unter anderem für Englisch und Spanisch. Für Deutsch beherrscht WordKoja die automatische Silbentrennung. Die Oberfläche selbst gibt es auf Deutsch."
+      "q": "Hat Koja Write eine deutsche Rechtschreibprüfung?",
+      "a": "Nein, das solltest du vorher wissen. Die Rechtschreib- und Grammatikprüfung gibt es unter anderem für Englisch und Spanisch. Für Deutsch beherrscht Koja Write die automatische Silbentrennung. Die Oberfläche selbst gibt es auf Deutsch."
     },
     {
-      "q": "Was kostet WordKoja?",
-      "a": "Du kannst WordKoja 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "q": "Was kostet Koja Write?",
+      "a": "Du kannst Koja Write 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["word-koja", "grid-koja", "deck-koja"],

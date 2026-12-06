@@ -25,12 +25,14 @@ import { softwareFaq } from "@/lib/software-faq";
 import { SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
 import { MONTHLY, currencyFor } from "@/lib/currency";
+import { AppName } from "@/components/ui/app-name";
 
 const de = {
   offerMonthly: "Monatlich, alle 13 Koja-Apps",
   offerOnce: "Dauerhaft, alle 13 Koja-Apps",
   crumbs: "Brotkrumen",
   kindFor: (kind: string) => `${kind} für macOS und Windows`,
+  inLauncher: (name: string) => `Im Launcher: ${name}`,
   tryApp: (name: string) => `${name} sofort testen`,
   seePrices: "Preise ansehen",
   heroHud: `macOS und Windows · ${TRIAL_DAYS} Tage kostenlos · ohne Konto · jederzeit online kündbar`,
@@ -114,6 +116,7 @@ const en: typeof de = {
   offerOnce: "One-time purchase, all 13 Koja apps",
   crumbs: "Breadcrumb",
   kindFor: (kind: string) => `${kind} for macOS and Windows`,
+  inLauncher: (name: string) => `In the launcher: ${name}`,
   tryApp: (name: string) => `Try ${name} now`,
   seePrices: "See pricing",
   heroHud: `macOS and Windows · ${TRIAL_DAYS} days free · no account · cancel online any time`,
@@ -312,11 +315,12 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                   <AppIcon slug={app.slug} name={app.name} size={56} priority lang={lang} />
                   <div className="min-w-0">
                     <p className="display text-[1.55rem]">
-                      {app.name.slice(0, -4)}
-                      <span style={{ color: ink }}>Koja</span>
+                      <AppName word={app.word} />
                     </p>
                     <div className="mt-1.5 flex flex-wrap items-center gap-2">
                       <span className="hud">{t.kindFor(app.kind)}</span>
+                      {/* The apps kept their own names: say which entry of the launcher this page is about. */}
+                      <span className="hud">{t.inLauncher(app.launcherName)}</span>
                     </div>
                   </div>
                 </div>
@@ -476,7 +480,9 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                       <p className="hud">{r.label}</p>
                       <dl className="mt-3 grid gap-2 text-[15px]">
                         <div>
-                          <dt className="font-semibold text-accent">{app.name}</dt>
+                          <dt className="font-semibold text-accent">
+                            <AppName word={app.word} />
+                          </dt>
                           <dd className="font-semibold">{r.koja}</dd>
                         </div>
                         <div>
@@ -592,8 +598,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                     </span>
                     <span className="min-w-0">
                       <span className="block font-semibold">
-                        {o.name.slice(0, -4)}
-                        <span style={{ color: appInk(o.color) }}>Koja</span>
+                        <AppName word={o.word} />
                       </span>
                       <span className="mt-0.5 block text-[13px] leading-snug text-muted hyphens-auto">{o.kind}</span>
                     </span>

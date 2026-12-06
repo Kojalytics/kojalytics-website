@@ -2,10 +2,10 @@
   "kind": "Präsentationsprogramm",
   "benefit": "PowerPoint-Dateien im PPTX-Format auf dem Mac oder PC öffnen, bearbeiten und präsentieren, mit Morph und Referentenansicht.",
   "keyword": "PowerPoint Alternative Mac",
-  "metaTitle": "PowerPoint-Alternative für Mac und Windows: DeckKoja",
-  "metaDescription": "DeckKoja ist eine PowerPoint-Alternative für Mac und Windows: PPTX öffnen und speichern, Morph, Referentenansicht. 3 Tage gratis testen, dann 19,99 € im Monat.",
+  "metaTitle": "PowerPoint-Alternative für Mac und Windows: Koja Present",
+  "metaDescription": "Koja Present ist eine PowerPoint-Alternative für Mac und Windows: PPTX öffnen und speichern, Morph, Referentenansicht. 3 Tage gratis testen, dann 19,99 € im Monat.",
   "h1": "PowerPoint-Alternative für Mac und Windows: PPTX öffnen, bearbeiten, präsentieren",
-  "lead": "DeckKoja ist eine PowerPoint-Alternative für Mac und Windows, mit Folienmastern, Morph-Übergängen und Referentenansicht. Die Oberfläche ist auf Englisch. Teste die App 3 Tage kostenlos mit deinen eigenen Folien.",
+  "lead": "Koja Present ist eine PowerPoint-Alternative für Mac und Windows, mit Folienmastern, Morph-Übergängen und Referentenansicht. Die Oberfläche ist auf Englisch. Teste die App 3 Tage kostenlos mit deinen eigenen Folien.",
   "highlights": [
     "PPTX öffnen und speichern",
     "Übergänge inklusive Morph",
@@ -14,7 +14,7 @@
   "features": [
     {
       "title": "PPTX öffnen und speichern",
-      "text": "DeckKoja öffnet PowerPoint-Präsentationen im PPTX-Format und speichert sie auch wieder so. Vorlagen (POTX) und Bildschirmpräsentationen (PPSX) öffnet es ebenfalls, speichert sie aber als normales PPTX. Teste aufwendige Firmenvorlagen und deine wichtigsten Dateien deshalb zuerst."
+      "text": "Koja Present öffnet PowerPoint-Präsentationen im PPTX-Format und speichert sie auch wieder so. Vorlagen (POTX) und Bildschirmpräsentationen (PPSX) öffnet es ebenfalls, speichert sie aber als normales PPTX. Teste aufwendige Firmenvorlagen und deine wichtigsten Dateien deshalb zuerst."
     },
     {
       "title": "Folienmaster, Layouts und Designs",
@@ -50,27 +50,27 @@
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "DeckKoja: Folie mit einem Ablaufdiagramm aus vier Formen und Pfeilen, Start-Menüband und Folienleiste",
+      "alt": "Koja Present: Folie mit einem Ablaufdiagramm aus vier Formen und Pfeilen, Start-Menüband und Folienleiste",
       "caption": "Folien mit Formen, Verbindern und Text gestalten, links behältst du alle Folien im Blick."
     },
     {
       "file": "format-pane.webp",
-      "alt": "DeckKoja: Formatbereich mit Farbverlauf, Richtung, Winkel und Verlaufsstopps für eine ausgewählte Form",
+      "alt": "Koja Present: Formatbereich mit Farbverlauf, Richtung, Winkel und Verlaufsstopps für eine ausgewählte Form",
       "caption": "Im Formatbereich gibst du Formen Verläufe, Konturen und Effekte."
     },
     {
       "file": "dark-mode.webp",
-      "alt": "DeckKoja im dunklen Design: Folie mit Säulendiagramm zu Erzeugung und Verbrauch pro Monat",
+      "alt": "Koja Present im dunklen Design: Folie mit Säulendiagramm zu Erzeugung und Verbrauch pro Monat",
       "caption": "Diagramme bearbeitest du direkt auf der Folie, hier im dunklen Design."
     }
   ],
   "switching": {
-    "title": "Von PowerPoint zu DeckKoja wechseln: die Alternative für Mac und Windows",
+    "title": "Von PowerPoint zu Koja Present wechseln: die Alternative für Mac und Windows",
     "paragraphs": [
-      "Der Aufbau ist dir vertraut: ein Menüband mit Registern, eine Folienleiste mit Abschnitten, eine Notizleiste und ein Formatbereich für Formen. Folienmaster, Layouts, Übergänge und die Referentenansicht funktionieren nach demselben Prinzip. Die Oberfläche ist allerdings auf Englisch, die Register heißen also „Home“ statt „Start“ und „Shape Format“ statt „Formformat“. Für Texte und Tabellen sind [WordKoja](/software/word-koja) und [GridKoja](/software/grid-koja) im Preis enthalten, ob im Monatsabo oder mit der Einmal-Lizenz.",
-      "Deine Präsentationen nimmst du als PPTX mit: DeckKoja öffnet sie direkt und speichert sie auch wieder als PPTX, damit du sie mit Leuten austauschen kannst, die PowerPoint nutzen. Ältere PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet DeckKoja nicht, speichere sie deshalb als PPTX, solange du PowerPoint noch hast. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video und das Zurückspulen von Animationen verloren, und Schriften nutzt DeckKoja in den Schnitten Normal, Fett und Kursiv. Prüfe aufwendige Firmenvorlagen, SmartArt und eingebettete Schriften deshalb im Test.",
-      "Das solltest du vor dem Wechsel kennen: Drucken und ein Export als MP4- oder MOV-Video sind nicht enthalten, und das animierte GIF zeigt keine Übergänge. Für SmartArt gibt es 15 Layouts, der Formatbereich bietet weniger Optionen als in PowerPoint, und es gibt keine Grammatikprüfung, keine Add-ins, keine VBA-Makros und kein Copilot. Wichtig im Alltag: Schließt du eine geänderte Präsentation, verwirft DeckKoja die Änderungen ohne Nachfrage, nur beim Beenden der App wird gefragt. Speichere also regelmäßig.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere DeckKoja und schau dir zuerst eine der sechs mitgelieferten Beispielpräsentationen an. Danach öffnest du eine echte PPTX-Datei aus deinem Alltag, prüfst Layout, Schriften, Diagramme und Animationen, speicherst sie als PPTX und öffnest sie dort, wo sie später gezeigt wird. Zum Schluss probst du einen Vortrag mit Referentenansicht am zweiten Bildschirm. Passt es nicht, zahlst du nichts."
+      "Der Aufbau ist dir vertraut: ein Menüband mit Registern, eine Folienleiste mit Abschnitten, eine Notizleiste und ein Formatbereich für Formen. Folienmaster, Layouts, Übergänge und die Referentenansicht funktionieren nach demselben Prinzip. Die Oberfläche ist allerdings auf Englisch, die Register heißen also „Home“ statt „Start“ und „Shape Format“ statt „Formformat“. Für Texte und Tabellen sind [Koja Write](/software/word-koja) und [Koja Tables](/software/grid-koja) im Preis enthalten, ob im Monatsabo oder mit der Einmal-Lizenz.",
+      "Deine Präsentationen nimmst du als PPTX mit: Koja Present öffnet sie direkt und speichert sie auch wieder als PPTX, damit du sie mit Leuten austauschen kannst, die PowerPoint nutzen. Ältere PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet Koja Present nicht, speichere sie deshalb als PPTX, solange du PowerPoint noch hast. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video und das Zurückspulen von Animationen verloren, und Schriften nutzt Koja Present in den Schnitten Normal, Fett und Kursiv. Prüfe aufwendige Firmenvorlagen, SmartArt und eingebettete Schriften deshalb im Test.",
+      "Das solltest du vor dem Wechsel kennen: Drucken und ein Export als MP4- oder MOV-Video sind nicht enthalten, und das animierte GIF zeigt keine Übergänge. Für SmartArt gibt es 15 Layouts, der Formatbereich bietet weniger Optionen als in PowerPoint, und es gibt keine Grammatikprüfung, keine Add-ins, keine VBA-Makros und kein Copilot. Wichtig im Alltag: Schließt du eine geänderte Präsentation, verwirft Koja Present die Änderungen ohne Nachfrage, nur beim Beenden der App wird gefragt. Speichere also regelmäßig.",
+      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere Koja Present und schau dir zuerst eine der sechs mitgelieferten Beispielpräsentationen an. Danach öffnest du eine echte PPTX-Datei aus deinem Alltag, prüfst Layout, Schriften, Diagramme und Animationen, speicherst sie als PPTX und öffnest sie dort, wo sie später gezeigt wird. Zum Schluss probst du einen Vortrag mit Referentenansicht am zweiten Bildschirm. Passt es nicht, zahlst du nichts."
     ]
   },
   "comparison": {
@@ -139,28 +139,28 @@
   ],
   "faq": [
     {
-      "q": "Ist DeckKoja eine vollwertige PowerPoint-Alternative?",
-      "a": "Für viele Vorträge ja: PPTX öffnen und speichern, Folienmaster, Formen, Diagramme, Morph und die Referentenansicht sind dabei. Nicht enthalten sind Drucken, Videoexport, eine deutsche Oberfläche, Grammatikprüfung, Add-ins und Copilot. DeckKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe komplexe Firmenvorlagen im kostenlosen Test."
+      "q": "Ist Koja Present eine vollwertige PowerPoint-Alternative?",
+      "a": "Für viele Vorträge ja: PPTX öffnen und speichern, Folienmaster, Formen, Diagramme, Morph und die Referentenansicht sind dabei. Nicht enthalten sind Drucken, Videoexport, eine deutsche Oberfläche, Grammatikprüfung, Add-ins und Copilot. Koja Present wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe komplexe Firmenvorlagen im kostenlosen Test."
     },
     {
       "q": "Kann ich PPTX-Dateien auf dem Mac oder PC ohne PowerPoint öffnen und bearbeiten?",
-      "a": "Ja. DeckKoja öffnet PPTX-Dateien, du bearbeitest sie und speicherst sie wieder als PPTX. POTX- und PPSX-Dateien öffnet DeckKoja auch, speichert sie aber als normales PPTX; alte PPT-Dateien, ODP und PPTM gehen nicht. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video verloren, prüfe deine wichtigsten Dateien deshalb im kostenlosen Test."
+      "a": "Ja. Koja Present öffnet PPTX-Dateien, du bearbeitest sie und speicherst sie wieder als PPTX. POTX- und PPSX-Dateien öffnet Koja Present auch, speichert sie aber als normales PPTX; alte PPT-Dateien, ODP und PPTM gehen nicht. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video verloren, prüfe deine wichtigsten Dateien deshalb im kostenlosen Test."
     },
     {
       "q": "Kann ich PowerPoint auf dem Mac oder PC ohne Abo nutzen?",
-      "a": "Bei Microsoft geht das auf zwei Wegen: mit einem Einmalkauf wie Office Home 2024 (149 € für einen Mac) oder kostenlos im Browser mit einem Microsoft-Konto. Die Mac-App aus dem App Store lässt sich dagegen nur mit einem Microsoft-365-Abo aktivieren, Microsoft 365 Single kostet 99 € im Jahr oder 10 € im Monat. DeckKoja gibt es für 49 € einmalig als dauerhafte Lizenz für alle 13 Koja-Apps auf bis zu 3 Geräten, ohne Konto, oder für 19,99 € im Monat. Mehr dazu steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+      "a": "Bei Microsoft geht das auf zwei Wegen: mit einem Einmalkauf wie Office Home 2024 (149 € für einen Mac) oder kostenlos im Browser mit einem Microsoft-Konto. Die Mac-App aus dem App Store lässt sich dagegen nur mit einem Microsoft-365-Abo aktivieren, Microsoft 365 Single kostet 99 € im Jahr oder 10 € im Monat. Koja Present gibt es für 49 € einmalig als dauerhafte Lizenz für alle 13 Koja-Apps auf bis zu 3 Geräten, ohne Konto, oder für 19,99 € im Monat. Mehr dazu steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
     },
     {
-      "q": "Kann ich mit DeckKoja präsentieren wie mit PowerPoint?",
+      "q": "Kann ich mit Koja Present präsentieren wie mit PowerPoint?",
       "a": "Im Grundsatz ja: Im Vollbild mit Referentenansicht siehst du deine Notizen, eine Vorschau der nächsten Folien und die verstrichene Zeit. Du kannst deinen Vortrag mit Zeitmessung proben und mit einem Stift auf den Folien zeichnen. Die Referentenansicht schiebst du selbst auf den zweiten Bildschirm, probier vor einem wichtigen Termin also alles in Ruhe aus."
     },
     {
-      "q": "Ist DeckKoja auf Deutsch?",
+      "q": "Ist Koja Present auf Deutsch?",
       "a": "Die Oberfläche ist auf Englisch. Deine Folien kannst du trotzdem auf Deutsch schreiben. Die App bringt keine Wörterbücher mit: Ohne zusätzlich installiertes Wörterbuch erkennt die Rechtschreibprüfung nur häufige Tippfehler, eine Grammatikprüfung fehlt."
     },
     {
-      "q": "Gibt es DeckKoja kostenlos?",
-      "a": "Du kannst DeckKoja 3 Tage kostenlos testen, zusammen mit den anderen 12 Koja-Apps und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos. Das Abo für 19,99 € im Monat kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
+      "q": "Gibt es Koja Present kostenlos?",
+      "a": "Du kannst Koja Present 3 Tage kostenlos testen, zusammen mit den anderen 12 Koja-Apps und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos. Das Abo für 19,99 € im Monat kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
     }
   ]
 }

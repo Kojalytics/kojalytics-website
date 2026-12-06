@@ -20,6 +20,10 @@ Published automatically (owner decision, 28 Nov 2026): the article must be right
   free trial. Never mention discount codes or offers.
 - No "#1", "beste", "besser als Adobe/Microsoft", no claims of full compatibility: file formats open, "Layout und Umbrüche
   können abweichen". Name free alternatives honestly (macOS tools, LibreOffice, GIMP, etc.); Koja is one option.
+- App names: always the website names from `src/lib/apps.ts` (`name`: "Koja Write", "Koja Tables", "Koja Present",
+  "Koja PDF", "Koja Photo", "Koja Video", "Koja Audio", "Koja Layout", "Koja Interface", "Koja Vector", "Koja RAW",
+  "Koja Motion", "Koja CAD"), never the names inside the apps ("WordKoja"). Compounds with hyphens: "Koja-Photo-Datei".
+- After adding an article run `node scripts/og/pages.mjs` and commit the new `public/og/ratgeber/<slug>.jpg` (its share image).
 - Feature claims about Koja apps only from `src/content/apps/<slug>.json` and the app pages. If unsure, leave it out.
 - No invented quotes, reviews, statistics or test results.
 

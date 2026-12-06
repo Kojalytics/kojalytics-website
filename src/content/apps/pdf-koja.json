@@ -2,10 +2,10 @@
   "kind": "PDF-Programm",
   "benefit": "PDFs am Mac oder PC lesen, ordnen, zusammenfügen und mit Passwort schützen, offline und ohne Konto.",
   "keyword": "adobe acrobat alternative mac",
-  "metaTitle": "Adobe-Acrobat-Alternative für Mac und Windows: PdfKoja",
-  "metaDescription": "PdfKoja ist eine Adobe-Acrobat-Alternative für Mac und Windows: PDFs offline ordnen, zusammenfügen und schützen. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
+  "metaTitle": "Adobe-Acrobat-Alternative für Mac und Windows: Koja PDF",
+  "metaDescription": "Koja PDF ist eine Adobe-Acrobat-Alternative für Mac und Windows: PDFs offline ordnen, zusammenfügen und schützen. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
   "h1": "Adobe-Acrobat-Alternative für Mac und Windows – offline und ohne Konto",
-  "lead": "PdfKoja ist eine Adobe-Acrobat-Alternative für Mac und Windows: Du liest, ordnest, teilst und schützt PDFs und fügst sie zusammen, ohne dass deine Dokumente den Rechner verlassen. PdfKoja testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
+  "lead": "Koja PDF ist eine Adobe-Acrobat-Alternative für Mac und Windows: Du liest, ordnest, teilst und schützt PDFs und fügst sie zusammen, ohne dass deine Dokumente den Rechner verlassen. Koja PDF testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
   "highlights": [
     "PDFs ordnen und zusammenfügen",
     "Offline, ohne Konto, ohne Cloud",
@@ -19,7 +19,7 @@
     },
     {
       "title": "Originalgetreu darstellen, scharf lesen",
-      "text": "PdfKoja zeigt auch anspruchsvolle Dokumente originalgetreu an, mit Ligaturen, Schrift von rechts nach links, senkrecht gesetztem Chinesisch und Japanisch, farbigen Emoji und Transparenzen. Von den 983 Dateien der pdf.js-Testsammlung zeigt PdfKoja 963 sauber an, ohne einen einzigen Absturz (Stand: November 2026). Zum Lesen wählst du Einzelseite, Doppelseite, fortlaufende Ansicht, Vollbild oder den ablenkungsfreien Lesemodus, hell oder dunkel, und die Schrift bleibt bei jedem Zoom scharf."
+      "text": "Koja PDF zeigt auch anspruchsvolle Dokumente originalgetreu an, mit Ligaturen, Schrift von rechts nach links, senkrecht gesetztem Chinesisch und Japanisch, farbigen Emoji und Transparenzen. Von den 983 Dateien der pdf.js-Testsammlung zeigt Koja PDF 963 sauber an, ohne einen einzigen Absturz (Stand: November 2026). Zum Lesen wählst du Einzelseite, Doppelseite, fortlaufende Ansicht, Vollbild oder den ablenkungsfreien Lesemodus, hell oder dunkel, und die Schrift bleibt bei jedem Zoom scharf."
     },
     {
       "title": "Seiten ordnen, drehen, löschen",
@@ -32,7 +32,7 @@
     },
     {
       "title": "Suchen beim Tippen, schnell navigieren",
-      "text": "PdfKoja durchsucht das ganze Dokument schon, während du tippst, und mit ⌘G springst du zum nächsten Treffer. Text markierst du in der richtigen Lesereihenfolge, auch in Spalten. Lange Dokumente erschließt du über verschachtelte, durchsuchbare Lesezeichen, Seitenminiaturen in 50 bis 150 % Größe und die eigenen Seitenbezeichnungen des Dokuments wie i, ii, 1, 2."
+      "text": "Koja PDF durchsucht das ganze Dokument schon, während du tippst, und mit ⌘G springst du zum nächsten Treffer. Text markierst du in der richtigen Lesereihenfolge, auch in Spalten. Lange Dokumente erschließt du über verschachtelte, durchsuchbare Lesezeichen, Seitenminiaturen in 50 bis 150 % Größe und die eigenen Seitenbezeichnungen des Dokuments wie i, ii, 1, 2."
     },
     {
       "title": "Formulare, Kommentare, Ebenen",
@@ -40,37 +40,37 @@
     },
     {
       "title": "Originaldaten bleiben erhalten",
-      "text": "PdfKoja speichert inkrementell: Die ursprünglichen Daten einer Datei bleiben unverändert, deine Änderungen werden angehängt. Gespeichert wird zuerst in eine temporäre Kopie, die erst danach das Original ersetzt, damit nach einem Absturz keine halb geschriebene Datei zurückbleibt. Zusätzlich sichert die App deine Änderungen jede Minute und bietet nach einem Absturz beim nächsten Start eine Wiederherstellung an."
+      "text": "Koja PDF speichert inkrementell: Die ursprünglichen Daten einer Datei bleiben unverändert, deine Änderungen werden angehängt. Gespeichert wird zuerst in eine temporäre Kopie, die erst danach das Original ersetzt, damit nach einem Absturz keine halb geschriebene Datei zurückbleibt. Zusätzlich sichert die App deine Änderungen jede Minute und bietet nach einem Absturz beim nächsten Start eine Wiederherstellung an."
     },
     {
       "title": "Passwortschutz bis AES-256",
-      "text": "Schütze PDFs mit einem Passwort zum Öffnen und einem für die Berechtigungen, verschlüsselt von RC4 mit 40 Bit bis AES-256. PdfKoja hält sich an die Berechtigungen, die der Autor festgelegt hat, und speichert Änderungen an verschlüsselten Dateien wieder verschlüsselt. In den Dokumenteigenschaften siehst du Titel, Autor, Schriften samt Einbettung, PDF-Version, Seitengröße und alle Sicherheitseinstellungen."
+      "text": "Schütze PDFs mit einem Passwort zum Öffnen und einem für die Berechtigungen, verschlüsselt von RC4 mit 40 Bit bis AES-256. Koja PDF hält sich an die Berechtigungen, die der Autor festgelegt hat, und speichert Änderungen an verschlüsselten Dateien wieder verschlüsselt. In den Dokumenteigenschaften siehst du Titel, Autor, Schriften samt Einbettung, PDF-Version, Seitengröße und alle Sicherheitseinstellungen."
     }
   ],
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "PdfKoja: zweispaltige PDF-Seite mit gelber Markierung, Werkzeugliste links und Kommentar im Inspektor rechts",
+      "alt": "Koja PDF: zweispaltige PDF-Seite mit gelber Markierung, Werkzeugliste links und Kommentar im Inspektor rechts",
       "caption": "PDFs lesen, markieren und kommentieren, links findest du alle Werkzeuge."
     },
     {
       "file": "organize.webp",
-      "alt": "PdfKoja: Seiten organisieren mit Miniaturen aller sieben Seiten, Optionen zum Drehen, Löschen und Einfügen",
+      "alt": "Koja PDF: Seiten organisieren mit Miniaturen aller sieben Seiten, Optionen zum Drehen, Löschen und Einfügen",
       "caption": "In der Seitenübersicht ordnest, drehst und löschst du Seiten per Klick."
     },
     {
       "file": "palette.webp",
-      "alt": "PdfKoja: Befehlssuche mit dem Begriff Seite und Treffern wie Seiten kopieren, drehen, löschen und zuschneiden",
+      "alt": "Koja PDF: Befehlssuche mit dem Begriff Seite und Treffern wie Seiten kopieren, drehen, löschen und zuschneiden",
       "caption": "Mit ⌘K findest du jeden Befehl, ohne Menüs zu durchsuchen."
     }
   ],
   "switching": {
-    "title": "Von Adobe Acrobat zu PdfKoja wechseln: die Alternative für Mac und Windows",
+    "title": "Von Adobe Acrobat zu Koja PDF wechseln: die Alternative für Mac und Windows",
     "paragraphs": [
       "Der Aufbau erinnert an Acrobat: Die Werkzeuge liegen nach Aufgaben geordnet in einem Katalog, etwa Kombinieren, Seiten organisieren, Kommentare, Ausfüllen und Schützen, und mit ⌘K findest du jeden Befehl per Stichwort. Die Oberfläche stellst du in den Einstellungen auf Deutsch oder auf „Auto“, dann folgt sie der Sprache deines Macs. Die Bildschirmfotos auf dieser Seite zeigen die englische Oberfläche.",
-      "Deine Dateien bleiben normale PDFs. PdfKoja speichert Änderungen nach dem PDF-Standard und lässt die ursprünglichen Daten einer Datei unangetastet, verschlüsselte PDFs bleiben verschlüsselt. Du kannst deine Dokumente also weiter in Acrobat oder in der Vorschau öffnen, der Weg zurück bleibt offen.",
-      "Das solltest du vorher wissen: Word-, Excel- und PowerPoint-Dateien wandelt die App nicht in PDF um, der Export nach Word verliert das Layout, und vorhandenen Text zu bearbeiten klappt nur eingeschränkt. Texterkennung (OCR) gibt es nur für lateinische Schrift, und Signaturen per Token, Preflight, PDF/X, PDF/UA sowie vollständige XFA-Formulare sind nicht enthalten. Cloud-Funktionen von Adobe wie den Speicher in der Document Cloud, Signaturanfragen über Acrobat Sign, die gemeinsame Überprüfung und den KI-Assistenten bietet PdfKoja nicht. PdfKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du den Umstieg in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere darüber PdfKoja und öffne Kopien deiner typischen PDFs. Füg zwei Dateien zusammen, sortier Seiten um, füll ein Formular aus und setz ein Passwort, dann prüf das Ergebnis in einem zweiten PDF-Programm. Passt alles, wählst du zwischen 19,99 € im Monat für alle 13 Apps und einer [dauerhaften Lizenz für 49 €](/software#preise). Was du beim Beenden deines Acrobat-Abos beachten solltest, steht im [Ratgeber zur Adobe-Kündigung](/ratgeber/adobe-abo-kuendigen)."
+      "Deine Dateien bleiben normale PDFs. Koja PDF speichert Änderungen nach dem PDF-Standard und lässt die ursprünglichen Daten einer Datei unangetastet, verschlüsselte PDFs bleiben verschlüsselt. Du kannst deine Dokumente also weiter in Acrobat oder in der Vorschau öffnen, der Weg zurück bleibt offen.",
+      "Das solltest du vorher wissen: Word-, Excel- und PowerPoint-Dateien wandelt die App nicht in PDF um, der Export nach Word verliert das Layout, und vorhandenen Text zu bearbeiten klappt nur eingeschränkt. Texterkennung (OCR) gibt es nur für lateinische Schrift, und Signaturen per Token, Preflight, PDF/X, PDF/UA sowie vollständige XFA-Formulare sind nicht enthalten. Cloud-Funktionen von Adobe wie den Speicher in der Document Cloud, Signaturanfragen über Acrobat Sign, die gemeinsame Überprüfung und den KI-Assistenten bietet Koja PDF nicht. Koja PDF wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du den Umstieg in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere darüber Koja PDF und öffne Kopien deiner typischen PDFs. Füg zwei Dateien zusammen, sortier Seiten um, füll ein Formular aus und setz ein Passwort, dann prüf das Ergebnis in einem zweiten PDF-Programm. Passt alles, wählst du zwischen 19,99 € im Monat für alle 13 Apps und einer [dauerhaften Lizenz für 49 €](/software#preise). Was du beim Beenden deines Acrobat-Abos beachten solltest, steht im [Ratgeber zur Adobe-Kündigung](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -134,28 +134,28 @@
   ],
   "faq": [
     {
-      "q": "Ist PdfKoja eine vollwertige Adobe-Acrobat-Alternative?",
-      "a": "Für die meisten Alltagsaufgaben ja: Lesen, Suchen, Seiten ordnen, Zusammenfügen, Formulare, Passwörter und einfache digitale Signaturen sind dabei. Office-Umwandlung und OCR für nichtlateinische Schriften sind nicht enthalten, vorhandenen Text bearbeitest du nur eingeschränkt. PdfKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste PdfKoja deshalb mit deinen eigenen Dokumenten, bevor du dich entscheidest."
+      "q": "Ist Koja PDF eine vollwertige Adobe-Acrobat-Alternative?",
+      "a": "Für die meisten Alltagsaufgaben ja: Lesen, Suchen, Seiten ordnen, Zusammenfügen, Formulare, Passwörter und einfache digitale Signaturen sind dabei. Office-Umwandlung und OCR für nichtlateinische Schriften sind nicht enthalten, vorhandenen Text bearbeitest du nur eingeschränkt. Koja PDF wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste Koja PDF deshalb mit deinen eigenen Dokumenten, bevor du dich entscheidest."
     },
     {
-      "q": "Welche Dateiformate öffnet und speichert PdfKoja?",
-      "a": "PdfKoja öffnet und speichert PDF-Dateien, auch verschlüsselte von RC4 mit 40 Bit bis AES-256. Gespeichert wird im PDF-Standardformat, deine Dateien kannst du also weiter in Acrobat oder der Vorschau öffnen. Einen Export nach Word (DOCX) gibt es, er verliert aber das Layout. Word-, Excel- und PowerPoint-Dateien wandelt PdfKoja nicht in PDF um."
+      "q": "Welche Dateiformate öffnet und speichert Koja PDF?",
+      "a": "Koja PDF öffnet und speichert PDF-Dateien, auch verschlüsselte von RC4 mit 40 Bit bis AES-256. Gespeichert wird im PDF-Standardformat, deine Dateien kannst du also weiter in Acrobat oder der Vorschau öffnen. Einen Export nach Word (DOCX) gibt es, er verliert aber das Layout. Word-, Excel- und PowerPoint-Dateien wandelt Koja PDF nicht in PDF um."
     },
     {
-      "q": "Kann ich mit PdfKoja PDFs zusammenfügen und Seiten löschen?",
+      "q": "Kann ich mit Koja PDF PDFs zusammenfügen und Seiten löschen?",
       "a": "Ja. Du fügst beliebig viele PDFs zu einer Datei zusammen, jede bekommt ein eigenes Lesezeichen, und Links, Formularfelder und Anhänge bleiben erhalten. In der Seitenübersicht markierst du mehrere Seiten und drehst, löschst, verschiebst oder extrahierst sie, jeden Schritt kannst du auch nach dem Speichern zurücknehmen. Eine Anleitung findest du im Ratgeber [PDF zusammenfügen am Mac](/ratgeber/pdf-zusammenfuegen-mac)."
     },
     {
       "q": "Reicht nicht auch die Vorschau-App auf dem Mac?",
-      "a": "Für schnelle Aufgaben oft schon. PdfKoja ist für umfangreichere PDF-Arbeit gedacht und bietet etwa Zusammenfügen mit eigenem Lesezeichen pro Datei, Kommentare als Unterhaltungen mit Antworten, eine Befehlspalette für alle Werkzeuge und ein Speichern, das die Originaldaten erhält und nach einem Absturz eine Wiederherstellung anbietet. Was die Vorschau kann und wann sich ein eigenes Programm lohnt, steht im Ratgeber [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac)."
+      "a": "Für schnelle Aufgaben oft schon. Koja PDF ist für umfangreichere PDF-Arbeit gedacht und bietet etwa Zusammenfügen mit eigenem Lesezeichen pro Datei, Kommentare als Unterhaltungen mit Antworten, eine Befehlspalette für alle Werkzeuge und ein Speichern, das die Originaldaten erhält und nach einem Absturz eine Wiederherstellung anbietet. Was die Vorschau kann und wann sich ein eigenes Programm lohnt, steht im Ratgeber [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac)."
     },
     {
-      "q": "Gibt es PdfKoja ohne Abo?",
-      "a": "Ja. Für 49 € einmalig bekommst du eine dauerhafte Lizenz für PdfKoja und die 12 anderen Koja-Apps, gültig auf bis zu 3 Geräten. Zum Vergleich: Acrobat Pro kostet im Jahres-Abo mit monatlicher Abrechnung 23,79 € im Monat, aufs Jahr gerechnet also 285,48 €. Wenn du lieber monatlich zahlst, nimmst du das Abo für 19,99 € im Monat, das du jederzeit online und ohne Gebühr kündigst: [beide Optionen ansehen](/software#preise)."
+      "q": "Gibt es Koja PDF ohne Abo?",
+      "a": "Ja. Für 49 € einmalig bekommst du eine dauerhafte Lizenz für Koja PDF und die 12 anderen Koja-Apps, gültig auf bis zu 3 Geräten. Zum Vergleich: Acrobat Pro kostet im Jahres-Abo mit monatlicher Abrechnung 23,79 € im Monat, aufs Jahr gerechnet also 285,48 €. Wenn du lieber monatlich zahlst, nimmst du das Abo für 19,99 € im Monat, das du jederzeit online und ohne Gebühr kündigst: [beide Optionen ansehen](/software#preise)."
     },
     {
-      "q": "Läuft PdfKoja offline, und gibt es die App auf Deutsch?",
-      "a": "Ja, PdfKoja arbeitet komplett auf deinem Mac oder PC, ohne Konto und ohne Cloud: Deine Dokumente werden nirgendwo hochgeladen, Internet brauchst du nur für Download und Aktivierung. Die Oberfläche stellst du in den Einstellungen auf Deutsch, eine von 29 Sprachen. PdfKoja läuft auf Macs mit Apple-Chip und mit Intel-Prozessor sowie unter Windows; für das iPad oder den Browser gibt es die App nicht."
+      "q": "Läuft Koja PDF offline, und gibt es die App auf Deutsch?",
+      "a": "Ja, Koja PDF arbeitet komplett auf deinem Mac oder PC, ohne Konto und ohne Cloud: Deine Dokumente werden nirgendwo hochgeladen, Internet brauchst du nur für Download und Aktivierung. Die Oberfläche stellst du in den Einstellungen auf Deutsch, eine von 29 Sprachen. Koja PDF läuft auf Macs mit Apple-Chip und mit Intel-Prozessor sowie unter Windows; für das iPad oder den Browser gibt es die App nicht."
     }
   ]
 }

@@ -3,12 +3,12 @@
   "navTitle": "Illustrator-Alternative ohne Abo",
   "h1": "Illustrator-Alternative ohne Abo: kostenlose und günstige Programme für Mac und PC",
   "metaTitle": "Illustrator-Alternative ohne Abo: Optionen im Vergleich",
-  "metaDescription": "Illustrator gibt es nur im Abo. Welche Illustrator-Alternative ohne Abo zu dir passt: Affinity, Inkscape, Amadine und VectorKoja mit Preisen und Dateiformaten.",
+  "metaDescription": "Illustrator gibt es nur im Abo. Welche Illustrator-Alternative ohne Abo zu dir passt: Affinity, Inkscape, Amadine und Koja Vector mit Preisen und Dateiformaten.",
   "primaryKeyword": "illustrator alternative ohne abo",
   "updated": "2026-12-03",
   "readingMinutes": 10,
   "intro": [
-    "Eine Illustrator-Alternative ohne Abo findest du schnell: Affinity und Inkscape sind kostenlos, Amadine bekommst du am Mac für 34,99 € einmalig, und die Koja-Apps mit VectorKoja gibt es für 49 € einmalig. Adobe selbst verkauft Illustrator nur im Abo, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder als Teil von Creative Cloud Pro. Eine Kaufversion bietet Adobe nicht an.",
+    "Eine Illustrator-Alternative ohne Abo findest du schnell: Affinity und Inkscape sind kostenlos, Amadine bekommst du am Mac für 34,99 € einmalig, und die Koja-Apps mit Koja Vector gibt es für 49 € einmalig. Adobe selbst verkauft Illustrator nur im Abo, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder als Teil von Creative Cloud Pro. Eine Kaufversion bietet Adobe nicht an.",
     "In diesem Ratgeber vergleichen wir die Optionen nach Preis, Plattform und Dateiformaten, Stand 3. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du deine .ai-Dateien vor dem Umstieg testest, damit du dein Abo erst kündigst, wenn alles passt."
   ],
   "sections": [
@@ -33,7 +33,7 @@
           "items": [
             "Kostenlos: Affinity (von Canva) für Mac, Windows und iPad, oder Inkscape, ein freies Vektorprogramm für macOS, Windows und Linux.",
             "Einmal kaufen: Amadine im Mac App Store mit einer Lifetime-Freischaltung für 34,99 €.",
-            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit VectorKoja für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit Koja Vector für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
           ]
         }
       ]
@@ -88,7 +88,7 @@
             ["Affinity (Canva)", "0 €", "macOS, Windows, iPad", "Import", "Canva-Konto nötig, KI nur mit Canva Premium"],
             ["Inkscape", "0 €", "macOS, Windows, Linux", "Export als AI", "Eigene Bedienung, Einarbeitung nötig"],
             ["Amadine", "34,99 € (Lifetime-Kauf)", "macOS, iPad, iPhone", "Laut App Store unterstützt", "Oberfläche nicht auf Deutsch"],
-            ["Koja-Apps mit VectorKoja", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "PDF-kompatible .ai mit Einschränkungen", "Keine Skripte, 3D nur Kreiseln"]
+            ["Koja-Apps mit Koja Vector", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "PDF-kompatible .ai mit Einschränkungen", "Keine Skripte, 3D nur Kreiseln"]
           ],
           "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 3. Dezember 2026"
         },
@@ -148,15 +148,15 @@
     },
     {
       "id": "vectorkoja",
-      "h2": "VectorKoja: Illustrator-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "h2": "Koja Vector: Illustrator-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
       "blocks": [
         {
           "type": "p",
-          "text": "Wir bei Kojalytics bieten mit [VectorKoja](/software/vector-koja) eine weitere Option an und wollen sie ehrlich einordnen. VectorKoja ist ein Vektorprogramm für macOS und Windows, das sich an Illustrator orientiert: Zeichenstift, Direktauswahl, Pathfinder, Formerstellung, intelligente Hilfslinien, Aussehen, Farbfelder und Ebenen liegen an vertrauten Stellen, mit vertrauten Menüs, Panels und Tastenkürzeln. Die Oberfläche ist auf Deutsch."
+          "text": "Wir bei Kojalytics bieten mit [Koja Vector](/software/vector-koja) eine weitere Option an und wollen sie ehrlich einordnen. Koja Vector ist ein Vektorprogramm für macOS und Windows, das sich an Illustrator orientiert: Zeichenstift, Direktauswahl, Pathfinder, Formerstellung, intelligente Hilfslinien, Aussehen, Farbfelder und Ebenen liegen an vertrauten Stellen, mit vertrauten Menüs, Panels und Tastenkürzeln. Die Oberfläche ist auf Deutsch."
         },
         {
           "type": "h3",
-          "text": "Was VectorKoja heute kann"
+          "text": "Was Koja Vector heute kann"
         },
         {
           "type": "ul",
@@ -170,7 +170,7 @@
         },
         {
           "type": "h3",
-          "text": "Was VectorKoja nicht kann"
+          "text": "Was Koja Vector nicht kann"
         },
         {
           "type": "ul",
@@ -188,7 +188,7 @@
         },
         {
           "type": "p",
-          "text": "VectorKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [PhotoKoja](/software/photo-koja) für Bildbearbeitung und [DesignKoja](/software/design-koja) für Layout. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+          "text": "Koja Vector gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Photo](/software/photo-koja) für Bildbearbeitung und [Koja Layout](/software/design-koja) für Layout. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
         }
       ]
     },
@@ -221,7 +221,7 @@
   "faq": [
     {
       "q": "Kann man Illustrator ohne Abo kaufen?",
-      "a": "Nein. Adobe bietet Illustrator nur im Creative-Cloud-Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder im Paket Creative Cloud Pro. Eine Kaufversion der aktuellen Version gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa Affinity, Inkscape, Amadine oder VectorKoja."
+      "a": "Nein. Adobe bietet Illustrator nur im Creative-Cloud-Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder im Paket Creative Cloud Pro. Eine Kaufversion der aktuellen Version gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa Affinity, Inkscape, Amadine oder Koja Vector."
     },
     {
       "q": "Welche Illustrator-Alternative ist kostenlos?",
@@ -229,7 +229,7 @@
     },
     {
       "q": "Kann ich .ai-Dateien ohne Illustrator öffnen?",
-      "a": "Ja, mit Einschränkungen. Affinity importiert laut Canva AI-Dateien, Amadine unterstützt AI laut App Store, und VectorKoja öffnet .ai-Dateien, wenn sie PDF-kompatibel gespeichert sind. Ebenen, Effekte und Text kommen aber nicht immer vollständig an, und Layout und Umbrüche können abweichen. Teste mit einer Kopie deiner Datei."
+      "a": "Ja, mit Einschränkungen. Affinity importiert laut Canva AI-Dateien, Amadine unterstützt AI laut App Store, und Koja Vector öffnet .ai-Dateien, wenn sie PDF-kompatibel gespeichert sind. Ebenen, Effekte und Text kommen aber nicht immer vollständig an, und Layout und Umbrüche können abweichen. Teste mit einer Kopie deiner Datei."
     },
     {
       "q": "Was kostet Illustrator im Monat?",
@@ -241,7 +241,7 @@
     },
     {
       "q": "Gibt es eine Illustrator-Alternative ohne Abo für Windows?",
-      "a": "Ja. Affinity, Inkscape und VectorKoja laufen auch unter Windows. Amadine gibt es nur für Mac, iPad und iPhone. VectorKoja bekommst du als Teil der Koja-Apps für 49 € einmalig, nutzbar auf bis zu 3 Geräten, auch gemischt Mac und Windows-PC."
+      "a": "Ja. Affinity, Inkscape und Koja Vector laufen auch unter Windows. Amadine gibt es nur für Mac, iPad und iPhone. Koja Vector bekommst du als Teil der Koja-Apps für 49 € einmalig, nutzbar auf bis zu 3 Geräten, auch gemischt Mac und Windows-PC."
     }
   ],
   "apps": ["vector-koja", "design-koja", "photo-koja"],

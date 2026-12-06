@@ -1177,3 +1177,25 @@ html:not([data-offer-over]) .offer-over {
 .hero-price s {
   color: rgba(255, 255, 255, 0.55);
 }
+
+/*
+ * App names as labels: the K mark of the box, then the app's word (src/components/ui/app-name.tsx).
+ * The mark is as tall as a capital letter of the surrounding text and stands on its baseline.
+ */
+.kname {
+  white-space: nowrap;
+}
+.kmark {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.72em;
+  margin-right: 0.24em;
+  background: url("/office/koja-k-mark.webp") left bottom / contain no-repeat;
+  /* The mark stands for the word "Koja", which stays in the markup for screen readers, search and copying. */
+  overflow: hidden;
+  text-indent: 110%;
+  white-space: nowrap;
+}
+.kname--light .kmark {
+  background-image: url("/office/koja-k-mark-light.webp");
+}

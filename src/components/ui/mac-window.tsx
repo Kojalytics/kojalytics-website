@@ -40,7 +40,7 @@ export default function MacWindow({
   sizes: string;
   priority?: boolean;
   fixedRatio?: boolean;
-  /** Optional mono caption in the title bar, e.g. "PhotoKoja". */
+  /** Optional mono caption in the title bar, e.g. "Koja Photo". */
   label?: string;
   className?: string;
 }) {

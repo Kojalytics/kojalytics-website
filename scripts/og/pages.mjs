@@ -42,11 +42,11 @@ async function render(out, { eyebrow, title, sub, icon, shot, bar }) {
 
 const appsDir = path.join(repo, "src/content/apps");
 const names = Object.fromEntries(
-  [...fs.readFileSync(path.join(repo, "src/lib/apps.ts"), "utf8").matchAll(/slug: "([a-z-]+)", name: "([A-Za-z]+)"/g)].map((m) => [m[1], m[2]])
+  [...fs.readFileSync(path.join(repo, "src/lib/apps.ts"), "utf8").matchAll(/slug: "([a-z-]+)", name: "([^"]+)"/g)].map((m) => [m[1], m[2]])
 );
 fs.mkdirSync(P("og/apps"), { recursive: true });
 fs.mkdirSync(P("og/ratgeber"), { recursive: true });
-for (const f of fs.readdirSync(appsDir)) {
+for (const f of fs.readdirSync(appsDir).filter((f) => f.endsWith(".json"))) {
   const slug = f.replace(/\.json$/, "");
   const app = JSON.parse(fs.readFileSync(path.join(appsDir, f), "utf8"));
   await render(`og/apps/${slug}.jpg`, {

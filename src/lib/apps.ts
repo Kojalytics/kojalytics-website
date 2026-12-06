@@ -59,7 +59,18 @@ export type AppContent = {
 
 type AppBase = {
   slug: string;
+  /**
+   * The app's name on the website, in running text and wherever a picture can't stand: "Koja Write". Where a name is
+   * shown as a label (tiles, headings, lists) the site sets it as the K mark followed by `word`: <AppName />.
+   */
   name: string;
+  /** The plain word after the K mark: "Write". */
+  word: string;
+  /**
+   * What the app calls itself in its own window, in the launcher and in the emails about them: "Koja Write". The
+   * website names are for the website only (owner decision, Dec 2026); the apps were not renamed.
+   */
+  launcherName: string;
   upstream: string;
   group: AppGroup;
   color: string;
@@ -69,19 +80,19 @@ type AppBase = {
 
 // Order of the apps everywhere on the site (owner's choice): Office first, then video/audio, design, photo, CAD.
 const BASE: AppBase[] = [
-  { slug: "word-koja", name: "WordKoja", upstream: "WordCraft", group: "Büro & Technik", color: "#3c5bdc", familiar: { product: "Microsoft Word", owner: "Microsoft Corporation" } },
-  { slug: "grid-koja", name: "GridKoja", upstream: "GridCraft", group: "Büro & Technik", color: "#1d9d54", familiar: { product: "Microsoft Excel", owner: "Microsoft Corporation" } },
-  { slug: "deck-koja", name: "DeckKoja", upstream: "DeckCraft", group: "Büro & Technik", color: "#ef641b", familiar: { product: "Microsoft PowerPoint", owner: "Microsoft Corporation" } },
-  { slug: "pdf-koja", name: "PdfKoja", upstream: "PdfCraft", group: "Büro & Technik", color: "#11a58a", familiar: { product: "Adobe Acrobat", owner: "Adobe Inc." } },
-  { slug: "photo-koja", name: "PhotoKoja", upstream: "PhotoCraft", group: "Foto & Design", color: "#2f7bf5", familiar: { product: "Photoshop", owner: "Adobe Inc." } },
-  { slug: "film-koja", name: "FilmKoja", upstream: "FilmCraft", group: "Video & Audio", color: "#8a5cf6", familiar: { product: "Premiere Pro", owner: "Adobe Inc." } },
-  { slug: "sound-koja", name: "SoundKoja", upstream: "SoundCraft", group: "Video & Audio", color: "#2fa8c0", familiar: { product: "Pro Tools", owner: "Avid Technology, Inc." } },
-  { slug: "design-koja", name: "DesignKoja", upstream: "DesignCraft", group: "Foto & Design", color: "#7ab51b", familiar: { product: "InDesign", owner: "Adobe Inc." } },
-  { slug: "fig-koja", name: "FigKoja", upstream: "FigCraft", group: "Foto & Design", color: "#02c98a", familiar: { product: "Figma", owner: "Figma, Inc." } },
-  { slug: "vector-koja", name: "VectorKoja", upstream: "VectorCraft", group: "Foto & Design", color: "#e7573e", familiar: { product: "Illustrator", owner: "Adobe Inc." } },
-  { slug: "light-koja", name: "LightKoja", upstream: "LightCraft", group: "Foto & Design", color: "#f3a617", familiar: { product: "Lightroom", owner: "Adobe Inc." } },
-  { slug: "effect-koja", name: "EffectKoja", upstream: "EffectCraft", group: "Video & Audio", color: "#e03690", familiar: { product: "After Effects", owner: "Adobe Inc." } },
-  { slug: "cad-koja", name: "CADKoja", upstream: "CADCraft", group: "Büro & Technik", color: "#13a4c7", familiar: { product: "AutoCAD", owner: "Autodesk, Inc." } },
+  { slug: "word-koja", name: "Koja Write", word: "Write", launcherName: "WordKoja", upstream: "WordCraft", group: "Büro & Technik", color: "#3c5bdc", familiar: { product: "Microsoft Word", owner: "Microsoft Corporation" } },
+  { slug: "grid-koja", name: "Koja Tables", word: "Tables", launcherName: "GridKoja", upstream: "GridCraft", group: "Büro & Technik", color: "#1d9d54", familiar: { product: "Microsoft Excel", owner: "Microsoft Corporation" } },
+  { slug: "deck-koja", name: "Koja Present", word: "Present", launcherName: "DeckKoja", upstream: "DeckCraft", group: "Büro & Technik", color: "#ef641b", familiar: { product: "Microsoft PowerPoint", owner: "Microsoft Corporation" } },
+  { slug: "pdf-koja", name: "Koja PDF", word: "PDF", launcherName: "PdfKoja", upstream: "PdfCraft", group: "Büro & Technik", color: "#11a58a", familiar: { product: "Adobe Acrobat", owner: "Adobe Inc." } },
+  { slug: "photo-koja", name: "Koja Photo", word: "Photo", launcherName: "PhotoKoja", upstream: "PhotoCraft", group: "Foto & Design", color: "#2f7bf5", familiar: { product: "Photoshop", owner: "Adobe Inc." } },
+  { slug: "film-koja", name: "Koja Video", word: "Video", launcherName: "FilmKoja", upstream: "FilmCraft", group: "Video & Audio", color: "#8a5cf6", familiar: { product: "Premiere Pro", owner: "Adobe Inc." } },
+  { slug: "sound-koja", name: "Koja Audio", word: "Audio", launcherName: "SoundKoja", upstream: "SoundCraft", group: "Video & Audio", color: "#2fa8c0", familiar: { product: "Pro Tools", owner: "Avid Technology, Inc." } },
+  { slug: "design-koja", name: "Koja Layout", word: "Layout", launcherName: "DesignKoja", upstream: "DesignCraft", group: "Foto & Design", color: "#7ab51b", familiar: { product: "InDesign", owner: "Adobe Inc." } },
+  { slug: "fig-koja", name: "Koja Interface", word: "Interface", launcherName: "FigKoja", upstream: "FigCraft", group: "Foto & Design", color: "#02c98a", familiar: { product: "Figma", owner: "Figma, Inc." } },
+  { slug: "vector-koja", name: "Koja Vector", word: "Vector", launcherName: "VectorKoja", upstream: "VectorCraft", group: "Foto & Design", color: "#e7573e", familiar: { product: "Illustrator", owner: "Adobe Inc." } },
+  { slug: "light-koja", name: "Koja RAW", word: "RAW", launcherName: "LightKoja", upstream: "LightCraft", group: "Foto & Design", color: "#f3a617", familiar: { product: "Lightroom", owner: "Adobe Inc." } },
+  { slug: "effect-koja", name: "Koja Motion", word: "Motion", launcherName: "EffectKoja", upstream: "EffectCraft", group: "Video & Audio", color: "#e03690", familiar: { product: "After Effects", owner: "Adobe Inc." } },
+  { slug: "cad-koja", name: "Koja CAD", word: "CAD", launcherName: "CADKoja", upstream: "CADCraft", group: "Büro & Technik", color: "#13a4c7", familiar: { product: "AutoCAD", owner: "Autodesk, Inc." } },
 ];
 
 const CONTENT: Record<string, AppContent> = {
@@ -105,19 +116,19 @@ const CONTENT: Record<string, AppContent> = {
  * shared design, made by scripts/app-cards (no third-party screenshots). The alt text says what is shown.
  */
 const CARD_ALT: Record<string, string> = {
-  "word-koja": "Illustration: WordKoja mit einer Bewerbung, Kommentaren und Formatvorlagen",
-  "grid-koja": "Illustration: GridKoja mit einem Haushaltsbuch, SUMME-Formel und Ringdiagramm",
-  "deck-koja": "Illustration: DeckKoja mit einer Folie zum Quartalsbericht und dem Übergang Morph",
-  "pdf-koja": "Illustration: PdfKoja beim Ordnen von PDF-Seiten und Schützen mit Passwort",
-  "photo-koja": "Illustration: PhotoKoja mit einem Plakat, Ebenen und Schlagschatten",
-  "film-koja": "Illustration: FilmKoja mit Vorschau, Timeline und Farbkorrektur",
-  "sound-koja": "Illustration: SoundKoja mit Podcast-Spuren, Wellenformen und Mischpult",
-  "design-koja": "Illustration: DesignKoja mit einer Magazin-Doppelseite und Absatzformaten",
-  "fig-koja": "Illustration: FigKoja mit zwei App-Bildschirmen, Auto Layout und Prototyp-Verbindung",
-  "vector-koja": "Illustration: VectorKoja mit einem Logo, Ankerpunkten und Pathfinder",
-  "light-koja": "Illustration: LightKoja beim Entwickeln eines Bergfotos mit Histogramm",
-  "effect-koja": "Illustration: EffectKoja mit einem 3D-Titel, Keyframes und Kurveneditor",
-  "cad-koja": "Illustration: CADKoja mit einem bemaßten Grundriss und der Befehlszeile",
+  "word-koja": "Illustration: Koja Write mit einer Bewerbung, Kommentaren und Formatvorlagen",
+  "grid-koja": "Illustration: Koja Tables mit einem Haushaltsbuch, SUMME-Formel und Ringdiagramm",
+  "deck-koja": "Illustration: Koja Present mit einer Folie zum Quartalsbericht und dem Übergang Morph",
+  "pdf-koja": "Illustration: Koja PDF beim Ordnen von PDF-Seiten und Schützen mit Passwort",
+  "photo-koja": "Illustration: Koja Photo mit einem Plakat, Ebenen und Schlagschatten",
+  "film-koja": "Illustration: Koja Video mit Vorschau, Timeline und Farbkorrektur",
+  "sound-koja": "Illustration: Koja Audio mit Podcast-Spuren, Wellenformen und Mischpult",
+  "design-koja": "Illustration: Koja Layout mit einer Magazin-Doppelseite und Absatzformaten",
+  "fig-koja": "Illustration: Koja Interface mit zwei App-Bildschirmen, Auto Layout und Prototyp-Verbindung",
+  "vector-koja": "Illustration: Koja Vector mit einem Logo, Ankerpunkten und Pathfinder",
+  "light-koja": "Illustration: Koja RAW beim Entwickeln eines Bergfotos mit Histogramm",
+  "effect-koja": "Illustration: Koja Motion mit einem 3D-Titel, Keyframes und Kurveneditor",
+  "cad-koja": "Illustration: Koja CAD mit einem bemaßten Grundriss und der Befehlszeile",
 };
 
 export type Screenshot = { src: string; width: number; height: number; alt: string; caption: string };
@@ -221,7 +232,7 @@ const APPS_EN: KojaApp[] = BASE.map((b) => withShots(b, "en"));
 
 /**
  * The app colour darkened until it reads as text on white (WCAG AA, 4.5:1), e.g. for the "Koja" part
- * of an app name. Light icon colours like LightKoja's amber become a deep ochre.
+ * of an app name. Light icon colours like Koja RAW's amber become a deep ochre.
  */
 export function appInk(hex: string) {
   let [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));

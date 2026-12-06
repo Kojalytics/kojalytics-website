@@ -11,11 +11,12 @@ import DownloadButton from "@/components/software/DownloadButton";
 import Faq, { faqJsonLd } from "@/components/software/Faq";
 import SectionBar from "@/components/instrument/SectionBar";
 import { ARTICLES, getArticle, type Block } from "@/lib/ratgeber";
-import { appInk, getApp, shotFor } from "@/lib/apps";
+import { getApp, shotFor } from "@/lib/apps";
 import { TRIAL_DAYS, planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { localizeAll } from "@/lib/currency";
 import { OG_BASE, SITE_URL, jsonLd } from "@/lib/site";
+import { AppName } from "@/components/ui/app-name";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -64,7 +65,6 @@ function AppCallout({ slug, text }: { slug: string; text: string }) {
   const app = getApp(slug);
   if (!app) return null;
   const shot = shotFor(app);
-  const ink = appInk(app.color);
   return (
     <aside className="not-prose my-10 border border-border">
       <div className="grid sm:grid-cols-[1fr_1.1fr]">
@@ -73,8 +73,7 @@ function AppCallout({ slug, text }: { slug: string; text: string }) {
             <AppIcon slug={app.slug} name={app.name} size={44} />
             <div>
               <p className="display !text-[1.25rem] !leading-tight">
-                {app.name.slice(0, -4)}
-                <span style={{ color: ink }}>Koja</span>
+                <AppName word={app.word} />
               </p>
               <p className="hud mt-1">{app.kind} für macOS und Windows</p>
             </div>

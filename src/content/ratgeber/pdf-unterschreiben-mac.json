@@ -28,7 +28,7 @@
             ["Finder: Übersicht oder Schnellaktion „Markierungen“", "kostenlos, in macOS enthalten", "nein", "schnell unterschreiben, ohne eine App zu öffnen", "nach dem Schließen nicht mehr widerrufbar"],
             ["Adobe Acrobat Reader", "kostenlos", "nein, Desktop-App", "Werkzeug „Ausfüllen und signieren“", "eigene Installation"],
             ["Adobe Acrobat online", "kostenlos", "ja, auf Adobe-Server", "unterschreiben im Browser, ohne Installation", "Upload deiner Dokumente, zum Speichern Anmeldung"],
-            ["PdfKoja", "19,99 € pro Monat für alle 13 Koja-Apps oder 49 € einmalig", "nein", "Formulare samt Unterschriftsfeldern ausfüllen, PDFs ordnen und schützen", "keine Signaturen per Token, keine Signaturanfragen"],
+            ["Koja PDF", "19,99 € pro Monat für alle 13 Koja-Apps oder 49 € einmalig", "nein", "Formulare samt Unterschriftsfeldern ausfüllen, PDFs ordnen und schützen", "keine Signaturen per Token, keine Signaturanfragen"],
             ["Adobe Acrobat Standard oder Pro", "17,99 € bzw. 23,79 € pro Monat im Jahres-Abo", "nein, Desktop-App", "Unterschriften von anderen anfordern und verfolgen", "Abo-Kosten, wenn du nur selbst unterschreibst"]
           ],
           "caption": "Preise inkl. MwSt., Stand: 2. Dezember 2026."
@@ -200,7 +200,7 @@
     },
     {
       "id": "weitere-programme",
-      "h2": "Weitere Programme: Acrobat Reader, Acrobat online und PdfKoja",
+      "h2": "Weitere Programme: Acrobat Reader, Acrobat online und Koja PDF",
       "blocks": [
         {
           "type": "h3",
@@ -228,11 +228,11 @@
         },
         {
           "type": "h3",
-          "text": "PdfKoja: PDF-Programm für Mac und Windows"
+          "text": "Koja PDF: PDF-Programm für Mac und Windows"
         },
         {
           "type": "p",
-          "text": "[PdfKoja](/software/pdf-koja) ist die PDF-App unter den Koja-Apps. Sie arbeitet offline und ohne Konto, deine Dokumente werden nirgendwo hochgeladen. Formularfelder füllst du direkt aus, auf Wunsch farbig hervorgehoben: Kontrollkästchen, Optionsfelder, Listen und Unterschriftsfelder. Dazu kommen Seiten ordnen, PDFs zusammenfügen und Passwortschutz bis AES-256, damit ein unterschriebener Vertrag nicht ungeschützt per Mail reist."
+          "text": "[Koja PDF](/software/pdf-koja) ist die PDF-App unter den Koja-Apps. Sie arbeitet offline und ohne Konto, deine Dokumente werden nirgendwo hochgeladen. Formularfelder füllst du direkt aus, auf Wunsch farbig hervorgehoben: Kontrollkästchen, Optionsfelder, Listen und Unterschriftsfelder. Dazu kommen Seiten ordnen, PDFs zusammenfügen und Passwortschutz bis AES-256, damit ein unterschriebener Vertrag nicht ungeschützt per Mail reist."
         },
         {
           "type": "app",
@@ -241,11 +241,11 @@
         },
         {
           "type": "p",
-          "text": "**Ehrlich gesagt:** Signaturen per Token und Signaturanfragen über Acrobat Sign bietet PdfKoja nicht, und eine qualifizierte elektronische Signatur erzeugst du damit ebenso wenig wie mit Vorschau. Word-, Excel- und PowerPoint-Dateien wandelt die App nicht in PDF um. PdfKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos."
+          "text": "**Ehrlich gesagt:** Signaturen per Token und Signaturanfragen über Acrobat Sign bietet Koja PDF nicht, und eine qualifizierte elektronische Signatur erzeugst du damit ebenso wenig wie mit Vorschau. Word-, Excel- und PowerPoint-Dateien wandelt die App nicht in PDF um. Koja PDF wird laufend weiterentwickelt, Updates bekommst du kostenlos."
         },
         {
           "type": "p",
-          "text": "PdfKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du kannst alle Apps 3 Tage kostenlos testen. Danach kostet das Paket 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC). Details stehen in der [Preisübersicht](/software#preise). Unterschreibst du nur gelegentlich ein Formular, brauchst du kein zusätzliches Programm."
+          "text": "Koja PDF gehört zu den 13 Koja-Apps für macOS und Windows. Du kannst alle Apps 3 Tage kostenlos testen. Danach kostet das Paket 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC). Details stehen in der [Preisübersicht](/software#preise). Unterschreibst du nur gelegentlich ein Formular, brauchst du kein zusätzliches Programm."
         }
       ]
     },
@@ -295,7 +295,7 @@
     },
     {
       "q": "Muss ich ein PDF zum Unterschreiben hochladen?",
-      "a": "Nein. Vorschau, die Finder-Markierungen, der Acrobat Reader und PdfKoja arbeiten lokal auf deinem Mac. Nur Onlinetools wie Acrobat online verarbeiten die Datei auf fremden Servern."
+      "a": "Nein. Vorschau, die Finder-Markierungen, der Acrobat Reader und Koja PDF arbeiten lokal auf deinem Mac. Nur Onlinetools wie Acrobat online verarbeiten die Datei auf fremden Servern."
     }
   ],
   "apps": ["pdf-koja"],

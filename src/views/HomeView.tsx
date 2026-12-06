@@ -88,7 +88,7 @@ const de = {
     </>
   ),
   replaceText: "Statt Abos bei Adobe und Microsoft: Koja-Apps für Mac und Windows, einmal bezahlt. Tippe auf eine App für Details.",
-  replaceMore: "Dazu FigKoja (Interface-Design) und CADKoja (2D-CAD): 13 Apps im Paket.",
+  replaceMore: "Dazu Koja Interface (Interface-Design) und Koja CAD (2D-CAD): 13 Apps im Paket.",
   replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft und die Programmnamen sind Marken ihrer Inhaber.",
   heroA: "13 Apps für Mac und Windows.",
   heroB: (price: ReactNode) => <>Einmal {price},</>,
@@ -217,7 +217,7 @@ const en: typeof de = {
     </>
   ),
   replaceText: "Instead of Adobe and Microsoft subscriptions: Koja apps for Mac and Windows, paid once. Tap an app for details.",
-  replaceMore: "Plus FigKoja (interface design) and CADKoja (2D CAD): 13 apps in the bundle.",
+  replaceMore: "Plus Koja Interface (interface design) and Koja CAD (2D CAD): 13 apps in the bundle.",
   replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft and the program names are trademarks of their owners.",
   heroA: "13 apps for Mac and Windows.",
   heroB: (price: ReactNode) => <>{price} once,</>,
@@ -396,6 +396,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const showcase = APPS.filter((a) => a.demo).map((a) => ({
     slug: a.slug,
     name: a.name,
+    word: a.word,
     kind: a.kind,
     benefit: a.benefit,
     ink: appInk(a.color),
@@ -499,7 +500,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
               </div>
               {/* The box as a real 3D object: sharp artwork planes, server-rendered, swaying by CSS; a drag turns it all the way round */}
               <div className="flex justify-center py-10 lg:py-0">
-                <BoxBurst apps={APPS.map((a) => ({ slug: a.slug, name: a.name, href: href(lang, `/software/${a.slug}`) }))} width="clamp(190px, 50vw, 330px)">
+                <BoxBurst apps={APPS.map((a) => ({ slug: a.slug, name: a.name, word: a.word, href: href(lang, `/software/${a.slug}`) }))} width="clamp(190px, 50vw, 330px)">
                 <BoxSpinner hint={lang === "de" ? "Box ziehen · App antippen" : "Drag the box · tap an app"}>
                   <OfficeBoxStatic
                     width="clamp(190px, 50vw, 330px)"
@@ -507,7 +508,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     lang={lang}
                     back={{
                       title: lang === "de" ? "13 Programme inklusive" : "13 apps included",
-                      apps: APPS.map((a) => ({ name: a.name, color: a.color })),
+                      apps: APPS.map((a) => ({ name: a.word, color: a.color })),
                       footer: lang === "de" ? "Einmalkauf · Kein Abo · Mac + Windows" : "One-time purchase · No subscription · Mac + Windows",
                     }}
                   />
@@ -527,7 +528,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
               <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]">{t.replaceTitle}</h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{t.replaceText}</p>
               <div className="mt-10">
-                <ReplaceGrid apps={APPS.map((a) => ({ slug: a.slug, name: a.name, kind: a.kind }))} lang={lang} />
+                <ReplaceGrid apps={APPS.map((a) => ({ slug: a.slug, name: a.name, word: a.word, kind: a.kind }))} lang={lang} />
               </div>
               <p className="mt-5 text-[15px] text-muted">{t.replaceMore}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
