@@ -94,8 +94,8 @@
    "apps": [
     "film-koja"
    ],
-   "done": false,
-   "published": null
+   "done": true,
+   "published": "2026-12-06"
   },
   {
    "slug": "microsoft-365-kuendigen",
