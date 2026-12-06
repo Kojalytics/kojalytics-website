@@ -13,7 +13,7 @@ export const DEFAULT_OG_IMAGE = { url: "/og/software.jpg", width: 1200, height: 
  */
 export type SocialId = "facebook" | "instagram" | "tiktok" | "youtube";
 const SOCIAL_ALL: { id: SocialId; label: string; url: string }[] = [
-  { id: "facebook", label: "Facebook", url: "https://www.facebook.com/profile.php?id=1388734660991595" },
+  { id: "facebook", label: "Facebook", url: "https://www.facebook.com/people/Kojalytics/61596342721412/" },
   { id: "instagram", label: "Instagram", url: "" },
   { id: "tiktok", label: "TikTok", url: "" },
   { id: "youtube", label: "YouTube", url: "" },
