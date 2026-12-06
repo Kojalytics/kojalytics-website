@@ -2,10 +2,10 @@
   "kind": "2D-CAD",
   "benefit": "Grundrisse und technische 2D-Zeichnungen am Mac oder PC erstellen, mit Befehlszeile, gängigen CAD-Kurzbefehlen und DWG-Import.",
   "keyword": "AutoCAD Alternative Mac",
-  "metaTitle": "AutoCAD-Alternative für Mac und Windows: CADKoja",
-  "metaDescription": "CADKoja ist eine AutoCAD-Alternative für Mac und Windows: Befehlszeile, Layer, Bemaßung, DWG und DXF. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
+  "metaTitle": "AutoCAD-Alternative für Mac und Windows: Koja CAD",
+  "metaDescription": "Koja CAD ist eine AutoCAD-Alternative für Mac und Windows: Befehlszeile, Layer, Bemaßung, DWG und DXF. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
   "h1": "AutoCAD-Alternative für Mac und Windows: 2D-Zeichnungen mit DWG und DXF",
-  "lead": "CADKoja ist eine AutoCAD-Alternative für Mac und Windows, ausgelegt auf 2D: Befehlszeile, Objektfang, Layer, Bemaßung, Schraffur, Blöcke und Layouts. Pläne plottest du maßstabsgetreu als PDF. Teste die App 3 Tage kostenlos mit deinen eigenen Zeichnungen.",
+  "lead": "Koja CAD ist eine AutoCAD-Alternative für Mac und Windows, ausgelegt auf 2D: Befehlszeile, Objektfang, Layer, Bemaßung, Schraffur, Blöcke und Layouts. Pläne plottest du maßstabsgetreu als PDF. Teste die App 3 Tage kostenlos mit deinen eigenen Zeichnungen.",
   "highlights": [
     "Befehlszeile mit CAD-Kurzbefehlen",
     "DWG und DXF öffnen",
@@ -42,23 +42,23 @@
     },
     {
       "title": "Parametrische Abhängigkeiten",
-      "text": "Geometrische und Bemaßungsabhängigkeiten, AUTOCONSTRAIN und Parameter mit Formeln halten eine Zeichnung zusammen. Änderst du ein Maß, rechnet CADKoja die Geometrie neu und meldet widersprüchliche Abhängigkeiten."
+      "text": "Geometrische und Bemaßungsabhängigkeiten, AUTOCONSTRAIN und Parameter mit Formeln halten eine Zeichnung zusammen. Änderst du ein Maß, rechnet Koja CAD die Geometrie neu und meldet widersprüchliche Abhängigkeiten."
     }
   ],
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "CADKoja: Grundriss eines Gartenhauses mit Wänden, Türen, Fenstern, Raumbeschriftung und Bemaßung in Metern, rechts die Layerliste",
+      "alt": "Koja CAD: Grundriss eines Gartenhauses mit Wänden, Türen, Fenstern, Raumbeschriftung und Bemaßung in Metern, rechts die Layerliste",
       "caption": "Grundriss mit Bemaßung, Schraffur und Layern, bedient über Werkzeugleiste und Befehlszeile."
     }
   ],
   "switching": {
-    "title": "Von AutoCAD zu CADKoja wechseln: die Alternative für Mac und Windows",
+    "title": "Von AutoCAD zu Koja CAD wechseln: die Alternative für Mac und Windows",
     "paragraphs": [
       "Vieles bleibt, wie du es kennst: Du arbeitest mit der Befehlszeile und englischen Befehlsnamen samt Aliasen, etwa LINE, OFFSET, TRIM, FILLET, DIMSTYLE, MLEADER, BLOCK, INSERT und PLOT. Dazu kommen Objektfang, polare Spur, Ortho, Griffe, Layereigenschaften-Manager, Eigenschaften-Palette sowie die Register für Modell und Layouts.",
-      "Zu deinen Dateien: CADKoja öffnet DWG-Dateien der Versionen R13 bis 2018 und DXF-Dateien von R12 bis 2018, als ASCII oder binär. Gespeichert wird in DWG und DXF im älteren Format R2000. Elemente, die CADKoja nicht kennt, gehen dabei verloren. Arbeite deshalb mit Kopien und prüfe gespeicherte DWG-Dateien in AutoCAD, bevor du sie weitergibst. SHX-Schriften liest CADKoja nicht, solche Texte erscheinen in einer Ersatzschrift. Exportieren kannst du als PDF, SVG und PNG.",
-      "Gut zu wissen: CADKoja ist ein 2D-Programm, 3D ist kaum enthalten. Externe Referenzen (Xrefs), Blockeditor, dynamische Blöcke und AutoLISP gibt es nicht, ebenso wenig automatisches Speichern und Wiederherstellen. Beim Plotten werden Plotstile ignoriert, und eine Objektfangspur gibt es nicht. Einige Befehlsoptionen, etwa bei TRIM, OFFSET und PLINE, sind unvollständig, Ellipsen und Splines sind geometrisch nicht exakt, und die deutsche Oberfläche ist teilweise übersetzt. CADKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere CADKoja und öffne die Kopie einer echten DWG- oder DXF-Datei aus deinem Alltag. Zeichne einen Raum oder ein Bauteil mit LINE, TRIM und Bemaßung nach, lege ein Layout an und plotte es als PDF. Speichere zwischendurch regelmäßig. Passt es, geht es für 19,99 € im Monat weiter, [jederzeit kündbar](/kuendigen), oder du zahlst einmalig 49 €. Ein bestehendes AutoCAD-Abo kündigst du erst, wenn deine wichtigsten Zeichnungen in CADKoja funktionieren."
+      "Zu deinen Dateien: Koja CAD öffnet DWG-Dateien der Versionen R13 bis 2018 und DXF-Dateien von R12 bis 2018, als ASCII oder binär. Gespeichert wird in DWG und DXF im älteren Format R2000. Elemente, die Koja CAD nicht kennt, gehen dabei verloren. Arbeite deshalb mit Kopien und prüfe gespeicherte DWG-Dateien in AutoCAD, bevor du sie weitergibst. SHX-Schriften liest Koja CAD nicht, solche Texte erscheinen in einer Ersatzschrift. Exportieren kannst du als PDF, SVG und PNG.",
+      "Gut zu wissen: Koja CAD ist ein 2D-Programm, 3D ist kaum enthalten. Externe Referenzen (Xrefs), Blockeditor, dynamische Blöcke und AutoLISP gibt es nicht, ebenso wenig automatisches Speichern und Wiederherstellen. Beim Plotten werden Plotstile ignoriert, und eine Objektfangspur gibt es nicht. Einige Befehlsoptionen, etwa bei TRIM, OFFSET und PLINE, sind unvollständig, Ellipsen und Splines sind geometrisch nicht exakt, und die deutsche Oberfläche ist teilweise übersetzt. Koja CAD wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere Koja CAD und öffne die Kopie einer echten DWG- oder DXF-Datei aus deinem Alltag. Zeichne einen Raum oder ein Bauteil mit LINE, TRIM und Bemaßung nach, lege ein Layout an und plotte es als PDF. Speichere zwischendurch regelmäßig. Passt es, geht es für 19,99 € im Monat weiter, [jederzeit kündbar](/kuendigen), oder du zahlst einmalig 49 €. Ein bestehendes AutoCAD-Abo kündigst du erst, wenn deine wichtigsten Zeichnungen in Koja CAD funktionieren."
     ]
   },
   "comparison": {
@@ -125,24 +125,24 @@
   ],
   "faq": [
     {
-      "q": "Ist CADKoja eine vollwertige AutoCAD-Alternative?",
-      "a": "Für 2D-Zeichnungen ja, für 3D nein. CADKoja ist auf 2D ausgelegt: Befehlszeile, Objektfang, Layer, Bemaßung, Schraffur, Blöcke und Layouts sind dabei. Nicht enthalten sind unter anderem Xrefs, dynamische Blöcke und AutoLISP. CADKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste es 3 Tage mit deinen eigenen Zeichnungen."
+      "q": "Ist Koja CAD eine vollwertige AutoCAD-Alternative?",
+      "a": "Für 2D-Zeichnungen ja, für 3D nein. Koja CAD ist auf 2D ausgelegt: Befehlszeile, Objektfang, Layer, Bemaßung, Schraffur, Blöcke und Layouts sind dabei. Nicht enthalten sind unter anderem Xrefs, dynamische Blöcke und AutoLISP. Koja CAD wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste es 3 Tage mit deinen eigenen Zeichnungen."
     },
     {
-      "q": "Kann ich mit CADKoja DWG- und DXF-Dateien auf dem Mac oder PC öffnen?",
-      "a": "Ja, CADKoja öffnet DWG-Dateien der Versionen R13 bis 2018 und DXF-Dateien von R12 bis 2018; Texte in SHX-Schriften erscheinen dabei in einer Ersatzschrift. Gespeichert wird in DWG und DXF im Format R2000, dabei gehen Elemente verloren, die CADKoja nicht kennt. Öffne deshalb am besten Kopien und gib Pläne für andere als PDF weiter."
+      "q": "Kann ich mit Koja CAD DWG- und DXF-Dateien auf dem Mac oder PC öffnen?",
+      "a": "Ja, Koja CAD öffnet DWG-Dateien der Versionen R13 bis 2018 und DXF-Dateien von R12 bis 2018; Texte in SHX-Schriften erscheinen dabei in einer Ersatzschrift. Gespeichert wird in DWG und DXF im Format R2000, dabei gehen Elemente verloren, die Koja CAD nicht kennt. Öffne deshalb am besten Kopien und gib Pläne für andere als PDF weiter."
     },
     {
-      "q": "Kann ich mit CADKoja einen Grundriss am Mac oder PC zeichnen?",
+      "q": "Kann ich mit Koja CAD einen Grundriss am Mac oder PC zeichnen?",
       "a": "Ja. Wände und Räume zeichnest du mit LINE, PLINE und RECTANG, Maße setzt du mit den Bemaßungsbefehlen, Hinweise mit MLEADER und eine Raumtabelle mit TABLE. Layer halten Wände, Möbel und Beschriftung auseinander. Im Papierbereich legst du ein Layout an und plottest den Plan maßstabsgetreu als PDF."
     },
     {
-      "q": "Ist CADKoja eine Alternative zu AutoCAD LT?",
-      "a": "Vom Ansatz her ja, denn wie AutoCAD LT ist CADKoja auf 2D-Zeichnen ausgerichtet. AutoCAD LT kostet bei Autodesk 572 € im Jahr oder 72 € im Monatsabo, CADKoja 19,99 € im Monat oder 49 € einmalig. Nicht enthalten sind etwa Xrefs, dynamische Blöcke und AutoLISP. Teste es deshalb 3 Tage mit deinen eigenen Zeichnungen."
+      "q": "Ist Koja CAD eine Alternative zu AutoCAD LT?",
+      "a": "Vom Ansatz her ja, denn wie AutoCAD LT ist Koja CAD auf 2D-Zeichnen ausgerichtet. AutoCAD LT kostet bei Autodesk 572 € im Jahr oder 72 € im Monatsabo, Koja CAD 19,99 € im Monat oder 49 € einmalig. Nicht enthalten sind etwa Xrefs, dynamische Blöcke und AutoLISP. Teste es deshalb 3 Tage mit deinen eigenen Zeichnungen."
     },
     {
-      "q": "Ist CADKoja auf Deutsch?",
-      "a": "Teilweise. Die deutsche Oberfläche ist teilweise übersetzt, manche Menüs und Meldungen erscheinen auf Englisch. CADKoja nutzt die von AutoCAD bekannten englischen Befehlsnamen, etwa LINE, TRIM oder OFFSET."
+      "q": "Ist Koja CAD auf Deutsch?",
+      "a": "Teilweise. Die deutsche Oberfläche ist teilweise übersetzt, manche Menüs und Meldungen erscheinen auf Englisch. Koja CAD nutzt die von AutoCAD bekannten englischen Befehlsnamen, etwa LINE, TRIM oder OFFSET."
     },
     {
       "q": "Was bekomme ich für mein Geld?",

@@ -11,6 +11,7 @@ import { href, type Lang } from "@/lib/i18n";
 import { currencyFor } from "@/lib/currency";
 import { getPrices } from "@/lib/price-store";
 import { CurrencyProvider } from "@/lib/use-currency";
+import { AppName } from "@/components/ui/app-name";
 
 const de = {
   label: "Im Browser",
@@ -26,7 +27,7 @@ const de = {
   first: "Beim ersten Start",
   firstText: "lädt die App einige Sekunden (rund 15–20 MB). Danach startet sie schneller.",
   desktop: "Die Desktop-Version",
-  desktopText: "läuft schneller, offline und mit allen Funktionen. Dazu gehören auch FilmKoja, EffectKoja und LightKoja.",
+  desktopText: "läuft schneller, offline und mit allen Funktionen. Dazu gehören auch Koja Video, Koja Motion und Koja RAW.",
   all: "Alle 13 Apps",
   allText: (price: string) => `für Mac und Windows bekommst du für einmal ${price}, kein Abo.`,
   prices: "Zu den Preisen",
@@ -46,7 +47,7 @@ const en: typeof de = {
   first: "The first time",
   firstText: "the app takes a few seconds to load (about 15–20 MB). After that it starts faster.",
   desktop: "The desktop version",
-  desktopText: "is faster, works offline and has every feature. It also includes FilmKoja, EffectKoja and LightKoja.",
+  desktopText: "is faster, works offline and has every feature. It also includes Koja Video, Koja Motion and Koja RAW.",
   all: "All 13 apps",
   allText: (price: string) => `for Mac and Windows are yours for ${price} once, no subscription.`,
   prices: "See pricing",
@@ -82,7 +83,9 @@ export default async function WebView({ lang }: { lang: Lang }) {
                   <a href={href(lang, `/web/${app.slug}`)} className="group flex h-full flex-col gap-4 p-6 transition-colors hover:bg-[#f6f6f4]">
                     <AppIcon slug={app.slug} name={app.name} size={56} lang={lang} />
                     <span>
-                      <span className="display block text-xl">{app.name}</span>
+                      <span className="display block text-xl">
+                        <AppName word={app.word} />
+                      </span>
                       <span className="mt-1 block text-sm text-muted">{app.kind}</span>
                     </span>
                     <span className="hud mt-auto flex items-center gap-1 text-foreground">

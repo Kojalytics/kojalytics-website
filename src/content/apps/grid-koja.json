@@ -2,10 +2,10 @@
   "kind": "Tabellenkalkulation",
   "benefit": "Bearbeite Excel-Tabellen auf dem Mac oder PC mit Formeln, Pivot-Tabellen und Diagrammen, ohne Microsoft-Abo.",
   "keyword": "excel alternative mac",
-  "metaTitle": "Excel-Alternative für Mac und Windows: GridKoja",
-  "metaDescription": "Excel-Alternative für Mac und Windows: GridKoja bearbeitet XLSX mit Formeln und Pivot-Tabellen. 3 Tage kostenlos testen, dann 19,99 € im Monat oder 49 € einmalig.",
+  "metaTitle": "Excel-Alternative für Mac und Windows: Koja Tables",
+  "metaDescription": "Excel-Alternative für Mac und Windows: Koja Tables bearbeitet XLSX mit Formeln und Pivot-Tabellen. 3 Tage kostenlos testen, dann 19,99 € im Monat oder 49 € einmalig.",
   "h1": "Excel-Alternative für Mac und Windows: Formeln, Pivot-Tabellen, XLSX",
-  "lead": "GridKoja ist eine Excel-Alternative für Mac und Windows, die XLSX-Dateien direkt öffnet und speichert. Du rechnest mit über 500 Funktionen und wertest mit Pivot-Tabellen, Diagrammen und bedingter Formatierung aus. GridKoja testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
+  "lead": "Koja Tables ist eine Excel-Alternative für Mac und Windows, die XLSX-Dateien direkt öffnet und speichert. Du rechnest mit über 500 Funktionen und wertest mit Pivot-Tabellen, Diagrammen und bedingter Formatierung aus. Koja Tables testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
   "highlights": [
     "XLSX öffnen und speichern",
     "500+ Funktionen, Pivot-Tabellen",
@@ -27,7 +27,7 @@
     },
     {
       "title": "17 Diagrammtypen",
-      "text": "Ob Säulen-, Balken- oder Kreisdiagramm: GridKoja bietet **17 Diagrammtypen**, dazu Sparklines direkt in Zellen. Titel, Legende, Farben und Größe passt du im Tab „Chart Design“ und im Formatbereich an. Wählst du ein Diagramm aus, sind seine Quelldaten in der Tabelle umrandet."
+      "text": "Ob Säulen-, Balken- oder Kreisdiagramm: Koja Tables bietet **17 Diagrammtypen**, dazu Sparklines direkt in Zellen. Titel, Legende, Farben und Größe passt du im Tab „Chart Design“ und im Formatbereich an. Wählst du ein Diagramm aus, sind seine Quelldaten in der Tabelle umrandet."
     },
     {
       "title": "Bedingte Formatierung",
@@ -44,33 +44,33 @@
     },
     {
       "title": "Nativ auf dem Mac",
-      "text": "GridKoja läuft als Universal-App auf Apple-Silicon- und Intel-Macs. Das Raster zeichnet nur die sichtbaren Zellen, und auch viele Rückgängig-Schritte bremsen die App kaum. Bilder können in Zellen sitzen und wandern beim Sortieren mit, und es gibt einen Dunkelmodus."
+      "text": "Koja Tables läuft als Universal-App auf Apple-Silicon- und Intel-Macs. Das Raster zeichnet nur die sichtbaren Zellen, und auch viele Rückgängig-Schritte bremsen die App kaum. Bilder können in Zellen sitzen und wandern beim Sortieren mit, und es gibt einen Dunkelmodus."
     }
   ],
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "GridKoja: Umsatztabelle eines Hofladens mit Summenformel, Datenbalken, gestapeltem Säulendiagramm und Kreisdiagramm",
+      "alt": "Koja Tables: Umsatztabelle eines Hofladens mit Summenformel, Datenbalken, gestapeltem Säulendiagramm und Kreisdiagramm",
       "caption": "Tabelle, Formeln, bedingte Formatierung und Diagramme auf einem Blatt, hier der Umsatz eines Hofladens im ersten Halbjahr."
     },
     {
       "file": "budget.webp",
-      "alt": "GridKoja: Haushaltsbuch mit Farbskala für den Verbrauch, rot markierten Überschreitungen und Balkendiagramm Budget gegen Ist",
+      "alt": "Koja Tables: Haushaltsbuch mit Farbskala für den Verbrauch, rot markierten Überschreitungen und Balkendiagramm Budget gegen Ist",
       "caption": "Bedingte Formatierung zeigt auf einen Blick, wo das Budget überschritten ist."
     },
     {
       "file": "formulas.webp",
-      "alt": "GridKoja: Formeln-Register mit Funktionsbibliothek, eine INDEX/VERGLEICH-Formel und Pfeile zu den Vorgängerzellen",
+      "alt": "Koja Tables: Formeln-Register mit Funktionsbibliothek, eine INDEX/VERGLEICH-Formel und Pfeile zu den Vorgängerzellen",
       "caption": "Spur zum Vorgänger zeigt mit Pfeilen, aus welchen Zellen eine Formel rechnet."
     }
   ],
   "switching": {
-    "title": "Von Excel zu GridKoja wechseln: die Excel-Alternative am Mac oder PC testen",
+    "title": "Von Excel zu Koja Tables wechseln: die Excel-Alternative am Mac oder PC testen",
     "paragraphs": [
       "Vieles kennst du schon: Menüband, Bearbeitungsleiste, Namenfeld, Blattregister und Ausfüllkästchen sitzen an den gewohnten Stellen, ebenso „Zellen formatieren“ und „Inhalte einfügen“. Moderne Formeln mit dynamischen Arrays, LET, LAMBDA und strukturierten Tabellenbezügen funktionieren. Ist dein Mac auf Deutsch eingestellt, erscheint das Menüband auf Deutsch. Viele Dialoge und Meldungen sind englisch, und Formeln schreibst du mit englischen Funktionsnamen, also SUM statt SUMME und IF statt WENN.",
-      "Deine XLSX-Dateien öffnest und speicherst du direkt. Formatvorlagen, Formeln, Tabellen, bedingte Formate, Datenüberprüfung, Kommentare, Bilder, Sparklines, Pivot-Tabellen und Druckeinstellungen bleiben dabei erhalten. Bei Diagrammen können Typ und Optionen beim Speichern verloren gehen. Arbeite anfangs also mit Kopien und prüfe wichtige Dateien in Excel. Ältere XLS-Dateien öffnet GridKoja mit Werten, Formeln und Zahlenformaten, ohne weitere Formatierung und Objekte. Aus XLSB und ODS übernimmt es nur die Werte.",
-      "Gut zu wissen: Makros (VBA) sind nicht geplant, Power Query und das Datenmodell gibt es in Ansätzen. Sehr große Arbeitsmappen um 100 MB öffnen nicht, und einen eingebauten KI-Assistenten gibt es nicht. GridKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen, ob es für dich reicht: Lade den Kojalytics Launcher herunter, installiere GridKoja und öffne zwei, drei echte Arbeitsmappen, etwa dein Haushaltsbuch oder eine Auswertung mit Pivot-Tabelle. Prüfe, ob die Formeln dieselben Ergebnisse liefern, und speichere eine Kopie. Kündige Microsoft 365 erst, wenn du sicher bist. Welche Möglichkeiten es für Word und PowerPoint gibt, steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+      "Deine XLSX-Dateien öffnest und speicherst du direkt. Formatvorlagen, Formeln, Tabellen, bedingte Formate, Datenüberprüfung, Kommentare, Bilder, Sparklines, Pivot-Tabellen und Druckeinstellungen bleiben dabei erhalten. Bei Diagrammen können Typ und Optionen beim Speichern verloren gehen. Arbeite anfangs also mit Kopien und prüfe wichtige Dateien in Excel. Ältere XLS-Dateien öffnet Koja Tables mit Werten, Formeln und Zahlenformaten, ohne weitere Formatierung und Objekte. Aus XLSB und ODS übernimmt es nur die Werte.",
+      "Gut zu wissen: Makros (VBA) sind nicht geplant, Power Query und das Datenmodell gibt es in Ansätzen. Sehr große Arbeitsmappen um 100 MB öffnen nicht, und einen eingebauten KI-Assistenten gibt es nicht. Koja Tables wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen, ob es für dich reicht: Lade den Kojalytics Launcher herunter, installiere Koja Tables und öffne zwei, drei echte Arbeitsmappen, etwa dein Haushaltsbuch oder eine Auswertung mit Pivot-Tabelle. Prüfe, ob die Formeln dieselben Ergebnisse liefern, und speichere eine Kopie. Kündige Microsoft 365 erst, wenn du sicher bist. Welche Möglichkeiten es für Word und PowerPoint gibt, steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
     ]
   },
   "comparison": {
@@ -135,19 +135,19 @@
   ],
   "faq": [
     {
-      "q": "Ist GridKoja eine vollwertige Excel-Alternative?",
-      "a": "Für viele Aufgaben ja: Formeln, Pivot-Tabellen, bedingte Formatierung, 17 Diagrammtypen und XLSX als Standardformat sind dabei. Nicht enthalten sind unter anderem Makros (VBA), große Teile von Power Query und die Unterstützung sehr großer Arbeitsmappen. GridKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für deine Tabellen reicht, zeigt dir der kostenlose Test mit deinen eigenen Dateien."
+      "q": "Ist Koja Tables eine vollwertige Excel-Alternative?",
+      "a": "Für viele Aufgaben ja: Formeln, Pivot-Tabellen, bedingte Formatierung, 17 Diagrammtypen und XLSX als Standardformat sind dabei. Nicht enthalten sind unter anderem Makros (VBA), große Teile von Power Query und die Unterstützung sehr großer Arbeitsmappen. Koja Tables wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für deine Tabellen reicht, zeigt dir der kostenlose Test mit deinen eigenen Dateien."
     },
     {
       "q": "Kann ich XLSX-Dateien auf dem Mac oder PC ohne Excel öffnen und bearbeiten?",
-      "a": "Ja. XLSX ist das Standardformat von GridKoja: Formeln, Formatvorlagen, Tabellen, bedingte Formate, Kommentare und Pivot-Tabellen bleiben beim Öffnen und Speichern erhalten. Bei komplexen Excel-Dateien können Details abweichen, bei Diagrammen können Typ und Optionen verloren gehen, und Arbeitsmappen um 100 MB öffnen nicht. Ältere XLS-Dateien öffnet GridKoja mit Werten, Formeln und Zahlenformaten, aus XLSB und ODS übernimmt es nur die Werte."
+      "a": "Ja. XLSX ist das Standardformat von Koja Tables: Formeln, Formatvorlagen, Tabellen, bedingte Formate, Kommentare und Pivot-Tabellen bleiben beim Öffnen und Speichern erhalten. Bei komplexen Excel-Dateien können Details abweichen, bei Diagrammen können Typ und Optionen verloren gehen, und Arbeitsmappen um 100 MB öffnen nicht. Ältere XLS-Dateien öffnet Koja Tables mit Werten, Formeln und Zahlenformaten, aus XLSB und ODS übernimmt es nur die Werte."
     },
     {
-      "q": "Ist GridKoja kostenlos, und geht es auch ohne Abo?",
-      "a": "Du kannst GridKoja 3 Tage kostenlos testen. Willst du es danach weiter nutzen, zahlst du entweder 49 € einmalig für alle 13 Koja-Apps auf bis zu 3 Geräten, ganz ohne Abo, oder 19,99 € im Monat, jederzeit online kündbar. Im Preis stecken auch [WordKoja](/software/word-koja) für Texte und [DeckKoja](/software/deck-koja) für Präsentationen. Zum Vergleich: Microsoft 365 Single kostet 99 € im Jahr, Office Home 2024 einmalig 149 € für einen Mac."
+      "q": "Ist Koja Tables kostenlos, und geht es auch ohne Abo?",
+      "a": "Du kannst Koja Tables 3 Tage kostenlos testen. Willst du es danach weiter nutzen, zahlst du entweder 49 € einmalig für alle 13 Koja-Apps auf bis zu 3 Geräten, ganz ohne Abo, oder 19,99 € im Monat, jederzeit online kündbar. Im Preis stecken auch [Koja Write](/software/word-koja) für Texte und [Koja Present](/software/deck-koja) für Präsentationen. Zum Vergleich: Microsoft 365 Single kostet 99 € im Jahr, Office Home 2024 einmalig 149 € für einen Mac."
     },
     {
-      "q": "Kann ich mit GridKoja Pivot-Tabellen auf dem Mac oder PC erstellen?",
+      "q": "Kann ich mit Koja Tables Pivot-Tabellen auf dem Mac oder PC erstellen?",
       "a": "Ja. Du legst eine Pivot-Tabelle an und wählst in der Feldliste aus, was in Zeilen, Spalten, Werte und Filter gehört. Datumsgruppierung, verschiedene Layouts und „Werte anzeigen als“ sind dabei. Die Pivot-Tabelle wird in der XLSX-Datei gespeichert und beim nächsten Öffnen wieder eingelesen."
     },
     {
@@ -155,8 +155,8 @@
       "a": "Nein. Formeln schreibst du mit englischen Funktionsnamen, also SUM statt SUMME oder IF statt WENN, und auch Zahlenformate folgen der US-Schreibweise. Deutsche Funktionsnamen sind in Arbeit. Deine Dateien betrifft das nicht, denn XLSX speichert Formeln intern ohnehin mit englischen Namen."
     },
     {
-      "q": "Läuft GridKoja auch unter Windows, auf dem iPad oder im Browser?",
-      "a": "Unter Windows ja, auf dem iPad nein. Im Browser kannst du GridKoja kostenlos testen. GridKoja gibt es für macOS, als Universal-App für Apple-Silicon- und Intel-Macs, und für Windows 10 und 11 (64-Bit). Eine Lizenz gilt auf bis zu 3 Geräten, Mac und Windows-PC gemischt. Die App läuft offline und ohne Konto, Internet brauchst du nur für Download und Aktivierung."
+      "q": "Läuft Koja Tables auch unter Windows, auf dem iPad oder im Browser?",
+      "a": "Unter Windows ja, auf dem iPad nein. Im Browser kannst du Koja Tables kostenlos testen. Koja Tables gibt es für macOS, als Universal-App für Apple-Silicon- und Intel-Macs, und für Windows 10 und 11 (64-Bit). Eine Lizenz gilt auf bis zu 3 Geräten, Mac und Windows-PC gemischt. Die App läuft offline und ohne Konto, Internet brauchst du nur für Download und Aktivierung."
     }
   ]
 }

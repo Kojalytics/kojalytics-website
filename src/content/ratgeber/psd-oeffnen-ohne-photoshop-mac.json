@@ -8,8 +8,8 @@
   "updated": "2026-12-01",
   "readingMinutes": 8,
   "intro": [
-    "Eine PSD-Datei öffnest du ohne Photoshop am Mac am schnellsten mit der App „Vorschau“, die auf jedem Mac installiert ist. Sie zeigt das Bild aber nur als ein zusammengefügtes Bild ohne Ebenen. Willst du Ebenen sehen und bearbeiten, brauchst du ein anderes Programm: kostenlos sind Photopea im Browser, GIMP und Affinity. Dazu kommen die 7-tägige Testversion von Photoshop und Apps wie unser PhotoKoja, das PSD-Dateien mit Ebenen öffnet und wieder als PSD speichert.",
-    "In diesem Ratgeber vergleichen wir alle sechs Wege (Stand 1. Dezember 2026), zeigen dir Schritt für Schritt, wie du eine PSD-Datei ansiehst, als JPEG oder PNG weitergibst oder mit Ebenen bearbeitest, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei PhotoKoja."
+    "Eine PSD-Datei öffnest du ohne Photoshop am Mac am schnellsten mit der App „Vorschau“, die auf jedem Mac installiert ist. Sie zeigt das Bild aber nur als ein zusammengefügtes Bild ohne Ebenen. Willst du Ebenen sehen und bearbeiten, brauchst du ein anderes Programm: kostenlos sind Photopea im Browser, GIMP und Affinity. Dazu kommen die 7-tägige Testversion von Photoshop und Apps wie unser Koja Photo, das PSD-Dateien mit Ebenen öffnet und wieder als PSD speichert.",
+    "In diesem Ratgeber vergleichen wir alle sechs Wege (Stand 1. Dezember 2026), zeigen dir Schritt für Schritt, wie du eine PSD-Datei ansiehst, als JPEG oder PNG weitergibst oder mit Ebenen bearbeitest, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei Koja Photo."
   ],
   "sections": [
     {
@@ -66,7 +66,7 @@
               "Konto und Zahlungsdaten nötig, wird ohne Kündigung zum Abo"
             ],
             [
-              "PhotoKoja",
+              "Koja Photo",
               "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps",
               "ja",
               "ja, PSD und PSB",
@@ -218,11 +218,11 @@
     },
     {
       "id": "photokoja",
-      "h2": "PhotoKoja: PSD mit Ebenen öffnen und speichern, ohne Abo",
+      "h2": "Koja Photo: PSD mit Ebenen öffnen und speichern, ohne Abo",
       "blocks": [
         {
           "type": "p",
-          "text": "Wenn du regelmäßig PSD-Dateien bearbeitest und eine echte Mac-App ohne Abo suchst, ist unser PhotoKoja eine Option. PhotoKoja öffnet, bearbeitet und speichert PSD- und PSB-Dateien mit Ebenen. Textebenen, Ebenenstile und Formebenen übernimmt es beim Öffnen. In Tests sahen 307 von 309 Testdateien nach dem erneuten Speichern aus wie vorher (Stand: November 2026). Daten, die PhotoKoja nicht kennt, werden mitgespeichert statt verworfen."
+          "text": "Wenn du regelmäßig PSD-Dateien bearbeitest und eine echte Mac-App ohne Abo suchst, ist unser Koja Photo eine Option. Koja Photo öffnet, bearbeitet und speichert PSD- und PSB-Dateien mit Ebenen. Textebenen, Ebenenstile und Formebenen übernimmt es beim Öffnen. In Tests sahen 307 von 309 Testdateien nach dem erneuten Speichern aus wie vorher (Stand: November 2026). Daten, die Koja Photo nicht kennt, werden mitgespeichert statt verworfen."
         },
         {
           "type": "app",
@@ -231,19 +231,19 @@
         },
         {
           "type": "p",
-          "text": "PhotoKoja kostet 49 € einmalig oder 19,99 € im Monat. Dafür bekommst du alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates sind kostenlos, und du kannst alles 3 Tage kostenlos testen."
+          "text": "Koja Photo kostet 49 € einmalig oder 19,99 € im Monat. Dafür bekommst du alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates sind kostenlos, und du kannst alles 3 Tage kostenlos testen."
         },
         {
           "type": "h3",
-          "text": "Was PhotoKoja nicht kann"
+          "text": "Was Koja Photo nicht kann"
         },
         {
           "type": "ul",
           "items": [
             "15 Photoshop-Werkzeuge sind nicht enthalten, dazu keine generative KI und keine Photoshop-Plug-ins.",
             "Die Oberfläche ist englisch beschriftet (File, Edit, Image, Layer …).",
-            "Dateien aus GIMP, Krita und Affinity kann PhotoKoja lesen, aber nicht in diesen Formaten speichern.",
-            "Es gibt PhotoKoja nicht für das iPad."
+            "Dateien aus GIMP, Krita und Affinity kann Koja Photo lesen, aber nicht in diesen Formaten speichern.",
+            "Es gibt Koja Photo nicht für das iPad."
           ]
         },
         {
@@ -264,7 +264,7 @@
             "**Du musst einmal kurz an die Ebenen:** Photopea im Browser, ohne Installation und ohne Konto.",
             "**Du willst kostenlos und dauerhaft Bilder bearbeiten:** GIMP oder Affinity.",
             "**Du brauchst für ein Projekt genau Photoshop:** die 7-tägige Testversion, mit Kündigung rechtzeitig vor Ablauf.",
-            "**Du bearbeitest regelmäßig PSD-Dateien und willst eine Mac-App ohne Abo:** PhotoKoja testen."
+            "**Du bearbeitest regelmäßig PSD-Dateien und willst eine Mac-App ohne Abo:** Koja Photo testen."
           ]
         },
         {
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Kann ich eine PSD-Datei am Mac ohne Photoshop öffnen?",
-      "a": "Ja. Die vorinstallierte App „Vorschau“ öffnet PSD-Dateien als zusammengefügtes Bild ohne Ebenen. Mit Ebenen öffnest du sie kostenlos in Photopea, GIMP oder Affinity, oder in Apps wie PhotoKoja."
+      "a": "Ja. Die vorinstallierte App „Vorschau“ öffnet PSD-Dateien als zusammengefügtes Bild ohne Ebenen. Mit Ebenen öffnest du sie kostenlos in Photopea, GIMP oder Affinity, oder in Apps wie Koja Photo."
     },
     {
       "q": "Wie wandle ich eine PSD-Datei am Mac in JPEG oder PNG um?",
@@ -285,7 +285,7 @@
     },
     {
       "q": "Warum sehe ich in Vorschau keine Ebenen?",
-      "a": "Vorschau zeigt PSD-Dateien nur als ein zusammengefügtes Bild. Für Ebenen brauchst du ein Bildbearbeitungsprogramm wie Photopea, GIMP, Affinity oder PhotoKoja. Bearbeite die Originaldatei nicht in Vorschau, damit keine Ebenen verloren gehen."
+      "a": "Vorschau zeigt PSD-Dateien nur als ein zusammengefügtes Bild. Für Ebenen brauchst du ein Bildbearbeitungsprogramm wie Photopea, GIMP, Affinity oder Koja Photo. Bearbeite die Originaldatei nicht in Vorschau, damit keine Ebenen verloren gehen."
     },
     {
       "q": "Welches kostenlose Programm öffnet PSD-Dateien mit Ebenen?",

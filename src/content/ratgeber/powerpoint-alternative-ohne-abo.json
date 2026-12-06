@@ -3,13 +3,13 @@
   "navTitle": "PowerPoint-Alternative ohne Abo",
   "h1": "PowerPoint-Alternative ohne Abo: 6 Wege im Vergleich (2026)",
   "metaTitle": "PowerPoint-Alternative ohne Abo: 6 Wege im Vergleich",
-  "metaDescription": "PowerPoint-Alternative ohne Abo: Keynote, Google Präsentationen, LibreOffice Impress und PowerPoint im Web gratis, Office Home 2024 oder DeckKoja.",
+  "metaDescription": "PowerPoint-Alternative ohne Abo: Keynote, Google Präsentationen, LibreOffice Impress und PowerPoint im Web gratis, Office Home 2024 oder Koja Present.",
   "primaryKeyword": "powerpoint alternative ohne abo",
   "updated": "2026-11-29",
   "readingMinutes": 10,
   "intro": [
-    "Eine PowerPoint-Alternative ohne Abo bekommst du kostenlos und zum Kaufen. Gratis sind Apples Keynote, Google Präsentationen, LibreOffice Impress und PowerPoint im Browser. Wer echtes PowerPoint will, kauft Office Home 2024 für 149 € einmalig für einen PC oder Mac. Dazu gibt es Apps wie unser DeckKoja, das PPTX-Dateien direkt öffnet und wieder als PPTX speichert. Welche Lösung passt, hängt vor allem davon ab, ob du offline arbeiten willst und wie aufwendig deine Folien sind.",
-    "In diesem Ratgeber vergleichen wir alle sechs Wege mit Preisen (Stand 29. November 2026), zeigen dir Schritt für Schritt, wie du PowerPoint-Dateien öffnest und zurück ins PowerPoint-Format bringst, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei DeckKoja."
+    "Eine PowerPoint-Alternative ohne Abo bekommst du kostenlos und zum Kaufen. Gratis sind Apples Keynote, Google Präsentationen, LibreOffice Impress und PowerPoint im Browser. Wer echtes PowerPoint will, kauft Office Home 2024 für 149 € einmalig für einen PC oder Mac. Dazu gibt es Apps wie unser Koja Present, das PPTX-Dateien direkt öffnet und wieder als PPTX speichert. Welche Lösung passt, hängt vor allem davon ab, ob du offline arbeiten willst und wie aufwendig deine Folien sind.",
+    "In diesem Ratgeber vergleichen wir alle sechs Wege mit Preisen (Stand 29. November 2026), zeigen dir Schritt für Schritt, wie du PowerPoint-Dateien öffnest und zurück ins PowerPoint-Format bringst, und sagen offen, wo jede Lösung an ihre Grenzen stößt. Auch bei Koja Present."
   ],
   "sections": [
     {
@@ -29,7 +29,7 @@
             ["LibreOffice Impress", "kostenlos", "lädt und speichert PPTX", "AutoFormen, Abstände, Master-Hintergründe und Gruppen brauchen oft Nacharbeit"],
             ["PowerPoint im Web", "kostenlos mit Microsoft-Konto", "PowerPoint im Browser", "nur online, zum Teilen müssen Dateien auf OneDrive liegen"],
             ["Office Home 2024", "149 € einmalig", "echtes PowerPoint, dazu Word, Excel, OneNote", "1 Gerät, keine neuen Funktionen, Support bis Oktober 2029"],
-            ["DeckKoja", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "öffnet und speichert PPTX", "englische Oberfläche, kein Drucken, kein Videoexport, kein PPT oder ODP"]
+            ["Koja Present", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "öffnet und speichert PPTX", "englische Oberfläche, kein Drucken, kein Videoexport, kein PPT oder ODP"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 29. November 2026."
         },
@@ -175,11 +175,11 @@
     },
     {
       "id": "deckkoja",
-      "h2": "DeckKoja: PPTX mit Morph und Referentenansicht für 49 € einmalig",
+      "h2": "Koja Present: PPTX mit Morph und Referentenansicht für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
-          "text": "[DeckKoja](/software/deck-koja) ist unser Präsentationsprogramm für macOS und Windows. Der Aufbau ist dir aus PowerPoint vertraut: ein Menüband mit Registern, eine Folienleiste mit Abschnitten, eine Notizleiste und ein Formatbereich für Formen. DeckKoja öffnet PPTX-Dateien direkt und speichert sie auch wieder als PPTX, damit du sie mit Leuten austauschen kannst, die PowerPoint nutzen."
+          "text": "[Koja Present](/software/deck-koja) ist unser Präsentationsprogramm für macOS und Windows. Der Aufbau ist dir aus PowerPoint vertraut: ein Menüband mit Registern, eine Folienleiste mit Abschnitten, eine Notizleiste und ein Formatbereich für Formen. Koja Present öffnet PPTX-Dateien direkt und speichert sie auch wieder als PPTX, damit du sie mit Leuten austauschen kannst, die PowerPoint nutzen."
         },
         {
           "type": "app",
@@ -188,20 +188,20 @@
         },
         {
           "type": "p",
-          "text": "Vorlagen (POTX) und Bildschirmpräsentationen (PPSX) öffnet DeckKoja ebenfalls, speichert sie aber als normales PPTX. Layout und Umbrüche können von PowerPoint abweichen. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video und das Zurückspulen von Animationen verloren."
+          "text": "Vorlagen (POTX) und Bildschirmpräsentationen (PPSX) öffnet Koja Present ebenfalls, speichert sie aber als normales PPTX. Layout und Umbrüche können von PowerPoint abweichen. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video und das Zurückspulen von Animationen verloren."
         },
         {
           "type": "h3",
-          "text": "Was DeckKoja nicht kann"
+          "text": "Was Koja Present nicht kann"
         },
         {
           "type": "ul",
           "items": [
-            "Ältere PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet DeckKoja nicht. Speichere sie als PPTX, solange du PowerPoint noch hast.",
+            "Ältere PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet Koja Present nicht. Speichere sie als PPTX, solange du PowerPoint noch hast.",
             "Drucken und ein Export als MP4- oder MOV-Video sind nicht enthalten, das animierte GIF zeigt keine Übergänge.",
             "Die Oberfläche ist auf Englisch, eine Grammatikprüfung, Add-ins, VBA-Makros und Copilot gibt es nicht.",
             "SmartArt gibt es mit 15 Layouts, der Formatbereich bietet weniger Optionen als PowerPoint.",
-            "Schließt du eine geänderte Präsentation, verwirft DeckKoja die Änderungen ohne Nachfrage, nur beim Beenden der App wird gefragt. Speichere also regelmäßig."
+            "Schließt du eine geänderte Präsentation, verwirft Koja Present die Änderungen ohne Nachfrage, nur beim Beenden der App wird gefragt. Speichere also regelmäßig."
           ]
         },
         {
@@ -210,7 +210,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [WordKoja](/software/word-koja) für Texte und [GridKoja](/software/grid-koja) für Tabellen. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Write](/software/word-koja) für Texte und [Koja Tables](/software/grid-koja) für Tabellen. Alle Details stehen auf der [Preisseite](/software#preise)."
         }
       ]
     },
@@ -225,15 +225,15 @@
             ["Microsoft 365 Single (Jahresabo)", "99 € pro Jahr", "297 €", "495 €"],
             ["Microsoft 365 Single (Monatsabo)", "10 € pro Monat", "360 €", "600 €"],
             ["Office Home 2024", "149 € einmalig", "149 €", "149 € plus Nachfolger*"],
-            ["DeckKoja (monatlich, alle 13 Apps)", "19,99 € pro Monat", "719,64 €", "1.199,40 €"],
-            ["DeckKoja (einmalig, alle 13 Apps)", "49 € einmalig", "49 €", "49 €"],
+            ["Koja Present (monatlich, alle 13 Apps)", "19,99 € pro Monat", "719,64 €", "1.199,40 €"],
+            ["Koja Present (einmalig, alle 13 Apps)", "49 € einmalig", "49 €", "49 €"],
             ["Keynote, Google Präsentationen, LibreOffice Impress, PowerPoint im Web", "kostenlos", "0 €", "0 €"]
           ],
           "caption": "* Office 2024 bekommt nur bis 10. Oktober 2029 Updates. Reguläre Preise inkl. MwSt., ohne Einführungsrabatte und mögliche Preiserhöhungen, Stand: 29. November 2026."
         },
         {
           "type": "p",
-          "text": "Das Monatsabo von DeckKoja lohnt sich, wenn du nur für ein paar Monate eine Präsentations-App brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger: Office Home 2024 für echtes PowerPoint auf einem Gerät, die Koja-Lizenz für 49 € für alle 13 Apps auf bis zu 3 Geräten."
+          "text": "Das Monatsabo von Koja Present lohnt sich, wenn du nur für ein paar Monate eine Präsentations-App brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger: Office Home 2024 für echtes PowerPoint auf einem Gerät, die Koja-Lizenz für 49 € für alle 13 Apps auf bis zu 3 Geräten."
         }
       ]
     },
@@ -248,7 +248,7 @@
             "Du arbeitest mit anderen gleichzeitig an Folien: Google Präsentationen oder PowerPoint im Web.",
             "Du willst nichts bezahlen, aber eine installierte App auf Windows, Mac oder Linux: Nimm LibreOffice Impress und prüf wichtige Dateien vor dem Versenden.",
             "Deine Präsentationen enthalten Makros oder müssen bei anderen exakt gleich aussehen: Kauf Office Home 2024 für 149 €.",
-            "Du willst PPTX offline bearbeiten, mit Menüband, Morph und Referentenansicht, auf Mac und Windows-PC: Teste DeckKoja 3 Tage kostenlos."
+            "Du willst PPTX offline bearbeiten, mit Menüband, Morph und Referentenansicht, auf Mac und Windows-PC: Teste Koja Present 3 Tage kostenlos."
           ]
         },
         {
@@ -286,11 +286,11 @@
     },
     {
       "q": "Kann ich mit einer Alternative alte PPT-Dateien öffnen?",
-      "a": "Keynote und DeckKoja öffnen nur das neuere PPTX-Format. LibreOffice öffnet laut seiner Hilfe auch ältere Microsoft-Office-Dokumente, komplexe Folien brauchen dann aber oft Nacharbeit. Am sichersten speicherst du alte PPT-Dateien als PPTX, solange du PowerPoint noch hast."
+      "a": "Keynote und Koja Present öffnen nur das neuere PPTX-Format. LibreOffice öffnet laut seiner Hilfe auch ältere Microsoft-Office-Dokumente, komplexe Folien brauchen dann aber oft Nacharbeit. Am sichersten speicherst du alte PPT-Dateien als PPTX, solange du PowerPoint noch hast."
     },
     {
-      "q": "Was kostet DeckKoja?",
-      "a": "Du kannst DeckKoja 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "q": "Was kostet Koja Present?",
+      "a": "Du kannst Koja Present 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["deck-koja", "word-koja", "grid-koja"],

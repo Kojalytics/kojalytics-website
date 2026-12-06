@@ -3,12 +3,12 @@
   "navTitle": "Premiere-Pro-Alternative ohne Abo",
   "h1": "Premiere-Pro-Alternative ohne Abo: Schnittprogramme für Mac und PC im Vergleich",
   "metaTitle": "Premiere-Pro-Alternative ohne Abo: Optionen im Vergleich",
-  "metaDescription": "Premiere Pro gibt es nur im Abo. Welche Premiere-Pro-Alternative ohne Abo zu dir passt: DaVinci Resolve, Final Cut Pro, Shotcut, Kdenlive und FilmKoja im Check.",
+  "metaDescription": "Premiere Pro gibt es nur im Abo. Welche Premiere-Pro-Alternative ohne Abo zu dir passt: DaVinci Resolve, Final Cut Pro, Shotcut, Kdenlive und Koja Video im Check.",
   "primaryKeyword": "premiere pro alternative ohne abo",
   "updated": "2026-12-06",
   "readingMinutes": 10,
   "intro": [
-    "Eine Premiere-Pro-Alternative ohne Abo gibt es in jeder Preisklasse: DaVinci Resolve, Shotcut und Kdenlive sind kostenlos, Final Cut Pro kaufst du am Mac für 349,99 € einmalig, DaVinci Resolve Studio für 305 €, und die Koja-Apps mit FilmKoja gibt es für 49 € einmalig. Adobe selbst bietet Premiere (früher Premiere Pro) nur im Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder als Teil von Creative Cloud Pro. Eine Kaufversion gibt es nicht.",
+    "Eine Premiere-Pro-Alternative ohne Abo gibt es in jeder Preisklasse: DaVinci Resolve, Shotcut und Kdenlive sind kostenlos, Final Cut Pro kaufst du am Mac für 349,99 € einmalig, DaVinci Resolve Studio für 305 €, und die Koja-Apps mit Koja Video gibt es für 49 € einmalig. Adobe selbst bietet Premiere (früher Premiere Pro) nur im Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder als Teil von Creative Cloud Pro. Eine Kaufversion gibt es nicht.",
     "In diesem Ratgeber vergleichen wir die Optionen nach Preis, Plattform und Austausch mit Premiere, Stand 6. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du deine Projekte vor dem Umstieg testest, damit du dein Abo erst kündigst, wenn alles passt."
   ],
   "sections": [
@@ -33,7 +33,7 @@
           "items": [
             "Kostenlos: DaVinci Resolve für Mac, Windows und Linux, Shotcut und Kdenlive als freie Open-Source-Programme, iMovie am Mac.",
             "Einmal kaufen: Final Cut Pro im Mac App Store für 349,99 € oder DaVinci Resolve Studio für 305 €.",
-            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit FilmKoja für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit Koja Video für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
           ]
         }
       ]
@@ -87,7 +87,7 @@
             ["Final Cut Pro", "349,99 € (einmalig)", "nur macOS (ab 26.6)", "Magnetische Timeline statt klassischer Spuren"],
             ["Shotcut", "0 €", "macOS, Windows, Linux", "Eigene Bedienung, Einarbeitung nötig"],
             ["Kdenlive", "0 €", "macOS (ab 13), Windows (ab 10), Linux", "Eigene Bedienung, Einarbeitung nötig"],
-            ["Koja-Apps mit FilmKoja", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "Keine Plugins, kein Kamera-RAW, kein .prproj"]
+            ["Koja-Apps mit Koja Video", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "Keine Plugins, kein Kamera-RAW, kein .prproj"]
           ],
           "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 6. Dezember 2026"
         },
@@ -155,15 +155,15 @@
     },
     {
       "id": "filmkoja",
-      "h2": "FilmKoja: Premiere-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "h2": "Koja Video: Premiere-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
       "blocks": [
         {
           "type": "p",
-          "text": "Wir bei Kojalytics bieten mit [FilmKoja](/software/film-koja) eine weitere Option an und wollen sie ehrlich einordnen. FilmKoja ist ein Schnittprogramm für macOS und Windows, das sich an der Arbeitsweise von Premiere orientiert: Quell- und Programmmonitor, Bins mit Vorschaubildern und eine Mehrspur-Timeline mit Patch- und Ziel-Schaltern. Im Tastaturkürzel-Editor wählst du die Standardbelegung professioneller Schnittprogramme oder legst eigene Kürzel an."
+          "text": "Wir bei Kojalytics bieten mit [Koja Video](/software/film-koja) eine weitere Option an und wollen sie ehrlich einordnen. Koja Video ist ein Schnittprogramm für macOS und Windows, das sich an der Arbeitsweise von Premiere orientiert: Quell- und Programmmonitor, Bins mit Vorschaubildern und eine Mehrspur-Timeline mit Patch- und Ziel-Schaltern. Im Tastaturkürzel-Editor wählst du die Standardbelegung professioneller Schnittprogramme oder legst eigene Kürzel an."
         },
         {
           "type": "h3",
-          "text": "Was FilmKoja heute kann"
+          "text": "Was Koja Video heute kann"
         },
         {
           "type": "ul",
@@ -172,18 +172,18 @@
             "Farbkorrektur mit Grundkorrektur, Kurven, Farbrädern, HSL-Sekundärkorrektur und LUTs, gemessen mit Waveform und Vektorskop.",
             "Ton: Lautheit und True Peak nach EBU R128, Clip-Effekte wie EQ, DeNoise und DeHummer sowie ein Spurmischer mit Automation.",
             "Titel mit OpenType-Text-Engine, Untertitel als SRT, WebVTT oder SCC, auf Wunsch ins Bild gebrannt.",
-            "Austausch: Sequenzen aus Premiere übernimmst du per Final-Cut-Pro-XML oder AAF, außerdem liest FilmKoja FCPXML, OpenTimelineIO, EDL und OMF.",
+            "Austausch: Sequenzen aus Premiere übernimmst du per Final-Cut-Pro-XML oder AAF, außerdem liest Koja Video FCPXML, OpenTimelineIO, EDL und OMF.",
             "Export im Hintergrund als H.264-MP4, ProRes 422 HQ, DNxHR, PNG-Sequenz, GIF oder WAV, während du weiterschneidest."
           ]
         },
         {
           "type": "h3",
-          "text": "Was FilmKoja nicht kann"
+          "text": "Was Koja Video nicht kann"
         },
         {
           "type": "ul",
           "items": [
-            ".prproj-Dateien öffnet FilmKoja nicht direkt, und Austauschformate nehmen nicht jede Effekt- und Farbeinstellung mit.",
+            ".prproj-Dateien öffnet Koja Video nicht direkt, und Austauschformate nehmen nicht jede Effekt- und Farbeinstellung mit.",
             "Es gibt keine Plugins (VST3, Audio Units, OpenFX), kein Kamera-RAW und keinen AV1-Export.",
             "Farbkorrektur und Export-Rendering laufen auf dem Prozessor, was bei großem Material bremst. KI-Funktionen gibt es kaum."
           ]
@@ -195,7 +195,7 @@
         },
         {
           "type": "p",
-          "text": "FilmKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [EffectKoja](/software/effect-koja) für Titel und Animationen und [SoundKoja](/software/sound-koja) für Musik und Podcasts. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+          "text": "Koja Video gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Motion](/software/effect-koja) für Titel und Animationen und [Koja Audio](/software/sound-koja) für Musik und Podcasts. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
         }
       ]
     },
@@ -228,7 +228,7 @@
   "faq": [
     {
       "q": "Kann man Premiere Pro ohne Abo kaufen?",
-      "a": "Nein. Adobe bietet Premiere nur im Monats- oder Jahres-Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung oder im Paket Creative Cloud Pro. Eine unbefristete Lizenz gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa DaVinci Resolve, Final Cut Pro, Shotcut, Kdenlive oder FilmKoja."
+      "a": "Nein. Adobe bietet Premiere nur im Monats- oder Jahres-Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung oder im Paket Creative Cloud Pro. Eine unbefristete Lizenz gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa DaVinci Resolve, Final Cut Pro, Shotcut, Kdenlive oder Koja Video."
     },
     {
       "q": "Welche Premiere-Pro-Alternative ist kostenlos?",
@@ -236,7 +236,7 @@
     },
     {
       "q": "Kann ich meine Premiere-Projekte in einem anderen Programm öffnen?",
-      "a": "Nicht direkt. .prproj-Dateien öffnet nur Premiere. Du exportierst die Sequenz in Premiere als XML oder AAF und importierst sie in die Alternative, zum Beispiel FilmKoja oder Final Cut Pro, das laut Apple XML importiert. Effekte und Farbkorrekturen kommen dabei nicht immer vollständig an, teste also mit einer Kopie."
+      "a": "Nicht direkt. .prproj-Dateien öffnet nur Premiere. Du exportierst die Sequenz in Premiere als XML oder AAF und importierst sie in die Alternative, zum Beispiel Koja Video oder Final Cut Pro, das laut Apple XML importiert. Effekte und Farbkorrekturen kommen dabei nicht immer vollständig an, teste also mit einer Kopie."
     },
     {
       "q": "Was kostet Premiere Pro im Monat?",
@@ -248,7 +248,7 @@
     },
     {
       "q": "Gibt es eine Premiere-Pro-Alternative ohne Abo für Windows?",
-      "a": "Ja. DaVinci Resolve, Shotcut, Kdenlive und FilmKoja laufen auch unter Windows. Final Cut Pro und iMovie gibt es nur für den Mac. FilmKoja bekommst du als Teil der Koja-Apps für 49 € einmalig, nutzbar auf bis zu 3 Geräten, auch gemischt Mac und Windows-PC."
+      "a": "Ja. DaVinci Resolve, Shotcut, Kdenlive und Koja Video laufen auch unter Windows. Final Cut Pro und iMovie gibt es nur für den Mac. Koja Video bekommst du als Teil der Koja-Apps für 49 € einmalig, nutzbar auf bis zu 3 Geräten, auch gemischt Mac und Windows-PC."
     }
   ],
   "apps": ["film-koja", "effect-koja", "sound-koja"],

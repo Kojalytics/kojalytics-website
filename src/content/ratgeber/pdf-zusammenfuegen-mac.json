@@ -52,7 +52,7 @@
               "eigene Installation, ab macOS 11"
             ],
             [
-              "PdfKoja",
+              "Koja PDF",
               "19,99 € pro Monat für alle 13 Koja-Apps oder 49 € einmalig",
               "nein",
               "regelmäßiges Zusammenfügen mit Lesezeichen pro Datei, Teilen, Seiten ordnen",
@@ -129,7 +129,7 @@
         },
         {
           "type": "p",
-          "text": "Danach fügst du die neuen PDFs wie oben beschrieben zusammen. Arbeitest du mit Word-Dateien, aber ohne Microsoft-Abo, kann [WordKoja](/software/word-koja) helfen: Die App öffnet .docx-Dateien und exportiert PDFs mit markierbarem Text, Links und Lesezeichen. Seiten- und Zeilenumbrüche können allerdings von Word abweichen."
+          "text": "Danach fügst du die neuen PDFs wie oben beschrieben zusammen. Arbeitest du mit Word-Dateien, aber ohne Microsoft-Abo, kann [Koja Write](/software/word-koja) helfen: Die App öffnet .docx-Dateien und exportiert PDFs mit markierbarem Text, Links und Lesezeichen. Seiten- und Zeilenumbrüche können allerdings von Word abweichen."
         }
       ]
     },
@@ -216,7 +216,7 @@
     },
     {
       "id": "pdfkoja",
-      "h2": "Methode 3: Zusammenfügen und Aufteilen mit PdfKoja",
+      "h2": "Methode 3: Zusammenfügen und Aufteilen mit Koja PDF",
       "blocks": [
         {
           "type": "p",
@@ -224,7 +224,7 @@
         },
         {
           "type": "p",
-          "text": "[PdfKoja](/software/pdf-koja) ist die PDF-App unter den Koja-Apps. Sie läuft nativ auf dem Mac (Apple Silicon und Intel), offline, ohne Konto und ohne Telemetrie. Die Oberfläche gibt es auf Deutsch. Fürs Zusammenfügen bringt sie Folgendes mit:"
+          "text": "[Koja PDF](/software/pdf-koja) ist die PDF-App unter den Koja-Apps. Sie läuft nativ auf dem Mac (Apple Silicon und Intel), offline, ohne Konto und ohne Telemetrie. Die Oberfläche gibt es auf Deutsch. Fürs Zusammenfügen bringt sie Folgendes mit:"
         },
         {
           "type": "ul",
@@ -240,15 +240,15 @@
         {
           "type": "app",
           "app": "pdf-koja",
-          "text": "PDFs zusammenfügen, aufteilen und Seiten ordnen, offline und ohne Konto, mit einem Lesezeichen pro Ausgangsdatei. Genau für diese Aufgaben ist PdfKoja gemacht."
+          "text": "PDFs zusammenfügen, aufteilen und Seiten ordnen, offline und ohne Konto, mit einem Lesezeichen pro Ausgangsdatei. Genau für diese Aufgaben ist Koja PDF gemacht."
         },
         {
           "type": "p",
-          "text": "**Ehrlich gesagt:** PdfKoja bietet nicht jede Funktion von Adobe Acrobat. Office-Dokumente kann die App nicht in PDF umwandeln, die Texterkennung (OCR) funktioniert nur für lateinische Schrift, und vorhandenen Text bearbeitest du nur eingeschränkt. PdfKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Für wichtige Dokumente gilt deshalb: Originale aufbewahren und das Ergebnis kurz prüfen."
+          "text": "**Ehrlich gesagt:** Koja PDF bietet nicht jede Funktion von Adobe Acrobat. Office-Dokumente kann die App nicht in PDF umwandeln, die Texterkennung (OCR) funktioniert nur für lateinische Schrift, und vorhandenen Text bearbeitest du nur eingeschränkt. Koja PDF wird laufend weiterentwickelt, Updates bekommst du kostenlos. Für wichtige Dokumente gilt deshalb: Originale aufbewahren und das Ergebnis kurz prüfen."
         },
         {
           "type": "p",
-          "text": "PdfKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und kannst alle Apps 3 Tage kostenlos testen. Danach kostet das Paket 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, ohne Gebühr. Alternativ zahlst du 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC), ein Konto brauchst du nicht. Details stehen in der [Preisübersicht](/software#preise). Kombinierst du nur ein- oder zweimal im Jahr zwei PDFs, reicht der Finder völlig."
+          "text": "Koja PDF gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und kannst alle Apps 3 Tage kostenlos testen. Danach kostet das Paket 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, ohne Gebühr. Alternativ zahlst du 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC), ein Konto brauchst du nicht. Details stehen in der [Preisübersicht](/software#preise). Kombinierst du nur ein- oder zweimal im Jahr zwei PDFs, reicht der Finder völlig."
         }
       ]
     },
@@ -388,7 +388,7 @@
         },
         {
           "type": "p",
-          "text": "**Fazit:** Für gelegentliches Zusammenfügen reichen Finder und Vorschau, beide kostenlos und lokal. Wer oft mit PDFs arbeitet und mehr Struktur im Ergebnis braucht, kann PDFsam Basic oder PdfKoja ausprobieren. Auch diese Programme arbeiten ohne Upload. Wie du PDFs darüber hinaus bearbeitest, zeigt der Ratgeber [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac)."
+          "text": "**Fazit:** Für gelegentliches Zusammenfügen reichen Finder und Vorschau, beide kostenlos und lokal. Wer oft mit PDFs arbeitet und mehr Struktur im Ergebnis braucht, kann PDFsam Basic oder Koja PDF ausprobieren. Auch diese Programme arbeiten ohne Upload. Wie du PDFs darüber hinaus bearbeitest, zeigt der Ratgeber [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac)."
         }
       ]
     }
@@ -416,7 +416,7 @@
     },
     {
       "q": "Kann ich PDFs ohne Adobe Acrobat zusammenfügen?",
-      "a": "Ja. Am Mac erledigen Finder und Vorschau das kostenlos. Für mehr Funktionen gibt es lokale Programme wie PDFsam Basic oder PdfKoja. Acrobat Standard und Pro kosten im Jahres-Abo mit monatlicher Abrechnung 17,99 € bzw. 23,79 € pro Monat."
+      "a": "Ja. Am Mac erledigen Finder und Vorschau das kostenlos. Für mehr Funktionen gibt es lokale Programme wie PDFsam Basic oder Koja PDF. Acrobat Standard und Pro kosten im Jahres-Abo mit monatlicher Abrechnung 17,99 € bzw. 23,79 € pro Monat."
     }
   ],
   "apps": [

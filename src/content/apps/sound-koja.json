@@ -2,10 +2,10 @@
   "kind": "Audioproduktion",
   "benefit": "Musik und Podcasts am Mac oder PC schneiden und mischen, mit Edit- und Mix-Fenster.",
   "keyword": "pro tools alternative mac",
-  "metaTitle": "Pro-Tools-Alternative für Mac und Windows: SoundKoja",
-  "metaDescription": "SoundKoja ist eine Pro-Tools-Alternative für Mac und Windows: Edit- und Mix-Fenster, MIDI, Surround bis 9.1.6. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
+  "metaTitle": "Pro-Tools-Alternative für Mac und Windows: Koja Audio",
+  "metaDescription": "Koja Audio ist eine Pro-Tools-Alternative für Mac und Windows: Edit- und Mix-Fenster, MIDI, Surround bis 9.1.6. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
   "h1": "Pro-Tools-Alternative für Mac und Windows: aufnehmen, schneiden, mischen",
-  "lead": "SoundKoja ist eine Pro-Tools-Alternative für Mac und Windows, mit Edit- und Mix-Fenster, Live-Automation und Surround bis 9.1.6. Deine CLAP-, VST3- und AU-Plugins kannst du weiterverwenden. Die Oberfläche ist auf Englisch. Teste die App 3 Tage kostenlos mit eigenem Material.",
+  "lead": "Koja Audio ist eine Pro-Tools-Alternative für Mac und Windows, mit Edit- und Mix-Fenster, Live-Automation und Surround bis 9.1.6. Deine CLAP-, VST3- und AU-Plugins kannst du weiterverwenden. Die Oberfläche ist auf Englisch. Teste die App 3 Tage kostenlos mit eigenem Material.",
   "highlights": [
     "Edit- und Mix-Fenster",
     "10 Inserts und 10 Sends pro Spur",
@@ -43,28 +43,28 @@
     },
     {
       "title": "Videospur und Bounce mit LUFS-Messung",
-      "text": "Für Ton zum Bild gibt es eine Videospur mit Vorschaubildern und ein Video-Fenster für H.264, ProRes und Motion JPEG, mit eingeblendetem Timecode und Sync-Offset. Mix oder Stems bouncest du als WAV, AIFF oder FLAC in 16 Bit, 24 Bit oder 32 Bit Float, und SoundKoja zeigt dir Peak, True Peak und integrierte Lautheit in LUFS. Das Video selbst schneidest du in [FilmKoja](/software/film-koja)."
+      "text": "Für Ton zum Bild gibt es eine Videospur mit Vorschaubildern und ein Video-Fenster für H.264, ProRes und Motion JPEG, mit eingeblendetem Timecode und Sync-Offset. Mix oder Stems bouncest du als WAV, AIFF oder FLAC in 16 Bit, 24 Bit oder 32 Bit Float, und Koja Audio zeigt dir Peak, True Peak und integrierte Lautheit in LUFS. Das Video selbst schneidest du in [Koja Video](/software/film-koja)."
     }
   ],
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "SoundKoja Edit-Fenster mit fünf Spuren: Drums, Bass, Pad, Keys und Lead als Wellenformen",
+      "alt": "Koja Audio Edit-Fenster mit fünf Spuren: Drums, Bass, Pad, Keys und Lead als Wellenformen",
       "caption": "Im Edit-Fenster schneidest und arrangierst du alle Spuren auf einer Zeitleiste."
     },
     {
       "file": "mix.webp",
-      "alt": "SoundKoja Mix-Fenster mit fünf Kanälen, Pegelanzeigen und geöffnetem 7-Band-EQ auf der Drums-Spur",
+      "alt": "Koja Audio Mix-Fenster mit fünf Kanälen, Pegelanzeigen und geöffnetem 7-Band-EQ auf der Drums-Spur",
       "caption": "Im Mix-Fenster regelst du Pegel, Panorama und Inserts wie den 7-Band-EQ."
     }
   ],
   "switching": {
-    "title": "Von Pro Tools zu SoundKoja wechseln: die Alternative für Mac und Windows",
+    "title": "Von Pro Tools zu Koja Audio wechseln: die Alternative für Mac und Windows",
     "paragraphs": [
-      "Vieles bleibt, wie du es kennst: ein Edit-Fenster zum Arrangieren und Schneiden, ein Mix-Fenster zum Mischen, die Modi Shuffle, Slip, Spot und Grid und Werkzeuge wie Smart Tool, Trim, Grabber und Pencil. Auch Playlists, Memory Locations, AudioSuite, Beat Detective, Elastic-Warping und Automation mit Write, Touch, Latch und Trim sind dabei, ebenso Einzeltasten-Befehle im Commands-Focus-Modus. 482 der 512 Menüpunkte von Pro Tools Ultimate gibt es auch in SoundKoja (Stand: November 2026).",
-      "Zu deinen Dateien: Pro-Tools-Sessions (.ptx) öffnet SoundKoja nicht, und auch AAF und OMF werden nicht unterstützt. Exportiere deshalb in Pro Tools deine Spuren als WAV-Dateien, die alle am selben Startpunkt beginnen, und MIDI-Spuren als Standard-MIDI-Datei, dann importierst du alles in SoundKoja. WAV, BWF, RF64, AIFF, AIFC und FLAC importiert SoundKoja in jeder Abtastrate und Bittiefe und kann sie auch schreiben; MP3, AAC, ALAC, Ogg Vorbis, CAF und den Ton aus MP4- und MOV-Videos liest es nur ein. Plugin-Einstellungen, Routing und Automation baust du neu auf.",
-      "Gut zu wissen: Aufgenommen wird über das Standard-Audiogerät deines Macs mit einer festen Puffergröße von 512 Samples, ein Audio-Interface wählst du in der App nicht aus. MIDI-Aufnahme per Keyboard, der Export als MP3 oder AAC und Zusammenarbeit über die Cloud sind nicht enthalten, Hardware wie Control Surfaces wird nur eingeschränkt unterstützt. Die Oberfläche ist auf Englisch. SoundKoja wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere SoundKoja und importiere die Spuren eines echten Songs oder Podcasts. Schneide eine Passage, mische sie mit den eingebauten Plugins und deinen AU-, VST3- oder CLAP-Plugins und bounce das Ergebnis als WAV, inklusive LUFS-Messung. Passt es, nutzt du alle 13 Apps für 19,99 € im Monat weiter, [jederzeit kündbar](/kuendigen), oder zahlst einmalig 49 €. Pro Tools behältst du am besten, bis du sicher bist."
+      "Vieles bleibt, wie du es kennst: ein Edit-Fenster zum Arrangieren und Schneiden, ein Mix-Fenster zum Mischen, die Modi Shuffle, Slip, Spot und Grid und Werkzeuge wie Smart Tool, Trim, Grabber und Pencil. Auch Playlists, Memory Locations, AudioSuite, Beat Detective, Elastic-Warping und Automation mit Write, Touch, Latch und Trim sind dabei, ebenso Einzeltasten-Befehle im Commands-Focus-Modus. 482 der 512 Menüpunkte von Pro Tools Ultimate gibt es auch in Koja Audio (Stand: November 2026).",
+      "Zu deinen Dateien: Pro-Tools-Sessions (.ptx) öffnet Koja Audio nicht, und auch AAF und OMF werden nicht unterstützt. Exportiere deshalb in Pro Tools deine Spuren als WAV-Dateien, die alle am selben Startpunkt beginnen, und MIDI-Spuren als Standard-MIDI-Datei, dann importierst du alles in Koja Audio. WAV, BWF, RF64, AIFF, AIFC und FLAC importiert Koja Audio in jeder Abtastrate und Bittiefe und kann sie auch schreiben; MP3, AAC, ALAC, Ogg Vorbis, CAF und den Ton aus MP4- und MOV-Videos liest es nur ein. Plugin-Einstellungen, Routing und Automation baust du neu auf.",
+      "Gut zu wissen: Aufgenommen wird über das Standard-Audiogerät deines Macs mit einer festen Puffergröße von 512 Samples, ein Audio-Interface wählst du in der App nicht aus. MIDI-Aufnahme per Keyboard, der Export als MP3 oder AAC und Zusammenarbeit über die Cloud sind nicht enthalten, Hardware wie Control Surfaces wird nur eingeschränkt unterstützt. Die Oberfläche ist auf Englisch. Koja Audio wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere Koja Audio und importiere die Spuren eines echten Songs oder Podcasts. Schneide eine Passage, mische sie mit den eingebauten Plugins und deinen AU-, VST3- oder CLAP-Plugins und bounce das Ergebnis als WAV, inklusive LUFS-Messung. Passt es, nutzt du alle 13 Apps für 19,99 € im Monat weiter, [jederzeit kündbar](/kuendigen), oder zahlst einmalig 49 €. Pro Tools behältst du am besten, bis du sicher bist."
     ]
   },
   "comparison": {
@@ -116,7 +116,7 @@
   "notFor": [
     "du beim Aufnehmen dein Audio-Interface und die Puffergröße in der App wählen oder per MIDI-Keyboard einspielen willst",
     "du Sessions regelmäßig als .ptx, AAF oder OMF mit Studios austauschst",
-    "du eine deutsche Oberfläche brauchst: SoundKoja ist englisch beschriftet"
+    "du eine deutsche Oberfläche brauchst: Koja Audio ist englisch beschriftet"
   ],
   "formats": [
     "WAV und BWF (Import und Export)",
@@ -134,28 +134,28 @@
   ],
   "faq": [
     {
-      "q": "Ist SoundKoja eine vollwertige Pro-Tools-Alternative?",
-      "a": "Für Songs, Demos und Podcasts aus vorhandenen Aufnahmen ja: Edit- und Mix-Fenster, Automation, Plugins und Bounce sind dabei. Nicht enthalten sind unter anderem die Auswahl des Audio-Interfaces, MIDI-Aufnahme per Keyboard und der Austausch per .ptx, AAF oder OMF. SoundKoja wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste es am besten 3 Tage kostenlos mit eigenem Material."
+      "q": "Ist Koja Audio eine vollwertige Pro-Tools-Alternative?",
+      "a": "Für Songs, Demos und Podcasts aus vorhandenen Aufnahmen ja: Edit- und Mix-Fenster, Automation, Plugins und Bounce sind dabei. Nicht enthalten sind unter anderem die Auswahl des Audio-Interfaces, MIDI-Aufnahme per Keyboard und der Austausch per .ptx, AAF oder OMF. Koja Audio wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste es am besten 3 Tage kostenlos mit eigenem Material."
     },
     {
-      "q": "Kann ich meine Pro-Tools-Sessions in SoundKoja öffnen?",
-      "a": "Nein, .ptx-Sessions öffnet SoundKoja nicht, und AAF oder OMF werden nicht unterstützt. Exportiere deine Spuren in Pro Tools als WAV-Dateien und MIDI-Spuren als Standard-MIDI-Dateien und importiere sie in SoundKoja. WAV, BWF, RF64, AIFF, AIFC und FLAC liest und schreibt SoundKoja; MP3, AAC, ALAC, Ogg Vorbis und CAF importiert es nur. Beim Bounce wählst du zwischen WAV, AIFF und FLAC in 16 Bit, 24 Bit oder 32 Bit Float."
+      "q": "Kann ich meine Pro-Tools-Sessions in Koja Audio öffnen?",
+      "a": "Nein, .ptx-Sessions öffnet Koja Audio nicht, und AAF oder OMF werden nicht unterstützt. Exportiere deine Spuren in Pro Tools als WAV-Dateien und MIDI-Spuren als Standard-MIDI-Dateien und importiere sie in Koja Audio. WAV, BWF, RF64, AIFF, AIFC und FLAC liest und schreibt Koja Audio; MP3, AAC, ALAC, Ogg Vorbis und CAF importiert es nur. Beim Bounce wählst du zwischen WAV, AIFF und FLAC in 16 Bit, 24 Bit oder 32 Bit Float."
     },
     {
       "q": "Gibt es eine Pro-Tools-Alternative ohne Abo?",
-      "a": "Ja: SoundKoja kaufst du für 49 € einmalig mit dauerhafter Lizenz, oder du nutzt es für 19,99 € im Monat, jederzeit kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten. Bei Pro Tools ist die Version Intro kostenlos, aber auf je 8 Audio-, Instrumenten- und MIDI-Spuren begrenzt; Artist, Studio und Ultimate kosten laut Avid-Preisliste im Jahres-Abo 99, 299 bzw. 599 US-$. Alle Details findest du bei den [Preisen](/software#preise)."
+      "a": "Ja: Koja Audio kaufst du für 49 € einmalig mit dauerhafter Lizenz, oder du nutzt es für 19,99 € im Monat, jederzeit kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten. Bei Pro Tools ist die Version Intro kostenlos, aber auf je 8 Audio-, Instrumenten- und MIDI-Spuren begrenzt; Artist, Studio und Ultimate kosten laut Avid-Preisliste im Jahres-Abo 99, 299 bzw. 599 US-$. Alle Details findest du bei den [Preisen](/software#preise)."
     },
     {
-      "q": "Kann ich mit SoundKoja über mein Audio-Interface aufnehmen?",
-      "a": "Eingeschränkt. SoundKoja nimmt über das Standard-Audiogerät deines Macs auf, also über das Gerät, das in macOS als Ein- und Ausgabe eingestellt ist. Ein Interface in der App auswählen oder die Puffergröße ändern kannst du nicht, sie liegt fest bei 512 Samples. MIDI-Aufnahme von Keyboard oder Controller ist nicht enthalten."
+      "q": "Kann ich mit Koja Audio über mein Audio-Interface aufnehmen?",
+      "a": "Eingeschränkt. Koja Audio nimmt über das Standard-Audiogerät deines Macs auf, also über das Gerät, das in macOS als Ein- und Ausgabe eingestellt ist. Ein Interface in der App auswählen oder die Puffergröße ändern kannst du nicht, sie liegt fest bei 512 Samples. MIDI-Aufnahme von Keyboard oder Controller ist nicht enthalten."
     },
     {
-      "q": "Gibt es SoundKoja auf Deutsch?",
-      "a": "Nein. Die Oberfläche von SoundKoja ist auf Englisch. Wenn du Pro Tools kennst, findest du aber viele Begriffe wie Edit, Mix, Shuffle, Slip, Playlist oder AudioSuite wieder."
+      "q": "Gibt es Koja Audio auf Deutsch?",
+      "a": "Nein. Die Oberfläche von Koja Audio ist auf Englisch. Wenn du Pro Tools kennst, findest du aber viele Begriffe wie Edit, Mix, Shuffle, Slip, Playlist oder AudioSuite wieder."
     },
     {
       "q": "Was bekomme ich für mein Geld?",
-      "a": "Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail. Dazu bekommst du 12 weitere Apps zum selben Preis, etwa [FilmKoja](/software/film-koja) für den Videoschnitt. Einen Überblick findest du unter [Software](/software)."
+      "a": "Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail. Dazu bekommst du 12 weitere Apps zum selben Preis, etwa [Koja Video](/software/film-koja) für den Videoschnitt. Einen Überblick findest du unter [Software](/software)."
     }
   ]
 }

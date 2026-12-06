@@ -1,18 +1,18 @@
 {
   "cardAlt": {
-    "word-koja": "Illustration: WordKoja with a job application, comments and styles",
-    "grid-koja": "Illustration: GridKoja with a household budget, a SUM formula and a donut chart",
-    "deck-koja": "Illustration: DeckKoja with a quarterly report slide and the Morph transition",
-    "pdf-koja": "Illustration: PdfKoja organizing PDF pages and protecting them with a password",
-    "photo-koja": "Illustration: PhotoKoja with a poster, layers and a drop shadow",
-    "film-koja": "Illustration: FilmKoja with preview, timeline and color correction",
-    "sound-koja": "Illustration: SoundKoja with podcast tracks, waveforms and a mixer",
-    "design-koja": "Illustration: DesignKoja with a magazine spread and paragraph styles",
-    "fig-koja": "Illustration: FigKoja with two app screens, Auto Layout and a prototype connection",
-    "vector-koja": "Illustration: VectorKoja with a logo, anchor points and Pathfinder",
-    "light-koja": "Illustration: LightKoja developing a mountain photo with a histogram",
-    "effect-koja": "Illustration: EffectKoja with a 3D title, keyframes and the graph editor",
-    "cad-koja": "Illustration: CADKoja with a dimensioned floor plan and the command line"
+    "word-koja": "Illustration: Koja Write with a job application, comments and styles",
+    "grid-koja": "Illustration: Koja Tables with a household budget, a SUM formula and a donut chart",
+    "deck-koja": "Illustration: Koja Present with a quarterly report slide and the Morph transition",
+    "pdf-koja": "Illustration: Koja PDF organizing PDF pages and protecting them with a password",
+    "photo-koja": "Illustration: Koja Photo with a poster, layers and a drop shadow",
+    "film-koja": "Illustration: Koja Video with preview, timeline and color correction",
+    "sound-koja": "Illustration: Koja Audio with podcast tracks, waveforms and a mixer",
+    "design-koja": "Illustration: Koja Layout with a magazine spread and paragraph styles",
+    "fig-koja": "Illustration: Koja Interface with two app screens, Auto Layout and a prototype connection",
+    "vector-koja": "Illustration: Koja Vector with a logo, anchor points and Pathfinder",
+    "light-koja": "Illustration: Koja RAW developing a mountain photo with a histogram",
+    "effect-koja": "Illustration: Koja Motion with a 3D title, keyframes and the graph editor",
+    "cad-koja": "Illustration: Koja CAD with a dimensioned floor plan and the command line"
   },
   "demos": {
     "word-koja": [

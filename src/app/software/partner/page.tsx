@@ -16,6 +16,7 @@ import { APPS, appInk, getApp } from "@/lib/apps";
 import { PLANS, TRIAL_DAYS } from "@/lib/pricing";
 import { PARTNER_FAQ } from "@/lib/software-faq";
 import { OG_BASE, SITE_URL } from "@/lib/site";
+import { AppName } from "@/components/ui/app-name";
 
 /*
  * Sales page for Digistore24 affiliates: their promolink lands here with ?aff=…&cam=…, and every buy button goes to
@@ -171,7 +172,9 @@ export default function SoftwarePartnerPage() {
                 {APPS.map((a) => (
                   <li key={a.slug} title={`${a.name}: ${a.kind}`} className="flex flex-col items-center gap-2 px-1 py-4">
                     <AppIcon slug={a.slug} name={a.name} size={52} />
-                    <span className="text-center text-[11.5px] leading-tight text-muted">{a.name}</span>
+                    <span className="text-center text-[11.5px] leading-tight text-muted">
+                      <AppName word={a.word} />
+                    </span>
                   </li>
                 ))}
                 <li className="col-span-3 flex flex-col justify-center gap-1 px-4 py-4">
@@ -288,8 +291,7 @@ export default function SoftwarePartnerPage() {
                       <AppIcon slug={app.slug} name={app.name} size={56} />
                     </div>
                     <h3 className="display text-[1.55rem]">
-                      {app.name.slice(0, -4)}
-                      <span style={{ color: ink }}>Koja</span>
+                      <AppName word={app.word} />
                     </h3>
                     <p className="mt-3 flex-1 text-[15px] leading-relaxed text-muted">{app.benefit}</p>
                     <div className="mt-5 flex flex-wrap gap-1.5">

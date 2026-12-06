@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import BurstSwitch from "./BurstSwitch";
 import "./box-burst.css";
+import { AppName } from "@/components/ui/app-name";
 
 /** The marks that fly into the box, in the order they stand around it (files in public/brands; "ms" is drawn). */
 const MARKS = ["cc", "word", "ps", "excel", "ai", "ppt", "pr", "ms"] as const;
@@ -26,7 +27,7 @@ export default function BoxBurst({
   width,
   children,
 }: {
-  apps: { slug: string; name: string; href: string }[];
+  apps: { slug: string; name: string; word: string; href: string }[];
   width: string;
   children: ReactNode;
 }) {
@@ -39,7 +40,9 @@ export default function BoxBurst({
             <a className="bb-app" href={app.href} tabIndex={-1} draggable={false}>
               {/* eslint-disable-next-line @next/next/no-img-element -- the optimiser's 96px file, as the app grid loads it */}
               <img src={`/_next/image?url=${encodeURIComponent(`/apps/${app.slug}/icon.webp`)}&w=96&q=75`} alt="" width={48} height={48} loading="lazy" decoding="async" draggable={false} />
-              <span className="bb-name">{app.name}</span>
+              <span className="bb-name">
+                <AppName word={app.word} />
+              </span>
             </a>
           </span>
         </span>

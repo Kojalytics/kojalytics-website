@@ -2,10 +2,10 @@
   "kind": "Video editing",
   "benefit": "Edit, grade and mix videos on your Mac or PC with Source and Program Monitors, Effect Controls and a multitrack timeline.",
   "keyword": "Premiere Pro alternative Mac",
-  "metaTitle": "Premiere Pro Alternative for Mac and Windows: FilmKoja",
-  "metaDescription": "Premiere Pro alternative for Mac and Windows: FilmKoja with timeline, trimming, color and audio. Try it free for 3 days, then €19.99 a month. Download now.",
+  "metaTitle": "Premiere Pro Alternative for Mac and Windows: Koja Video",
+  "metaDescription": "Premiere Pro alternative for Mac and Windows: Koja Video with timeline, trimming, color and audio. Try it free for 3 days, then €19.99 a month. Download now.",
   "h1": "Premiere Pro alternative for Mac and Windows: edit, grade, mix",
-  "lead": "FilmKoja is a Premiere Pro alternative for Mac and Windows, with Source and Program Monitors, a multitrack timeline, color correction and an audio mixer. You bring sequences over from Premiere Pro via XML or AAF. Try the app free for 3 days with your own footage.",
+  "lead": "Koja Video is a Premiere Pro alternative for Mac and Windows, with Source and Program Monitors, a multitrack timeline, color correction and an audio mixer. You bring sequences over from Premiere Pro via XML or AAF. Try the app free for 3 days with your own footage.",
   "highlights": [
     "All trim modes incl. J/K/L",
     "Import via FCP XML, AAF, OTIO",
@@ -27,11 +27,11 @@
     },
     {
       "title": "Keyframes with speed graph",
-      "text": "You animate position, scale, rotation, anchor point and opacity on every clip, plus 26 blend modes. Keyframes can be linear, Bezier, hold or eased, and each property has its own lane with value and speed graphs. For elaborate motion graphics there’s [EffectKoja](/software/effect-koja)."
+      "text": "You animate position, scale, rotation, anchor point and opacity on every clip, plus 26 blend modes. Keyframes can be linear, Bezier, hold or eased, and each property has its own lane with value and speed graphs. For elaborate motion graphics there’s [Koja Motion](/software/effect-koja)."
     },
     {
       "title": "Audio to EBU R128",
-      "text": "FilmKoja measures loudness (momentary, short-term, integrated) and true peak according to ITU-R BS.1770 and EBU R128. There are also clip effects like parametric EQ, dynamics, limiter, reverb, DeNoise and DeHummer, plus a track mixer with five insert slots per track, sends, submixes and automation. For bigger audio projects there’s [SoundKoja](/software/sound-koja)."
+      "text": "Koja Video measures loudness (momentary, short-term, integrated) and true peak according to ITU-R BS.1770 and EBU R128. There are also clip effects like parametric EQ, dynamics, limiter, reverb, DeNoise and DeHummer, plus a track mixer with five insert slots per track, sends, submixes and automation. For bigger audio projects there’s [Koja Audio](/software/sound-koja)."
     },
     {
       "title": "Export in the background",
@@ -43,28 +43,28 @@
     },
     {
       "title": "Protection against data loss",
-      "text": "FilmKoja saves atomically, keeps several automatic backup versions and writes a recovery log about one second after every change. So after a crash or power cut, you get unsaved changes back."
+      "text": "Koja Video saves atomically, keeps several automatic backup versions and writes a recovery log about one second after every change. So after a crash or power cut, you get unsaved changes back."
     }
   ],
   "screenshots": [
     {
       "file": "hero.webp",
-      "alt": "FilmKoja: Effect Controls, Program Monitor, properties, effects list and a timeline with six clips and a music track",
+      "alt": "Koja Video: Effect Controls, Program Monitor, properties, effects list and a timeline with six clips and a music track",
       "caption": "Effect Controls, Program Monitor and multitrack timeline in one window."
     },
     {
       "file": "color.webp",
-      "alt": "FilmKoja color correction: RGB parade, Program Monitor and Lumetri Color with adjusted temperature, contrast and highlights",
+      "alt": "Koja Video color correction: RGB parade, Program Monitor and Lumetri Color with adjusted temperature, contrast and highlights",
       "caption": "The RGB parade measures the graded image, so you judge exposure and color by the numbers."
     }
   ],
   "switching": {
-    "title": "Switching from Premiere Pro to FilmKoja on your Mac or PC",
+    "title": "Switching from Premiere Pro to Koja Video on your Mac or PC",
     "paragraphs": [
       "The basic principle stays the same: Source and Program Monitors, bins and a multitrack timeline with source patching and track targeting. You set In and Out points, insert or overwrite, and trim with Ripple and Roll or dynamically with J, K and L. In the keyboard shortcut editor you choose the standard layout of professional editing apps, and it shows you conflicts right away.",
-      "You bring Premiere projects over via XML or AAF; FilmKoja doesn’t open .prproj files directly. So export your sequence from Premiere Pro as Final Cut Pro XML or AAF and import it into FilmKoja, which also reads FCPXML, OpenTimelineIO, EDL and OMF. You open your media files directly, such as MP4 or MOV with H.264, HEVC or ProRes, and MXF with DNxHR. Check effects and color corrections carefully after importing, because interchange formats don’t carry every setting.",
-      "Good to know: there are no plugins (VST3, Audio Units, OpenFX), no camera RAW and no AV1 export. You export H.265 via your Mac’s hardware encoder in 8-bit SDR. Color correction and export rendering run on the CPU, which slows things down with heavy footage. There are hardly any AI features. FilmKoja is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install FilmKoja and import a sequence from a real project, ideally with original files from your camera or smartphone. Edit, grade and mix a short piece and export it in your target format. Then decide: €19.99 a month for all 13 apps, which you can [cancel](/kuendigen) online any time, or €49 once. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end a running Adobe subscription."
+      "You bring Premiere projects over via XML or AAF; Koja Video doesn’t open .prproj files directly. So export your sequence from Premiere Pro as Final Cut Pro XML or AAF and import it into Koja Video, which also reads FCPXML, OpenTimelineIO, EDL and OMF. You open your media files directly, such as MP4 or MOV with H.264, HEVC or ProRes, and MXF with DNxHR. Check effects and color corrections carefully after importing, because interchange formats don’t carry every setting.",
+      "Good to know: there are no plugins (VST3, Audio Units, OpenFX), no camera RAW and no AV1 export. You export H.265 via your Mac’s hardware encoder in 8-bit SDR. Color correction and export rendering run on the CPU, which slows things down with heavy footage. There are hardly any AI features. Koja Video is in active development: you get updates and new features automatically and free of charge.",
+      "How to test in 3 days: download the Kojalytics Launcher, install Koja Video and import a sequence from a real project, ideally with original files from your camera or smartphone. Edit, grade and mix a short piece and export it in your target format. Then decide: €19.99 a month for all 13 apps, which you can [cancel](/kuendigen) online any time, or €49 once. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end a running Adobe subscription."
     ]
   },
   "comparison": {
@@ -133,28 +133,28 @@
   ],
   "faq": [
     {
-      "q": "Is FilmKoja a full Premiere Pro alternative?",
-      "a": "For many projects, yes: editing, trimming, multicam, color correction, keyframes, titles, subtitles, audio mixing and export are included. Not included are, among other things, plugins, camera RAW and opening .prproj files directly. FilmKoja is in active development, and you get updates free of charge. So test FilmKoja with your own footage before you commit."
+      "q": "Is Koja Video a full Premiere Pro alternative?",
+      "a": "For many projects, yes: editing, trimming, multicam, color correction, keyframes, titles, subtitles, audio mixing and export are included. Not included are, among other things, plugins, camera RAW and opening .prproj files directly. Koja Video is in active development, and you get updates free of charge. So test Koja Video with your own footage before you commit."
     },
     {
-      "q": "Can I open my Premiere Pro projects in FilmKoja?",
-      "a": "Not directly: you bring Premiere projects over via XML or AAF; FilmKoja doesn’t open .prproj files. Export the sequence from Premiere Pro as Final Cut Pro XML or AAF and import it into FilmKoja, which also reads FCPXML, OpenTimelineIO, EDL and OMF. You open media files like MP4, MOV and MXF with H.264, HEVC, ProRes or DNxHR directly; camera RAW isn’t supported."
+      "q": "Can I open my Premiere Pro projects in Koja Video?",
+      "a": "Not directly: you bring Premiere projects over via XML or AAF; Koja Video doesn’t open .prproj files. Export the sequence from Premiere Pro as Final Cut Pro XML or AAF and import it into Koja Video, which also reads FCPXML, OpenTimelineIO, EDL and OMF. You open media files like MP4, MOV and MXF with H.264, HEVC, ProRes or DNxHR directly; camera RAW isn’t supported."
     },
     {
-      "q": "Which formats does FilmKoja export to?",
-      "a": "FilmKoja exports H.264 as MP4 with AAC audio, Apple ProRes 422 HQ and Motion JPEG as QuickTime, and DNxHR, ProRes or H.264 in MXF, plus PNG sequences, animated GIFs and WAV. You export H.265 via your Mac’s hardware encoder (8-bit, SDR), but not AV1. Export runs in the background, so you can keep editing in the meantime."
+      "q": "Which formats does Koja Video export to?",
+      "a": "Koja Video exports H.264 as MP4 with AAC audio, Apple ProRes 422 HQ and Motion JPEG as QuickTime, and DNxHR, ProRes or H.264 in MXF, plus PNG sequences, animated GIFs and WAV. You export H.265 via your Mac’s hardware encoder (8-bit, SDR), but not AV1. Export runs in the background, so you can keep editing in the meantime."
     },
     {
-      "q": "How much does FilmKoja cost compared to Premiere Pro?",
-      "a": "Adobe Premiere (formerly Premiere Pro) costs $22.99 a month as a single app on an annual plan paid monthly, and if you cancel after 14 days, you pay 50% of the remaining contract value. After 3 free trial days, FilmKoja costs €19.99 a month, and that includes all 13 Koja apps. You can cancel online any time with no fee, or pay €49 once as a one-time purchase; both cover up to 3 devices. You’ll find all the details under [Pricing](/software#preise)."
+      "q": "How much does Koja Video cost compared to Premiere Pro?",
+      "a": "Adobe Premiere (formerly Premiere Pro) costs $22.99 a month as a single app on an annual plan paid monthly, and if you cancel after 14 days, you pay 50% of the remaining contract value. After 3 free trial days, Koja Video costs €19.99 a month, and that includes all 13 Koja apps. You can cancel online any time with no fee, or pay €49 once as a one-time purchase; both cover up to 3 devices. You’ll find all the details under [Pricing](/software#preise)."
     },
     {
       "q": "Can I get Premiere Pro without a subscription?",
-      "a": "No. Adobe only offers Premiere as a subscription, either monthly or as an annual plan paid monthly or upfront, and annual plans renew automatically unless you cancel. For FilmKoja, you can pay €49 once instead and keep your license, with no subscription. You’ll find more alternatives to Adobe apps in the guide [Adobe alternatives for the Mac](/ratgeber/adobe-alternative-mac)."
+      "a": "No. Adobe only offers Premiere as a subscription, either monthly or as an annual plan paid monthly or upfront, and annual plans renew automatically unless you cancel. For Koja Video, you can pay €49 once instead and keep your license, with no subscription. You’ll find more alternatives to Adobe apps in the guide [Adobe alternatives for the Mac](/ratgeber/adobe-alternative-mac)."
     },
     {
-      "q": "Does FilmKoja work without internet and without an account?",
-      "a": "Yes. You don’t need an account, and after download and activation FilmKoja runs offline on your Mac or PC. The app decodes video with your Mac’s hardware (VideoToolbox); color correction and export rendering run on the CPU and can slow down with heavy footage. FilmKoja runs on macOS and Windows; there’s no web version."
+      "q": "Does Koja Video work without internet and without an account?",
+      "a": "Yes. You don’t need an account, and after download and activation Koja Video runs offline on your Mac or PC. The app decodes video with your Mac’s hardware (VideoToolbox); color correction and export rendering run on the CPU and can slow down with heavy footage. Koja Video runs on macOS and Windows; there’s no web version."
     }
   ]
 }

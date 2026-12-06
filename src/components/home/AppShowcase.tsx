@@ -6,10 +6,13 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { WindowFrame } from "@/components/ui/mac-window";
 import type { Lang } from "@/lib/i18n";
+import { AppName } from "@/components/ui/app-name";
 
 export type ShowcaseApp = {
   slug: string;
   name: string;
+  /** The plain word of the name ("Write"), set after the K mark. */
+  word: string;
   kind: string;
   /** The app colour darkened for text (appInk). */
   ink: string;
@@ -137,7 +140,7 @@ export default function AppShowcase({ apps, lang }: { apps: ShowcaseApp[]; lang:
             }`}
           >
             <Image src={`/apps/${a.slug}/icon.webp`} alt="" width={32} height={32} className={`rounded-[22%] transition-opacity ${i === active ? "" : "opacity-60"}`} />
-            <span className={`whitespace-nowrap font-mono text-[10px] font-semibold uppercase tracking-[0.1em] ${i === active ? "text-foreground" : "text-muted"}`}>{a.name.replace("Koja", "")}</span>
+            <span className={`whitespace-nowrap font-mono text-[10px] font-semibold uppercase tracking-[0.1em] ${i === active ? "text-foreground" : "text-muted"}`}>{a.word}</span>
             {i === active && <span ref={bar} aria-hidden className="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0" style={{ background: a.ink }} />}
           </button>
         ))}
@@ -166,7 +169,9 @@ export default function AppShowcase({ apps, lang }: { apps: ShowcaseApp[]; lang:
           <p className="hud" style={{ color: app.ink }}>
             {String(active + 1).padStart(2, "0")} / {apps.length}
           </p>
-          <h3 className="display mt-3 text-[clamp(1.8rem,3.4vw,2.6rem)] leading-none">{app.name}</h3>
+          <h3 className="display mt-3 text-[clamp(1.8rem,3.4vw,2.6rem)] leading-none">
+            <AppName word={app.word} />
+          </h3>
           <p className="mt-3 text-lg leading-snug text-foreground">{app.kind}</p>
           <p className="mt-2 max-w-md text-[15px] leading-relaxed text-muted">{app.benefit}</p>
           <Link href={app.href} prefetch={false} className="link-hud mt-6 inline-flex items-center gap-1.5">

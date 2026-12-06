@@ -382,7 +382,7 @@ ${groups
     ({ group, apps }, i) => `<tr><td style="padding:14px 16px;${i < groups.length - 1 ? `border-bottom:1px solid ${LINE};` : ''}">
 <p style="margin:0 0 6px 0;${HUD}">${esc(t.group(group))}</p>
 <p style="margin:0;font-size:14px;line-height:1.9;color:${INK};">${apps
-      .map((a) => `<span style="white-space:nowrap;"><span style="color:${a.color};">&#9632;</span>&nbsp;${esc(a.name)}</span>`)
+      .map((a) => `<span style="white-space:nowrap;"><span style="color:${a.color};">&#9632;</span>&nbsp;${esc(a.launcherName)}</span>`)
       .join(' &nbsp; ')}</p>
 </td></tr>`,
   )

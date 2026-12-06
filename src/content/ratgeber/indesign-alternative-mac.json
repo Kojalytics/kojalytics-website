@@ -3,12 +3,12 @@
   "navTitle": "InDesign-Alternative für Mac",
   "h1": "InDesign-Alternative für Mac: Layoutprogramme ohne Adobe-Abo im Vergleich",
   "metaTitle": "InDesign-Alternative für Mac: Programme im Vergleich",
-  "metaDescription": "Welche InDesign-Alternative für Mac passt zu dir? Affinity, Scribus, Pages und DesignKoja im Vergleich: Preise, IDML, PDF/X und Grenzen, Stand Dezember 2026.",
+  "metaDescription": "Welche InDesign-Alternative für Mac passt zu dir? Affinity, Scribus, Pages und Koja Layout im Vergleich: Preise, IDML, PDF/X und Grenzen, Stand Dezember 2026.",
   "primaryKeyword": "indesign alternative mac",
   "updated": "2026-12-04",
   "readingMinutes": 10,
   "intro": [
-    "Eine InDesign-Alternative für Mac gibt es kostenlos und zum Kaufen: Affinity und Scribus kosten nichts, Pages ist bei Apple gratis, und die Koja-Apps mit DesignKoja bekommst du für 49 € einmalig oder 19,99 € im Monat. Adobe selbst bietet InDesign nur im Abo an, als Einzel-App ab 25,99 € im Monat im Jahres-Abo. Eine Kaufversion gibt es nicht.",
+    "Eine InDesign-Alternative für Mac gibt es kostenlos und zum Kaufen: Affinity und Scribus kosten nichts, Pages ist bei Apple gratis, und die Koja-Apps mit Koja Layout bekommst du für 49 € einmalig oder 19,99 € im Monat. Adobe selbst bietet InDesign nur im Abo an, als Einzel-App ab 25,99 € im Monat im Jahres-Abo. Eine Kaufversion gibt es nicht.",
     "In diesem Ratgeber vergleichen wir die Layoutprogramme nach Preis, Dateiformaten und Druckausgabe, Stand 4. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du deine InDesign-Dokumente vor dem Umstieg testest, damit du dein Abo erst kündigst, wenn alles passt."
   ],
   "sections": [
@@ -30,7 +30,7 @@
             "Kostenlos mit Profi-Werkzeugen: Affinity (von Canva) für Mac, Windows und iPad. Layout, Vektor und Bildbearbeitung stecken in einer App, IDML-Dateien lassen sich importieren.",
             "Kostenlos und quelloffen: Scribus für macOS, Windows und Linux, mit CMYK, Volltonfarben und PDF/X-Export.",
             "Kostenlos für einfache Layouts: Pages von Apple, mit Seitenlayout-Dokumenten für Poster und Rundschreiben.",
-            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit DesignKoja für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+            "Einmal kaufen oder günstig im Abo: die 13 Koja-Apps mit Koja Layout für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
           ]
         }
       ]
@@ -84,7 +84,7 @@
             ["Affinity (Canva)", "0 €", "macOS, Windows, iPad", "IDML-Import", "Canva-Konto nötig, KI nur mit Canva Premium"],
             ["Scribus", "0 €", "macOS, Windows, Linux", "Keine Angabe des Herstellers", "Eigene Bedienung, Einarbeitung nötig"],
             ["Pages (Apple)", "0 €", "macOS, iPadOS, iOS", "Keine Angabe des Herstellers", "Für einfache Layouts gedacht"],
-            ["Koja-Apps mit DesignKoja", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "IDML öffnen und exportieren, INDD experimentell", "Keine deutsche Silbentrennung, kein PDF/X-1a"]
+            ["Koja-Apps mit Koja Layout", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "IDML öffnen und exportieren, INDD experimentell", "Keine deutsche Silbentrennung, kein PDF/X-1a"]
           ],
           "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 4. Dezember 2026"
         },
@@ -142,15 +142,15 @@
     },
     {
       "id": "designkoja",
-      "h2": "DesignKoja: InDesign-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "h2": "Koja Layout: InDesign-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
       "blocks": [
         {
           "type": "p",
-          "text": "Wir bei Kojalytics bieten mit [DesignKoja](/software/design-koja) eine weitere Option an und wollen sie ehrlich einordnen. DesignKoja ist ein Layoutprogramm für macOS und Windows, das sich an der Arbeitsweise von InDesign orientiert: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss."
+          "text": "Wir bei Kojalytics bieten mit [Koja Layout](/software/design-koja) eine weitere Option an und wollen sie ehrlich einordnen. Koja Layout ist ein Layoutprogramm für macOS und Windows, das sich an der Arbeitsweise von InDesign orientiert: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss."
         },
         {
           "type": "h3",
-          "text": "Was DesignKoja heute kann"
+          "text": "Was Koja Layout heute kann"
         },
         {
           "type": "ul",
@@ -164,7 +164,7 @@
         },
         {
           "type": "h3",
-          "text": "Was DesignKoja nicht kann"
+          "text": "Was Koja Layout nicht kann"
         },
         {
           "type": "ul",
@@ -182,7 +182,7 @@
         },
         {
           "type": "p",
-          "text": "DesignKoja gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [PhotoKoja](/software/photo-koja) für Bildbearbeitung und [VectorKoja](/software/vector-koja) für Logos und Grafiken. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+          "text": "Koja Layout gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Photo](/software/photo-koja) für Bildbearbeitung und [Koja Vector](/software/vector-koja) für Logos und Grafiken. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
         }
       ]
     },
@@ -221,7 +221,7 @@
             "Du willst nichts bezahlen und viele Werkzeuge in einer App: Affinity, wenn dich das Canva-Konto nicht stört.",
             "Du willst freie Software und PDF/X-1a für die Druckerei: Scribus.",
             "Du gestaltest nur ab und zu eine Einladung oder einen Aushang: Pages.",
-            "Du willst IDML öffnen und wieder als IDML weitergeben und brauchst auch Bildbearbeitung, Vektorgrafik und PDF-Werkzeuge: die Koja-Apps mit DesignKoja, wenn du ohne deutsche Silbentrennung auskommst."
+            "Du willst IDML öffnen und wieder als IDML weitergeben und brauchst auch Bildbearbeitung, Vektorgrafik und PDF-Werkzeuge: die Koja-Apps mit Koja Layout, wenn du ohne deutsche Silbentrennung auskommst."
           ]
         }
       ]
@@ -230,7 +230,7 @@
   "faq": [
     {
       "q": "Kann man InDesign ohne Abo kaufen?",
-      "a": "Nein. Adobe bietet InDesign nur als Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder im Paket Creative Cloud Pro. Eine Kaufversion gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa Affinity, Scribus, Pages oder DesignKoja."
+      "a": "Nein. Adobe bietet InDesign nur als Abo an, als Einzel-App für 25,99 € im Monat im Jahres-Abo oder im Paket Creative Cloud Pro. Eine Kaufversion gibt es nicht. Ohne Abo nutzt du ein anderes Programm, etwa Affinity, Scribus, Pages oder Koja Layout."
     },
     {
       "q": "Welche InDesign-Alternative für Mac ist kostenlos?",
@@ -238,7 +238,7 @@
     },
     {
       "q": "Kann ich InDesign-Dateien am Mac ohne InDesign öffnen?",
-      "a": "Ja, über das Austauschformat IDML. Affinity importiert laut Canva IDML-Dateien, DesignKoja öffnet IDML und exportiert wieder als IDML. INDD-Dateien öffnet DesignKoja experimentell. Layout und Umbrüche können abweichen, besonders wenn Schriften fehlen. Teste mit einer Kopie deiner Datei."
+      "a": "Ja, über das Austauschformat IDML. Affinity importiert laut Canva IDML-Dateien, Koja Layout öffnet IDML und exportiert wieder als IDML. INDD-Dateien öffnet Koja Layout experimentell. Layout und Umbrüche können abweichen, besonders wenn Schriften fehlen. Teste mit einer Kopie deiner Datei."
     },
     {
       "q": "Was kostet InDesign im Monat?",
@@ -246,7 +246,7 @@
     },
     {
       "q": "Welche Alternative exportiert PDF/X für die Druckerei?",
-      "a": "Scribus exportiert PDF/X-1a, PDF/X-3 und PDF/X-4. DesignKoja exportiert PDF/X-4 und PDF/A-2b, aber kein PDF/X-1a. Affinity bietet laut Canva druckfertige Ausgabe mit CMYK, Volltonfarben, Preflight und Beschnitt. Frag deine Druckerei, welches Format sie verlangt."
+      "a": "Scribus exportiert PDF/X-1a, PDF/X-3 und PDF/X-4. Koja Layout exportiert PDF/X-4 und PDF/A-2b, aber kein PDF/X-1a. Affinity bietet laut Canva druckfertige Ausgabe mit CMYK, Volltonfarben, Preflight und Beschnitt. Frag deine Druckerei, welches Format sie verlangt."
     },
     {
       "q": "Was passiert, wenn ich das InDesign-Jahres-Abo vorzeitig kündige?",
