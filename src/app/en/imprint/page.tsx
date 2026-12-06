@@ -40,8 +40,6 @@ export default function ImprintPage() {
           <div className="divide-y divide-border">
             <Row index="01" title="Information pursuant to § 5 DDG (German Digital Services Act)">
               <p>
-                Farzad Khojazada
-                <br />
                 Kojalytics (Einzelunternehmen)
                 <br />
                 Am Diggen 40i
@@ -62,7 +60,7 @@ export default function ImprintPage() {
 
             <Row index="03" title="Responsible for the content under § 18 (2) MStV (German Interstate Media Treaty)">
               <p>
-                Farzad Khojazada
+                Kojalytics
                 <br />
                 Am Diggen 40i
                 <br />
