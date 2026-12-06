@@ -32,8 +32,6 @@ export default function ImpressumPage() {
           <div className="divide-y divide-border">
             <Row index="01" title="Angaben gemäß § 5 DDG">
               <p>
-                Farzad Khojazada
-                <br />
                 Kojalytics (Einzelunternehmen)
                 <br />
                 Am Diggen 40i
@@ -54,7 +52,7 @@ export default function ImpressumPage() {
 
             <Row index="03" title="Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV">
               <p>
-                Farzad Khojazada
+                Kojalytics
                 <br />
                 Am Diggen 40i
                 <br />
