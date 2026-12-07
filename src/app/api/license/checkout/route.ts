@@ -11,6 +11,7 @@ import { MONTHLY, currencyFor } from '@/lib/currency';
 import { chargedIn, isSaleOn, regularIn } from '@/lib/price-settings';
 import { isSaleCode } from '@/lib/offer';
 import { getFreshPrices } from '@/lib/price-store';
+import { WEB_OFFER_CENTS, WEB_OFFER_COOKIE, webOfferApplies } from '@/lib/web-limit';
 
 const ALLOWED_ORIGINS = new Set(['https://www.kojalytics.com', 'https://kojalytics.com']);
 // Local dev servers on any port (never a production redirect target: only this machine can open them).
@@ -59,15 +60,18 @@ export async function POST(request: NextRequest) {
  * A plain link straight into Checkout: the buy button in the bar of the browser apps (public/web/*\/index.html) opens
  * /api/license/checkout?lang=en and lands on Stripe's page right away, one-time purchase, at the price from
  * /admin/preise (the sale price while a sale is on). On any error it goes to the prices on the home page instead.
+ * With &offer=web (the window after the test minutes, public/web/kj-limit.js) it charges the one-time offer price,
+ * as long as this browser's offer is open (src/lib/web-limit.ts); otherwise the normal price.
  */
 export async function GET(request: NextRequest) {
   const lang: Lang = request.nextUrl.searchParams.get('lang') === 'en' ? 'en' : 'de';
-  const data = await (await checkout(request, { plan: 'lifetime', lang, from: 'web' })).json().catch(() => ({}));
+  const offer = request.nextUrl.searchParams.get('offer') === 'web' ? 'web' : undefined;
+  const data = await (await checkout(request, { plan: 'lifetime', lang, from: 'web', offer })).json().catch(() => ({}));
   const to = typeof data?.url === 'string' ? data.url : `${SITE_URL}${href(lang, '/#preise')}`;
   return NextResponse.redirect(to, 303);
 }
 
-async function checkout(request: NextRequest, body: { plan?: string; lang?: string; code?: string; from?: string; track?: boolean }) {
+async function checkout(request: NextRequest, body: { plan?: string; lang?: string; code?: string; from?: string; track?: boolean; offer?: string }) {
   if (!process.env.STRIPE_SECRET_KEY || process.env.STRIPE_SECRET_KEY.includes('REPLACE')) {
     return NextResponse.json({ error: 'Stripe is not configured yet' }, { status: 503 });
   }
@@ -89,7 +93,11 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
     // A sale with its own code (Cyber Week, CYBER38): Stripe's page shows the standard price with the code taken off.
     // If the code can't bring it exactly to the sale price, the sale price is charged without it, never the standard price.
     const saleCode = isSaleCode(body?.code, prices) || !body?.code;
-    if (plan === 'lifetime' && isSaleOn(prices, now) && prices.saleCode && saleCode) {
+    // The one-time offer of the browser apps (src/lib/web-limit.ts): its own price, no code on top.
+    const webOffer = webOfferApplies({ plan, offer: body?.offer, amount, cookie: request.cookies.get(WEB_OFFER_COOKIE)?.value, now });
+    if (webOffer) {
+      amount = WEB_OFFER_CENTS;
+    } else if (plan === 'lifetime' && isSaleOn(prices, now) && prices.saleCode && saleCode) {
       const promotionCodeId = await salePromotionCode(stripe, prices, cur);
       if (promotionCodeId) {
         amount = regularIn(prices, cur);
@@ -119,8 +127,8 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
         }
       : {};
     // koja_sale: bought at the sale price from /admin/preise (for the reports; the webhook doesn't need it).
-    const sale = plan === 'lifetime' && isSaleOn(prices, now);
-    const metadata = { product: LICENSE_PRODUCT, koja_plan: plan, koja_lang: lang, koja_currency: cur, ...(discount ? { koja_code: discount.code } : {}), ...(sale ? { koja_sale: String(prices.sale) } : {}), ...tracking };
+    const sale = plan === 'lifetime' && isSaleOn(prices, now) && !webOffer;
+    const metadata = { product: LICENSE_PRODUCT, koja_plan: plan, koja_lang: lang, koja_currency: cur, ...(discount ? { koja_code: discount.code } : {}), ...(sale ? { koja_sale: String(prices.sale) } : {}), ...(webOffer ? { koja_offer: `web-${WEB_OFFER_CENTS}` } : {}), ...tracking };
     // From the old ad landing page (/office, now the home page) or the browser apps: Checkout uses the Koja Office
     // product name, and "Back" returns to the home page with the code.
     const fromOffice = (body?.from === 'office' || body?.from === 'web') && plan === 'lifetime';
@@ -142,7 +150,12 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
       ],
       ...(plan === 'monthly' ? { subscription_data: { metadata } } : {}),
       // A code from our page is attached here; otherwise Stripe's page shows its own discount code field.
-      ...(discount ? { discounts: [{ promotion_code: discount.promotionCodeId }] } : { allow_promotion_codes: true }),
+      // The offer price stands alone: no code field, and the session ends soon (Stripe's minimum is 30 minutes).
+      ...(webOffer
+        ? { expires_at: Math.floor(now / 1000) + 31 * 60 }
+        : discount
+          ? { discounts: [{ promotion_code: discount.promotionCodeId }] }
+          : { allow_promotion_codes: true }),
       // English: /en/thanks/start moves the session id into a cookie for /en/thanks, as /software/danke/start does.
       success_url: `${origin}${href(lang, '/software/danke')}/start?session_id={CHECKOUT_SESSION_ID}`,
       // "Zurück" on Stripe's page: the marker shows the "Noch unsicher?" box at the top (src/lib/checkout-help.ts).

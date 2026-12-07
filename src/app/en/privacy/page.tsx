@@ -33,7 +33,7 @@ export default async function PrivacyPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Privacy policy
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Last updated: 30 November 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Last updated: 7 December 2026</p>
             <p className="rise-in mt-8 max-w-3xl border border-border border-t-2 border-t-foreground p-4 text-sm leading-relaxed text-muted [--i:2]">
               This English version is a courtesy translation. Only the{" "}
               <Link href="/datenschutz" className="text-foreground underline underline-offset-4">
@@ -142,6 +142,22 @@ export default async function PrivacyPage() {
                 <code className="font-mono text-[0.92em]">kj-lang</code> remembers for one year that you switched from the English to
                 the German version. It contains no identifier and only serves to display the website (§ 25(2) no. 2 TDDDG,
                 Art. 6(1)(f) GDPR).
+              </P>
+              <P>
+                The apps in the browser (/en/web) are a test of 5 minutes in total. To make that work we store two
+                technically necessary entries without consent: in your browser&apos;s local storage, under the key{" "}
+                <code className="font-mono text-[0.92em]">kj-web-used</code>, the seconds already used, and once the test time
+                is over the cookie <code className="font-mono text-[0.92em]">kj_wo</code> (two years). It contains the time at
+                which we showed you the one-time purchase offer and whether it is still open, so that it really applies
+                only once. Neither entry contains an identifier (§ 25(2) no. 2 TDDDG, Art. 6(1)(f) GDPR).
+              </P>
+              <P>
+                We also count how often the apps in the browser are used: which app was started, how many seconds it
+                was open and whether the trial or the purchase was chosen in the window after the test time. We store
+                nothing in your browser and no IP address for this. To add up the visits of one day, we form a check
+                value from the date, the IP address and the browser identification that changes every day and cannot
+                be reversed; only this value is stored. The legal basis is our legitimate interest in knowing the use
+                of our service in figures (Art. 6(1)(f) GDPR).
               </P>
               <P>
                 The legal basis for the services in sections 4 to 6 is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG).

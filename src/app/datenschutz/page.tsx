@@ -30,7 +30,7 @@ export default function DatenschutzPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Datenschutzerklärung
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Stand: 30. November 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Stand: 7. Dezember 2026</p>
             <p className="rise-in mt-6 max-w-3xl text-lg leading-relaxed text-muted [--i:2]">
               Hier erfährst du, welche personenbezogenen Daten wir verarbeiten,
               wenn du kojalytics.com besuchst, die Koja-Apps kaufst und nutzt oder
@@ -144,6 +144,22 @@ export default function DatenschutzPage() {
                 Ohne Einwilligung setzen wir außerdem ein technisch erforderliches Cookie:{" "}
                 <code className="font-mono text-[0.92em]">kj-lang</code> merkt sich für ein Jahr, dass du von der englischen auf die
                 deutsche Version gewechselt bist. Es enthält keine Kennung und dient nur der Anzeige der Website (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO).
+              </P>
+              <P>
+                Die Apps im Browser (/web) sind ein Test von insgesamt 5 Minuten. Damit das funktioniert, speichern wir
+                ohne Einwilligung zwei technisch erforderliche Einträge: im lokalen Speicher deines Browsers unter dem
+                Schlüssel <code className="font-mono text-[0.92em]">kj-web-used</code> die bereits genutzten Sekunden, und nach Ablauf der
+                Testzeit das Cookie <code className="font-mono text-[0.92em]">kj_wo</code> (zwei Jahre). Es enthält den Zeitpunkt, zu dem
+                wir dir das einmalige Kaufangebot gezeigt haben, und ob es noch offen ist, damit es wirklich nur einmal
+                gilt. Beide Einträge enthalten keine Kennung (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO).
+              </P>
+              <P>
+                Wir zählen außerdem, wie oft die Apps im Browser genutzt werden: welche App gestartet wurde, wie viele
+                Sekunden sie offen war und ob im Fenster nach der Testzeit die Testversion oder der Kauf gewählt wurde.
+                Dafür speichern wir nichts in deinem Browser und keine IP-Adresse. Um Besuche eines Tages zusammenzuzählen,
+                bilden wir aus Datum, IP-Adresse und Browser-Kennung einen Prüfwert, der sich jeden Tag ändert und sich
+                nicht zurückrechnen lässt; nur dieser Wert wird gespeichert. Rechtsgrundlage ist unser berechtigtes
+                Interesse, die Nutzung unseres Angebots in Zahlen zu kennen (Art. 6 Abs. 1 lit. f DSGVO).
               </P>
               <P>
                 Rechtsgrundlage für die Dienste in den Abschnitten 4 bis 6 ist

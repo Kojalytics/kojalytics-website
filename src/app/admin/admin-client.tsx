@@ -6,7 +6,7 @@ import { LogOut } from "lucide-react";
 
 /**
  * The parts all admin pages share: the password (Vercel env ADMIN_PASSWORD), kept in this browser tab only, so one
- * sign-in covers /admin, /admin/bewertungen and /admin/preise; the sign-in form; the header with the page tabs.
+ * sign-in covers /admin, /admin/bewertungen, /admin/preise and /admin/web; the sign-in form; the header with the page tabs.
  */
 export const ADMIN_KEY = "kj-admin";
 // Before the price panel the reviews page kept the password under its own key.
@@ -131,6 +131,7 @@ const TABS = [
   { href: "/admin", label: "Übersicht" },
   { href: "/admin/preise", label: "Preise" },
   { href: "/admin/bewertungen", label: "Bewertungen" },
+  { href: "/admin/web", label: "Browser-Apps" },
 ];
 
 /** Title, the tabs to the other admin pages and "Abmelden". */
