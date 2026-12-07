@@ -74,6 +74,19 @@ Write, Tables, Present, PDF, Photo, Video, Audio, Layout, Interface, Vector, RAW
   URLs (`/software/word-koja`) stay as they are. Never use the old names anywhere else on the site.
 - The pages around the browser apps (`public/web/<app>/index.html`) are renamed by `scripts/web-names.py`.
 
+## Browser apps: a five-minute test (owner decision, Dec 2026)
+- Every page under `public/web/<app>/` loads `/web/kj-limit.js` (`scripts/web-limit.py` adds the tag). It counts the
+  seconds an app is in use for all apps together (localStorage `kj-web-used`), shows the time left in the bar, warns
+  a minute before the end, then locks the page and shows a window: free 3-day trial (download, or the link by email
+  on phones) or buy. The limit is `WEB_LIMIT_SECONDS` in `src/lib/web-limit.ts` and `LIMIT` in the script.
+- The window carries one offer: 44,95 € / $44.95 instead of the current price, once per browser. It has to stay
+  true: the server issues it once (`/api/web/offer`, signed cookie `kj_wo`), it ends after 15 minutes or when it is
+  declined, and the checkout charges it only while it is open (`webOfferApplies`). Don't show it anywhere else, and
+  don't add a timer or "only now" wording that the server doesn't enforce.
+- `/web` says up front that the test lasts five minutes.
+- Use is counted without a cookie in `koja_web_events` (`/api/web/event`) and shown in `/admin/web`. New tables are
+  migrations in `supabase/migrations/`, run by the owner in Supabase; code must cope with a table that isn't there yet.
+
 ## Layout patterns
 
 - Header menu (Navigation.tsx): the first item is "Koja Office" (links to /software, the product page), then Lizenzen,

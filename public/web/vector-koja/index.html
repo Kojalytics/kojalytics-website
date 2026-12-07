@@ -68,5 +68,6 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   <script id="kj-price">/* The price from /admin/preise (/api/price), as the checkout charges it; the HTML above keeps 49 € as a fallback. */(function(){var k=document.querySelector("#kj-bar .kj-buy");if(!k||!window.fetch)return;var en=document.documentElement.lang==="en";fetch("/api/price").then(function(r){return r.json()}).then(function(d){var c=d&&(en?d.USD:d.EUR);if(!c||!c.regular)return;var f=function(x){var n=x/100,s=n%1?n.toFixed(2):String(n);return en?"$"+s:s.replace(".",",")+"&nbsp;&euro;"};var p=c.sale?"<s class=\"kj-w\" style=\"opacity:.6\">"+f(c.regular)+"</s> <span>"+f(c.sale)+"</span> <b class=\"kj-w\" style=\"background:#ffd84d;color:#0e0e10;padding:1px 4px\">&minus;"+c.percent+(en?"%":"&nbsp;%")+"</b>":f(c.regular);k.innerHTML=(en?"<span class=\"kj-w\">Buy now &middot;</span><span class=\"kj-n\">Buy &middot;</span>":"<span class=\"kj-w\">Jetzt kaufen &middot;</span><span class=\"kj-n\">Kaufen &middot;</span>")+" "+p}).catch(function(){})})()</script>
   <canvas id="vectorcraft_canvas"></canvas>
   <div id="vectorcraft_loading">Koja Vector wird geladen&hellip; (beim ersten Mal einige Sekunden)</div>
+  <script src="/web/kj-limit.js" data-app="vector-koja" defer></script>
 </body>
 </html>

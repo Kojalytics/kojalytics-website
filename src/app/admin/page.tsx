@@ -20,6 +20,11 @@ export default function AdminHome() {
       title: "Bewertungen",
       text: "Neue Bewertungen freischalten, ausblenden, korrigieren, als verifizierten Kauf markieren, beantworten und importieren.",
     },
+    {
+      href: "/admin/web",
+      title: "Browser-Apps",
+      text: "Wie viele Nutzer die Apps im Browser testen, welche App, wie lange, und was sie nach den 5 Minuten tun: Testversion laden oder kaufen.",
+    },
   ];
   return (
     <main className="mx-auto max-w-3xl px-5 py-16 md:px-10">
