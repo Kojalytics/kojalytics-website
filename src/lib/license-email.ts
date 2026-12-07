@@ -11,22 +11,23 @@ import { BASE_LIFETIME, DEFAULT_PRICES } from '@/lib/price-settings';
  * In German, or in English for orders from the English pages (`lang: 'en'`).
  */
 
-const SITE = 'https://www.kojalytics.com';
+// The look is shared with the other emails in this design (src/lib/link-email.ts).
+export const SITE = 'https://www.kojalytics.com';
 
-const INK = '#0e0e10';
-const MUTED = '#5a5a60';
-const FAINT = '#6a6a70';
-const LINE = '#e3e3e1';
+export const INK = '#0e0e10';
+export const MUTED = '#5a5a60';
+export const FAINT = '#6a6a70';
+export const LINE = '#e3e3e1';
 const LINE_STRONG = '#c9c9c6';
-const SURFACE = '#f6f6f5';
-const GREEN = '#15803d';
+export const SURFACE = '#f6f6f5';
+export const GREEN = '#15803d';
 const ON_INK = '#a1a1a8';
 
-const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
-const MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace";
+export const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+export const MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace";
 
-const HUD = `font-family:${MONO};font-size:11px;line-height:1.4;letter-spacing:1.4px;text-transform:uppercase;color:${FAINT};`;
-const TABLE = 'role="presentation" cellpadding="0" cellspacing="0" border="0"';
+export const HUD = `font-family:${MONO};font-size:11px;line-height:1.4;letter-spacing:1.4px;text-transform:uppercase;color:${FAINT};`;
+export const TABLE = 'role="presentation" cellpadding="0" cellspacing="0" border="0"';
 
 export type LicenseEmailData = {
   key: string;
@@ -66,9 +67,9 @@ function firstName(name?: string | null) {
   return first === first.toUpperCase() ? first[0] + first.slice(1).toLowerCase() : first;
 }
 
-const link = (href: string, label: string) => `<a href="${href}" style="color:${INK};text-decoration:underline;">${label}</a>`;
+export const link = (href: string, label: string) => `<a href="${href}" style="color:${INK};text-decoration:underline;">${label}</a>`;
 
-function button(href: string, label: string) {
+export function button(href: string, label: string) {
   return `<table ${TABLE} width="100%"><tr><td align="center" bgcolor="${INK}" style="background-color:${INK};">
 <a href="${href}" style="display:block;padding:14px 12px;font-family:${SANS};font-size:15px;font-weight:700;line-height:1.2;color:#ffffff;text-decoration:none;">${label}</a>
 </td></tr></table>`;
