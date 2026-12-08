@@ -1,0 +1,267 @@
+{
+  "slug": "adobe-alternative",
+  "navTitle": "Alternative zu Adobe",
+  "h1": "Alternative zu Adobe: Ersatz für Photoshop, Illustrator, InDesign, Premiere und Acrobat",
+  "metaTitle": "Alternative zu Adobe: Ersatz für Windows und Mac",
+  "metaDescription": "Die passende Alternative zu Adobe für Windows und Mac: kostenlose Programme, Einmalkäufe und Pakete für Photoshop, Illustrator, InDesign, Premiere und Acrobat.",
+  "primaryKeyword": "alternative zu adobe",
+  "updated": "2026-12-08",
+  "readingMinutes": 10,
+  "intro": [
+    "Die eine Alternative zu Adobe, die alles ersetzt, gibt es nicht, aber für jedes große Adobe-Programm gibt es Ersatz für Windows und Mac: Affinity übernimmt Bildbearbeitung, Vektorgrafik und Layout und ist für Einzelpersonen kostenlos, GIMP und Inkscape sind ebenfalls gratis, DaVinci Resolve ersetzt Premiere, und unter Windows erledigt der kostenlose PDF24 Creator viele Acrobat-Aufgaben. Wer mehrere Programme in einem Paket will, bekommt die 13 Koja-Apps für 49 € einmalig oder 19,99 € im Monat. Adobe selbst verlangt für Creative Cloud Pro regulär 77,99 € im Monat.",
+    "In diesem Ratgeber findest du die aktuellen Adobe-Preise, eine Übersicht mit Ersatz für jedes Programm, die Stärken und Haken der kostenlosen Lösungen und eine Anleitung für den Umstieg ohne Datenverlust. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer, Stand: 8. Dezember 2026. Arbeitest du nur am Mac, findest du zusätzliche Mac-Programme in unserem Ratgeber [Adobe-Alternative für Mac](/ratgeber/adobe-alternative-mac)."
+  ],
+  "sections": [
+    {
+      "id": "kurze-antwort",
+      "h2": "Alternative zu Adobe: die kurze Antwort",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welche Alternative zu Adobe zu dir passt, hängt davon ab, welche Programme du wirklich nutzt. Viele zahlen für Creative Cloud Pro mit mehr als 20 Programmen, arbeiten aber nur mit zwei oder drei davon. Für diese wenigen Programme gibt es Ersatz in drei Preisklassen:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Kostenlos: Affinity für Bildbearbeitung, Vektorgrafik und Layout, GIMP für Fotos, Inkscape für Vektorgrafik, DaVinci Resolve für Videoschnitt und unter Windows der PDF24 Creator für PDFs.",
+            "Einmal kaufen: DaVinci Resolve Studio für 305 €, wenn dir die Gratisversion beim Videoschnitt nicht reicht.",
+            "Ein Paket für alles: die 13 Koja-Apps für Mac und Windows-PC, darunter Ersatz für Photoshop, Illustrator, InDesign, Premiere und Acrobat, für 49 € einmalig oder 19,99 € im Monat."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Keine dieser Lösungen bietet jede Funktion der Adobe-Programme. Adobe-Dateien wie PSD, AI oder IDML lassen sich in vielen Alternativen öffnen, Layout und Umbrüche können dabei aber abweichen. Teste deshalb immer mit deinen eigenen Dateien, bevor du dein Adobe-Abo kündigst."
+        }
+      ]
+    },
+    {
+      "id": "adobe-preise",
+      "h2": "Was Adobe aktuell kostet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Auf seiner Preisseite bietet Adobe Photoshop, Illustrator, InDesign, Premiere und Acrobat Pro nur im Abo an, entweder als Einzel-App oder im Paket Creative Cloud. Die Tabelle zeigt die regulären Preise im Jahres-Abo mit monatlicher Abrechnung."
+        },
+        {
+          "type": "table",
+          "head": ["Adobe-Abo", "Pro Monat", "Aufs Jahr gerechnet"],
+          "rows": [
+            ["Creative Cloud Pro (mehr als 20 Programme, inkl. Firefly)", "77,99 €", "935,88 €"],
+            ["Creative Cloud Standard", "61,95 €", "743,40 €"],
+            ["Photoshop, Illustrator, InDesign oder Premiere (je eine App)", "25,99 €", "311,88 €"],
+            ["Acrobat Pro", "23,79 €", "285,48 €"],
+            ["Fotografie (Lightroom, Lightroom Classic, Photoshop, 1 TB)", "23,79 €", "285,48 €"]
+          ],
+          "caption": "Jahres-Abo mit monatlicher Abrechnung, inkl. MwSt., laut adobe.com/de. Jahresbetrag hochgerechnet. Stand: 8. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Neukunden zahlen für Creative Cloud Pro derzeit in den ersten 3 Monaten 38,98 € pro Monat, danach gilt der reguläre Preis von 77,99 €. Brauchst du drei Einzel-Apps wie Photoshop, Illustrator und InDesign, kommst du auf 77,97 € im Monat und damit fast auf den Preis des großen Pakets."
+        },
+        {
+          "type": "p",
+          "text": "Innerhalb von 14 Tagen nach dem Kauf kannst du laut Adobe kostenlos kündigen. Danach wird es beim Jahres-Abo teurer. Welche Gebühren anfallen und wann der Ausstieg am günstigsten ist, erklärt unser Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+        }
+      ]
+    },
+    {
+      "id": "uebersicht",
+      "h2": "Adobe-Alternativen für Windows und Mac im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Tabelle ordnet den fünf meistgenutzten Adobe-Programmen kostenlose Alternativen und die passende Koja-App zu. Alle genannten Programme laufen unter Windows, mit Ausnahme des PDF24 Creators auch auf dem Mac."
+        },
+        {
+          "type": "table",
+          "head": ["Adobe-Programm", "Kostenlose Alternative", "Kaufversion", "Koja-App"],
+          "rows": [
+            ["Photoshop", "Affinity, GIMP", "–", "Koja Photo"],
+            ["Illustrator", "Affinity, Inkscape", "–", "Koja Vector"],
+            ["InDesign", "Affinity", "–", "Koja Layout"],
+            ["Premiere", "DaVinci Resolve", "DaVinci Resolve Studio (305 €)", "Koja Video"],
+            ["Acrobat", "PDF24 Creator (nur Windows)", "–", "Koja PDF"]
+          ],
+          "caption": "Preise laut Hersteller inkl. MwSt., Stand: 8. Dezember 2026. Alle 13 Koja-Apps kosten zusammen 49 € einmalig oder 19,99 € im Monat."
+        },
+        {
+          "type": "p",
+          "text": "Für die einzelnen Programme haben wir eigene Ratgeber mit allen Optionen: [Photoshop ohne Abo](/ratgeber/photoshop-ohne-abo), [Illustrator-Alternative ohne Abo](/ratgeber/illustrator-alternative-ohne-abo), [InDesign-Alternative](/ratgeber/indesign-alternative-mac), [Premiere-Pro-Alternative ohne Abo](/ratgeber/premiere-pro-alternative-ohne-abo) und [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac)."
+        }
+      ]
+    },
+    {
+      "id": "kostenlos",
+      "h2": "Kostenlose Adobe-Alternativen: was sie können und wo der Haken ist",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Affinity: Bildbearbeitung, Vektorgrafik und Layout in einer App"
+        },
+        {
+          "type": "p",
+          "text": "Affinity gehört zu Canva und ist für Einzelpersonen kostenlos, ohne Einschränkungen bei den Werkzeugen. Die App gibt es für Windows, macOS und das iPad, unter Windows und Mac ist es dieselbe App. Sie vereint Pixel-, Vektor- und Layout-Werkzeuge und importiert laut Hersteller PSD-, AI-, IDML- und DWG-Dateien mit Ebenen und Struktur."
+        },
+        {
+          "type": "p",
+          "text": "Der Haken: Zum Herunterladen brauchst du ein Canva-Konto, das du kostenlos anlegen kannst. Für Download und Aktivierung musst du online sein, danach geht es laut Affinity auch offline. Die KI-Werkzeuge wie generatives Füllen gibt es nur mit einem kostenpflichtigen Canva-Premium-Abo."
+        },
+        {
+          "type": "h3",
+          "text": "GIMP und Inkscape: frei und quelloffen"
+        },
+        {
+          "type": "p",
+          "text": "GIMP ist ein kostenloses Bildbearbeitungsprogramm, die aktuelle Version ist 3.2.8. Es gibt Downloads für Windows, für Macs mit Intel- und Apple-Chip sowie für Linux. Die Bedienung unterscheidet sich von Photoshop, plane also Zeit zum Einarbeiten ein."
+        },
+        {
+          "type": "p",
+          "text": "Inkscape ist ein freies, quelloffenes Vektorprogramm für Windows, macOS und Linux. Es arbeitet mit SVG als eigenem Format und kann laut Projektseite unter anderem AI-, EPS- und PNG-Dateien importieren und exportieren. Für Logos, Icons und technische Zeichnungen ist es ein solider Ersatz für Illustrator."
+        },
+        {
+          "type": "h3",
+          "text": "DaVinci Resolve: Videoschnitt statt Premiere"
+        },
+        {
+          "type": "p",
+          "text": "DaVinci Resolve von Blackmagic Design vereint Schnitt, Farbkorrektur, visuelle Effekte, Motion Graphics und Audio in einer Anwendung und läuft auf Mac, Windows und Linux. Die kostenlose Version verarbeitet laut Hersteller 8-Bit-Video mit bis zu 60 fps bis Ultra HD. Die Kaufversion DaVinci Resolve Studio kostet 305 € einmalig und bringt weitere Effekte und Funktionen mit."
+        },
+        {
+          "type": "h3",
+          "text": "PDF24 Creator: PDFs unter Windows bearbeiten"
+        },
+        {
+          "type": "p",
+          "text": "Der PDF24 Creator ist laut Anbieter für private und gewerbliche Nutzung kostenlos und ohne Einschränkungen. Er fügt PDFs zusammen, teilt sie auf, sortiert und dreht Seiten, komprimiert Dateien, erkennt Text per OCR und wandelt Word-, Excel- und Bilddateien in PDF um. Die Software arbeitet offline, deine Dateien bleiben auf dem PC. Sie läuft aber nur unter Windows 10 und 11, für Mac und Linux gibt es sie nicht. Am Mac erledigt die Vorschau-App viele dieser Aufgaben."
+        },
+        {
+          "type": "tip",
+          "text": "Nutzt du ein Adobe-Programm nur ein paar Mal im Jahr, reicht oft eine kostenlose Alternative. Ein Kauf oder ein Paket lohnt sich erst, wenn du regelmäßig mit mehreren Programmen arbeitest und dich nicht in jedes einzeln einarbeiten willst."
+        }
+      ]
+    },
+    {
+      "id": "koja-apps",
+      "h2": "Koja-Apps: Ersatz für fünf Adobe-Programme in einem Paket",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wir bei Kojalytics bieten mit den 13 Koja-Apps eine weitere Option an und wollen sie ehrlich einordnen. Für die fünf Adobe-Programme aus diesem Ratgeber gibt es je eine Koja-App, deren Bedienung sich an der gewohnten Arbeitsweise orientiert:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "[Koja Photo](/software/photo-koja) statt Photoshop: öffnet und speichert PSD- und PSB-Dateien mit Ebenen und bietet 16 Einstellungsebenen. 15 Photoshop-Werkzeuge fehlen, generative KI und Photoshop-Plug-ins gibt es nicht.",
+            "[Koja Vector](/software/vector-koja) statt Illustrator: Zeichenstift, Direktauswahl, Pathfinder und Ebenen, Import und Export von SVG, PDF und PDF-kompatiblen .ai-Dateien. Die Ebenen echter .ai-Dateien bleiben nicht immer exakt erhalten.",
+            "[Koja Layout](/software/design-koja) statt InDesign: Musterseiten, verkettete Textrahmen, IDML öffnen und exportieren, PDF/X-4 mit CMYK und Vollton. Eine deutsche Silbentrennung fehlt.",
+            "[Koja Video](/software/film-koja) statt Premiere: Quell- und Programmmonitor, Mehrspur-Timeline, Farbkorrektur, Import per XML, AAF oder OpenTimelineIO. .prproj-Projekte und Plugins werden nicht unterstützt.",
+            "[Koja PDF](/software/pdf-koja) statt Acrobat: PDFs zusammenfügen, ordnen, teilen und mit Passwort bis AES-256 schützen, offline und ohne Konto. Office-Dateien wandelt die App nicht in PDF um."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "photo-koja",
+          "text": "Fotos und PSD-Dateien mit Ebenen, Masken und Einstellungsebenen bearbeiten, auf Mac und Windows-PC, offline und ohne Konto."
+        },
+        {
+          "type": "p",
+          "text": "Du lädst die Apps kostenlos über den Kojalytics Launcher und testest alle 13 Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+        },
+        {
+          "type": "p",
+          "text": "Zum Vergleich: Creative Cloud Pro kostet aufs Jahr gerechnet 935,88 €, das Koja-Monatsabo 239,88 €. Der Preisunterschied ist groß, der Unterschied im Funktionsumfang aber auch. Für Kundenprojekte unter Termindruck, generative KI oder Cloud-Zusammenarbeit bleibt Adobe die sicherere Wahl."
+        }
+      ]
+    },
+    {
+      "id": "auswahl",
+      "h2": "Welche Adobe-Alternative passt zu dir?",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Du bearbeitest gelegentlich Fotos und gestaltest ab und zu einen Flyer: Affinity deckt beides kostenlos ab.",
+            "Du schneidest regelmäßig Videos: DaVinci Resolve kostenlos, bei Bedarf später die Studio-Version.",
+            "Du brauchst vor allem PDFs unter Windows: Der PDF24 Creator reicht für Zusammenfügen, Aufteilen, Komprimieren und Umwandeln.",
+            "Du willst Open Source und keine Konten: GIMP und Inkscape.",
+            "Du nutzt mehrere Programme und willst eine vertraute Bedienung ohne Adobe-Abo: die Koja-Apps, alle in einem Paket.",
+            "Du tauschst täglich Dateien mit Agenturen aus, die mit Adobe arbeiten: Prüfe genau, ob sich ein Umstieg lohnt, denn beim Austausch können Details verloren gehen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umstieg",
+      "h2": "So steigst du von Adobe um, ohne Dateien zu verlieren",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kündige Adobe erst, wenn deine Dateien in der neuen Software zuverlässig funktionieren. So gehst du vor:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Bestandsaufnahme: Schreib auf, welche Adobe-Programme du in den letzten Monaten wirklich genutzt hast und wofür.",
+            "Dateien sichern, solange das Abo läuft: Lade alles aus der Creative Cloud auf deinen Rechner oder eine externe Festplatte. Speichere InDesign-Dokumente zusätzlich als IDML und exportiere Premiere-Projekte als XML.",
+            "Alternativen mit eigenen Dateien testen: Öffne deine komplexesten PSD-, AI- und IDML-Dateien in Affinity, GIMP, Inkscape oder den Koja-Apps und vergleiche Ebenen, Schriften und Umbrüche.",
+            "Exportieren prüfen: Erzeuge ein PDF oder Video aus der neuen Software und kontrolliere es, bevor du es an Kunden oder die Druckerei gibst.",
+            "Zum richtigen Zeitpunkt kündigen: Innerhalb von 14 Tagen nach dem Kauf erstattet Adobe den vollen Preis. Bei einem laufenden Jahres-Abo lohnt es sich, das Vertragsende abzuwarten oder die Kosten vorher genau zu prüfen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Plane für den Umstieg etwas Zeit ein: Menüs, Kurzbefehle und Arbeitsabläufe sind in jeder Alternative etwas anders."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es eine kostenlose Alternative zu Adobe?",
+      "a": "Ja, für jedes große Adobe-Programm. Affinity ersetzt Photoshop, Illustrator und InDesign in einer App und ist für Einzelpersonen kostenlos. Dazu kommen GIMP für Fotos, Inkscape für Vektorgrafik, DaVinci Resolve für Videoschnitt und unter Windows der PDF24 Creator für PDFs."
+    },
+    {
+      "q": "Kann ich Adobe-Programme ohne Abo kaufen?",
+      "a": "Photoshop, Illustrator, InDesign, Premiere und Acrobat Pro bietet Adobe auf seiner Preisseite nur im Abo an, als Einzel-App ab 23,79 € oder im Paket Creative Cloud Pro für 77,99 € pro Monat. Ohne Abo bleiben dir kostenlose Alternativen, Einmalkäufe wie DaVinci Resolve Studio oder die Koja-Apps für 49 € einmalig."
+    },
+    {
+      "q": "Öffnen Adobe-Alternativen meine PSD-, AI- und InDesign-Dateien?",
+      "a": "Viele ja. Affinity importiert laut Hersteller PSD-, AI- und IDML-Dateien, Koja Photo öffnet und speichert PSD und PSB, Koja Layout öffnet IDML. Layout und Umbrüche können dabei abweichen, und nicht jeder Effekt kommt an. Prüfe wichtige Dateien deshalb vor der Kündigung."
+    },
+    {
+      "q": "Welche Adobe-Alternative läuft unter Windows?",
+      "a": "Affinity, GIMP, Inkscape und DaVinci Resolve gibt es für Windows und Mac, den PDF24 Creator nur für Windows. Die 13 Koja-Apps laufen ebenfalls unter Windows und macOS, mit einer Lizenz auf bis zu 3 Geräten."
+    },
+    {
+      "q": "Ist Affinity wirklich kostenlos?",
+      "a": "Ja, für Einzelpersonen sind alle Werkzeuge kostenlos, auch Updates. Zum Herunterladen brauchst du ein kostenloses Canva-Konto. Nur die KI-Werkzeuge von Canva setzen ein kostenpflichtiges Canva-Premium-Abo voraus."
+    }
+  ],
+  "apps": ["photo-koja", "vector-koja", "design-koja", "film-koja", "pdf-koja"],
+  "sources": [
+    {
+      "label": "Adobe: Abos und Preise für Creative Cloud",
+      "url": "https://www.adobe.com/de/creativecloud/plans.html"
+    },
+    {
+      "label": "Affinity: Affinity herunterladen und FAQ",
+      "url": "https://www.affinity.studio/get-affinity"
+    },
+    {
+      "label": "GIMP: Downloads",
+      "url": "https://www.gimp.org/downloads/"
+    },
+    {
+      "label": "Inkscape: Über Inkscape",
+      "url": "https://inkscape.org/about/"
+    },
+    {
+      "label": "Blackmagic Design: DaVinci Resolve",
+      "url": "https://www.blackmagicdesign.com/de/products/davinciresolve"
+    },
+    {
+      "label": "PDF24: PDF24 Creator",
+      "url": "https://tools.pdf24.org/de/creator"
+    }
+  ]
+}
