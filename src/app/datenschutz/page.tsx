@@ -30,7 +30,7 @@ export default function DatenschutzPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Datenschutzerklärung
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Stand: 7. Dezember 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Stand: 9. Dezember 2026</p>
             <p className="rise-in mt-6 max-w-3xl text-lg leading-relaxed text-muted [--i:2]">
               Hier erfährst du, welche personenbezogenen Daten wir verarbeiten,
               wenn du kojalytics.com besuchst, die Koja-Apps kaufst und nutzt oder
@@ -355,7 +355,7 @@ export default function DatenschutzPage() {
               </P>
             </Section>
 
-            <Section title="8. Lizenzaktivierung und kostenloser Test im Kojalytics Launcher">
+            <Section title="8. Lizenzaktivierung, kostenloser Test und Updates im Kojalytics Launcher">
               <P>
                 Wenn du deinen Lizenzschlüssel im Kojalytics Launcher
                 aktivierst, sendet der Launcher an unseren Server: den
@@ -389,6 +389,20 @@ export default function DatenschutzPage() {
                 den Test auf einmal pro Gerät zu begrenzen (Art. 6 Abs. 1 lit. f
                 DSGVO). Die Testdaten löschen wir, sobald sie dafür nicht mehr
                 nötig sind, spätestens wenn wir den kostenlosen Test einstellen.
+              </P>
+              <P>
+                <B>Updates:</B> Beim Start und danach regelmäßig, während er
+                läuft, fragt der Kojalytics Launcher bei GitHub (GitHub, Inc.,
+                USA) nach neuen Versionen von sich selbst und den Koja-Apps und
+                lädt Updates direkt von dort. GitHub erhält dabei deine
+                IP-Adresse, den Zeitpunkt und die Kennung des Launchers mit
+                seiner Version (z. B. „KojalyticsLauncher/0.4.6“). Lizenzschlüssel,
+                Gerätekennung und Gerätename sendet der Launcher dabei nicht.
+                GitHub verarbeitet diese Daten in eigener Verantwortung.{" "}
+                {USA_TRANSFER} Rechtsgrundlage ist die Erfüllung des Vertrags
+                (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse,
+                dir aktuelle und sichere Software bereitzustellen (Art. 6 Abs. 1
+                lit. f DSGVO).
               </P>
             </Section>
 

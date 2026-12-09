@@ -33,7 +33,7 @@ export default async function PrivacyPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Privacy policy
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Last updated: 7 December 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Last updated: 9 December 2026</p>
             <p className="rise-in mt-8 max-w-3xl border border-border border-t-2 border-t-foreground p-4 text-sm leading-relaxed text-muted [--i:2]">
               This English version is a courtesy translation. Only the{" "}
               <Link href="/datenschutz" className="text-foreground underline underline-offset-4">
@@ -334,7 +334,7 @@ export default async function PrivacyPage() {
               </P>
             </Section>
 
-            <Section title="8. License activation and free trial in the Kojalytics Launcher">
+            <Section title="8. License activation, free trial and updates in the Kojalytics Launcher">
               <P>
                 When you activate your license key in the Kojalytics Launcher, the Launcher sends the following to our
                 server: the license key, a pseudonymous device ID (a hash value) and, if transmitted, the device name
@@ -357,6 +357,15 @@ export default async function PrivacyPage() {
                 pre-contractual measures taken at your request (Art. 6(1)(b) GDPR) and our legitimate interest in limiting
                 the trial to once per device (Art. 6(1)(f) GDPR). We delete the trial data as soon as it is no longer
                 needed for this, at the latest when we discontinue the free trial.
+              </P>
+              <P>
+                <B>Updates:</B> When it starts and regularly while it runs, the Kojalytics Launcher asks GitHub (GitHub,
+                Inc., USA) for new versions of itself and of the Koja apps and downloads updates directly from there. In
+                the process, GitHub receives your IP address, the time and the Launcher&apos;s identifier with its version
+                (e.g. “KojalyticsLauncher/0.4.6”). The Launcher does not send your license key, device ID or device name
+                with these requests. GitHub processes this data as an independent controller. {USA_TRANSFER} The legal
+                basis is the performance of the contract (Art. 6(1)(b) GDPR) and our legitimate interest in providing you
+                with up-to-date and secure software (Art. 6(1)(f) GDPR).
               </P>
             </Section>
 
