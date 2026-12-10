@@ -1,0 +1,308 @@
+{
+  "slug": "microsoft-office-alternative",
+  "navTitle": "Alternative zu Microsoft Office",
+  "h1": "Alternative zu Microsoft Office: kostenlose und günstige Programme im Vergleich (2026)",
+  "metaTitle": "Alternative zu Microsoft Office: Vergleich 2026",
+  "metaDescription": "Alternative zu Microsoft Office gesucht? LibreOffice, ONLYOFFICE, Google Docs, Apples iWork, Office 2024 und Koja im Vergleich: Preise, Formate und Grenzen.",
+  "primaryKeyword": "alternative zu microsoft office",
+  "updated": "2026-12-10",
+  "readingMinutes": 11,
+  "intro": [
+    "Eine Alternative zu Microsoft Office bekommst du kostenlos: LibreOffice und ONLYOFFICE laufen als Programme auf Windows, Mac und Linux und öffnen Word-, Excel- und PowerPoint-Dateien. Im Browser gibt es Google Docs, und auf dem Mac sind Pages, Numbers und Keynote gratis dabei. Wer echtes Word und Excel ohne Abo will, kauft Office Home 2024 für 149 € einmalig. Dazu kommen günstige Apps wie unser Koja Write, Koja Tables und Koja Present für 49 € einmalig.",
+    "In diesem Ratgeber vergleichen wir alle Wege mit Preisen (Stand: 10. Dezember 2026), zeigen, welche Office-Formate sie lesen und speichern, und sagen offen, wo es hakt. Eines gilt für jede Alternative: Deine .docx-, .xlsx- und .pptx-Dateien öffnen sich, Layout und Umbrüche können aber abweichen. Teste deine wichtigsten Dateien deshalb vor dem Wechsel."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "Alternative zu Microsoft Office: alle Optionen im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welche Lösung passt, hängt vor allem davon ab, ob du offline arbeiten willst, wie komplex deine Dateien sind und mit wem du sie austauschst."
+        },
+        {
+          "type": "table",
+          "head": ["Option", "Kosten", "Systeme", "Office-Dateien", "Größter Haken"],
+          "rows": [
+            ["LibreOffice", "kostenlos, quelloffen", "Windows, macOS, Linux", "lädt und speichert .docx, .xlsx, .pptx", "komplexe Dateien brauchen oft Nacharbeit, VBA-Makros laufen nicht"],
+            ["ONLYOFFICE Desktop Editors", "kostenlos, auch beruflich", "Windows, macOS, Linux", "DOCX, XLSX und PPTX als eigene Formate", "andere Bedienung als Office, eigene Installation"],
+            ["Google Docs, Tabellen, Präsentationen", "kostenlos mit Google-Konto, bis zu 15 GB Speicher", "Browser, Android, iOS", "bearbeitet Office-Dateien, speichert als .docx, .xlsx, .pptx", "keine Makros, Diagramme und SmartArt werden umgewandelt"],
+            ["Pages, Numbers, Keynote", "kostenlos", "Mac, iPhone, iPad, am PC über iCloud.com", "öffnet .docx, .xlsx, .pptx und exportiert dorthin", "Schriften können fehlen, Layout kann abweichen"],
+            ["Microsoft 365 für das Web", "kostenlos mit Microsoft-Konto, 5 GB OneDrive", "Browser", "Originalformate von Microsoft", "nur online, zum Teilen müssen Dateien auf OneDrive liegen"],
+            ["Office Home 2024", "149 € einmalig", "1 PC oder Mac", "Originalformate von Microsoft", "keine neuen Funktionen, Support bis 10. Oktober 2029"],
+            ["Koja Write, Koja Tables, Koja Present", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "macOS und Windows, bis zu 3 Geräte", "öffnet und speichert .docx, .xlsx, .pptx", "nicht jede Office-Funktion, teils englische Oberfläche"]
+          ],
+          "caption": "Preise inkl. MwSt. laut Hersteller. Stand: 10. Dezember 2026."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-ohne-abo",
+      "h2": "Erst prüfen: Microsoft Office ohne Abo oder im Browser",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Viele suchen eine Alternative, weil sie kein Microsoft-365-Abo mehr bezahlen wollen. Bevor du das Programm wechselst, lohnt ein Blick auf die zwei Wege, die Microsoft selbst ohne Abo anbietet."
+        },
+        {
+          "type": "h3",
+          "text": "Office 2024 als Einmalkauf"
+        },
+        {
+          "type": "p",
+          "text": "Office Home 2024 kostet bei Microsoft 149 € als einmaliger Kauf für einen PC oder Mac. Enthalten sind Word, Excel, PowerPoint und OneNote. Office Home & Business 2024 bringt zusätzlich Outlook mit und kostet 299 €. Ein Upgrade auf die nächste Hauptversion ist laut Microsoft nicht enthalten, die müsstest du zum vollen Preis neu kaufen. Office 2024 folgt der Modern-Lifecycle-Richtlinie, der Support endet am 10. Oktober 2029."
+        },
+        {
+          "type": "h3",
+          "text": "Word, Excel und PowerPoint kostenlos im Browser"
+        },
+        {
+          "type": "p",
+          "text": "Mit Microsoft 365 für das Web nutzt du Word, Excel und PowerPoint kostenlos im Browser. Du brauchst dafür ein Microsoft-Konto und bekommst 5 GB OneDrive-Speicher. Zum gemeinsamen Bearbeiten müssen die Dateien laut Microsoft auf OneDrive liegen und von dort freigegeben werden. Für gelegentliche Briefe oder eine Tabelle reicht das oft. Wer offline oder ohne Cloud arbeiten will, braucht ein installiertes Programm."
+        },
+        {
+          "type": "h3",
+          "text": "Was das Abo im Vergleich kostet"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft 365 Single kostet regulär 99 € im Jahr oder 10 € im Monat, für eine Person auf bis zu 5 Geräten gleichzeitig und mit 1 TB Cloud-Speicher. Microsoft 365 Family kostet 129 € im Jahr für bis zu 6 Personen, Microsoft 365 Premium 219 € im Jahr. Microsoft wirbt zeitweise mit günstigeren Preisen im ersten Jahr. Danach verlängert sich das Abo laut Microsoft automatisch zum regulären Preis, wenn du nicht kündigst."
+        }
+      ]
+    },
+    {
+      "id": "libreoffice-onlyoffice",
+      "h2": "Kostenlos installieren: LibreOffice und ONLYOFFICE",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "LibreOffice"
+        },
+        {
+          "type": "p",
+          "text": "LibreOffice ist ein freies, quelloffenes Office-Paket aus sechs Programmen: Writer für Texte, Calc für Tabellen, Impress für Präsentationen sowie Draw, Base und Math. Es läuft unter Windows 10 und 11, ab macOS 11 auf Macs mit Intel- oder Apple-Chip und unter Linux. Für einige Funktionen, vor allem die Datenbank Base, braucht es zusätzlich Java."
+        },
+        {
+          "type": "p",
+          "text": "Die aktuellen Versionen laden und speichern laut LibreOffice-Hilfe die Formate .docx, .xlsx und .pptx. Die Hilfe sagt aber auch offen, dass manche Layouts und Formatierungen komplexer Office-Dokumente anders oder gar nicht unterstützt werden. Dann musst du von Hand nachformatieren. Als typische Problemstellen nennt sie unter anderem aufgezeichnete Änderungen, Inhaltsverzeichnisse, WordArt, Pivot-Tabellen, bedingte Formatierung und einige Excel-Funktionen. VBA-Makros kann LibreOffice laden, aber nicht ausführen. Nur manche Excel-Makros laufen, wenn du das in den Einstellungen aktivierst."
+        },
+        {
+          "type": "h3",
+          "text": "ONLYOFFICE Desktop Editors"
+        },
+        {
+          "type": "p",
+          "text": "ONLYOFFICE Desktop Editors bündelt Texte, Tabellen, Präsentationen und PDFs in einer App mit Tabs. Laut Hersteller ist die Nutzung privat und beruflich kostenlos, es gibt sie für Windows, macOS und Linux. DOCX, XLSX und PPTX sind die eigenen Formate der App, dazu öffnet sie ODT, ODS, ODP und CSV. Du arbeitest offline und kannst bei Bedarf Cloud-Dienste wie Nextcloud oder Dropbox verbinden, um gemeinsam zu bearbeiten. Optionale KI-Werkzeuge gibt es ebenfalls."
+        },
+        {
+          "type": "p",
+          "text": "Der Hersteller verspricht, dass Formatierung und Layout erhalten bleiben. Prüf das trotzdem mit deinen eigenen Dateien, denn bei Firmenvorlagen, Makros und speziellen Schriften zeigen sich Unterschiede oft erst im Detail."
+        }
+      ]
+    },
+    {
+      "id": "google-docs-iwork",
+      "h2": "Im Browser und auf dem Mac: Google Docs und Apples iWork",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Google Docs, Tabellen und Präsentationen"
+        },
+        {
+          "type": "p",
+          "text": "Jede Person mit einem Google-Konto kann Google Docs nutzen. Ein Workspace-Abo brauchst du laut Google nur für einige Zusatzfunktionen. Jedes Google-Konto bietet bis zu 15 GB Speicher, den sich Google Drive, Gmail und Google Fotos teilen. Google Docs läuft im Browser und als App für Android und iOS. Dokumente kannst du laut Google auch ohne Internetverbindung öffnen, erstellen und bearbeiten."
+        },
+        {
+          "type": "p",
+          "text": "So bearbeitest du eine Word-, Excel- oder PowerPoint-Datei direkt in Google:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Lade die Datei in Google Drive hoch.",
+            "Doppelklicke in Google Drive auf die Datei. Sie öffnet sich in Google Docs, Google Tabellen oder Google Präsentationen.",
+            "Bearbeite die Datei. Das Original bleibt laut Google erhalten.",
+            "Zum Weitergeben lädst du sie wieder als .docx, .xlsx oder .pptx herunter."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Grenzen nennt Google selbst: Makros werden nicht unterstützt, eingebettete Diagramme und Videos in Word- und PowerPoint-Dateien werden zu Bildern, SmartArt wird in eine Google-Zeichnung umgewandelt, und verknüpfte Tabellen in Excel-Dateien gehen nicht. Deine Dateien liegen dabei in Googles Cloud."
+        },
+        {
+          "type": "h3",
+          "text": "Pages, Numbers und Keynote"
+        },
+        {
+          "type": "p",
+          "text": "Auf dem Mac sind Apples Office-Apps die einfachste kostenlose Lösung. Laut Apple bleiben Keynote, Pages, Numbers und Freeform für alle kostenlos. Nur Premium-Vorlagen, eine Bild-Bibliothek und KI-Funktionen gehören zum Abo Apple Creator Studio. Die aktuellen Versionen brauchen macOS 15.6 oder neuer. Am Windows-PC nutzt du die Apps im Browser über iCloud.com mit einem Apple Account."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Klicke im Finder bei gedrückter Ctrl-Taste auf die Word-, Excel- oder PowerPoint-Datei.",
+            "Wähle „Öffnen mit“ und dann Pages, Numbers oder Keynote.",
+            "Zum Zurückgeben klickst du in der Symbolleiste auf die Teilen-Taste und dann auf „Exportieren und senden“.",
+            "Wähle „Word“, „Excel“ oder „PowerPoint“ und klicke auf „Sichern“."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Apple weist darauf hin, dass beim Öffnen eine Meldung zu fehlenden Schriften erscheinen oder die Datei anders aussehen kann. Die alten Formate .doc, .xls und .ppt bietet Apple nicht als Exportziel an. Mehr zu den Wegen auf dem Mac steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+        }
+      ]
+    },
+    {
+      "id": "koja-apps",
+      "h2": "Koja Write, Koja Tables und Koja Present: Office-Formate für 49 € einmalig",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kojalytics bietet 13 Apps für macOS und Windows an, drei davon für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband mit Registerkarten, wie du es aus Office kennst, und öffnen und speichern die Microsoft-Formate direkt. Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig."
+        },
+        {
+          "type": "app",
+          "app": "word-koja",
+          "text": "Öffnet und speichert .docx, dazu .odt und .rtf. Mit „Änderungen nachverfolgen“, Kommentaren, Inhaltsverzeichnis, Fußnoten, Zitaten nach APA, MLA, Chicago oder IEEE und Serienbriefen aus CSV-Dateien."
+        },
+        {
+          "type": "p",
+          "text": "Koja Tables nutzt .xlsx als Standardformat und rechnet mit über 500 Funktionen, Pivot-Tabellen und 17 Diagrammtypen. Koja Present öffnet und speichert .pptx, mit Folienmaster, Übergängen wie Morph und einer Referentenansicht mit Notizen."
+        },
+        {
+          "type": "h3",
+          "text": "Was du vorher wissen solltest"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Koja Write hat keine deutsche Rechtschreib- und Grammatikprüfung, nur die deutsche Silbentrennung. Zeilen- und Seitenumbrüche können von Word abweichen. Alte .doc-Dateien öffnest du, speicherst sie aber als .docx.",
+            "In Koja Tables schreibst du Formeln mit englischen Funktionsnamen, also SUM statt SUMME. VBA-Makros laufen nicht, und bei Diagrammen können Typ und Optionen beim Speichern verloren gehen.",
+            "Koja Present hat eine englische Oberfläche und druckt nicht. Alte .ppt-Dateien und .odp öffnet es nicht.",
+            "Cloud-Speicher und gemeinsames Bearbeiten in Echtzeit gibt es nicht. Die Apps laufen auf macOS und Windows, nicht auf dem iPad."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Die Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du kostenlos. Du kannst alle 13 Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Alle Details stehen auf der [Preisseite](/software#preise)."
+        }
+      ]
+    },
+    {
+      "id": "kostenvergleich",
+      "h2": "Kostenvergleich über 3 und 5 Jahre",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Tabelle rechnet mit den heutigen regulären Preisen. Aktionspreise und mögliche Preiserhöhungen sind nicht berücksichtigt."
+        },
+        {
+          "type": "table",
+          "head": ["Option", "Preis", "Nach 3 Jahren", "Nach 5 Jahren", "Nutzer und Geräte"],
+          "rows": [
+            ["Microsoft 365 Single (jährlich)", "99 € pro Jahr", "297 €", "495 €", "1 Person, bis zu 5 Geräte gleichzeitig"],
+            ["Microsoft 365 Single (monatlich)", "10 € pro Monat", "360 €", "600 €", "1 Person, bis zu 5 Geräte gleichzeitig"],
+            ["Microsoft 365 Family (jährlich)", "129 € pro Jahr", "387 €", "645 €", "bis zu 6 Personen"],
+            ["Office Home 2024", "149 € einmalig", "149 €", "149 € plus Nachfolger*", "1 PC oder Mac"],
+            ["Office Home & Business 2024", "299 € einmalig", "299 €", "299 € plus Nachfolger*", "1 PC oder Mac"],
+            ["Koja-Apps (monatlich)", "19,99 € pro Monat", "719,64 €", "1.199,40 €", "bis zu 3 Geräte"],
+            ["Koja-Apps (dauerhafte Lizenz)", "49 € einmalig", "49 €", "49 €", "bis zu 3 Geräte"],
+            ["LibreOffice, ONLYOFFICE, Google Docs, iWork, Microsoft 365 für das Web", "kostenlos", "0 €", "0 €", "je nach Angebot"]
+          ],
+          "caption": "* Office 2024 bekommt nur bis 10. Oktober 2029 Updates. Preise inkl. MwSt. laut Hersteller. Stand: 10. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Über mehrere Jahre sind Einmalkäufe deutlich günstiger als ein Abo. Microsoft 365 lohnt sich vor allem, wenn du den Cloud-Speicher nutzt, auf vielen Geräten arbeitest oder das Abo mit der Familie teilst. Das Koja-Monatsabo passt, wenn du nur ein paar Monate eine Lösung brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger."
+        }
+      ]
+    },
+    {
+      "id": "wechsel-ohne-aerger",
+      "h2": "So wechselst du ohne Ärger",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Egal, welche Alternative du wählst: Mit diesen Schritten merkst du früh, ob sie zu deinen Dateien passt."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Such dir drei bis fünf typische Dateien aus, etwa einen Brief, ein langes Dokument mit Inhaltsverzeichnis, eine Tabelle mit Formeln und eine Präsentation.",
+            "Arbeite mit Kopien, nicht mit den Originalen.",
+            "Öffne die Kopien in der Alternative und vergleiche Seitenumbrüche, Schriften, Tabellen und Diagramme.",
+            "Speichere wieder als .docx, .xlsx oder .pptx und öffne die Datei dort, wo sie später gebraucht wird, zum Beispiel beim Kunden oder in der Schule.",
+            "Prüf, ob deine Dateien Makros enthalten. VBA-Makros laufen in LibreOffice, Google Docs und den Koja-Apps nicht oder nur teilweise.",
+            "Kündige ein laufendes Microsoft-365-Abo erst, wenn der Test geklappt hat."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Schick wichtige Dokumente im Zweifel zusätzlich als PDF mit. So sieht der Empfänger das Layout genau so, wie du es gestaltet hast, auch wenn sein Programm Umbrüche anders setzt."
+        }
+      ]
+    },
+    {
+      "id": "welche-passt",
+      "h2": "Welche Alternative passt zu wem?",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Du willst nichts bezahlen und offline arbeiten: LibreOffice oder ONLYOFFICE Desktop Editors, auf Windows, Mac und Linux.",
+            "Du arbeitest viel mit anderen zusammen und hast nichts gegen die Cloud: Google Docs oder Microsoft 365 für das Web.",
+            "Du hast einen Mac und schreibst vor allem eigene Dokumente: Pages, Numbers und Keynote sind schon da.",
+            "Kunden, Schule oder Arbeitgeber erwarten echtes Word und Excel: Office Home 2024 für 149 € einmalig, mit Outlook Office Home & Business 2024 für 299 €.",
+            "Du willst ein vertrautes Menüband, Office-Formate und neben Text, Tabellen und Folien weitere Apps für PDF, Fotos oder Video: Teste Koja Write, Koja Tables und Koja Present 3 Tage kostenlos mit deinen eigenen Dateien."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Für die einzelnen Programme gibt es eigene Ratgeber: [Word-Alternative für Mac](/ratgeber/word-alternative-mac-ohne-abo), [Excel-Alternative für Mac](/ratgeber/excel-alternative-mac-ohne-abo) und [PowerPoint-Alternative ohne Abo](/ratgeber/powerpoint-alternative-ohne-abo)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es eine kostenlose Alternative zu Microsoft Office?",
+      "a": "Ja, sogar mehrere. LibreOffice und ONLYOFFICE Desktop Editors sind kostenlose Programme für Windows, macOS und Linux. Im Browser nutzt du Google Docs mit einem Google-Konto oder Word, Excel und PowerPoint kostenlos über Microsoft 365 für das Web. Auf dem Mac sind Pages, Numbers und Keynote kostenlos."
+    },
+    {
+      "q": "Kann ich mit LibreOffice Word-Dateien öffnen und speichern?",
+      "a": "Ja. Laut LibreOffice-Hilfe laden und speichern aktuelle Versionen .docx, .xlsx und .pptx. Bei komplexen Dokumenten können Layout und Formatierung abweichen, dann musst du nacharbeiten. VBA-Makros lädt LibreOffice, führt sie aber nicht aus."
+    },
+    {
+      "q": "Kann ich Microsoft Office ohne Abo kaufen?",
+      "a": "Ja. Office Home 2024 kostet bei Microsoft 149 € einmalig für einen PC oder Mac, mit Word, Excel, PowerPoint und OneNote. Office Home & Business 2024 mit Outlook kostet 299 €. Beide bekommen bis 10. Oktober 2029 Updates, ein Upgrade auf die nächste Version ist nicht enthalten."
+    },
+    {
+      "q": "Welche Office-Alternative läuft ohne Internet?",
+      "a": "LibreOffice, ONLYOFFICE Desktop Editors, Pages, Numbers, Keynote und die Koja-Apps installierst du und nutzt sie offline. Microsoft 365 für das Web läuft nur im Browser mit Internetverbindung. Google Docs kann Dokumente laut Google auch offline öffnen und bearbeiten."
+    },
+    {
+      "q": "Was kosten Koja Write, Koja Tables und Koja Present?",
+      "a": "Alle drei sind im Koja-Paket mit 13 Apps enthalten. Du kannst es 3 Tage kostenlos testen und zahlst danach 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt auf bis zu 3 Geräten, Mac oder Windows-PC, Updates sind kostenlos."
+    },
+    {
+      "q": "Sehen meine Dateien in einer Alternative genauso aus wie in Office?",
+      "a": "Nicht immer. Alle Alternativen öffnen .docx, .xlsx und .pptx, Layout und Umbrüche können aber abweichen, etwa wenn eine Schrift fehlt. VBA-Makros laufen in vielen Alternativen nicht. Teste deine wichtigsten Dateien mit Kopien und schick wichtige Dokumente im Zweifel zusätzlich als PDF."
+    }
+  ],
+  "apps": ["word-koja", "grid-koja", "deck-koja"],
+  "sources": [
+    { "label": "Microsoft: Alle Microsoft 365-Pläne und -Preise vergleichen", "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products" },
+    { "label": "Microsoft Store: Office Home & Business 2024", "url": "https://www.microsoft.com/de-de/microsoft-365/p/office-home-business-2024/cfq7ttc0pbm7" },
+    { "label": "Microsoft Lifecycle: Office 2024", "url": "https://learn.microsoft.com/de-de/lifecycle/products/office-2024" },
+    { "label": "Microsoft: Kostenlose Microsoft 365 Apps für das Web", "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web" },
+    { "label": "LibreOffice: Über LibreOffice", "url": "https://www.libreoffice.org/discover/libreoffice/" },
+    { "label": "LibreOffice: Systemvoraussetzungen", "url": "https://www.libreoffice.org/get-help/system-requirements/" },
+    { "label": "LibreOffice-Hilfe: Hinweise zur Konvertierung von Microsoft-Office-Dokumenten", "url": "https://help.libreoffice.org/latest/de/text/shared/guide/ms_import_export_limitations.html" },
+    { "label": "ONLYOFFICE: Desktop Editors", "url": "https://www.onlyoffice.com/de/desktop" },
+    { "label": "Google: Google Docs", "url": "https://workspace.google.com/intl/de/products/docs/" },
+    { "label": "Google Docs-Editoren-Hilfe: Mit Office-Dateien arbeiten", "url": "https://support.google.com/docs/answer/6055139?hl=de" },
+    { "label": "Google One-Hilfe: So funktioniert der Google-Speicherplatz", "url": "https://support.google.com/googleone/answer/9312312?hl=de" },
+    { "label": "Apple Support: Pages-, Numbers- und Keynote-Dateien umwandeln", "url": "https://support.apple.com/de-de/105050" },
+    { "label": "Apple: Apple Creator Studio", "url": "https://www.apple.com/de/apple-creator-studio/" }
+  ]
+}
