@@ -7,6 +7,11 @@ import { NextResponse } from 'next/server';
  * customers don't run into GitHub's limit of 60 requests an hour. We ask GitHub instead, each time
  * the CDN's copy of this answer runs out: every 5 minutes with GITHUB_TOKEN (read-only, public
  * repos), every 30 minutes without.
+ *
+ * A Mac asks with `?platform=macos`. Each app's macOS build is published as a GitHub pre-release
+ * right after it is built (free); its Windows build follows only once the owner approves the paid
+ * signature (koja-brand: kojalytics-ask.yml, kojalytics-approve.yml), which makes it the latest
+ * release. So a Mac gets the newest release that has a DMG, everyone else GitHub's latest release.
  */
 
 // Built per request, never at build time (a GitHub hiccup can't fail a deploy). Only the CDN keeps
@@ -37,6 +42,7 @@ const APPS = [
 ];
 
 type GitHubRelease = {
+  draft?: boolean;
   tag_name: string;
   name: string | null;
   published_at: string | null;
@@ -51,11 +57,20 @@ function rfc3339(date: Date): string {
   return date.toISOString().replace(/\.\d{3}Z$/, 'Z');
 }
 
-async function appEntry(app: (typeof APPS)[number]) {
+/** The newest published release with a macOS DMG, pre-release or not; null when there is none. */
+function newestForMac(list: GitHubRelease[]): GitHubRelease | null {
+  const mac = list.filter((r) => !r.draft && r.published_at && r.assets.some((a) => a.name.endsWith('-macos-universal.dmg')));
+  mac.sort((a, b) => (b.published_at ?? '').localeCompare(a.published_at ?? ''));
+  return mac[0] ?? null;
+}
+
+async function appEntry(app: (typeof APPS)[number], mac: boolean) {
   const entry = { name: app.name, repo: app.repo };
+  // The launcher's own releases keep one channel: it updates itself only from a latest release.
+  const forMac = mac && app.id !== 'artcraft-launcher';
   try {
-    // The latest stable release, as the launcher itself asks for it.
-    const res = await fetch(`https://api.github.com/repos/${app.repo}/releases/latest`, {
+    // The latest stable release, as the launcher itself asks for it; a Mac looks at the newest few.
+    const res = await fetch(`https://api.github.com/repos/${app.repo}/releases${forMac ? '?per_page=10' : '/latest'}`, {
       headers: {
         Accept: 'application/vnd.github+json',
         'X-GitHub-Api-Version': '2022-11-28',
@@ -70,7 +85,10 @@ async function appEntry(app: (typeof APPS)[number]) {
       return { ...entry, latest_release: null, app_last_fetched: fetchedAt };
     }
     if (!res.ok) throw new Error(`GitHub answered HTTP ${res.status}`);
-    const r: GitHubRelease = await res.json();
+    const r = forMac ? newestForMac(await res.json()) : ((await res.json()) as GitHubRelease);
+    if (!r) {
+      return { ...entry, latest_release: null, app_last_fetched: fetchedAt };
+    }
     return {
       ...entry,
       latest_release: {
@@ -78,7 +96,8 @@ async function appEntry(app: (typeof APPS)[number]) {
         name: r.name ?? '',
         published_at: r.published_at,
         html_url: r.html_url,
-        prerelease: r.prerelease,
+        // A Mac's pre-release is the release for Macs (it waits only for Windows' signature).
+        prerelease: forMac ? false : r.prerelease,
         notes_markdown: r.body ?? '',
         assets: r.assets.map((a) => ({
           name: a.name,
@@ -97,8 +116,9 @@ async function appEntry(app: (typeof APPS)[number]) {
   }
 }
 
-export async function GET() {
-  const entries = await Promise.all(APPS.map(appEntry));
+export async function GET(request: Request) {
+  const mac = new URL(request.url).searchParams.get('platform') === 'macos';
+  const entries = await Promise.all(APPS.map((app) => appEntry(app, mac)));
   const fetched = entries.flatMap((e) => (e.app_last_fetched ? [e.app_last_fetched] : [])).sort();
   return NextResponse.json(
     {
