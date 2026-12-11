@@ -8,7 +8,7 @@ import { AppName } from "@/components/ui/app-name";
  * The program each Koja app takes the place of (logos in public/brands, as in the ads), in the order of the list:
  * the site's app order (APPS), with Figma and AutoCAD last, after the Adobe programs (owner's choice).
  */
-const SWAP: [slug: string, logo: string, program: string][] = [
+export const SWAP: [slug: string, logo: string, program: string][] = [
   ["word-koja", "word", "Microsoft Word"],
   ["grid-koja", "excel", "Microsoft Excel"],
   ["deck-koja", "ppt", "Microsoft PowerPoint"],
