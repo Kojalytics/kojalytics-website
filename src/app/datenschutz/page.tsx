@@ -146,7 +146,7 @@ export default function DatenschutzPage() {
                 deutsche Version gewechselt bist. Es enthält keine Kennung und dient nur der Anzeige der Website (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO).
               </P>
               <P>
-                Die Apps im Browser (/web) sind ein Test von insgesamt 5 Minuten. Damit das funktioniert, speichern wir
+                Die Apps im Browser (/web) sind ein Test von insgesamt 20 Minuten. Damit das funktioniert, speichern wir
                 ohne Einwilligung zwei technisch erforderliche Einträge: im lokalen Speicher deines Browsers unter dem
                 Schlüssel <code className="font-mono text-[0.92em]">kj-web-used</code> die bereits genutzten Sekunden, und nach Ablauf der
                 Testzeit das Cookie <code className="font-mono text-[0.92em]">kj_wo</code> (zwei Jahre). Es enthält den Zeitpunkt, zu dem
