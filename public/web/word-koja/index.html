@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
   <title>Koja Write</title>
-  <link rel="icon" href="https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-34f1f0cc3a754933.ico" integrity="sha384-7ZHidcWpqzE9AFpDH3gD/MFRPkHy2HDl3OvwBZYML0dEKnFbrQNMDcqkPOj7jq6W"/>
+  <link rel="icon" type="image/png" sizes="96x96" href="/web/word-koja/icon.png">
   
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-eed678d9146b9c8f.js';
+import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-bace388d0cc157c0.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-83623d86007aa8b1_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-93b087d179d1bd0f_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -24,7 +24,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #wordcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       color: #555; font: 14px system-ui, sans-serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-eed678d9146b9c8f.js" crossorigin="anonymous" integrity="sha384-SQXo0Y0kFa/yHk15r4U4t1mh65M8emtUHn9PDAE8jp02Mv7YJPpzWyaN6JuP9tQ3"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-83623d86007aa8b1_bg.wasm" crossorigin="anonymous" integrity="sha384-DEHwDq/Sv3tXsO2ERgzM/2YFMunq0YFyM+b5jHP5JzHLyysnWZjC26qqljw4dnuE" as="fetch" type="application/wasm"><style>
+<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-bace388d0cc157c0.js" crossorigin="anonymous" integrity="sha384-jvGXE3auFLEPfoiyOw4wwAsLooohhgtwDkEkR61Y/ryFQGxiautC4FMIvphb7NUV"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-93b087d179d1bd0f_bg.wasm" crossorigin="anonymous" integrity="sha384-yjngH+gAcEe4pCzgc35EZcb8fplILW0F9wLW4iIidN+2eRCytIPGP98dGUDqb03/" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;
@@ -49,6 +49,12 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #kj-bar .kj-n { display: inline; }
     #kj-bar .kj-buy { gap: 5px; padding: 0 12px; }
   }
+</style><style id="kj-phone">
+  /* Phones: every touch on the canvas goes to the app (pinch, double tap, drag); the page never pans or zooms. */
+  html, body { overscroll-behavior: none; }
+  body > canvas { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  /* Sideways a phone is about 375 pixels high: a lower bar leaves the app more of it. */
+  @media (max-height: 500px) { :root { --kjbar: 36px; } #kj-bar { font-size: 13px; } }
 </style></head>
 <body>
   <div id="kj-bar"><a class="kj-back" href="https://www.kojalytics.com/web">&larr; <span class="kj-w">Alle </span>Apps</a><span class="kj-msg">Gefällt dir <b>Koja Write</b>? Hol dir alle 13 Apps für Mac und Windows: schneller, offline, kein Abo.</span><span class="kj-note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="1"/><path d="M8 21h8M12 17v4"/></svg><span>Am besten am Computer</span></span><a class="kj-buy" rel="nofollow" href="/api/license/checkout?lang=de"><span class="kj-w">Jetzt kaufen &middot;</span><span class="kj-n">Kaufen &middot;</span> 49 €</a></div>

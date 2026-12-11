@@ -4,11 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Koja PDF</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="/web/pdf-koja/icon.png">
     
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-c32326c999199eda.js';
+import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-931c07fb1b810573.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-d97ccc5faf99869e_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-ce4e81ba40656229_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -22,7 +23,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       canvas { width: 100%; height: 100%; display: block; outline: none; }
       @media (prefers-color-scheme: dark) { html, body { background: #19191c; } }
     </style>
-  <link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-c32326c999199eda.js" crossorigin="anonymous" integrity="sha384-i7+NsH5PrmgFwQr73xHTUA6Jo9TGku8lK+tFrO8WNJ4lzh/b+WbR2VCukEX7RAgn"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-d97ccc5faf99869e_bg.wasm" crossorigin="anonymous" integrity="sha384-5/Laiw69SIWmPtRh+yvBSjGVK9nf7n2IJ84jJMXI5+2UQGZoH47tJsBcQryZDDG3" as="fetch" type="application/wasm"><style>
+  <link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-931c07fb1b810573.js" crossorigin="anonymous" integrity="sha384-AI7No8Qt7VraqZJ9yb6kg/2Wk2UHbyxwYJ07bjsn0jz7nTp46gAVf1nfwbBziQAq"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-ce4e81ba40656229_bg.wasm" crossorigin="anonymous" integrity="sha384-dmYF/bPbjnhVgzYzwAO87EZmgx05W7GF43XNDFQeyIWDgRG5cBgZeqaoXWyCq3Wz" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;
@@ -47,6 +48,12 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #kj-bar .kj-n { display: inline; }
     #kj-bar .kj-buy { gap: 5px; padding: 0 12px; }
   }
+</style><style id="kj-phone">
+  /* Phones: every touch on the canvas goes to the app (pinch, double tap, drag); the page never pans or zooms. */
+  html, body { overscroll-behavior: none; }
+  body > canvas { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  /* Sideways a phone is about 375 pixels high: a lower bar leaves the app more of it. */
+  @media (max-height: 500px) { :root { --kjbar: 36px; } #kj-bar { font-size: 13px; } }
 </style></head>
   <body>
   <div id="kj-bar"><a class="kj-back" href="https://www.kojalytics.com/web">&larr; <span class="kj-w">Alle </span>Apps</a><span class="kj-msg">Gefällt dir <b>Koja PDF</b>? Hol dir alle 13 Apps für Mac und Windows: schneller, offline, kein Abo.</span><span class="kj-note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="1"/><path d="M8 21h8M12 17v4"/></svg><span>Am besten am Computer</span></span><a class="kj-buy" rel="nofollow" href="/api/license/checkout?lang=de"><span class="kj-w">Jetzt kaufen &middot;</span><span class="kj-n">Kaufen &middot;</span> 49 €</a></div>
