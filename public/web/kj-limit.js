@@ -16,6 +16,9 @@
   var me = document.currentScript;
   var app = me && me.getAttribute("data-app");
   if (!app) return;
+  // Test copies (Vercel preview deployments, a local server) have no limit, so the apps can be tried
+  // on a phone for as long as it takes. The live site keeps it.
+  if (/\.vercel\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) return;
 
   var LIMIT = 300; // seconds; the same number as WEB_LIMIT_SECONDS in src/lib/web-limit.ts
   var WARN = 60;
