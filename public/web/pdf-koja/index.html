@@ -52,6 +52,8 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   /* Phones: every touch on the canvas goes to the app (pinch, double tap, drag); the page never pans or zooms. */
   html, body { overscroll-behavior: none; }
   body > canvas { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  /* The bar's offset (top) only moves a positioned canvas: without this one the bar would cover the app's top. */
+  body > canvas { position: absolute; left: 0; }
   /* Sideways a phone is about 375 pixels high: a lower bar leaves the app more of it. */
   @media (max-height: 500px) { :root { --kjbar: 36px; } #kj-bar { font-size: 13px; } }
 </style></head>

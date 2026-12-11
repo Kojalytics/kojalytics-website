@@ -11,7 +11,8 @@ working until this page is deployed). The script also
   - links the Koja icon (public/web/<slug>/icon.png, drawn from koja-brand's icons/<id>.svg with --icon) instead of
     the icon the build links;
   - adds the phone rules once (#kj-phone): the canvas takes every touch, so a pinch or a double tap zooms the app
-    and not the page (iOS ignores user-scalable=no), and sideways the bar is lower, so the app keeps the height.
+    and not the page (iOS ignores user-scalable=no), it starts below the bar, and sideways the bar is lower, so the
+    app keeps the height.
 """
 import re
 import subprocess
@@ -22,6 +23,8 @@ PHONE = """<style id="kj-phone">
   /* Phones: every touch on the canvas goes to the app (pinch, double tap, drag); the page never pans or zooms. */
   html, body { overscroll-behavior: none; }
   body > canvas { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  /* The bar's offset (top) only moves a positioned canvas: without this one the bar would cover the app's top. */
+  body > canvas { position: absolute; left: 0; }
   /* Sideways a phone is about 375 pixels high: a lower bar leaves the app more of it. */
   @media (max-height: 500px) { :root { --kjbar: 36px; } #kj-bar { font-size: 13px; } }
 </style>"""
