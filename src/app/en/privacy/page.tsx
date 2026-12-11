@@ -127,11 +127,12 @@ export default async function PrivacyPage() {
             <Section title="3. Consent and storage of your choice">
               <P>
                 On your first visit, we ask you in a banner whether you allow Google Ads, the Meta Pixel, the TikTok
-                Pixel and Microsoft Clarity (sections 4 to 6). Until you have clicked “Allow all cookies”, we do not load any of these
-                services, and they cannot set cookies.
+                Pixel and Microsoft Clarity (sections 4 to 6). Under “Customize” you can also allow statistics (Microsoft
+                Clarity) and marketing (Google Ads, Meta Pixel, TikTok Pixel) separately. Until you have agreed, we do not
+                load any of these services, and they cannot set cookies.
               </P>
               <P>
-                We store your choice (“Allow all cookies” or “Reject optional cookies”) in your browser's local storage
+                We store your choice (all, necessary only, statistics only or marketing only) in your browser's local storage
                 (localStorage) under the key <code className="font-mono text-[0.92em]">kj-consent-v1</code>. This entry is
                 not a cookie, is not transmitted to us and remains stored until you delete it in your browser or change
                 your choice. It is technically necessary so that we do not ask you again every time you open a page
@@ -162,7 +163,7 @@ export default async function PrivacyPage() {
               <P>
                 The legal basis for the services in sections 4 to 6 is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG).
                 It is voluntary. You can withdraw it at any time with effect for the future: click “Cookie settings” in
-                the footer and then “Reject optional cookies”. The page then reloads without these services. Cookies that
+                the footer and then “Necessary cookies only”. The page then reloads without these services. Cookies that
                 the services have already set remain in your browser until they expire; you can delete them in your
                 browser settings. The withdrawal does not affect the lawfulness of the processing carried out before the
                 withdrawal.
