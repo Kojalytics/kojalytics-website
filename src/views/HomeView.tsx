@@ -9,7 +9,7 @@ import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
 import BoxBurst from "@/components/office/BoxBurst";
 import SectionStack from "@/components/instrument/SectionStack";
 import BoxSpinner from "@/components/office/BoxSpinner";
-import ReplaceGrid from "@/components/home/ReplaceGrid";
+import ReplaceGrid, { SWAP } from "@/components/home/ReplaceGrid";
 import AppShowcase from "@/components/home/AppShowcase";
 import TrustBar from "@/components/trust/TrustBar";
 import SaleCountdown from "@/components/offer/SaleCountdown";
@@ -81,7 +81,7 @@ const de = {
   altGuides: "Ratgeber: Alternativen im Vergleich",
   altAll: "Alle Ratgeber",
   replaceLabel: "Das ersetzt du",
-  replaceMeta: "11 Programme · 1 Preis",
+  replaceMeta: (n: number) => `${n} Programme · 1 Preis`,
   replaceTitle: (
     <>
       Jedes Programm hat sein <span className="text-highlight">Koja</span>-Gegenstück.
@@ -210,7 +210,7 @@ const en: typeof de = {
   altGuides: "",
   altAll: "",
   replaceLabel: "What it replaces",
-  replaceMeta: "11 programs · 1 price",
+  replaceMeta: (n: number) => `${n} programs · 1 price`,
   replaceTitle: (
     <>
       Every program has its <span className="text-highlight">Koja</span> counterpart.
@@ -523,7 +523,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
 
           {/* What it replaces: each Adobe / Microsoft program next to its Koja app (the core message of the ads) */}
           <section id="apps" className="rail scroll-mt-12">
-            <SectionBar index={num("replace")} label={t.replaceLabel} meta={t.replaceMeta} />
+            <SectionBar index={num("replace")} label={t.replaceLabel} meta={t.replaceMeta(SWAP.length)} />
             <div className={`py-14 md:py-20 ${pad}`}>
               <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]">{t.replaceTitle}</h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{t.replaceText}</p>
