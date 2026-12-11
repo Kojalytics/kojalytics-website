@@ -1,0 +1,426 @@
+{
+  "slug": "microsoft-365-kuendigen",
+  "navTitle": "Microsoft 365 kündigen",
+  "h1": "Microsoft 365 kündigen: Anleitung, Geld zurück und was mit deinen Dateien passiert",
+  "metaTitle": "Microsoft 365 kündigen: Anleitung, Geld zurück, Fristen",
+  "metaDescription": "So kannst du Microsoft 365 kündigen: Schritt für Schritt im Konto oder ohne Anmeldung, wann es Geld zurück gibt und was danach mit Word und OneDrive passiert.",
+  "primaryKeyword": "microsoft 365 kündigen",
+  "updated": "2026-12-11",
+  "readingMinutes": 11,
+  "intro": [
+    "Microsoft 365 kündigen kannst du in wenigen Minuten online: Melde dich unter account.microsoft.com/services mit dem Microsoft-Konto an, mit dem du das Abo gekauft hast, wähle bei deinem Abo „Abonnement kündigen“ (manchmal „Upgrade oder Kündigen“) und bestätige mit „Ich möchte mein Abonnement nicht“. Hast du das Abo in Deutschland gekauft, geht es laut Microsoft auch ohne Anmeldung über ein eigenes Formular, mit E-Mail-Adresse und Bestellnummer. Innerhalb von 30 Tagen nach dem ersten Kauf bekommst du in den meisten Fällen dein Geld zurück.",
+    "Hier findest du beide Wege Schritt für Schritt, den Unterschied zwischen Kündigen und „Wiederkehrende Abrechnung deaktivieren“, die Regeln für Rückerstattungen und was nach dem Abo-Ende mit Word, Excel, OneDrive und Outlook passiert. Alle Angaben zu Microsoft stammen aus Microsofts Hilfeseiten und Preisseiten, Stand: 11. Dezember 2026. Rechtsberatung ist das nicht."
+  ],
+  "sections": [
+    {
+      "id": "anleitung",
+      "h2": "Microsoft 365 kündigen: Anleitung in 4 Schritten",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hast du Microsoft 365 Single, Family oder Premium direkt bei Microsoft gekauft, kündigst du im Browser über dein Microsoft-Konto. So beschreibt Microsoft den Weg:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne account.microsoft.com/services und melde dich mit demselben Microsoft-Konto an, mit dem du das Abo gekauft hast.",
+            "Wähle bei deinem Microsoft-365-Abo „Abonnement kündigen“. Je nach Abo heißt die Option auch „Upgrade oder Kündigen“, oder du klickst zuerst auf „Verwalten“ und dann auf „Kündigen“.",
+            "Lies den Bereich „Bitte überprüfen“ oben auf der Kündigungsseite. Dort zeigt Microsoft oft günstigere Abos als Alternative an.",
+            "Scrolle nach unten und wähle „Ich möchte mein Abonnement nicht“. „Ich möchte meine Vorteile behalten“ bricht die Kündigung ab."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ob du Geld zurückbekommst, prüft Microsoft laut eigener Aussage automatisch während der Kündigung und zeigt es dir dort an. Gibt es keine Rückerstattung, nutzt du Microsoft 365 in der Regel bis zum Ende des aktuellen Abrechnungszeitraums weiter."
+        },
+        {
+          "type": "p",
+          "text": "Siehst du statt der Kündigungsoption den Link „Wiederkehrende Abrechnung aktivieren“, ist nichts mehr zu tun: Dann läuft dein Abo laut Microsoft bereits am angezeigten Datum aus, und es wird nichts mehr automatisch abgebucht."
+        },
+        {
+          "type": "tip",
+          "text": "Mach vor dem letzten Klick einen Screenshot der Kündigungsseite und bewahre die Bestätigungs-E-Mail auf. Taucht später doch eine Abbuchung auf, hast du einen Beleg."
+        },
+        {
+          "type": "h3",
+          "text": "Kündigung klappt nicht? Die häufigsten Gründe"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Falsches Konto:** Melde dich mit genau dem Microsoft-Konto an, mit dem du gekauft hast. Bei Geschäfts-, Schul- oder Uni-Konten ist die IT deiner Organisation zuständig.",
+            "**Gekauft bei Apple, Google oder einem Händler:** Dann kündigst du dort, siehe oben.",
+            "**Offene Zahlung:** Ist eine Zahlung fällig, kannst du laut Microsoft erst kündigen, wenn der überfällige Betrag bezahlt ist. Prüfe auch, ob deine Karte abgelaufen ist.",
+            "**Zu spät gekündigt:** Laut Microsoft muss die Kündigung mehr als 2 Tage vor dem Abrechnungsdatum erfolgen. Sonst kann die nächste Zahlung noch abgebucht werden. Prüf dann, ob die 30-Tage-Regel für eine Erstattung greift.",
+            "**Schon gekündigt:** Steht bei deinem Abo „Wiederkehrende Abrechnung aktivieren“, läuft es bereits aus."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Hilft nichts davon, nutzt du den geführten Support über „Microsoft-Support kontaktieren“ oder, für Käufe in Deutschland, das Kündigungsformular ohne Anmeldung."
+        }
+      ]
+    },
+    {
+      "id": "ohne-anmeldung",
+      "h2": "Ohne Anmeldung kündigen: das Formular für Käufe in Deutschland",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kommst du nicht in dein Microsoft-Konto oder willst dich nicht anmelden? Für Abos, die in Deutschland gekauft wurden, bietet Microsoft ein eigenes Kündigungsformular an, erreichbar über aka.ms/germancancel. Laut Microsoft brauchst du dafür keine Anmeldung, nur ein paar Angaben:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne aka.ms/germancancel im Browser.",
+            "Gib die E-Mail-Adresse deines Microsoft-Kontos und die Bestellnummer des Abos ein. Die Bestellnummer steht in der E-Mail, mit der Microsoft den Kauf oder die letzte Verlängerung bestätigt hat.",
+            "Optional: Trag eine weitere E-Mail-Adresse ein, wähle den Kündigungsgrund (zum Beispiel „ordentliche Kündigung“) und den Zeitpunkt, zu dem das Abo enden soll.",
+            "Bestätige die Sicherheitsabfrage und schick die Kündigung ab."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Je nachdem, wozu du berechtigt bist, endet das Abo sofort oder zum nächsten Verlängerungsdatum. Ist der gewünschte Termin nicht möglich, kündigt Microsoft laut Formular zum nächstmöglichen Zeitpunkt."
+        }
+      ]
+    },
+    {
+      "id": "kuendigen-oder-abrechnung",
+      "h2": "Kündigen oder wiederkehrende Abrechnung deaktivieren?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Im Microsoft-Konto gibt es zwei Wege, ein Abo zu beenden. Sie wirken unterschiedlich:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Weg",
+            "Was passiert laut Microsoft",
+            "Passt, wenn"
+          ],
+          "rows": [
+            [
+              "Abonnement kündigen",
+              "das Abo wird beendet. Ob es Geld zurück gibt, zeigt Microsoft während der Kündigung an. Ohne Rückerstattung läuft der Zugriff in der Regel bis zum Ende des Abrechnungszeitraums.",
+              "du gerade erst gekauft hast oder eine Rückerstattung möglich sein könnte"
+            ],
+            [
+              "Wiederkehrende Abrechnung deaktivieren",
+              "keine weiteren Rechnungen. Du und alle, mit denen du das Abo teilst, nutzen es bis zum Ablaufdatum normal weiter.",
+              "du bezahlte Monate oder das bezahlte Jahr noch ausnutzen willst"
+            ]
+          ],
+          "caption": "Quelle: Microsoft-Support, Stand: 11. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "So schaltest du die wiederkehrende Abrechnung ab: Melde dich unter account.microsoft.com/services an, wähle bei deinem Abo „Verwalten“, dann „Wiederkehrende Abrechnung deaktivieren“, lies die Details und wähle unten „Ich möchte mein Abonnement nicht“. Fehlt der Link „Verwalten“, bist du laut Microsoft womöglich mit dem falschen Konto angemeldet."
+        },
+        {
+          "type": "p",
+          "text": "Ändern kannst du deine Entscheidung später noch: Mit „Wiederkehrende Abrechnung aktivieren“ verlängert sich das Abo wieder automatisch, monatlich oder jährlich je nach Plan."
+        }
+      ]
+    },
+    {
+      "id": "geld-zurueck",
+      "h2": "Geld zurück: die 30-Tage-Regel und anteilige Erstattung",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Laut Microsofts Rückerstattungsrichtlinie gibt es bei Abos, die direkt bei Microsoft gekauft wurden, zwei Fälle mit Geld zurück:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Neues Abo:** In den meisten Fällen bekommst du eine Rückerstattung, wenn du innerhalb von 30 Tagen nach dem ersten Kauf kündigst oder vor dem ersten wiederkehrenden Abrechnungsdatum, je nachdem, was früher eintritt.",
+            "**Gerade verlängert:** Kündigst du innerhalb von 30 Tagen nach einer Verlängerungszahlung, hast du Anspruch auf Erstattung dieser letzten Zahlung. Das geht laut Microsoft nur einmal pro Microsoft-Konto und Abo-Produkt."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Für Deutschland nennt Microsoft auf einer weiteren Hilfeseite zusätzlich eine anteilige Erstattung: Bei Abos, die länger als einen Monat laufen, nach dem 1. März 2022 gekauft wurden und sich verlängert haben, kann der Verlängerungszeitraum anteilig erstattet werden. Monats-Abos und der erste Kauf vor der Verlängerung sind davon ausgenommen. In der Tabelle der Rückerstattungsrichtlinie taucht Deutschland dagegen nicht auf. Verbindlich ist, was Microsoft dir während der Kündigung anzeigt."
+        },
+        {
+          "type": "p",
+          "text": "Ausgenommen sind laut Microsoft vorausbezahlte Abo-Codes aus dem Handel, etwa eine Microsoft-365-Karte aus dem Elektronikmarkt. Hier gelten die Rückgabebedingungen des Händlers. Deine Rechte nach geltendem Recht bleiben laut Microsoft von der Richtlinie unberührt."
+        },
+        {
+          "type": "tip",
+          "text": "Gerade eine Jahresverlängerung über 99 € oder 129 € abgebucht, die du nicht wolltest? Dann kündige sofort und nicht erst kurz vor Ablauf. Die 30 Tage zählen ab der Zahlung."
+        }
+      ]
+    },
+    {
+      "id": "kosten",
+      "h2": "Was Microsoft 365 kostet und was die Kündigung spart",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bevor du kündigst, lohnt ein Blick auf die Preise. Vielleicht reicht ein günstigeres Abo, eine Einmal-Lizenz oder eine kostenlose Lösung:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Option",
+            "Preis",
+            "Für wen",
+            "Gut zu wissen"
+          ],
+          "rows": [
+            [
+              "Microsoft 365 Single",
+              "99 € pro Jahr oder 10 € pro Monat",
+              "1 Person",
+              "1 TB OneDrive"
+            ],
+            [
+              "Microsoft 365 Family",
+              "129 € pro Jahr oder 13 € pro Monat",
+              "1 bis 6 Personen",
+              "bis zu 2 TB geteilter OneDrive-Speicher"
+            ],
+            [
+              "Microsoft 365 Premium",
+              "219 € pro Jahr oder 22 € pro Monat",
+              "1 bis 6 Personen",
+              "mehr KI-Funktionen, 2 TB OneDrive"
+            ],
+            [
+              "Office Home 2024",
+              "149 € einmalig",
+              "1 PC oder Mac",
+              "Word, Excel, PowerPoint, OneNote; Support bis 10. Oktober 2029"
+            ],
+            [
+              "Microsoft 365 für das Web",
+              "kostenlos mit Microsoft-Konto",
+              "Browser",
+              "Word, Excel, PowerPoint online, 5 GB OneDrive"
+            ],
+            [
+              "Koja Write, Koja Tables, Koja Present",
+              "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps",
+              "bis zu 3 Geräte, Mac oder Windows-PC",
+              "öffnet und speichert .docx, .xlsx, .pptx, aber nicht jede Office-Funktion"
+            ]
+          ],
+          "caption": "Regulärpreise inkl. MwSt. laut Hersteller. Microsoft wirbt zeitweise mit Rabatt auf den ersten Abrechnungszeitraum. Stand: 11. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Zum Vergleich über drei Jahre: Microsoft 365 Single im Jahres-Abo kostet 297 €, Family 387 €. Brauchst du OneDrive-Speicher, Outlook-Vorteile oder Copilot nicht und schreibst nur ab und zu Briefe oder Tabellen, sind eine Einmal-Lizenz oder die kostenlosen Wege weiter unten eine Überlegung wert."
+        }
+      ]
+    },
+    {
+      "id": "apple-google-haendler",
+      "h2": "Über Apple, Google oder einen Händler gekauft: dort kündigen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hast du Microsoft 365 im App Store oder bei Google Play abgeschlossen, kündigst du nicht im Microsoft-Konto. Für Kündigung und Rückerstattung verweist Microsoft dann auf Apple bzw. Google. Bei Käufen über einen Händler wie Amazon wendest du dich laut Microsoft direkt an diesen."
+        },
+        {
+          "type": "p",
+          "text": "**Am Mac (App Store):**"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne den App Store und klicke unten in der Seitenleiste auf deinen Namen.",
+            "Klicke auf der folgenden Seite erneut auf deinen Namen und melde dich bei Bedarf mit deinem Apple Account an.",
+            "Klicke auf „Abonnements“ und wähle Microsoft 365 aus.",
+            "Klicke auf „Abo kündigen“. Fehlt die Taste oder steht ein Ablaufhinweis in roter Schrift da, ist das Abo laut Apple schon gekündigt."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Am iPhone oder iPad:** Öffne die Einstellungen, tippe auf deinen Namen, dann auf „Abonnements“, wähle das Abo und tippe auf „Abo kündigen“. Findest du es nicht, such laut Apple in deinen E-Mails nach „Beleg von Apple“ und prüfe, welcher Apple Account darauf steht."
+        }
+      ]
+    },
+    {
+      "id": "nach-der-kuendigung",
+      "h2": "Was nach der Kündigung mit Word, OneDrive und Outlook passiert",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Läuft das Abo ab, wird dein Konto wieder ein kostenloses Microsoft-Konto. Laut Microsoft verlierst du dabei keine Daten, aber den Großteil der Abo-Funktionen. Im Einzelnen:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Bereich",
+            "Nach dem Abo-Ende laut Microsoft"
+          ],
+          "rows": [
+            [
+              "Word, Excel, PowerPoint, Outlook",
+              "bleiben installiert. Du kannst Dateien öffnen, anzeigen und in der Regel drucken, aber keine neuen erstellen, nichts bearbeiten und keine Änderungen speichern (eingeschränkte Funktionalität)."
+            ],
+            [
+              "OneDrive",
+              "Dateien bleiben, der Speicher sinkt auf 5 GB. Liegst du darüber, kannst du nichts Neues hochladen, bearbeiten oder synchronisieren. Nach drei Monaten über dem Limit wird OneDrive gesperrt, nach sechs Monaten kann Microsoft OneDrive samt Dateien löschen."
+            ],
+            [
+              "Outlook.com",
+              "das Postfach bleibt aktiv. Überschreitest du das kostenlose Speicherkontingent, kannst du keine E-Mails mehr senden oder empfangen."
+            ],
+            [
+              "Family-Mitglieder",
+              "verlieren ebenfalls die Desktop-Apps und den zusätzlichen Speicher. Ihre Dateien bleiben erhalten."
+            ],
+            [
+              "Office im Web",
+              "Word, Excel und PowerPoint im Browser bleiben mit einem Microsoft-Konto kostenlos nutzbar."
+            ]
+          ],
+          "caption": "Quelle: Microsoft-Support „Was geschieht, wenn Ihr Microsoft 365-Abonnement abläuft?“, Stand: 11. Dezember 2026."
+        },
+        {
+          "type": "h3",
+          "text": "Vor der Kündigung: diese Checkliste spart Ärger"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**OneDrive aufräumen:** Prüfe, wie viel Speicher du belegst. Lade alles herunter, was über 5 GB hinausgeht, oder lösche, was du nicht brauchst. Denk auch an Fotos aus „Eigene Aufnahmen“.",
+            "**Outlook-Postfach prüfen:** Große Anhänge zählen zum Speicher. Sichere wichtige Mails und lösche große Anhänge, damit du weiter E-Mails empfangen kannst.",
+            "**Family-Mitglieder informieren:** Ihr Speicher sinkt mit deiner Kündigung ebenfalls. Sie sollten ihre Dateien rechtzeitig sichern.",
+            "**Wichtige Dokumente als PDF sichern:** Nach dem Abo-Ende kannst du Office-Dateien in den Desktop-Apps nur noch ansehen. Ein PDF liest jedes Gerät."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ohne-abo-weiterarbeiten",
+      "h2": "Ohne Abo weiterarbeiten: kostenlose Wege und Koja",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Deine .docx-, .xlsx- und .pptx-Dateien kannst du auch nach der Kündigung weiter bearbeiten. Kostenlos geht das so:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Microsoft 365 für das Web:** Word, Excel und PowerPoint im Browser, kostenlos mit Microsoft-Konto und 5 GB OneDrive. Du brauchst eine Internetverbindung.",
+            "**LibreOffice:** kostenloses Office-Paket für Windows, macOS und Linux, das .docx, .xlsx und .pptx öffnet und speichert. Bei komplexen Dateien musst du oft nacharbeiten.",
+            "**Pages, Numbers und Keynote:** auf dem Mac kostenlos dabei. Sie öffnen Office-Dateien und exportieren dorthin, Schriften und Layout können aber abweichen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Eine weitere Option sind unsere Koja-Apps. Wir bieten sie selbst an, deshalb ganz offen: Koja Write, Koja Tables und Koja Present öffnen und speichern Word-, Excel- und PowerPoint-Dateien. Layout und Umbrüche können abweichen, VBA-Makros laufen nicht. Eine deutsche Rechtschreib- und Grammatikprüfung hat Koja Write nicht, und Koja Present hat keine deutsche Oberfläche."
+        },
+        {
+          "type": "app",
+          "app": "word-koja",
+          "text": "Öffnet und speichert .docx, dazu .odt und .rtf, und exportiert PDFs mit markierbarem Text. Mit „Änderungen nachverfolgen“, Kommentaren, Inhaltsverzeichnis, Fußnoten, Zitaten nach APA, MLA, Chicago oder IEEE und Serienbriefen aus CSV-Dateien."
+        },
+        {
+          "type": "p",
+          "text": "Für Tabellen gibt es [Koja Tables](/software/grid-koja): Es liest und schreibt .xlsx, mit über 500 Funktionen, Pivot-Tabellen und 17 Diagrammtypen. Sehr große Arbeitsmappen öffnen nicht, und Diagramme können beim Speichern Typ und Optionen verlieren. Für Präsentationen gibt es [Koja Present](/software/deck-koja): Es öffnet und speichert .pptx, mit Übergängen wie Morph und einer Referentenansicht. Alte .ppt-Dateien öffnet es nicht."
+        },
+        {
+          "type": "p",
+          "text": "Alle 13 Koja-Apps lädst du kostenlos über den Kojalytics Launcher und testest sie 3 Tage lang gratis. Danach kosten sie zusammen 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC), ohne Konto, Updates sind kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+        },
+        {
+          "type": "p",
+          "text": "Teste jede Alternative am besten, solange dein Microsoft-365-Abo noch läuft, und vergleiche deine wichtigsten Dateien in beiden Programmen. Mehr dazu in den Ratgebern [Alternative zu Microsoft Office](/ratgeber/microsoft-office-alternative) und [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie kann ich Microsoft 365 kündigen?",
+      "a": "Melde dich unter account.microsoft.com/services mit dem Konto an, mit dem du gekauft hast, wähle bei deinem Abo „Abonnement kündigen“ und bestätige mit „Ich möchte mein Abonnement nicht“. Für Käufe in Deutschland gibt es zusätzlich ein Formular ohne Anmeldung unter aka.ms/germancancel, dafür brauchst du E-Mail-Adresse und Bestellnummer."
+    },
+    {
+      "q": "Bekomme ich Geld zurück, wenn ich Microsoft 365 kündige?",
+      "a": "Oft ja. Laut Microsoft gibt es in den meisten Fällen eine Rückerstattung, wenn du innerhalb von 30 Tagen nach dem ersten Kauf kündigst. Nach einer Verlängerung kannst du die letzte Zahlung zurückbekommen, wenn du innerhalb von 30 Tagen kündigst, einmal pro Konto und Produkt. Ob du berechtigt bist, zeigt Microsoft während der Kündigung an."
+    },
+    {
+      "q": "Kann ich Word und Excel nach der Kündigung noch benutzen?",
+      "a": "Nur eingeschränkt. Die Apps bleiben installiert, du kannst Dateien öffnen, ansehen und in der Regel drucken, aber nicht bearbeiten oder neue erstellen. Kostenlos weiter bearbeiten kannst du sie mit Word und Excel im Browser über ein Microsoft-Konto oder mit anderen Programmen wie LibreOffice."
+    },
+    {
+      "q": "Was passiert mit meinen Dateien auf OneDrive?",
+      "a": "Sie bleiben erhalten, der Speicher sinkt aber auf 5 GB. Liegst du darüber, kannst du nichts mehr hochladen oder synchronisieren. Nach drei Monaten über dem Limit wird OneDrive gesperrt, nach sechs Monaten kann Microsoft es samt Dateien löschen. Lade wichtige Dateien deshalb vor der Kündigung herunter."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Kündigen und wiederkehrender Abrechnung deaktivieren?",
+      "a": "Mit „Wiederkehrende Abrechnung deaktivieren“ zahlst du nichts mehr, nutzt das Abo aber bis zum Ablaufdatum normal weiter. Mit „Abonnement kündigen“ beendest du das Abo, und Microsoft prüft dabei, ob du Geld zurückbekommst. Ohne Rückerstattung läuft der Zugriff in der Regel bis zum Ende des Abrechnungszeitraums."
+    },
+    {
+      "q": "Warum wurde nach der Kündigung trotzdem Geld abgebucht?",
+      "a": "Laut Microsoft muss die Kündigung mehr als 2 Tage vor dem Abrechnungsdatum erfolgen. Hast du später gekündigt, kann die nächste Zahlung noch durchgehen. Möglich ist auch, dass ein zweites Microsoft-Konto das Abo hat. Prüfe die Zahlungen im Microsoft-Konto und kündige innerhalb von 30 Tagen nach der Zahlung, um die 30-Tage-Erstattung zu nutzen."
+    }
+  ],
+  "apps": [
+    "word-koja",
+    "grid-koja",
+    "deck-koja"
+  ],
+  "sources": [
+    {
+      "label": "Microsoft-Support: Kündigen eines Microsoft 365-Abonnements",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription"
+    },
+    {
+      "label": "Microsoft-Support: Kündigen Sie Ihr Microsoft-Abonnement",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/subscriptions/cancel-your-microsoft-subscription"
+    },
+    {
+      "label": "Microsoft: Kündigung eines in Deutschland erworbenen Abonnements ohne Anmeldung",
+      "url": "https://aka.ms/germancancel"
+    },
+    {
+      "label": "Microsoft-Support: Rückerstattungsrichtlinie für Microsoft-Abonnements",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/subscriptions/microsoft-subscription-refund-policy"
+    },
+    {
+      "label": "Microsoft-Support: Länder mit anteiligen Rückerstattungen für Microsoft-Abonnements",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/subscriptions/countries-with-prorated-refunds-for-microsoft-subscriptions"
+    },
+    {
+      "label": "Microsoft-Support: Wiederkehrende Abrechnung aktivieren oder deaktivieren",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/subscriptions/turn-recurring-billing-on-or-off-for-a-microsoft-subscription"
+    },
+    {
+      "label": "Microsoft-Support: Ihr Microsoft-Abonnement kann nicht gekündigt werden",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/subscriptions/unable-to-cancel-your-microsoft-subscription"
+    },
+    {
+      "label": "Microsoft-Support: Was geschieht, wenn Ihr Microsoft 365-Abonnement abläuft?",
+      "url": "https://support.microsoft.com/de-de/accounts-billing/subscriptions/what-happens-when-my-microsoft-365-subscription-expires"
+    },
+    {
+      "label": "Microsoft: Alle Microsoft 365-Pläne und -Preise vergleichen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+      "label": "Microsoft Lifecycle: Office 2024",
+      "url": "https://learn.microsoft.com/de-de/lifecycle/products/office-2024"
+    },
+    {
+      "label": "Microsoft: Kostenlose Microsoft 365 Apps für das Web",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web"
+    },
+    {
+      "label": "Apple Support: Ein Abonnement von Apple kündigen",
+      "url": "https://support.apple.com/de-de/118428"
+    },
+    {
+      "label": "LibreOffice: Über LibreOffice",
+      "url": "https://www.libreoffice.org/discover/libreoffice/"
+    },
+    {
+      "label": "Apple Support: Pages-, Numbers- und Keynote-Dateien umwandeln",
+      "url": "https://support.apple.com/de-de/105050"
+    }
+  ]
+}
