@@ -1,7 +1,7 @@
 import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
 /**
- * The browser versions of the apps (/web/<app>) are a short test: five minutes per visitor, all apps together, then
+ * The browser versions of the apps (/web/<app>) are a short test: twenty minutes per visitor, all apps together, then
  * the page locks and a window offers the 3-day trial on the computer or the purchase (public/web/kj-limit.js, which
  * repeats WEB_LIMIT_SECONDS; its bar counts the time down from the first second).
  *
@@ -12,7 +12,7 @@ import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
  *
  * What visitors do there is counted without any identifier in their browser (table koja_web_events, /admin/web).
  */
-export const WEB_LIMIT_SECONDS = 300;
+export const WEB_LIMIT_SECONDS = 1200;
 /** The offer price in the smallest unit, the same number in euros and US dollars. */
 export const WEB_OFFER_CENTS = 4495;
 /** How long the offer stays open once it was shown. */

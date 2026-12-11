@@ -47,7 +47,7 @@ export default function AdminWeb() {
     ? [
         { label: "Nutzer", value: num(t.visitors), note: "pro Tag gezählt" },
         { label: "App-Starts", value: num(t.starts), note: `Ø ${minutes(t.seconds, t.starts)} je Start` },
-        { label: "5 Minuten erreicht", value: num(t.limit), note: t.starts ? `${Math.round((t.limit / Math.max(1, t.visitors)) * 100)} % der Nutzer` : "" },
+        { label: "20 Minuten erreicht", value: num(t.limit), note: t.starts ? `${Math.round((t.limit / Math.max(1, t.visitors)) * 100)} % der Nutzer` : "" },
         { label: "Testversion", value: num(t.trial), note: "Klicks im Fenster" },
         { label: "Kauf-Klick Angebot", value: num(t.buyOffer), note: `von ${num(t.offer)} gezeigten` },
         { label: "Kauf-Klick normal", value: num(t.buy), note: `${num(t.decline)} × Angebot abgelehnt` },
@@ -95,7 +95,7 @@ export default function AdminWeb() {
             <table className="w-full min-w-[720px] border-collapse text-[15px]">
               <thead>
                 <tr className="border-b border-border bg-surface">
-                  {["Tag", "Nutzer", "Starts", "Ø Nutzung", "5 min erreicht", "Testversion", "Angebot gezeigt", "Kauf Angebot", "Kauf normal"].map((h) => (
+                  {["Tag", "Nutzer", "Starts", "Ø Nutzung", "20 min erreicht", "Testversion", "Angebot gezeigt", "Kauf Angebot", "Kauf normal"].map((h) => (
                     <th key={h} className={th} scope="col">
                       {h}
                     </th>
@@ -150,7 +150,7 @@ export default function AdminWeb() {
           )}
 
           <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted">
-            Nutzer werden pro Tag gezählt, ohne Cookie: Wer an zwei Tagen kommt, zählt in der Summe zweimal. Die Kauf-Zahlen sind Klicks auf die Knöpfe im Fenster nach den 5 Minuten, keine abgeschlossenen
+            Nutzer werden pro Tag gezählt, ohne Cookie: Wer an zwei Tagen kommt, zählt in der Summe zweimal. Die Kauf-Zahlen sind Klicks auf die Knöpfe im Fenster nach den 20 Minuten, keine abgeschlossenen
             Käufe. Käufe zum Angebotspreis erkennst du in Stripe am Betrag 44,95 und am Vermerk koja_offer.
           </p>
         </>
