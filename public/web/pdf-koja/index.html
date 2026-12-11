@@ -7,9 +7,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/pdf-koja/icon.png">
     
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-931c07fb1b810573.js';
+import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-a5547d76f6c47f56.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-ce4e81ba40656229_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-db74da3ad229f546_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -23,7 +23,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       canvas { width: 100%; height: 100%; display: block; outline: none; }
       @media (prefers-color-scheme: dark) { html, body { background: #19191c; } }
     </style>
-  <link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-931c07fb1b810573.js" crossorigin="anonymous" integrity="sha384-AI7No8Qt7VraqZJ9yb6kg/2Wk2UHbyxwYJ07bjsn0jz7nTp46gAVf1nfwbBziQAq"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-ce4e81ba40656229_bg.wasm" crossorigin="anonymous" integrity="sha384-dmYF/bPbjnhVgzYzwAO87EZmgx05W7GF43XNDFQeyIWDgRG5cBgZeqaoXWyCq3Wz" as="fetch" type="application/wasm"><style>
+  <link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-a5547d76f6c47f56.js" crossorigin="anonymous" integrity="sha384-q9W8xZXCZFkks/B2ybzY6Tcnw7ZKCGzGynRVpNlFgMCoDPq2qSFUbNocESjLDypk"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-db74da3ad229f546_bg.wasm" crossorigin="anonymous" integrity="sha384-wtQj6HZG0vW04lzr5hHjPNuw25IKfAHhY44OKNWvy/TQOF3WP1jPLKlVydepe5yU" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;
@@ -56,7 +56,20 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   body > canvas { position: absolute; left: 0; }
   /* Sideways a phone is about 375 pixels high: a lower bar leaves the app more of it. */
   @media (max-height: 500px) { :root { --kjbar: 36px; } #kj-bar { font-size: 13px; } }
-</style></head>
+  /* While the on-screen keyboard is up, the app gets only the screen above it (--kjvh, set below). */
+  body > canvas { height: calc(var(--kjvh, 100%) - var(--kjbar)) !important; }
+</style>
+<script id="kj-kbd">
+  // A phone's keyboard covers the page instead of making it smaller: give the app the part above it.
+  (function () {
+    var vv = window.visualViewport, root = document.documentElement;
+    if (!vv) return;
+    vv.addEventListener('resize', function () {
+      if (vv.scale < 1.05 && innerHeight - vv.height > 120) root.style.setProperty('--kjvh', vv.height + 'px');
+      else root.style.removeProperty('--kjvh');
+    });
+  })();
+</script></head>
   <body>
   <div id="kj-bar"><a class="kj-back" href="https://www.kojalytics.com/web">&larr; <span class="kj-w">Alle </span>Apps</a><span class="kj-msg">Gefällt dir <b>Koja PDF</b>? Hol dir alle 13 Apps für Mac und Windows: schneller, offline, kein Abo.</span><span class="kj-note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="1"/><path d="M8 21h8M12 17v4"/></svg><span>Am besten am Computer</span></span><a class="kj-buy" rel="nofollow" href="/api/license/checkout?lang=de"><span class="kj-w">Jetzt kaufen &middot;</span><span class="kj-n">Kaufen &middot;</span> 49 €</a></div>
   <script id="kj-lang">(function(){var q=location.search,en=/[?&]lang=en\b/.test(q)||(!/[?&]lang=de\b/.test(q)&&!/^de/i.test(navigator.language||""));var p=en?"$49":"49&nbsp;&euro;";var b=document.getElementById("kj-bar"),k=b.querySelector(".kj-buy");if(!en){k.innerHTML="<span class=\"kj-w\">Jetzt kaufen &middot;</span><span class=\"kj-n\">Kaufen &middot;</span> "+p;return}document.documentElement.lang="en";b.querySelector(".kj-back").href="https://www.kojalytics.com/en/web";b.querySelector(".kj-back").innerHTML="&larr; <span class=\"kj-w\">All apps</span><span class=\"kj-n\">Apps</span>";b.querySelector(".kj-note span").innerHTML="Best on a computer";b.querySelector(".kj-msg").innerHTML="Like <b>Koja PDF</b>? Get all 13 apps for Mac and Windows: faster, offline, no subscription.";k.href="/api/license/checkout?lang=en";k.innerHTML="<span class=\"kj-w\">Buy now &middot;</span><span class=\"kj-n\">Buy &middot;</span> "+p})()</script>

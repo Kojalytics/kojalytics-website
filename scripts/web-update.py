@@ -27,7 +27,20 @@ PHONE = """<style id="kj-phone">
   body > canvas { position: absolute; left: 0; }
   /* Sideways a phone is about 375 pixels high: a lower bar leaves the app more of it. */
   @media (max-height: 500px) { :root { --kjbar: 36px; } #kj-bar { font-size: 13px; } }
-</style>"""
+  /* While the on-screen keyboard is up, the app gets only the screen above it (--kjvh, set below). */
+  body > canvas { height: calc(var(--kjvh, 100%) - var(--kjbar)) !important; }
+</style>
+<script id="kj-kbd">
+  // A phone's keyboard covers the page instead of making it smaller: give the app the part above it.
+  (function () {
+    var vv = window.visualViewport, root = document.documentElement;
+    if (!vv) return;
+    vv.addEventListener('resize', function () {
+      if (vv.scale < 1.05 && innerHeight - vv.height > 120) root.style.setProperty('--kjvh', vv.height + 'px');
+      else root.style.removeProperty('--kjvh');
+    });
+  })();
+</script>"""
 
 
 def main():
@@ -56,6 +69,7 @@ def main():
     page = page.replace("</title>", f'</title>\n  <link rel="icon" type="image/png" sizes="96x96" href="/web/{slug}/icon.png">', 1)
 
     page = re.sub(r'<style id="kj-phone">.*?</style>', "", page, flags=re.S)
+    page = re.sub(r'\s*<script id="kj-kbd">.*?</script>', "", page, flags=re.S)
     page = page.replace("</head>", PHONE + "</head>", 1)
 
     page_path.write_text(page, encoding="utf-8")
