@@ -4,8 +4,8 @@ import { licenseKeysFor, sendEmail } from '@/lib/license-sales';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const SUPPORT = 'support@kojalytics.com';
-const CONTRACTS: Record<string, string> = { monthly: 'Koja-Apps · Monatlich', lifetime: 'Koja-Apps · Dauerhaft', unknown: 'Koja-Apps (Vertrag nicht angegeben)' };
-const CONTRACTS_EN: Record<string, string> = { monthly: 'Koja apps · Monthly', lifetime: 'Koja apps · One-time purchase', unknown: 'Koja apps (contract not specified)' };
+const CONTRACTS: Record<string, string> = { monthly: 'Koja Office · Monatlich', lifetime: 'Koja Office · Einmalkauf', unknown: 'Koja Office (Vertrag nicht angegeben)' };
+const CONTRACTS_EN: Record<string, string> = { monthly: 'Koja Office · Monthly', lifetime: 'Koja Office · One-time purchase', unknown: 'Koja Office (contract not specified)' };
 
 // What the customer reads: German, or English when the form sends lang "en" (/en/withdrawal). Support always gets German.
 const de = {

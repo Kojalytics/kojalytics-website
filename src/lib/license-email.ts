@@ -137,7 +137,7 @@ const de = {
       : ['Alle 13 Koja-Apps, ohne Ablaufdatum', 'Updates über den Kojalytics Launcher', `Auf bis zu ${n} Geräten (Mac oder Windows-PC)`, 'Einmal bezahlt, keine Verlängerung'],
   orderHud: 'Deine Bestellung',
   product: 'Produkt',
-  productName: (sub: boolean) => `Koja-Apps &middot; ${sub ? 'Monatlich' : 'Einmalkauf'}`,
+  productName: (sub: boolean) => `Koja Office &middot; ${sub ? 'Monatlich' : 'Einmalkauf'}`,
   productNote: (sub: boolean) => `Alle 13 Koja-Apps für Mac und Windows${sub ? ', monatlich kündbar' : ', einmal bezahlt, kein Abo'}`,
   price: 'Preis',
   priceValue: (sub: boolean, price: string) => (sub ? `${price} pro Monat` : `${price} einmalig`),
@@ -162,8 +162,8 @@ const de = {
     order: 'Deine Bestellung',
     plan: (sub: boolean, label: string, vat = true) =>
       sub
-        ? `Koja-Apps · Monatlich: alle 13 Koja-Apps für Mac und Windows, ${label} pro Monat${vat ? ' inkl. MwSt.' : ''}, monatlich kündbar.`
-        : `Koja-Apps · Dauerhaft: alle 13 Koja-Apps für Mac und Windows, einmalig ${label}${vat ? ' inkl. MwSt.' : ''}, ohne Ablaufdatum.`,
+        ? `Koja Office · Monatlich: alle 13 Koja-Apps für Mac und Windows, ${label} pro Monat${vat ? ' inkl. MwSt.' : ''}, monatlich kündbar.`
+        : `Koja Office · Einmalkauf: alle 13 Koja-Apps für Mac und Windows, einmalig ${label}${vat ? ' inkl. MwSt.' : ''}, ohne Ablaufdatum.`,
     discounted: (code: string | undefined, paid: string, sub: boolean) =>
       ` Mit Rabattcode${code ? ` ${code}` : ''} bezahlt: ${paid}${sub ? ' für den ersten Abrechnungszeitraum' : ''}.`,
     date: (date: string) => `Kaufdatum: ${date}`,
@@ -214,7 +214,7 @@ const en: typeof de = {
       : ['All 13 Koja apps, no expiry date', 'Updates through the Kojalytics Launcher', `On up to ${n} devices (Mac or Windows PC)`, 'Paid once, no renewal'],
   orderHud: 'Your order',
   product: 'Product',
-  productName: (sub: boolean) => `Koja apps &middot; ${sub ? 'Monthly' : 'One-time purchase'}`,
+  productName: (sub: boolean) => `Koja Office &middot; ${sub ? 'Monthly' : 'One-time purchase'}`,
   productNote: (sub: boolean) => `All 13 Koja apps for Mac and Windows${sub ? ', cancel any month' : ', paid once, no subscription'}`,
   price: 'Price',
   priceValue: (sub: boolean, price: string) => (sub ? `${price} a month` : `${price} one-time`),
@@ -239,8 +239,8 @@ const en: typeof de = {
     order: 'Your order',
     plan: (sub: boolean, label: string, vat = true) =>
       sub
-        ? `Koja apps · Monthly: all 13 Koja apps for Mac and Windows, ${label} a month${vat ? ' incl. VAT' : ''}, cancel any month.`
-        : `Koja apps · One-time purchase: all 13 Koja apps for Mac and Windows, ${label} one-time${vat ? ' incl. VAT' : ''}, no expiry date.`,
+        ? `Koja Office · Monthly: all 13 Koja apps for Mac and Windows, ${label} a month${vat ? ' incl. VAT' : ''}, cancel any month.`
+        : `Koja Office · One-time purchase: all 13 Koja apps for Mac and Windows, ${label} one-time${vat ? ' incl. VAT' : ''}, no expiry date.`,
     discounted: (code: string | undefined, paid: string, sub: boolean) =>
       ` Paid with discount code${code ? ` ${code}` : ''}: ${paid}${sub ? ' for the first billing period' : ''}.`,
     date: (date: string) => `Purchase date: ${date}`,
@@ -306,9 +306,9 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 <tr><td class="px" style="padding:20px 32px;border-bottom:1px solid ${LINE};">
 <table ${TABLE} width="100%"><tr>
 <td valign="middle" width="32" style="width:32px;">
-<table ${TABLE}><tr><td width="32" height="32" align="center" valign="middle" bgcolor="${INK}" style="width:32px;height:32px;background-color:${INK};font-family:${SANS};font-size:19px;font-weight:800;color:#ffffff;">K</td></tr></table>
+<img src="${SITE}/office/koja-k-email.png" width="32" height="32" alt="K" style="display:block;width:32px;height:32px;border:0;">
 </td>
-<td valign="middle" style="padding-left:10px;font-size:19px;font-weight:800;letter-spacing:-0.3px;color:${INK};">Kojalytics</td>
+<td valign="middle" style="padding-left:10px;font-size:19px;font-weight:800;letter-spacing:-0.3px;color:${INK};">Koja Office</td>
 <td valign="middle" align="right" style="${HUD}">${t.purchasedOn}<br><span style="font-family:${SANS};font-size:14px;letter-spacing:0;text-transform:none;font-weight:700;color:${INK};">${day(d.date, lang)}</span></td>
 </tr></table>
 </td></tr>
@@ -383,7 +383,7 @@ ${groups
     ({ group, apps }, i) => `<tr><td style="padding:14px 16px;${i < groups.length - 1 ? `border-bottom:1px solid ${LINE};` : ''}">
 <p style="margin:0 0 6px 0;${HUD}">${esc(t.group(group))}</p>
 <p style="margin:0;font-size:14px;line-height:1.9;color:${INK};">${apps
-      .map((a) => `<span style="white-space:nowrap;"><span style="color:${a.color};">&#9632;</span>&nbsp;${esc(a.launcherName)}</span>`)
+      .map((a) => `<span style="white-space:nowrap;"><img src="${SITE}/apps/${a.slug}/icon-email.png" width="18" height="18" alt="" style="width:18px;height:18px;border:0;vertical-align:-4px;">&nbsp;${esc(a.name)}</span>`)
       .join(' &nbsp; ')}</p>
 </td></tr>`,
   )

@@ -114,9 +114,9 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 <tr><td class="px" style="padding:20px 32px;border-bottom:1px solid ${LINE};">
 <table ${TABLE}><tr>
 <td valign="middle" width="32" style="width:32px;">
-<table ${TABLE}><tr><td width="32" height="32" align="center" valign="middle" bgcolor="${INK}" style="width:32px;height:32px;background-color:${INK};font-family:${SANS};font-size:19px;font-weight:800;color:#ffffff;">K</td></tr></table>
+<img src="${SITE}/office/koja-k-email.png" width="32" height="32" alt="K" style="display:block;width:32px;height:32px;border:0;">
 </td>
-<td valign="middle" style="padding-left:10px;font-size:19px;font-weight:800;letter-spacing:-0.3px;color:${INK};">Kojalytics</td>
+<td valign="middle" style="padding-left:10px;font-size:19px;font-weight:800;letter-spacing:-0.3px;color:${INK};">Koja Office</td>
 </tr></table>
 </td></tr>
 
