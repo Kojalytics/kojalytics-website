@@ -88,8 +88,8 @@ const de = {
     </>
   ),
   replaceText: "Statt Abos bei Adobe und Microsoft: Koja-Apps für Mac und Windows, einmal bezahlt. Tippe auf eine App für Details.",
-  replaceMore: "Dazu Koja Interface (Interface-Design) und Koja CAD (2D-CAD): 13 Apps im Paket.",
-  replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft und die Programmnamen sind Marken ihrer Inhaber.",
+  replaceMore: "Alle 13 Apps sind im Paket, für Mac und Windows.",
+  replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft, Figma, Autodesk und die Programmnamen sind Marken ihrer Inhaber.",
   heroA: "13 Apps für Mac und Windows.",
   heroB: (price: ReactNode) => <>Einmal {price},</>,
   heroC: "kein Abo.",
@@ -217,8 +217,8 @@ const en: typeof de = {
     </>
   ),
   replaceText: "Instead of Adobe and Microsoft subscriptions: Koja apps for Mac and Windows, paid once. Tap an app for details.",
-  replaceMore: "Plus Koja Interface (interface design) and Koja CAD (2D CAD): 13 apps in the bundle.",
-  replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft and the program names are trademarks of their owners.",
+  replaceMore: "All 13 apps are in the bundle, for Mac and Windows.",
+  replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft, Figma, Autodesk and the program names are trademarks of their owners.",
   heroA: "13 apps for Mac and Windows.",
   heroB: (price: ReactNode) => <>{price} once,</>,
   heroC: "no subscription.",
