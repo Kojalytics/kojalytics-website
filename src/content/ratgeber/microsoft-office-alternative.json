@@ -158,7 +158,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Kojalytics bietet 14 Apps für macOS und Windows an, drei davon für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband mit Registerkarten, wie du es aus Office kennst, und öffnen und speichern die Microsoft-Formate direkt. Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig."
+          "text": "Kojalytics bietet 14 Apps für macOS und Windows an, drei davon für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband mit Registerkarten, wie du es aus Office kennst, und öffnen und speichern die Microsoft-Formate direkt. Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig. Für E-Mail und Kalender gibt es außerdem [Koja Mail](/software/mail-koja), eine Alternative zu Outlook mit Menüband, Ordnerbereich und Lesebereich. Koja Mail ist noch eine öffentliche Beta."
         },
         {
           "type": "app",
@@ -289,7 +289,7 @@
       "a": "Nicht immer. Alle Alternativen öffnen .docx, .xlsx und .pptx, Layout und Umbrüche können aber abweichen, etwa wenn eine Schrift fehlt. VBA-Makros laufen in vielen Alternativen nicht. Teste deine wichtigsten Dateien mit Kopien und schick wichtige Dokumente im Zweifel zusätzlich als PDF."
     }
   ],
-  "apps": ["word-koja", "grid-koja", "deck-koja"],
+  "apps": ["word-koja", "grid-koja", "deck-koja", "mail-koja"],
   "sources": [
     { "label": "Microsoft: Alle Microsoft 365-Pläne und -Preise vergleichen", "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products" },
     { "label": "Microsoft Store: Office Home & Business 2024", "url": "https://www.microsoft.com/de-de/microsoft-365/p/office-home-business-2024/cfq7ttc0pbm7" },

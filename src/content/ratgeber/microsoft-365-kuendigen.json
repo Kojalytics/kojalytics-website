@@ -321,7 +321,7 @@
         },
         {
           "type": "p",
-          "text": "Für Tabellen gibt es [Koja Tables](/software/grid-koja): Es liest und schreibt .xlsx, mit über 500 Funktionen, Pivot-Tabellen und 17 Diagrammtypen. Sehr große Arbeitsmappen öffnen nicht, und Diagramme können beim Speichern Typ und Optionen verlieren. Für Präsentationen gibt es [Koja Present](/software/deck-koja): Es öffnet und speichert .pptx, mit Übergängen wie Morph und einer Referentenansicht. Alte .ppt-Dateien öffnet es nicht."
+          "text": "Für Tabellen gibt es [Koja Tables](/software/grid-koja): Es liest und schreibt .xlsx, mit über 500 Funktionen, Pivot-Tabellen und 17 Diagrammtypen. Sehr große Arbeitsmappen öffnen nicht, und Diagramme können beim Speichern Typ und Optionen verlieren. Für Präsentationen gibt es [Koja Present](/software/deck-koja): Es öffnet und speichert .pptx, mit Übergängen wie Morph und einer Referentenansicht. Alte .ppt-Dateien öffnet es nicht. Statt Outlook gibt es [Koja Mail](/software/mail-koja) für E-Mail, Kalender und Kontakte: Es verbindet Postfächer von Microsoft 365, Outlook.com und IMAP und übernimmt alte Outlook-Datendateien (.pst). Koja Mail ist noch eine öffentliche Beta, die deutsche Oberfläche gibt es erst als Vorschau."
         },
         {
           "type": "p",
@@ -363,7 +363,8 @@
   "apps": [
     "word-koja",
     "grid-koja",
-    "deck-koja"
+    "deck-koja",
+    "mail-koja"
   ],
   "sources": [
     {

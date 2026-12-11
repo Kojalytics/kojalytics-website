@@ -171,7 +171,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Kojalytics bietet 14 Apps für macOS und Windows an, darunter drei für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband, wie du es aus Office kennst, und arbeiten mit den Microsoft-Formaten. Sie laufen als Universal-App auf Macs mit Apple-Chip und Intel."
+          "text": "Kojalytics bietet 14 Apps für macOS und Windows an, darunter drei für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband, wie du es aus Office kennst, und arbeiten mit den Microsoft-Formaten. Sie laufen als Universal-App auf Macs mit Apple-Chip und Intel. Wer Outlook ersetzen will, findet dazu [Koja Mail](/software/mail-koja) für E-Mail, Kalender und Kontakte. Koja Mail ist noch eine öffentliche Beta, die deutsche Oberfläche gibt es erst als Vorschau."
         },
         {
           "type": "p",
@@ -325,7 +325,7 @@
       "a": "Nicht vollständig. Die drei Apps arbeiten mit .docx, .xlsx und .pptx, Layout und Formatierung können aber abweichen. Koja Write hat zum Beispiel keine deutsche Rechtschreibprüfung. Die Apps werden laufend weiterentwickelt, Updates bekommst du kostenlos. Du kannst alle 14 Apps 3 Tage kostenlos testen und danach für 19,99 € im Monat nutzen, jederzeit ohne Gebühr kündbar."
     }
   ],
-  "apps": ["word-koja", "grid-koja", "deck-koja", "pdf-koja"],
+  "apps": ["word-koja", "grid-koja", "deck-koja", "mail-koja", "pdf-koja"],
   "sources": [
     {
       "label": "Microsoft: Microsoft 365-Pläne und -Preise vergleichen",

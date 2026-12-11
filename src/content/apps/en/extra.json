@@ -220,6 +220,74 @@
         "text": "Edit right on the slide, even in dark mode."
       }
     ],
+    "mail-koja": [
+      {
+        "file": "hero.webp",
+        "box": [
+          48,
+          128,
+          278,
+          520
+        ],
+        "label": "Folder pane",
+        "text": "Inbox, favorites and your own folders."
+      },
+      {
+        "file": "hero.webp",
+        "box": [
+          282,
+          140,
+          656,
+          845
+        ],
+        "label": "Message list",
+        "text": "Grouped by date, with flags and categories."
+      },
+      {
+        "file": "hero.webp",
+        "box": [
+          660,
+          128,
+          1372,
+          530
+        ],
+        "label": "Reading pane",
+        "text": "Read messages and attachments without opening them."
+      },
+      {
+        "file": "compose.webp",
+        "box": [
+          48,
+          70,
+          1372,
+          120
+        ],
+        "label": "Ribbon",
+        "text": "Format, attach and flag the way you know from Outlook."
+      },
+      {
+        "file": "compose.webp",
+        "box": [
+          660,
+          128,
+          1372,
+          620
+        ],
+        "label": "Reply",
+        "text": "Write your reply right in the reading pane."
+      },
+      {
+        "file": "calendar.webp",
+        "box": [
+          280,
+          128,
+          1372,
+          845
+        ],
+        "label": "Calendar",
+        "text": "Appointments and meetings in the week view."
+      }
+    ],
     "pdf-koja": [
       {
         "file": "hero.webp",
