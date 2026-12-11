@@ -32,13 +32,14 @@ export const langOf = (pathname: string): Lang => (isEnglishPath(pathname) ? "en
 
 /**
  * The address of a page in a language, from its German address: href("en", "/agb") is "/en/terms",
- * href("en", "/#preise") is "/en#preise", href("de", x) is x. The browser versions of the apps (/web/<slug>, static
- * files shared by both languages) get ?lang=en. German-only pages keep their German address.
+ * href("en", "/#preise") is "/en#preise", href("de", x) is x. German-only pages keep their German address. The browser
+ * versions of the apps (/web/<slug>, static files shared by both languages) get ?lang=en or ?lang=de in either language:
+ * the app's interface takes the language of the page the visitor came from.
  */
 export function href(lang: Lang, path: string): string {
-  if (lang === "de" || !path.startsWith("/") || isEnglishPath(path)) return path;
   const [, p, rest] = path.match(/^([^?#]*)(.*)$/)!;
-  if (/^\/web\/[^/]+$/.test(p)) return `${p}?lang=en${rest.startsWith("?") ? `&${rest.slice(1)}` : rest}`;
+  if (/^\/web\/[^/]+$/.test(p)) return `${p}?lang=${lang}${rest.startsWith("?") ? `&${rest.slice(1)}` : rest}`;
+  if (lang === "de" || !path.startsWith("/") || isEnglishPath(path)) return path;
   if (GERMAN_ONLY.test(p)) return path;
   return (EN_PATHS[p] ?? `/en${p}`) + rest;
 }

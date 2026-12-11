@@ -7,9 +7,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/cad-koja/icon.png">
   
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-4ef0aa0084121401.js';
+import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-b14d25ab4b553154.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-d34c64f404ccd393_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-832466e005205ff5_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -24,7 +24,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #cadcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       color: #b8b8b8; font: 14px system-ui, sans-serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-4ef0aa0084121401.js" crossorigin="anonymous" integrity="sha384-+oh85B0lkoR76M5NxN6Gez9m9hDmoyOSMr8oI9wDXKSYEb1c+53CnOX5XAJ6WeE4"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-d34c64f404ccd393_bg.wasm" crossorigin="anonymous" integrity="sha384-ijfUUVA+xL2u4Bt/UzfzJet/cr54FraVt7048soHM7tSVzKA9cPHGma+DXHKAi+t" as="fetch" type="application/wasm"><style>
+<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-b14d25ab4b553154.js" crossorigin="anonymous" integrity="sha384-i3Qm2LlKWzPzzSrRzm15J7GKc3MC4QCy8yuOqBLEf0Dv793D9HBYx2QDf4aYo8+b"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-832466e005205ff5_bg.wasm" crossorigin="anonymous" integrity="sha384-vmcPi0+rw/+44l+DptTDpqObFUeYXfN8I1dwmm40fXSFFy04aVvAtGlzF2FYuxsq" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;
@@ -59,6 +59,10 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   @media (max-height: 500px) { :root { --kjbar: 36px; } #kj-bar { font-size: 13px; } }
   /* While the on-screen keyboard is up, the app gets only the screen above it (--kjvh, set below). */
   body > canvas { height: calc(var(--kjvh, 100%) - var(--kjbar)) !important; }
+  /* Safari hides its address bar on its own: the app follows the visible height instead of leaving a strip below. */
+  @supports (height: 100dvh) { body > canvas { height: calc(var(--kjvh, 100dvh) - var(--kjbar)) !important; } }
+  /* The loading note keeps off the screen's edges. */
+  [id$="_loading"] { box-sizing: border-box; padding: 0 24px; text-align: center; }
 </style>
 <script id="kj-kbd">
   // A phone's keyboard covers the page instead of making it smaller: give the app the part above it.
@@ -70,6 +74,40 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       else root.style.removeProperty('--kjvh');
     });
   })();
+</script>
+<script id="kj-applang">
+  // The website's language (?lang=en from the English pages) is the app's interface language: the app reads the
+  // browser's languages when it starts (its module runs after this script), so that language goes first, with the
+  // browser's region (de-DE becomes en-DE: English, A4). Without ?lang the app follows the browser.
+  (function () {
+    var m = /[?&]lang=([a-z]{2,3})(?:[&#]|$)/i.exec(location.search);
+    if (!m) return;
+    var want = m[1].toLowerCase(), langs = [].slice.call(navigator.languages || [navigator.language || '']);
+    var primary = function (l) { return String(l).split(/[-_]/)[0].toLowerCase(); };
+    if (primary(langs[0]) === want) return;
+    var region = /^[a-z]{2,3}(?:[-_][a-z]{4})?[-_]([a-z]{2}|[0-9]{3})(?:[-_]|$)/i.exec(langs[0] || '');
+    var tag = region ? want + '-' + region[1].toUpperCase() : want;
+    var list = Object.freeze([tag].concat(langs.filter(function (l) { return primary(l) !== want; })));
+    try {
+      Object.defineProperty(Navigator.prototype, 'language', { configurable: true, get: function () { return tag; } });
+      Object.defineProperty(Navigator.prototype, 'languages', { configurable: true, get: function () { return list; } });
+    } catch (e) {}
+  })();
+  // The loading note in the language of the page (#kj-lang sets <html lang="en"> for English); the note for a start
+  // that never comes is English in the HTML.
+  document.addEventListener('DOMContentLoaded', function () {
+    var box = document.querySelector('[id$="_loading"]');
+    if (!box) return;
+    var ps = box.querySelectorAll('p'), first = ps[0] || box, stalled = box.querySelector('[id$="_stalled"]');
+    var name = (/Koja [A-Za-z]+/.exec(first.textContent) || ['Koja'])[0];
+    if (document.documentElement.lang === 'en') {
+      first.textContent = 'Loading ' + name + '… (a few seconds the first time)';
+    } else if (stalled) {
+      stalled.innerHTML = 'Das dauert länger als sonst. Startet ' + name + ' nicht, konnten seine Dateien nicht geladen werden '
+        + 'oder gehören zu einer anderen Version dieser Seite. <a href="">Neu laden</a> versucht es noch einmal; die '
+        + 'Browser-Konsole zeigt, was fehlgeschlagen ist.';
+    }
+  });
 </script></head>
 <body>
   <div id="kj-bar"><a class="kj-back" href="https://www.kojalytics.com/web">&larr; <span class="kj-w">Alle </span>Apps</a><span class="kj-msg">Gefällt dir <b>Koja CAD</b>? Hol dir alle 13 Apps für Mac und Windows: schneller, offline, kein Abo.</span><span class="kj-note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="1"/><path d="M8 21h8M12 17v4"/></svg><span>Am besten am Computer</span></span><a class="kj-buy" rel="nofollow" href="/api/license/checkout?lang=de"><span class="kj-w">Jetzt kaufen &middot;</span><span class="kj-n">Kaufen &middot;</span> 49 €</a></div>
