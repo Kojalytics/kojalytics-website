@@ -77,7 +77,7 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "Microsoft 365 Personal: $99.99 a year or $9.99 a month. Office Home 2024: $179.99 one-time purchase for 1 PC or Mac"
       },
       {
@@ -117,7 +117,7 @@
     "you want to open and edit Excel files on a Mac or PC without signing up for a Microsoft 365 subscription",
     "you work with formulas, conditional formatting, PivotTables and charts and don’t need macros",
     "you’d rather pay €49 once than renew a subscription every year",
-    "you want to work offline without an account and could also use apps for documents, presentations and PDFs, because all 13 Koja apps are included in the price"
+    "you want to work offline without an account and could also use apps for documents, presentations and PDFs, because all 14 Koja apps are included in the price"
   ],
   "notFor": [
     "you exchange complex Excel workbooks with many charts that must look exactly the same: chart type and options can be lost when saving",
@@ -144,7 +144,7 @@
     },
     {
       "q": "Is Koja Tables free, and can I get it without a subscription?",
-      "a": "You can try Koja Tables free for 3 days. If you want to keep using it after that, you either pay €49 once for all 13 Koja apps on up to 3 devices, with no subscription at all, or €19.99 a month, which you can cancel online any time. The price also includes [Koja Write](/software/word-koja) for documents and [Koja Present](/software/deck-koja) for presentations. For comparison: Microsoft 365 Personal costs $99.99 a year, and Office Home 2024 costs $179.99 one-time for one Mac."
+      "a": "You can try Koja Tables free for 3 days. If you want to keep using it after that, you either pay €49 once for all 14 Koja apps on up to 3 devices, with no subscription at all, or €19.99 a month, which you can cancel online any time. The price also includes [Koja Write](/software/word-koja) for documents and [Koja Present](/software/deck-koja) for presentations. For comparison: Microsoft 365 Personal costs $99.99 a year, and Office Home 2024 costs $179.99 one-time for one Mac."
     },
     {
       "q": "Can I create PivotTables with Koja Tables on a Mac or PC?",

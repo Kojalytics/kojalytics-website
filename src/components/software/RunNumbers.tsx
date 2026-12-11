@@ -40,7 +40,7 @@ const de = {
       In 5 Jahren sparst du <b>{adobe}</b> gegenüber Adobe und <b>{ms}</b> gegenüber Microsoft 365.
     </>
   ),
-  apps: ["13 Apps", "20+ Programme", "5 Apps"],
+  apps: ["14 Apps", "20+ Programme", "5 Apps"],
   facts: [
     { label: "Einmal zahlen möglich", marks: ["yes", "no", "no"] as Mark[], notes: ["", "nur Abo", "nur Abo"] },
     { label: "Ohne Konto", marks: ["yes", "no", "no"] as Mark[], notes: ["", "Adobe-Konto", "Microsoft-Konto"] },
@@ -63,7 +63,7 @@ const en: typeof de = {
       Over 5 years you save <b>{adobe}</b> compared to Adobe and <b>{ms}</b> compared to Microsoft 365.
     </>
   ),
-  apps: ["13 apps", "20+ programs", "5 apps"],
+  apps: ["14 apps", "20+ programs", "5 apps"],
   facts: [
     { label: "Pay once", marks: ["yes", "no", "no"] as Mark[], notes: ["", "subscription only", "subscription only"] },
     { label: "No account", marks: ["yes", "no", "no"] as Mark[], notes: ["", "Adobe account", "Microsoft account"] },

@@ -70,14 +70,14 @@
       "The layout is reminiscent of Acrobat: the tools are sorted by task in a catalog, such as Combine, Organize Pages, Comments, Fill and Protect, and ⌘K finds any command by keyword. The interface is in English, as in the screenshots on this page. In Settings you can switch it to another language or to “Auto”, which follows your Mac’s language.",
       "Your files stay normal PDFs. Koja PDF saves changes according to the PDF standard and leaves a file’s original data untouched, and encrypted PDFs stay encrypted. So you can keep opening your documents in Acrobat or Preview, and the way back stays open.",
       "What you should know beforehand: the app doesn’t convert Word, Excel or PowerPoint files to PDF, export to Word loses the layout, and editing existing text is limited. Text recognition (OCR) only works for Latin script, and token-based signatures, preflight, PDF/X, PDF/UA and full XFA forms aren’t included. Koja PDF doesn’t offer Adobe’s cloud features such as Document Cloud storage, signature requests via Acrobat Sign, shared review or the AI Assistant. Koja PDF is in active development: you get updates and new features automatically and free of charge.",
-      "How to test the switch in 3 days: download the Kojalytics Launcher, use it to install Koja PDF and open copies of your typical PDFs. Merge two files, reorder pages, fill in a form and set a password, then check the result in a second PDF app. If everything fits, choose between €19.99 a month for all 13 apps and a [one-time purchase for €49](/software#preise). What to keep in mind when ending your Acrobat subscription is covered in the [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen)."
+      "How to test the switch in 3 days: download the Kojalytics Launcher, use it to install Koja PDF and open copies of your typical PDFs. Merge two files, reorder pages, fill in a form and set a password, then check the result in a second PDF app. If everything fits, choose between €19.99 a month for all 14 apps and a [one-time purchase for €49](/software#preise). What to keep in mind when ending your Acrobat subscription is covered in the [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "Acrobat Pro: $19.99 a month on an annual plan billed monthly, or $29.99 on a monthly plan. Acrobat Standard from $14.99 a month. Reader for viewing is free"
       },
       {

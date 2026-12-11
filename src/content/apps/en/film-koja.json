@@ -64,14 +64,14 @@
       "The basic principle stays the same: Source and Program Monitors, bins and a multitrack timeline with source patching and track targeting. You set In and Out points, insert or overwrite, and trim with Ripple and Roll or dynamically with J, K and L. In the keyboard shortcut editor you choose the standard layout of professional editing apps, and it shows you conflicts right away.",
       "You bring Premiere projects over via XML or AAF; Koja Video doesn’t open .prproj files directly. So export your sequence from Premiere Pro as Final Cut Pro XML or AAF and import it into Koja Video, which also reads FCPXML, OpenTimelineIO, EDL and OMF. You open your media files directly, such as MP4 or MOV with H.264, HEVC or ProRes, and MXF with DNxHR. Check effects and color corrections carefully after importing, because interchange formats don’t carry every setting.",
       "Good to know: there are no plugins (VST3, Audio Units, OpenFX), no camera RAW and no AV1 export. You export H.265 via your Mac’s hardware encoder in 8-bit SDR. Color correction and export rendering run on the CPU, which slows things down with heavy footage. There are hardly any AI features. Koja Video is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install Koja Video and import a sequence from a real project, ideally with original files from your camera or smartphone. Edit, grade and mix a short piece and export it in your target format. Then decide: €19.99 a month for all 13 apps, which you can [cancel](/kuendigen) online any time, or €49 once. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end a running Adobe subscription."
+      "How to test in 3 days: download the Kojalytics Launcher, install Koja Video and import a sequence from a real project, ideally with original files from your camera or smartphone. Edit, grade and mix a short piece and export it in your target format. Then decide: €19.99 a month for all 14 apps, which you can [cancel](/kuendigen) online any time, or €49 once. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end a running Adobe subscription."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "$22.99 a month as a single app, $69.99 a month with Creative Cloud Pro (each on an annual plan, paid monthly)"
       },
       {
@@ -146,7 +146,7 @@
     },
     {
       "q": "How much does Koja Video cost compared to Premiere Pro?",
-      "a": "Adobe Premiere (formerly Premiere Pro) costs $22.99 a month as a single app on an annual plan paid monthly, and if you cancel after 14 days, you pay 50% of the remaining contract value. After 3 free trial days, Koja Video costs €19.99 a month, and that includes all 13 Koja apps. You can cancel online any time with no fee, or pay €49 once as a one-time purchase; both cover up to 3 devices. You’ll find all the details under [Pricing](/software#preise)."
+      "a": "Adobe Premiere (formerly Premiere Pro) costs $22.99 a month as a single app on an annual plan paid monthly, and if you cancel after 14 days, you pay 50% of the remaining contract value. After 3 free trial days, Koja Video costs €19.99 a month, and that includes all 14 Koja apps. You can cancel online any time with no fee, or pay €49 once as a one-time purchase; both cover up to 3 devices. You’ll find all the details under [Pricing](/software#preise)."
     },
     {
       "q": "Can I get Premiere Pro without a subscription?",

@@ -9,6 +9,7 @@ const SWAP: Record<string, [logo: string, program: string]> = {
   "word-koja": ["word", "Microsoft Word"],
   "grid-koja": ["excel", "Microsoft Excel"],
   "deck-koja": ["ppt", "Microsoft PowerPoint"],
+  "mail-koja": ["outlook", "Microsoft Outlook"],
   "pdf-koja": ["acrobat", "Adobe Acrobat"],
   "photo-koja": ["ps", "Adobe Photoshop"],
   "film-koja": ["pr", "Adobe Premiere Pro"],

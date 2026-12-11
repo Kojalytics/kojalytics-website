@@ -70,14 +70,14 @@
       "A lot feels familiar. The library with albums, stars and flags on the left, the sliders on the right: Exposure, Contrast, Highlights, Shadows, Whites and Blacks, with Curve, Color, Color Grading and Effects below. You may already know some keyboard shortcuts too: V for black and white, \\ for the before view, Y for side-by-side comparison. The interface is in English; under “Edit > Language” you can switch it to another language.",
       "You can partly bring your edits over from Lightroom Classic. Koja RAW reads and writes XMP sidecars and reads the develop settings stored in them (crs:). If you run “Save Metadata to File” in Lightroom Classic first, these XMP files sit next to your RAWs. Lightroom Classic now partly stores extensive edits in separate ACR files, so check on a few photos what comes across. Because Koja RAW never changes your originals, the way back always stays open.",
       "Good to know: measured camera color profiles aren’t included. For Sony, Nikon, Panasonic, Fujifilm and Canon CR3, colors are estimated from camera JPEGs; other RAWs use a neutral color matrix. Koja RAW doesn’t come with profiles for automatic lens correction, and AI denoise is in the works. Generative fill, Super Resolution, video editing and the Map and Book modules aren’t included, and you save print layouts as PDF instead of using the macOS print dialog. Koja RAW is in active development: you get updates and new features automatically and free of charge.",
-      "How to test the switch in 3 days: download the Kojalytics Launcher, install Koja RAW and import a copy of a recent shoot. Check that your camera RAWs open cleanly, edit a few typical photos and export them the way you need them. If it suits you, choose between €19.99 a month for all 13 apps and a [one-time purchase for €49](/software#preise). Our [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen) covers what to watch out for when ending your Adobe subscription."
+      "How to test the switch in 3 days: download the Kojalytics Launcher, install Koja RAW and import a copy of a recent shoot. Check that your camera RAWs open cleanly, edit a few typical photos and export them the way you need them. If it suits you, choose between €19.99 a month for all 14 apps and a [one-time purchase for €49](/software#preise). Our [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen) covers what to watch out for when ending your Adobe subscription."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "$11.99 a month on an annual plan (with 1 TB cloud storage), $119.88 a year paid upfront, or $17.99 on a monthly plan"
       },
       {

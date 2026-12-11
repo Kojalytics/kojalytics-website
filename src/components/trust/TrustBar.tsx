@@ -37,7 +37,7 @@ export default function TrustBar({ lang, reviews, activations }: { lang: Lang; r
       : { key: "bills", figure: t.zero, text: t.bills },
     activations
       ? { key: "activations", figure: <><CountUp value={activations} locale={locale} />+</>, text: t.activations }
-      : { key: "apps", figure: <CountUp value={13} locale={locale} />, text: t.apps, href: "#apps" },
+      : { key: "apps", figure: <CountUp value={14} locale={locale} />, text: t.apps, href: "#apps" },
     { key: "days", figure: <CountUp value={14} locale={locale} />, text: t.days, href: "#nach-dem-kauf" },
     { key: "devices", figure: <CountUp value={3} locale={locale} />, text: t.devices },
   ];

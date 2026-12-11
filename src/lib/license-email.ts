@@ -107,8 +107,8 @@ const de = {
   purchasedOn: 'Kauf vom',
   paid: 'Zahlung erfolgreich',
   thanks: (name: string | null) => (name ? `Danke, ${name}!` : 'Danke für deinen Kauf!'),
-  readyHtml: 'Deine 13&nbsp;Koja&#8209;Apps sind bereit.',
-  readyText: 'Deine 13 Koja-Apps sind bereit.',
+  readyHtml: 'Deine 14&nbsp;Koja&#8209;Apps sind bereit.',
+  readyText: 'Deine 14 Koja-Apps sind bereit.',
   intro: 'Hier ist dein Lizenzschlüssel. In vier Schritten bist du startklar, am Mac genauso wie unter Windows.',
   keyLabel: 'Dein Lizenzschlüssel',
   keyNote: (n: number) => `Gilt für bis zu ${n} Geräte (Mac oder Windows-PC). Bitte gut aufbewahren.`,
@@ -133,12 +133,12 @@ const de = {
   group: (group: AppGroup) => group as string,
   perks: (sub: boolean, n: number) =>
     sub
-      ? ['Alle 13 Koja-Apps', 'Alle Updates inklusive', `Auf bis zu ${n} Geräten (Mac oder Windows-PC)`, 'Jederzeit online kündbar']
-      : ['Alle 13 Koja-Apps, ohne Ablaufdatum', 'Updates über den Kojalytics Launcher', `Auf bis zu ${n} Geräten (Mac oder Windows-PC)`, 'Einmal bezahlt, keine Verlängerung'],
+      ? ['Alle 14 Koja-Apps', 'Alle Updates inklusive', `Auf bis zu ${n} Geräten (Mac oder Windows-PC)`, 'Jederzeit online kündbar']
+      : ['Alle 14 Koja-Apps, ohne Ablaufdatum', 'Updates über den Kojalytics Launcher', `Auf bis zu ${n} Geräten (Mac oder Windows-PC)`, 'Einmal bezahlt, keine Verlängerung'],
   orderHud: 'Deine Bestellung',
   product: 'Produkt',
   productName: (sub: boolean) => `Koja Office &middot; ${sub ? 'Monatlich' : 'Einmalkauf'}`,
-  productNote: (sub: boolean) => `Alle 13 Koja-Apps für Mac und Windows${sub ? ', monatlich kündbar' : ', einmal bezahlt, kein Abo'}`,
+  productNote: (sub: boolean) => `Alle 14 Koja-Apps für Mac und Windows${sub ? ', monatlich kündbar' : ', einmal bezahlt, kein Abo'}`,
   price: 'Preis',
   priceValue: (sub: boolean, price: string) => (sub ? `${price} pro Monat` : `${price} einmalig`),
   code: 'Rabattcode',
@@ -162,8 +162,8 @@ const de = {
     order: 'Deine Bestellung',
     plan: (sub: boolean, label: string, vat = true) =>
       sub
-        ? `Koja Office · Monatlich: alle 13 Koja-Apps für Mac und Windows, ${label} pro Monat${vat ? ' inkl. MwSt.' : ''}, monatlich kündbar.`
-        : `Koja Office · Einmalkauf: alle 13 Koja-Apps für Mac und Windows, einmalig ${label}${vat ? ' inkl. MwSt.' : ''}, ohne Ablaufdatum.`,
+        ? `Koja Office · Monatlich: alle 14 Koja-Apps für Mac und Windows, ${label} pro Monat${vat ? ' inkl. MwSt.' : ''}, monatlich kündbar.`
+        : `Koja Office · Einmalkauf: alle 14 Koja-Apps für Mac und Windows, einmalig ${label}${vat ? ' inkl. MwSt.' : ''}, ohne Ablaufdatum.`,
     discounted: (code: string | undefined, paid: string, sub: boolean) =>
       ` Mit Rabattcode${code ? ` ${code}` : ''} bezahlt: ${paid}${sub ? ' für den ersten Abrechnungszeitraum' : ''}.`,
     date: (date: string) => `Kaufdatum: ${date}`,
@@ -184,8 +184,8 @@ const en: typeof de = {
   purchasedOn: 'Purchased on',
   paid: 'Payment successful',
   thanks: (name: string | null) => (name ? `Thank you, ${name}!` : 'Thank you for your purchase!'),
-  readyHtml: 'Your 13&nbsp;Koja apps are ready.',
-  readyText: 'Your 13 Koja apps are ready.',
+  readyHtml: 'Your 14&nbsp;Koja apps are ready.',
+  readyText: 'Your 14 Koja apps are ready.',
   intro: "Here's your license key. Four steps and you're ready to go, on a Mac just as on Windows.",
   keyLabel: 'Your license key',
   keyNote: (n: number) => `Valid on up to ${n} devices (Mac or Windows PC). Please keep it safe.`,
@@ -210,12 +210,12 @@ const en: typeof de = {
   group: (group: AppGroup) => EN_GROUPS[group],
   perks: (sub: boolean, n: number) =>
     sub
-      ? ['All 13 Koja apps', 'All updates included', `On up to ${n} devices (Mac or Windows PC)`, 'Cancel online at any time']
-      : ['All 13 Koja apps, no expiry date', 'Updates through the Kojalytics Launcher', `On up to ${n} devices (Mac or Windows PC)`, 'Paid once, no renewal'],
+      ? ['All 14 Koja apps', 'All updates included', `On up to ${n} devices (Mac or Windows PC)`, 'Cancel online at any time']
+      : ['All 14 Koja apps, no expiry date', 'Updates through the Kojalytics Launcher', `On up to ${n} devices (Mac or Windows PC)`, 'Paid once, no renewal'],
   orderHud: 'Your order',
   product: 'Product',
   productName: (sub: boolean) => `Koja Office &middot; ${sub ? 'Monthly' : 'One-time purchase'}`,
-  productNote: (sub: boolean) => `All 13 Koja apps for Mac and Windows${sub ? ', cancel any month' : ', paid once, no subscription'}`,
+  productNote: (sub: boolean) => `All 14 Koja apps for Mac and Windows${sub ? ', cancel any month' : ', paid once, no subscription'}`,
   price: 'Price',
   priceValue: (sub: boolean, price: string) => (sub ? `${price} a month` : `${price} one-time`),
   code: 'Discount code',
@@ -239,8 +239,8 @@ const en: typeof de = {
     order: 'Your order',
     plan: (sub: boolean, label: string, vat = true) =>
       sub
-        ? `Koja Office · Monthly: all 13 Koja apps for Mac and Windows, ${label} a month${vat ? ' incl. VAT' : ''}, cancel any month.`
-        : `Koja Office · One-time purchase: all 13 Koja apps for Mac and Windows, ${label} one-time${vat ? ' incl. VAT' : ''}, no expiry date.`,
+        ? `Koja Office · Monthly: all 14 Koja apps for Mac and Windows, ${label} a month${vat ? ' incl. VAT' : ''}, cancel any month.`
+        : `Koja Office · One-time purchase: all 14 Koja apps for Mac and Windows, ${label} one-time${vat ? ' incl. VAT' : ''}, no expiry date.`,
     discounted: (code: string | undefined, paid: string, sub: boolean) =>
       ` Paid with discount code${code ? ` ${code}` : ''}: ${paid}${sub ? ' for the first billing period' : ''}.`,
     date: (date: string) => `Purchase date: ${date}`,

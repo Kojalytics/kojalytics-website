@@ -1,0 +1,175 @@
+{
+  "kind": "E-Mail-Programm",
+  "benefit": "E-Mails, Termine, Kontakte und Aufgaben am Mac oder PC in einem Programm, aufgebaut wie Outlook und mit Import von .pst-Dateien.",
+  "keyword": "Outlook Alternative",
+  "metaTitle": "Outlook-Alternative für Mac und Windows: Koja Mail",
+  "metaDescription": "Koja Mail ist eine Outlook-Alternative für Mac und Windows: Mail, Kalender, Kontakte und .pst-Import. 3 Tage kostenlos testen, dann 49 € einmalig.",
+  "h1": "Outlook-Alternative für Mac und Windows, mit Kalender und .pst-Import",
+  "lead": "Koja Mail ist eine Outlook-Alternative für Mac und Windows: E-Mail, Kalender, Kontakte und Aufgaben in einem Fenster, mit Menüband, Ordnerbereich und Lesebereich, wie du sie von Outlook kennst. Du verbindest Microsoft 365, Outlook.com und IMAP-Postfächer und holst deine alte Outlook-Datendatei (.pst) herein. Koja Mail testest du 3 Tage kostenlos, danach zahlst du 19,99 € im Monat oder 49 € einmalig.",
+  "highlights": [
+    "Mail, Kalender, Kontakte, Aufgaben",
+    "Importiert Outlook-.pst-Dateien",
+    "Microsoft 365, Outlook.com und IMAP"
+  ],
+  "features": [
+    {
+      "title": "Aufgebaut wie Outlook",
+      "text": "Links die Leiste mit Mail, Kalender, Kontakten und Aufgaben, daneben der Ordnerbereich mit Favoriten, die Nachrichtenliste nach Datum gruppiert und der Lesebereich rechts, unten oder ausgeblendet. Das Menüband gibt es einzeilig oder klassisch dreizeilig. Unterhaltungen, Kennzeichnungen mit Fälligkeit, Farbkategorien, Wichtigkeit und Anheften funktionieren wie gewohnt. Jeden Schritt nimmst du mit Rückgängig wieder zurück, und bevor etwas endgültig gelöscht wird, fragt Koja Mail nach."
+    },
+    {
+      "title": "Microsoft 365, Outlook.com und IMAP",
+      "text": "Outlook.com und Microsoft 365 meldest du auf der Anmeldeseite von Microsoft an. Koja Mail holt dann deine Mails, hält den Kalender in beide Richtungen aktuell, lädt die Kontakte herunter, übernimmt deine Favoriten aus Outlook, und die automatischen Antworten (Abwesenheitsnotiz) stellst du direkt in Koja Mail ein. Andere Postfächer verbindest du über IMAP und SMTP, immer verschlüsselt per TLS oder STARTTLS, dazu JMAP-Server. Bei der Einrichtung erkennt Koja Mail den Anbieter an der Adresse, und neue Mails erscheinen von selbst."
+    },
+    {
+      "title": "Schreiben mit Signatur und Rechtschreibprüfung",
+      "text": "Neue Mails, Antworten und Weiterleitungen schreibst du mit Fett, Kursiv, Farben, Schriften, Listen und Links. Empfänger schlägt Koja Mail beim Tippen vor, aus deinen Kontakten und den Leuten, mit denen du schon geschrieben hast. Signaturen mit Logo legst du getrennt für neue Mails und für Antworten an. Entwürfe werden gespeichert, mehrere Mails schreibst du gleichzeitig in eigenen Fenstern, und eine Lesebestätigung kannst du anfordern. Die Rechtschreibprüfung markiert Tippfehler schon beim Schreiben und bietet per Rechtsklick Vorschläge an.",
+      "screenshot": "compose.webp"
+    },
+    {
+      "title": "Kalender mit Besprechungen und Serien",
+      "text": "Den Kalender siehst du als Tag, Arbeitswoche, Woche oder Monat. Einen Termin legst du an, indem du in eine freie Zeit klickst und tippst, verschieben und verlängern geht per Ziehen. Serien wiederholen sich täglich, wöchentlich, monatlich oder jährlich, Erinnerungen erscheinen in einem eigenen Fenster, und mehrere Kalender stehen nebeneinander oder übereinander. Mit einem Microsoft-Konto landet jede Änderung sofort auf dem Server, Einladungen, Änderungen und Absagen verschickt der Server, und du sagst direkt aus dem Posteingang zu, mit Vorbehalt zu oder ab.",
+      "screenshot": "calendar.webp"
+    },
+    {
+      "title": "Outlook-Daten mitnehmen",
+      "text": "Deine alte Outlook-Datendatei (.pst) importierst du samt Mails, Kontakten, Kalender, Aufgaben, Notizen und Journal, auch wenn sie mit einem Passwort geschützt ist. Die Mails landen in einem eigenen Ordner auf deinem Rechner, und am Ende siehst du, was übernommen wurde und was nicht. Dazu liest und schreibt Koja Mail .eml, .mbox, .ics und .vcf. Dateien, die in einer winmail.dat stecken, packt Koja Mail aus und zeigt sie als einzelne Anhänge."
+    },
+    {
+      "title": "Regeln, Suche und Aufgaben",
+      "text": "Regeln sortieren neue Mails nach Absender, Empfänger, Wörtern im Betreff oder Text, Anhängen, Größe und mehr. Sie verschieben, kategorisieren, kennzeichnen, markieren als gelesen oder melden sich mit einem Hinweis, auf Wunsch auch nachträglich für schon vorhandene Mails. Im Suchfeld kombinierst du Begriffe wie from:, has:attachment oder is:unread, in einem Ordner oder in allen Postfächern. Aus einer gekennzeichneten Mail wird eine Aufgabe mit Fälligkeit, die auf die Mail verweist."
+    },
+    {
+      "title": "Sicher lesen, signieren und verschlüsseln",
+      "text": "HTML-Mails zeigt Koja Mail mit Tabellen, Farben und angehängten Bildern an, ohne etwas darin auszuführen. Bilder aus dem Internet lädt es nur, wenn du es willst, und Links zeigen, wohin sie führen. Signaturen nach **S/MIME und OpenPGP** werden beim Lesen geprüft, eigene Mails signierst und verschlüsselst du beim Senden, und verschlüsselte Mails öffnest du direkt. Deine Schlüssel bleiben im Windows-Zertifikatspeicher, im macOS-Schlüsselbund oder bei GnuPG, Passwörter im Schlüsselbund oder in der Windows-Anmeldeinformationsverwaltung."
+    },
+    {
+      "title": "Nativ, offline und druckbar",
+      "text": "Koja Mail ist eine native App ohne Electron und ohne Web-Ansicht und läuft auf Macs mit Apple-Chip und mit Intel sowie unter Windows. Dein Postfach liegt auf deinem Rechner, du kannst offline arbeiten, und wie weit zurück Mails vollständig gespeichert bleiben, stellst du je Konto ein. Nachrichten, die Tage im Kalender, Kontakte und Aufgaben druckst du oder speicherst sie als PDF."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "hero.webp",
+      "alt": "Koja Mail: Ordnerbereich mit Posteingang und weiteren Ordnern, Nachrichtenliste nach Datum gruppiert und eine geöffnete Mail im Lesebereich",
+      "caption": "Ordnerbereich, Nachrichtenliste und Lesebereich: aufgebaut, wie du es von Outlook kennst."
+    },
+    {
+      "file": "compose.webp",
+      "alt": "Koja Mail: Fenster für eine neue Nachricht mit Empfänger, Betreff, formatiertem Text und Signatur",
+      "caption": "Eine neue Mail schreiben: mit Formatierung, Signatur und Empfängervorschlägen beim Tippen."
+    },
+    {
+      "file": "calendar.webp",
+      "alt": "Koja Mail: Kalender in der Wochenansicht mit mehreren Terminen",
+      "caption": "Der Kalender in der Wochenansicht: Termine legst du per Klick an und verschiebst sie per Ziehen."
+    }
+  ],
+  "switching": {
+    "title": "Von Outlook zu Koja Mail: so testest du die Outlook-Alternative am Mac oder PC",
+    "paragraphs": [
+      "Vieles kennst du schon: die Leiste mit Mail, Kalender, Kontakten und Aufgaben, den Ordnerbereich mit Favoriten, die Nachrichtenliste mit Lesebereich, Kennzeichnungen, Farbkategorien, Regeln und das Menüband, auf Wunsch einzeilig oder klassisch dreizeilig. Auch im Kalender funktioniert die Tastatur wie in Outlook. Die Oberfläche gibt es auf Englisch und als Vorschau auf Deutsch, die Sprache wählst du in den Optionen.",
+      "Dein Postfach nimmst du auf zwei Wegen mit. Bei Outlook.com, Microsoft 365 und IMAP-Konten bleiben die Mails auf dem Server und kommen nach dem Einrichten herunter. Ältere Mails aus einer .pst-Datei importierst du, sie liegen danach in einem eigenen Ordner auf deinem Rechner. .msg-, .ost- und .olm-Dateien liest Koja Mail nicht. Bei Arbeits- oder Schulkonten von Microsoft kann es sein, dass ein Administrator Koja Mail einmal freigeben muss; Koja Mail sagt dir dann, was zu tun ist.",
+      "Noch nicht enthalten sind POP-Konten, der Abgleich von Kalendern und Kontakten per CalDAV und CardDAV, QuickSteps, Suchordner, Kontaktgruppen, Abstimmungsschaltflächen, Add-ins und eine Grammatikprüfung. Kontakte von Microsoft-Konten werden nur heruntergeladen, nicht zurückgeschrieben. Den eigenen Exchange-Server einer Firma bindest du bisher nur als Vorschau an, und unter Windows druckst du über das PDF-Programm des Systems. Koja Mail ist die neueste App im Paket und noch in der Beta-Phase: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
+      "So testest du in 3 Tagen, ob es für dich passt: Lade den Kojalytics Launcher, installiere Koja Mail und richte dein Konto ein, während Outlook weiterläuft. Schreib ein paar Mails, leg einen Termin an, importiere eine Kopie deiner .pst-Datei und prüf, ob alles ankommt. Kündige Microsoft 365 erst, wenn du sicher bist. Wie das geht, steht im Ratgeber [Microsoft 365 kündigen](/ratgeber/microsoft-365-kuendigen)."
+    ]
+  },
+  "comparison": {
+    "rows": [
+      {
+        "label": "Preis",
+        "koja": "19,99 € im Monat für alle 14 Apps oder 49 € einmalig",
+        "other": "Microsoft 365 Single: 99 € pro Jahr oder 10 € im Monat (mit Word, Excel, PowerPoint und Outlook). Office Home & Business 2024 mit Outlook: 299 € einmalig für 1 PC oder Mac. Outlook im Web: kostenlos"
+      },
+      {
+        "label": "Abrechnung und Kündigung",
+        "koja": "Monatlich, jederzeit online kündbar, ohne Gebühr. Oder einmal zahlen und dauerhaft nutzen.",
+        "other": "Microsoft-365-Abos verlängern sich automatisch zum normalen Preis, wenn du nicht kündigst. Office Home & Business 2024 ist ein Einmalkauf."
+      },
+      {
+        "label": "Konto nötig",
+        "koja": "Kein Koja-Konto. Für dein Postfach meldest du dich bei deinem Mail-Anbieter an",
+        "other": "Ja, Microsoft-Konto (auch für Outlook im Web)"
+      },
+      {
+        "label": "Offline nutzbar",
+        "koja": "Ja, dein Postfach liegt auf deinem Rechner. Senden und Empfangen brauchen Internet",
+        "other": "Desktop-App ja, Outlook im Web nur online"
+      },
+      {
+        "label": "Postfächer",
+        "koja": "Microsoft 365, Outlook.com, IMAP/SMTP und JMAP. Exchange-Server als Vorschau, kein POP",
+        "other": "Microsoft 365, Outlook.com, Exchange und IMAP"
+      },
+      {
+        "label": "Kalender und Kontakte abgleichen",
+        "koja": "Mit Microsoft-Konten: Kalender in beide Richtungen, Kontakte nur herunterladen. Internetkalender abonnieren, kein CalDAV und CardDAV",
+        "other": "Mit Microsoft-Konten und Exchange in beide Richtungen"
+      },
+      {
+        "label": "Wichtige Dateiformate",
+        "koja": ".pst importieren, .eml, .mbox, .ics und .vcf lesen und schreiben. Kein .msg und .ost",
+        "other": ".pst, .ost und .msg (eigene Formate), dazu .ics und .vcf"
+      },
+      {
+        "label": "Plattformen",
+        "koja": "macOS (Apple-Chip und Intel) und Windows, auf bis zu 3 Geräten",
+        "other": "Windows, macOS, iPhone, iPad, Android und Web"
+      },
+      {
+        "label": "Weiterentwicklung",
+        "koja": "Neu im Paket, in der Beta-Phase, Updates kostenlos",
+        "other": "Seit vielen Jahren am Markt"
+      }
+    ],
+    "note": "Stand: Dezember 2026. Preise laut Hersteller-Website inkl. MwSt., ohne Gewähr."
+  },
+  "forWho": [
+    "du am Mac oder PC Mails, Termine, Kontakte und Aufgaben in einem Programm haben willst, das wie Outlook aufgebaut ist",
+    "dein Postfach bei Outlook.com, Microsoft 365 oder einem IMAP-Anbieter liegt und du Outlook nicht per Abo bezahlen willst",
+    "du ältere Outlook-Mails, Kontakte und Termine aus einer .pst-Datei mitnehmen willst",
+    "du deine Mails auf dem eigenen Rechner behalten willst und neben E-Mail auch Texte, Tabellen und Präsentationen brauchst, denn alle 14 Koja-Apps sind im Preis enthalten"
+  ],
+  "notFor": [
+    "dein Mail-Anbieter nur POP anbietet oder du Kalender und Kontakte per CalDAV oder CardDAV abgleichst: Beides fehlt Koja Mail noch",
+    "du im Büro auf einen eigenen Exchange-Server, Add-ins, QuickSteps oder Abstimmungsschaltflächen angewiesen bist: Exchange-Server gibt es erst als Vorschau, der Rest fehlt",
+    "du Mails vor allem auf dem Smartphone, dem iPad oder im Browser liest: Koja Mail gibt es für Mac und Windows"
+  ],
+  "formats": [
+    ".pst Outlook-Datendatei (importieren, auch mit Passwort)",
+    ".eml (lesen und schreiben)",
+    ".mbox (lesen und schreiben, auch ganze Ordnerbäume importieren)",
+    ".ics iCalendar (lesen und schreiben)",
+    "Internetkalender per https oder webcal (abonnieren, nur lesen)",
+    ".vcf vCard 2.1, 3.0 und 4.0 (lesen, schreiben als 3.0)",
+    "winmail.dat (Anhänge auspacken)",
+    "S/MIME und OpenPGP (prüfen, signieren, verschlüsseln, öffnen)",
+    "PDF (drucken und als PDF speichern)",
+    ".msg, .ost, .olm (nicht unterstützt)"
+  ],
+  "faq": [
+    {
+      "q": "Ist Koja Mail eine vollwertige Outlook-Alternative?",
+      "a": "Für den Alltag mit Mail, Kalender, Kontakten und Aufgaben ist vieles schon da: Menüband, Unterhaltungen, Kennzeichnungen, Kategorien, Regeln, Signaturen, ein Kalender mit Serien und Besprechungen und der Import von .pst-Dateien. Es fehlen unter anderem POP-Konten, CalDAV und CardDAV, QuickSteps, Add-ins und eine Grammatikprüfung, und den eigenen Exchange-Server einer Firma bindest du erst als Vorschau an. Koja Mail ist neu im Paket und noch in der Beta-Phase, Updates bekommst du kostenlos. Teste es deshalb mit deinem eigenen Konto, bevor du umsteigst."
+    },
+    {
+      "q": "Kann ich meine Mails, Kontakte und Termine aus Outlook mitnehmen?",
+      "a": "Ja. Liegt dein Postfach bei Outlook.com, Microsoft 365 oder einem IMAP-Anbieter, holt Koja Mail die Mails direkt vom Server, bei Microsoft-Konten auch Kalender und Kontakte. Ältere Daten aus einer Outlook-Datendatei (.pst) importierst du samt Mails, Kontakten, Kalender, Aufgaben, Notizen und Journal, auch mit Passwort. Einzelne Mails, Kalender und Kontakte kommen als .eml, .mbox, .ics und .vcf herein. .msg-, .ost- und .olm-Dateien liest Koja Mail nicht."
+    },
+    {
+      "q": "Funktioniert Koja Mail mit Gmail und anderen Anbietern?",
+      "a": "Ja, über IMAP und SMTP, immer verschlüsselt per TLS oder STARTTLS. Ein Gmail-Konto richtest du mit einem App-Passwort von Google ein, Koja Mail zeigt dir die Schritte dafür, und Gmails Labels erscheinen an den Nachrichten. JMAP-Server gehen ebenfalls. Reine POP-Postfächer kann Koja Mail noch nicht einrichten, und Kalender und Kontakte per CalDAV oder CardDAV gleicht es noch nicht ab. Einen Kalender aus dem Internet kannst du aber als Internetkalender abonnieren."
+    },
+    {
+      "q": "Hat Koja Mail eine deutsche Rechtschreibprüfung?",
+      "a": "Auf Mac und Windows prüft Koja Mail die Rechtschreibung mit den Wörterbüchern des Betriebssystems, also auch auf Deutsch, wenn dein System das deutsche Wörterbuch hat. Eingebaut ist außerdem ein US-englisches Wörterbuch, das überall offline funktioniert. Fehler werden im Text und im Betreff markiert, mit F7 gehst du sie der Reihe nach durch. Eine Grammatikprüfung gibt es noch nicht. Die Oberfläche gibt es auf Englisch und als Vorschau auf Deutsch."
+    },
+    {
+      "q": "Kann ich Koja Mail ohne Abo kaufen?",
+      "a": "Ja. Du zahlst einmalig 49 € und nutzt alle 14 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [Koja Write](/software/word-koja) für Texte und [Koja Tables](/software/grid-koja) für Tabellen. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Zum Vergleich: Office Home & Business 2024 mit Outlook kostet bei Microsoft 299 € einmalig, Microsoft 365 Single 99 € pro Jahr."
+    },
+    {
+      "q": "Outlook gibt es im Browser kostenlos. Warum Koja Mail?",
+      "a": "Outlook im Web nutzt du mit einem kostenlosen Microsoft-Konto, allerdings nur im Browser mit Internetverbindung. Koja Mail ist eine Desktop-App für Mac und Windows: Dein Postfach liegt auf deinem Rechner, du kannst offline arbeiten, und Bilder aus dem Internet werden erst geladen, wenn du es willst. Außerdem bündelst du Postfächer verschiedener Anbieter in einem Programm. Wenn dir Outlook im Web reicht und dich Konto und Browser nicht stören, ist es eine gute kostenlose Lösung."
+    }
+  ]
+}

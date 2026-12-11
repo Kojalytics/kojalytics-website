@@ -40,7 +40,7 @@ import compareEn from "@/content/software-compare.en.json";
 
 const de = {
   ldDescription:
-    "13 Apps für Mac und Windows: Bildbearbeitung, RAW-Fotos, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, PDF und CAD.",
+    "14 Apps für Mac und Windows: Bildbearbeitung, RAW-Fotos, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, PDF und CAD.",
   heroReplaces: "Koja Office ersetzt",
   heroPrice: (price: ReactNode) => <>Einmal <span className="whitespace-nowrap">{price}.</span> Kein Abo.</>,
   heroChips: ["Mac", "Windows", "Bis zu 3 Geräte", "Sofort per E-Mail"],
@@ -48,7 +48,7 @@ const de = {
   heroLive: (label: string, percent: string, price: string, regular: string) => `${label} läuft · ${percent} · ${price} statt ${regular}`,
   heroTrust: ["14 Tage Widerrufsrecht", "Sichere Zahlung über Stripe", "Firma in Hamburg, Support per E-Mail und Telefon"],
   showLabel: "In Aktion",
-  showMeta: "13 Apps · ein Showreel",
+  showMeta: "14 Apps · ein Showreel",
   showTitle: (
     <>
       Sieh dir die Apps <span className="text-highlight">in Aktion</span> an.
@@ -72,7 +72,7 @@ const de = {
   ),
   altText: (once: string) => (
     <>
-      Koja Office ist für alle, die eine Alternative zu Adobe Creative Cloud und Microsoft Office suchen und nicht jeden Monat zahlen wollen: 13
+      Koja Office ist für alle, die eine Alternative zu Adobe Creative Cloud und Microsoft Office suchen und nicht jeden Monat zahlen wollen: 14
       Desktop-Apps für Mac und Windows, die offline laufen und gängige Dateien wie .docx, .xlsx, .pptx, .psd und PDF öffnen. Einmal{" "}
       <span className="whitespace-nowrap">{once}</span> statt Abo. Nicht jede Profi-Funktion der großen Programme ist enthalten; teste die Apps
       deshalb kostenlos mit deinen eigenen Dateien.
@@ -88,9 +88,9 @@ const de = {
     </>
   ),
   replaceText: "Statt Abos bei Adobe und Microsoft: Koja-Apps für Mac und Windows, einmal bezahlt. Tippe auf eine App für Details.",
-  replaceMore: "Dazu Koja Interface (Interface-Design) und Koja CAD (2D-CAD): 13 Apps im Paket.",
+  replaceMore: "Dazu Koja Interface (Interface-Design) und Koja CAD (2D-CAD): 14 Apps im Paket.",
   replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft und die Programmnamen sind Marken ihrer Inhaber.",
-  heroA: "13 Apps für Mac und Windows.",
+  heroA: "14 Apps für Mac und Windows.",
   heroB: (price: ReactNode) => <>Einmal {price},</>,
   heroC: "kein Abo.",
   heroText: "Office, PDF, Bildbearbeitung, Video, Audio und CAD: echte Desktop-Apps, die offline laufen und kein Konto brauchen.",
@@ -98,7 +98,7 @@ const de = {
   s1Label: "Koja-Apps für Mac und Windows",
   s1Title: (
     <>
-      13 Apps. Ein <span className="text-highlight">Preis</span>.
+      14 Apps. Ein <span className="text-highlight">Preis</span>.
     </>
   ),
   s1Text: (monthly: string, once: string) => (
@@ -114,8 +114,8 @@ const de = {
       <span className="text-foreground">Empfohlen:</span> Der Kojalytics Launcher installiert jede App, die du brauchst, und hält alle aktuell.
     </>
   ),
-  allApps: "Alle 13 Apps",
-  onePrice: "13 Apps · 1 Preis",
+  allApps: "Alle 14 Apps",
+  onePrice: "14 Apps · 1 Preis",
   priceLine: (monthly: string, once: string) => `${monthly} / Monat · ${once} einmalig`,
   s2Label: "Preisvergleich",
   s2Meta: "Abo oder einmal zahlen · 5 Jahre",
@@ -148,7 +148,7 @@ const de = {
   ),
   s3Text: (once: string, monthly: string) => (
     <>
-      Zahle einmal <span className="whitespace-nowrap">{once}</span> und nutze alle 13 Apps ohne Ablaufdatum. Oder bleib für{" "}
+      Zahle einmal <span className="whitespace-nowrap">{once}</span> und nutze alle 14 Apps ohne Ablaufdatum. Oder bleib für{" "}
       <span className="whitespace-nowrap">{monthly}</span> im Monat und kündige, wann du willst. Erst testen? {TRIAL_DAYS} Tage kostenlos.
     </>
   ),
@@ -161,7 +161,7 @@ const de = {
       Probier es mit <span className="text-highlight">deinen</span> Dateien.
     </>
   ),
-  tryText: `Alle 13 Apps ${TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.`,
+  tryText: `Alle 14 Apps ${TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.`,
   download: `Kostenlos laden · ${TRIAL_DAYS} Tage testen`,
   prevApp: "Vorherige App",
   nextApp: "Nächste App",
@@ -169,7 +169,7 @@ const de = {
 
 const en: typeof de = {
   ldDescription:
-    "13 apps for Mac and Windows: photo editing, RAW photos, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, PDF and CAD.",
+    "14 apps for Mac and Windows: photo editing, RAW photos, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, PDF and CAD.",
   heroReplaces: "Koja Office replaces",
   heroPrice: (price: ReactNode) => <><span className="whitespace-nowrap">{price}</span> once. No subscription.</>,
   heroChips: ["Mac", "Windows", "Up to 3 devices", "Instant email delivery"],
@@ -177,7 +177,7 @@ const en: typeof de = {
   heroLive: (label: string, percent: string, price: string, regular: string) => `${label} is on · ${percent} · ${price} instead of ${regular}`,
   heroTrust: ["14-day right of withdrawal", "Secure payment through Stripe", "Company in Hamburg, support by email and phone"],
   showLabel: "In action",
-  showMeta: "13 apps · one showreel",
+  showMeta: "14 apps · one showreel",
   showTitle: (
     <>
       See the apps <span className="text-highlight">in action</span>.
@@ -201,7 +201,7 @@ const en: typeof de = {
   ),
   altText: (once: string) => (
     <>
-      Koja Office is for everyone looking for an alternative to Adobe Creative Cloud and Microsoft Office who doesn&apos;t want to pay every month: 13
+      Koja Office is for everyone looking for an alternative to Adobe Creative Cloud and Microsoft Office who doesn&apos;t want to pay every month: 14
       desktop apps for Mac and Windows that work offline and open common files such as .docx, .xlsx, .pptx, .psd and PDF.{" "}
       <span className="whitespace-nowrap">{once}</span> once instead of a subscription. Not every pro feature of the big programs is included, so
       try the apps for free with your own files first.
@@ -217,9 +217,9 @@ const en: typeof de = {
     </>
   ),
   replaceText: "Instead of Adobe and Microsoft subscriptions: Koja apps for Mac and Windows, paid once. Tap an app for details.",
-  replaceMore: "Plus Koja Interface (interface design) and Koja CAD (2D CAD): 13 apps in the bundle.",
+  replaceMore: "Plus Koja Interface (interface design) and Koja CAD (2D CAD): 14 apps in the bundle.",
   replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft and the program names are trademarks of their owners.",
-  heroA: "13 apps for Mac and Windows.",
+  heroA: "14 apps for Mac and Windows.",
   heroB: (price: ReactNode) => <>{price} once,</>,
   heroC: "no subscription.",
   heroText: "Office, PDF, photo editing, video, audio and CAD: real desktop apps that work offline and need no account.",
@@ -227,7 +227,7 @@ const en: typeof de = {
   s1Label: "Koja apps for Mac and Windows",
   s1Title: (
     <>
-      13 apps. One <span className="text-highlight">price</span>.
+      14 apps. One <span className="text-highlight">price</span>.
     </>
   ),
   s1Text: (monthly: string, once: string) => (
@@ -243,8 +243,8 @@ const en: typeof de = {
       <span className="text-foreground">Recommended:</span> the Kojalytics Launcher installs every app you need and keeps them all up to date.
     </>
   ),
-  allApps: "All 13 apps",
-  onePrice: "13 apps · 1 price",
+  allApps: "All 14 apps",
+  onePrice: "14 apps · 1 price",
   priceLine: (monthly: string, once: string) => `${monthly} / month · ${once} once`,
   s2Label: "Price comparison",
   s2Meta: "Subscription or pay once · 5 years",
@@ -277,7 +277,7 @@ const en: typeof de = {
   ),
   s3Text: (once: string, monthly: string) => (
     <>
-      Pay <span className="whitespace-nowrap">{once}</span> once and use all 13 apps with no expiry date. Or stay for{" "}
+      Pay <span className="whitespace-nowrap">{once}</span> once and use all 14 apps with no expiry date. Or stay for{" "}
       <span className="whitespace-nowrap">{monthly}</span> a month and cancel whenever you like. Want to try first? {TRIAL_DAYS} days free.
     </>
   ),
@@ -290,7 +290,7 @@ const en: typeof de = {
       Try it with <span className="text-highlight">your</span> files.
     </>
   ),
-  tryText: `All 13 apps free for ${TRIAL_DAYS} days, no payment details.`,
+  tryText: `All 14 apps free for ${TRIAL_DAYS} days, no payment details.`,
   download: `Free download · ${TRIAL_DAYS}-day trial`,
   prevApp: "Previous app",
   nextApp: "Next app",
@@ -507,7 +507,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     sizes="(min-width: 1024px) 330px, 50vw"
                     lang={lang}
                     back={{
-                      title: lang === "de" ? "13 Programme inklusive" : "13 apps included",
+                      title: lang === "de" ? "14 Programme inklusive" : "14 apps included",
                       apps: APPS.map((a) => ({ name: a.word, color: a.color })),
                       footer: lang === "de" ? "Einmalkauf · Kein Abo · Mac + Windows" : "One-time purchase · No subscription · Mac + Windows",
                     }}

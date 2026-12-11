@@ -3,7 +3,7 @@
  * the moment of the flash):
  *   0.0 s  the marks of the replaced programs appear on a circle and wander round the box, upright and slowly
  *          enough to be recognised (about 1.8 s), then spiral into it
- *   --t0   the box gulps, a flash and a shock ring; the 13 app icons burst out of the box onto their orbit
+ *   --t0   the box gulps, a flash and a shock ring; the 14 app icons burst out of the box onto their orbit
  *   then   the icons orbit for good (one round in --T), paused while the box is off screen (.is-live missing),
  *          while the pointer is on an icon, or after a tap on one (.is-held)
  * Only transform and opacity are animated. --w is the width of the box's front (as in kbox.css).

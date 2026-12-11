@@ -144,6 +144,31 @@ const SCENES = {
         <div class="abs" style="right:34px;bottom:30px;display:flex;gap:16px;align-items:flex-end">${[['412', 92, 'var(--t2)', 'Q1'], ['515', 122, 'var(--t3)', 'Q2'], ['608', 156, 'var(--c)', 'Q3']].map(([v, h, c, l]) => `<div style="text-align:center"><div style="font-size:10.5px;font-weight:600;margin-bottom:5px">${v} T€</div><div style="width:48px;height:${h}px;background:${c}"></div><div class="mono" style="font-size:9px;color:var(--faint);margin-top:5px">${l}</div></div>`).join('')}</div></div>
       <div class="abs paper" style="left:28px;top:336px;width:524px;height:150px;padding:14px 18px;box-shadow:none"><div class="lbl" style="margin-bottom:12px">Notizen</div>${lines([380, 420, 300], 6, 9)}</div>`,
   },
+  'mail-koja': {
+    file: 'Posteingang', menu: ['Datei', 'Start', 'Senden/Empfangen', 'Ordner', 'Ansicht'], on: 1,
+    side: ['Ordner', row('Posteingang', { on: 1, meta: '3', th: false }) + row('Entwürfe', { meta: '1', th: false }) + row('Gesendet', { th: false }) + row('Archiv', { th: false }) + row('Projekte', { th: false }) + row('Junk', { th: false })],
+    panel: ['Kalender', `<div class="disp" style="font-size:13px;margin-bottom:8px">Dezember 2026</div>
+        <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:9px;color:var(--faint);margin-bottom:4px">${['M', 'D', 'M', 'D', 'F', 'S', 'S'].map((d) => `<span>${d}</span>`).join('')}</div>
+        <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:9.5px;margin-bottom:14px">${Array.from({ length: 35 }, (_, i) => i).map((d) => `<span style="height:17px;line-height:17px;${d === 11 ? 'background:var(--c);color:#fff;font-weight:600;' : d === 14 || d === 17 ? 'background:var(--t1);color:var(--ink);font-weight:600;' : ''}${d < 1 || d > 31 ? 'visibility:hidden' : ''}">${d}</span>`).join('')}</div>
+        ${[['10:00', 'Team-Meeting', 'var(--c)'], ['14:30', 'Sommerfest planen', 'var(--t4)']].map(([t, n, c]) => `<div style="display:flex;gap:7px;font-size:10.5px;margin-bottom:7px;padding:6px 7px;background:var(--t0);box-shadow:inset 3px 0 0 ${c}"><span class="mono" style="color:var(--faint)">${t}</span><b style="font-weight:600">${n}</b></div>`).join('')}`],
+    canvas: (() => {
+      const mails = [['Lena Hoffmann', 'Angebot Sommerfest', '09:41', 1, 1, 1], ['Markus K.', 'Re: Q3-Bericht', '08:15', 1, 0, 0], ['Stadtwerke', 'Deine Rechnung November', 'Gestern', 1, 0, 1], ['Paul Weber', 'Fotos vom Ausflug', 'Mo.', 0, 0, 1], ['Sophie L.', 'Termin am Donnerstag?', 'Mo.', 0, 0, 0], ['Buchhaltung', 'Reisekosten Oktober', '05.12.', 0, 0, 0]];
+      const list = mails.map(([f, s, t, unread, on, clip], i) => `<div style="padding:10px 12px 10px 16px;border-bottom:1px solid var(--line);position:relative;${on ? 'background:var(--t1);box-shadow:inset 3px 0 0 var(--c);' : ''}">
+          ${unread ? '<i style="position:absolute;left:6px;top:15px;width:5px;height:5px;border-radius:50%;background:var(--c)"></i>' : ''}
+          <div style="display:flex;justify-content:space-between;font-size:11.5px;${unread ? 'font-weight:700' : ''}"><span>${f}</span><span class="mono" style="font-size:9px;color:var(--faint);font-weight:400">${t}</span></div>
+          <div style="font-size:10.5px;margin-top:3px;color:${unread ? 'var(--ink)' : 'var(--muted)'};${unread ? 'font-weight:600' : ''}">${s}${clip ? ' <svg width="9" height="11" viewBox="0 0 9 11" fill="none" stroke="var(--faint)" stroke-width="1.2" style="vertical-align:-1px"><path d="M6.5 3v4.5a2 2 0 0 1-4 0V2.5a1.3 1.3 0 0 1 2.6 0V7"/></svg>' : ''}</div>
+          <div style="margin-top:6px">${lines([[150, 130, 160, 120, 140, 110][i]], 4, 0, '#e6e6e3')}</div></div>`).join('');
+      return `<div class="abs" style="left:0;top:0;bottom:0;width:212px;background:#fff;border-right:1px solid var(--line)">
+          <div style="height:34px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 12px;font-size:10.5px;color:var(--faint)"><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="5" cy="5" r="4"/><path d="m8 8 3 3"/></svg>Suchen</div>${list}</div>
+        <div class="abs paper" style="left:228px;top:18px;right:18px;bottom:18px;padding:22px 24px">
+          <div class="disp" style="font-size:20px">Angebot Sommerfest</div>
+          <div style="display:flex;align-items:center;gap:10px;margin:14px 0 18px"><span style="width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;font-size:11px;font-weight:600;display:grid;place-items:center">LH</span>
+            <div><div style="font-size:11.5px;font-weight:600">Lena Hoffmann</div><div class="mono" style="font-size:9px;color:var(--faint)">An: Team · Heute, 09:41</div></div></div>
+          ${lines([150], 6, 14)}${lines([270, 262, 236], 5, 8)}<div style="height:8px"></div>${lines([266, 214], 5, 8)}<div style="height:8px"></div>${lines([110], 5, 8)}
+          <div style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 11px;border:1px solid var(--line2);font-size:10.5px"><i style="width:16px;height:20px;background:var(--t2);box-shadow:inset 0 -6px 0 var(--c)"></i><span><b style="font-weight:600">Angebot_Sommerfest.pdf</b><div class="mono" style="font-size:8.5px;color:var(--faint)">248 KB</div></span></div>
+          <div style="display:flex;gap:8px;margin-top:22px"><span class="chip on" style="height:30px">Antworten</span><span class="chip" style="height:30px">Weiterleiten</span></div></div>`;
+    })(),
+  },
   'pdf-koja': {
     file: 'Steuer_2026_komplett.pdf', menu: ['Seiten ordnen', 'Zusammenfügen', 'Drehen', 'Schützen', 'Bearbeiten'], on: 0,
     side: ['Lesezeichen', row('Lohnsteuer', { meta: '1–2', th: false }) + row('Handwerker', { on: 1, meta: '3', th: false }) + row('Nebenkosten', { meta: '4–5', th: false }) + row('Spenden', { meta: '6', th: false }) + row('Arztrechnung', { meta: '7', th: false }) + row('Riester', { meta: '8', th: false })],

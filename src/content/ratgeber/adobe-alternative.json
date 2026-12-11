@@ -8,7 +8,7 @@
   "updated": "2026-12-08",
   "readingMinutes": 10,
   "intro": [
-    "Die eine Alternative zu Adobe, die alles ersetzt, gibt es nicht, aber für jedes große Adobe-Programm gibt es Ersatz für Windows und Mac: Affinity übernimmt Bildbearbeitung, Vektorgrafik und Layout und ist für Einzelpersonen kostenlos, GIMP und Inkscape sind ebenfalls gratis, DaVinci Resolve ersetzt Premiere, und unter Windows erledigt der kostenlose PDF24 Creator viele Acrobat-Aufgaben. Wer mehrere Programme in einem Paket will, bekommt die 13 Koja-Apps für 49 € einmalig oder 19,99 € im Monat. Adobe selbst verlangt für Creative Cloud Pro regulär 77,99 € im Monat.",
+    "Die eine Alternative zu Adobe, die alles ersetzt, gibt es nicht, aber für jedes große Adobe-Programm gibt es Ersatz für Windows und Mac: Affinity übernimmt Bildbearbeitung, Vektorgrafik und Layout und ist für Einzelpersonen kostenlos, GIMP und Inkscape sind ebenfalls gratis, DaVinci Resolve ersetzt Premiere, und unter Windows erledigt der kostenlose PDF24 Creator viele Acrobat-Aufgaben. Wer mehrere Programme in einem Paket will, bekommt die 14 Koja-Apps für 49 € einmalig oder 19,99 € im Monat. Adobe selbst verlangt für Creative Cloud Pro regulär 77,99 € im Monat.",
     "In diesem Ratgeber findest du die aktuellen Adobe-Preise, eine Übersicht mit Ersatz für jedes Programm, die Stärken und Haken der kostenlosen Lösungen und eine Anleitung für den Umstieg ohne Datenverlust. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer, Stand: 8. Dezember 2026. Arbeitest du nur am Mac, findest du zusätzliche Mac-Programme in unserem Ratgeber [Adobe-Alternative für Mac](/ratgeber/adobe-alternative-mac)."
   ],
   "sections": [
@@ -25,7 +25,7 @@
           "items": [
             "Kostenlos: Affinity für Bildbearbeitung, Vektorgrafik und Layout, GIMP für Fotos, Inkscape für Vektorgrafik, DaVinci Resolve für Videoschnitt und unter Windows der PDF24 Creator für PDFs.",
             "Einmal kaufen: DaVinci Resolve Studio für 305 €, wenn dir die Gratisversion beim Videoschnitt nicht reicht.",
-            "Ein Paket für alles: die 13 Koja-Apps für Mac und Windows-PC, darunter Ersatz für Photoshop, Illustrator, InDesign, Premiere und Acrobat, für 49 € einmalig oder 19,99 € im Monat."
+            "Ein Paket für alles: die 14 Koja-Apps für Mac und Windows-PC, darunter Ersatz für Photoshop, Illustrator, InDesign, Premiere und Acrobat, für 49 € einmalig oder 19,99 € im Monat."
           ]
         },
         {
@@ -82,7 +82,7 @@
             ["Premiere", "DaVinci Resolve", "DaVinci Resolve Studio (305 €)", "Koja Video"],
             ["Acrobat", "PDF24 Creator (nur Windows)", "–", "Koja PDF"]
           ],
-          "caption": "Preise laut Hersteller inkl. MwSt., Stand: 8. Dezember 2026. Alle 13 Koja-Apps kosten zusammen 49 € einmalig oder 19,99 € im Monat."
+          "caption": "Preise laut Hersteller inkl. MwSt., Stand: 8. Dezember 2026. Alle 14 Koja-Apps kosten zusammen 49 € einmalig oder 19,99 € im Monat."
         },
         {
           "type": "p",
@@ -146,7 +146,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Wir bei Kojalytics bieten mit den 13 Koja-Apps eine weitere Option an und wollen sie ehrlich einordnen. Für die fünf Adobe-Programme aus diesem Ratgeber gibt es je eine Koja-App, deren Bedienung sich an der gewohnten Arbeitsweise orientiert:"
+          "text": "Wir bei Kojalytics bieten mit den 14 Koja-Apps eine weitere Option an und wollen sie ehrlich einordnen. Für die fünf Adobe-Programme aus diesem Ratgeber gibt es je eine Koja-App, deren Bedienung sich an der gewohnten Arbeitsweise orientiert:"
         },
         {
           "type": "ul",
@@ -165,7 +165,7 @@
         },
         {
           "type": "p",
-          "text": "Du lädst die Apps kostenlos über den Kojalytics Launcher und testest alle 13 Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+          "text": "Du lädst die Apps kostenlos über den Kojalytics Launcher und testest alle 14 Apps 3 Tage kostenlos. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
         },
         {
           "type": "p",
@@ -230,7 +230,7 @@
     },
     {
       "q": "Welche Adobe-Alternative läuft unter Windows?",
-      "a": "Affinity, GIMP, Inkscape und DaVinci Resolve gibt es für Windows und Mac, den PDF24 Creator nur für Windows. Die 13 Koja-Apps laufen ebenfalls unter Windows und macOS, mit einer Lizenz auf bis zu 3 Geräten."
+      "a": "Affinity, GIMP, Inkscape und DaVinci Resolve gibt es für Windows und Mac, den PDF24 Creator nur für Windows. Die 14 Koja-Apps laufen ebenfalls unter Windows und macOS, mit einer Lizenz auf bis zu 3 Geräten."
     },
     {
       "q": "Ist Affinity wirklich kostenlos?",

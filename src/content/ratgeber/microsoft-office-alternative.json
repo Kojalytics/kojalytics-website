@@ -30,7 +30,7 @@
             ["Pages, Numbers, Keynote", "kostenlos", "Mac, iPhone, iPad, am PC über iCloud.com", "öffnet .docx, .xlsx, .pptx und exportiert dorthin", "Schriften können fehlen, Layout kann abweichen"],
             ["Microsoft 365 für das Web", "kostenlos mit Microsoft-Konto, 5 GB OneDrive", "Browser", "Originalformate von Microsoft", "nur online, zum Teilen müssen Dateien auf OneDrive liegen"],
             ["Office Home 2024", "149 € einmalig", "1 PC oder Mac", "Originalformate von Microsoft", "keine neuen Funktionen, Support bis 10. Oktober 2029"],
-            ["Koja Write, Koja Tables, Koja Present", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "macOS und Windows, bis zu 3 Geräte", "öffnet und speichert .docx, .xlsx, .pptx", "nicht jede Office-Funktion, teils englische Oberfläche"]
+            ["Koja Write, Koja Tables, Koja Present", "49 € einmalig oder 19,99 € im Monat, alle 14 Koja-Apps", "macOS und Windows, bis zu 3 Geräte", "öffnet und speichert .docx, .xlsx, .pptx", "nicht jede Office-Funktion, teils englische Oberfläche"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller. Stand: 10. Dezember 2026."
         }
@@ -158,7 +158,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Kojalytics bietet 13 Apps für macOS und Windows an, drei davon für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband mit Registerkarten, wie du es aus Office kennst, und öffnen und speichern die Microsoft-Formate direkt. Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig."
+          "text": "Kojalytics bietet 14 Apps für macOS und Windows an, drei davon für die Büroarbeit: [Koja Write](/software/word-koja) für Texte, [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Alle drei haben ein Menüband mit Registerkarten, wie du es aus Office kennst, und öffnen und speichern die Microsoft-Formate direkt. Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig."
         },
         {
           "type": "app",
@@ -184,7 +184,7 @@
         },
         {
           "type": "p",
-          "text": "Die Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du kostenlos. Du kannst alle 13 Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Die Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du kostenlos. Du kannst alle 14 Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Alle Details stehen auf der [Preisseite](/software#preise)."
         }
       ]
     },
@@ -282,7 +282,7 @@
     },
     {
       "q": "Was kosten Koja Write, Koja Tables und Koja Present?",
-      "a": "Alle drei sind im Koja-Paket mit 13 Apps enthalten. Du kannst es 3 Tage kostenlos testen und zahlst danach 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt auf bis zu 3 Geräten, Mac oder Windows-PC, Updates sind kostenlos."
+      "a": "Alle drei sind im Koja-Paket mit 14 Apps enthalten. Du kannst es 3 Tage kostenlos testen und zahlst danach 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt auf bis zu 3 Geräten, Mac oder Windows-PC, Updates sind kostenlos."
     },
     {
       "q": "Sehen meine Dateien in einer Alternative genauso aus wie in Office?",

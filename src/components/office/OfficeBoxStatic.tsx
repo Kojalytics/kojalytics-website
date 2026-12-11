@@ -3,8 +3,8 @@ import type { Lang } from "@/lib/i18n";
 import "./kbox.css";
 
 const BOX_LABEL = {
-  de: "Die Verpackung von Koja Office 2026 mit den 13 App-Symbolen",
-  en: "The Koja Office 2026 box with the 13 app icons",
+  de: "Die Verpackung von Koja Office 2026 mit den 14 App-Symbolen",
+  en: "The Koja Office 2026 box with the 14 app icons",
 };
 
 /**
@@ -32,7 +32,7 @@ export default function OfficeBoxStatic({
   /** Language of the accessible label (a server component cannot read it from the path). */
   lang?: Lang;
   /**
-   * For a box that turns all the way round (BoxSpinner): the back as sharp text (the 13 apps) and the right side as a
+   * For a box that turns all the way round (BoxSpinner): the back as sharp text (the 14 apps) and the right side as a
    * second spine. Without it the back and the right side are plain.
    */
   back?: { title: string; apps: { name: string; color: string }[]; footer: string };

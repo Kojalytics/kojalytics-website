@@ -15,11 +15,11 @@ const T = {
   de: {
     meta: "Software ohne Abo",
     fig: "Abb. · Koja Office 2026",
-    license: "13 Apps · 1 Lizenz",
+    license: "14 Apps · 1 Lizenz",
     intro: (end: string | null, pct: string) => (end ? `${pct} bis ${end}` : `${pct} auf den Einmalkauf`),
     title: (
       <>
-        13&nbsp;Apps für Mac und Windows. <span className="whitespace-nowrap">Einmal zahlen,</span>{" "}
+        14&nbsp;Apps für Mac und Windows. <span className="whitespace-nowrap">Einmal zahlen,</span>{" "}
         <span className="text-highlight">kein&nbsp;Abo</span>.
       </>
     ),
@@ -37,11 +37,11 @@ const T = {
   en: {
     meta: "Software without a subscription",
     fig: "Fig. · Koja Office 2026",
-    license: "13 apps · 1 license",
+    license: "14 apps · 1 license",
     intro: (end: string | null, pct: string) => (end ? `${pct} until ${end}` : `${pct} on the one-time purchase`),
     title: (
       <>
-        13&nbsp;apps for Mac and Windows. <span className="whitespace-nowrap">Pay once,</span>{" "}
+        14&nbsp;apps for Mac and Windows. <span className="whitespace-nowrap">Pay once,</span>{" "}
         <span className="text-highlight">no&nbsp;subscription</span>.
       </>
     ),

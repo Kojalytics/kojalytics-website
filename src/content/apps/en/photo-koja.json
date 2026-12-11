@@ -77,7 +77,7 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "$22.99 a month (annual plan, paid monthly) or $263.88 a year paid upfront"
       },
       {
@@ -117,7 +117,7 @@
     "you know Photoshop and no longer want to pay for an Adobe subscription for photos and graphics",
     "you need to open and keep editing layered PSD files on a Mac or PC",
     "you want to work offline without an account and keep your images on your Mac or PC",
-    "you need layout, vector graphics or office apps as well as image editing, because all 13 Koja apps are included in the price"
+    "you need layout, vector graphics or office apps as well as image editing, because all 14 Koja apps are included in the price"
   ],
   "notFor": [
     "your work needs specific Photoshop tools that Koja Photo doesn’t have: 15 Photoshop tools aren’t included",
@@ -149,7 +149,7 @@
     },
     {
       "q": "Can I get Koja Photo without a subscription?",
-      "a": "Yes. After 3 free trial days, you pay €49 once and keep using all 13 Koja apps on up to 3 devices, including [Koja RAW](/software/light-koja) for your photo library and RAW files. If you’d rather pay monthly, it’s €19.99 a month, and you can cancel online any time. The guide [Photoshop without a subscription: all options](/ratgeber/photoshop-ohne-abo) has more background."
+      "a": "Yes. After 3 free trial days, you pay €49 once and keep using all 14 Koja apps on up to 3 devices, including [Koja RAW](/software/light-koja) for your photo library and RAW files. If you’d rather pay monthly, it’s €19.99 a month, and you can cancel online any time. The guide [Photoshop without a subscription: all options](/ratgeber/photoshop-ohne-abo) has more background."
     },
     {
       "q": "Do my Photoshop keyboard shortcuts work?",
@@ -157,7 +157,7 @@
     },
     {
       "q": "What do I get for my money?",
-      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. And you get 13 apps at once, from image editing to video editing to spreadsheets."
+      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. And you get 14 apps at once, from image editing to video editing to spreadsheets."
     },
     {
       "q": "Does Koja Photo run on Windows or in the browser?",

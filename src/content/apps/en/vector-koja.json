@@ -76,7 +76,7 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "$22.99 a month on an annual plan paid monthly, $34.49 on a monthly plan"
       },
       {
@@ -151,7 +151,7 @@
     },
     {
       "q": "Can I buy Koja Vector without a subscription?",
-      "a": "Yes, besides the subscription for €19.99 a month, there’s a one-time purchase for €79. Both cover all 13 Koja apps on up to 3 devices. For comparison: Illustrator alone costs $22.99 a month at Adobe on an annual plan paid monthly. You’ll find all options under [Pricing](/software#preise)."
+      "a": "Yes, besides the subscription for €19.99 a month, there’s a one-time purchase for €79. Both cover all 14 Koja apps on up to 3 devices. For comparison: Illustrator alone costs $22.99 a month at Adobe on an annual plan paid monthly. You’ll find all options under [Pricing](/software#preise)."
     },
     {
       "q": "Does Koja Vector open Affinity files too?",

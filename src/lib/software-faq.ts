@@ -36,7 +36,7 @@ const APP_LIST =
 export const SOFTWARE_FAQ: FaqItem[] = [
   {
     q: "Was bekomme ich für 19,99 € im Monat?",
-    a: `Alle 13 Koja-Apps für Mac und Windows: ${APP_LIST}. Alle Updates sind inklusive, und du nutzt die Apps auf bis zu 3 Geräten, Mac und Windows-PC gemischt.`,
+    a: `Alle 14 Koja-Apps für Mac und Windows: ${APP_LIST}. Alle Updates sind inklusive, und du nutzt die Apps auf bis zu 3 Geräten, Mac und Windows-PC gemischt.`,
   },
   {
     q: "Wie funktioniert der kostenlose Test?",
@@ -61,7 +61,7 @@ export const SOFTWARE_FAQ: FaqItem[] = [
 export const PARTNER_FAQ: FaqItem[] = [
   {
     q: `Was bekomme ich für ${PLANS.lifetime.label}?`,
-    a: `Alle 13 Koja-Apps für Mac und Windows: ${APP_LIST}. Updates bekommst du über den Kojalytics Launcher, und du nutzt die Apps auf bis zu 3 Geräten, Mac und Windows-PC gemischt.`,
+    a: `Alle 14 Koja-Apps für Mac und Windows: ${APP_LIST}. Updates bekommst du über den Kojalytics Launcher, und du nutzt die Apps auf bis zu 3 Geräten, Mac und Windows-PC gemischt.`,
   },
   {
     q: "Ist das ein Abo?",
@@ -90,7 +90,7 @@ export const PARTNER_FAQ: FaqItem[] = [
 const SOFTWARE_FAQ_EN: FaqItem[] = [
   {
     q: "What do I get for €19.99 a month?",
-    a: "All 13 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, PDF and CAD. All updates are included, and you can use the apps on up to 3 devices, Mac and Windows PCs mixed.",
+    a: "All 14 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, PDF and CAD. All updates are included, and you can use the apps on up to 3 devices, Mac and Windows PCs mixed.",
   },
   {
     q: "How does the free trial work?",

@@ -95,9 +95,9 @@ const de = {
     { icon: Mail, t: "support@kojalytics.com, von uns beantwortet" },
   ],
   ctaTitle: "Selbst ausprobieren?",
-  ctaText: `Alle 13 Apps ${TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.`,
+  ctaText: `Alle 14 Apps ${TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.`,
   trial: `${TRIAL_DAYS} Tage kostenlos testen`,
-  apps: "Alle 13 Apps ansehen",
+  apps: "Alle 14 Apps ansehen",
 };
 
 const en: typeof de = {
@@ -162,9 +162,9 @@ const en: typeof de = {
     { icon: Mail, t: "support@kojalytics.com, answered by us" },
   ],
   ctaTitle: "Try it yourself?",
-  ctaText: `All 13 apps free for ${TRIAL_DAYS} days, no payment details.`,
+  ctaText: `All 14 apps free for ${TRIAL_DAYS} days, no payment details.`,
   trial: `${TRIAL_DAYS}-day free trial`,
-  apps: "See all 13 apps",
+  apps: "See all 14 apps",
 };
 
 const pad = "px-5 md:px-10";

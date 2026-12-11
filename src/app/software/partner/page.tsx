@@ -28,12 +28,12 @@ const PRICE = PLANS.lifetime.label;
 
 export const metadata: Metadata = {
   title: { absolute: "Koja Office 2026 – Office-Paket ohne Abo für Windows und Mac, einmal zahlen | Kojalytics" },
-  description: `13 Apps für Mac und Windows: Textverarbeitung, Tabellen, Präsentationen, PDF, Bildbearbeitung, Video, Audio und CAD. Einmal ${PRICE} statt Abo, offline und ohne Konto. ${TRIAL_DAYS} Tage kostenlos testen.`,
+  description: `14 Apps für Mac und Windows: Textverarbeitung, Tabellen, Präsentationen, PDF, Bildbearbeitung, Video, Audio und CAD. Einmal ${PRICE} statt Abo, offline und ohne Konto. ${TRIAL_DAYS} Tage kostenlos testen.`,
   alternates: { canonical: `${SITE_URL}/software` },
   robots: { index: false, follow: true },
   openGraph: {
     ...OG_BASE,
-    title: `Koja Office 2026: 13 Apps für Mac und Windows, einmal ${PRICE}, kein Abo.`,
+    title: `Koja Office 2026: 14 Apps für Mac und Windows, einmal ${PRICE}, kein Abo.`,
     description: `Office, PDF, Foto, Video, Audio und CAD. Offline, ohne Konto, einmal ${PRICE}. ${TRIAL_DAYS} Tage kostenlos testen.`,
     url: "/software/partner",
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "Die Koja-Apps auf dem Mac" }],
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 };
 
 const included = [
-  "Alle 13 Koja-Apps inklusive",
+  "Alle 14 Koja-Apps inklusive",
   "Updates über den Kojalytics Launcher",
   "Auf bis zu 3 Geräten (Mac oder Windows-PC)",
   "Einmal zahlen, keine Verlängerung",
@@ -77,7 +77,7 @@ const benefits = [
     text: ".docx, .xlsx, .pptx, .psd und PDF öffnest du direkt, ohne Umwandeln. Layout und Umbrüche können abweichen, teste deshalb mit Kopien deiner Dateien.",
   },
   { icon: CloudOff, title: "Kein Konto, keine Cloud", text: "Nichts anmelden, nichts hochladen. Deine Arbeit bleibt auf deinem Computer." },
-  { icon: BadgeEuro, title: "Einmal zahlen, kein Abo", text: `${PRICE} einmalig für alle 13 Apps, auf bis zu 3 Geräten. Keine Verlängerung, keine Kündigung.` },
+  { icon: BadgeEuro, title: "Einmal zahlen, kein Abo", text: `${PRICE} einmalig für alle 14 Apps, auf bis zu 3 Geräten. Keine Verlängerung, keine Kündigung.` },
   { icon: Lock, title: "Geprüft und signiert", text: "Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus." },
   { icon: ShieldCheck, title: "Ein echtes Unternehmen", text: "Kojalytics, Software-Studio aus Hamburg. Mit Impressum und Support per E-Mail, von Menschen beantwortet." },
 ];
@@ -105,7 +105,7 @@ export default function SoftwarePartnerPage() {
       <Navigation cta="buy-ds24" />
 
       <main className="pt-12">
-        {/* Hero: the Kojalytics mark in the centre, the 13 app icons orbiting around it (not linked: visitors stay here) */}
+        {/* Hero: the Kojalytics mark in the centre, the 14 app icons orbiting around it (not linked: visitors stay here) */}
         <section className="relative overflow-hidden border-b border-border">
           <OrbitField apps={APPS.map((a) => ({ slug: a.slug, name: a.name, kind: a.kind }))} linked={false} />
           <div
@@ -123,7 +123,7 @@ export default function SoftwarePartnerPage() {
               <span aria-hidden>Kojalytics</span>
             </p>
             <h1 className="display rise-in text-[clamp(1.75rem,3.6vw,2.9rem)] [--i:1] md:mt-7">
-              13 Apps für Mac und Windows.{" "}
+              14 Apps für Mac und Windows.{" "}
               <span className="whitespace-nowrap">
                 Einmal <span className="text-highlight">{PRICE}</span>,
               </span>{" "}
@@ -144,14 +144,14 @@ export default function SoftwarePartnerPage() {
 
         {/* 01 Overview: all apps and the price at a glance */}
         <section className="rail">
-          <SectionBar index="01" label="Koja Office für Mac und Windows" meta={`13 Apps · macOS · Windows · ${PRICE} einmalig`} />
+          <SectionBar index="01" label="Koja Office für Mac und Windows" meta={`14 Apps · macOS · Windows · ${PRICE} einmalig`} />
           <div className={`grid gap-12 py-14 md:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:items-center ${pad}`}>
             <div>
               <h2 className="display text-[clamp(2rem,4.6vw,4rem)]" data-reveal>
-                13 Apps. Ein <span className="text-highlight">Preis</span>.
+                14 Apps. Ein <span className="text-highlight">Preis</span>.
               </h2>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted" data-reveal>
-                Vom schnellen PDF bis zum fertigen Film: Installiere nur die Apps, die du brauchst. Alle 13 sind enthalten, für einmalig{" "}
+                Vom schnellen PDF bis zum fertigen Film: Installiere nur die Apps, die du brauchst. Alle 14 sind enthalten, für einmalig{" "}
                 <span className="whitespace-nowrap">{PRICE}</span>.
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row" data-reveal>
@@ -168,7 +168,7 @@ export default function SoftwarePartnerPage() {
             </div>
 
             <div data-reveal>
-              <ul className="cells grid-cols-4 border border-border" aria-label="Alle 13 Apps">
+              <ul className="cells grid-cols-4 border border-border" aria-label="Alle 14 Apps">
                 {APPS.map((a) => (
                   <li key={a.slug} title={`${a.name}: ${a.kind}`} className="flex flex-col items-center gap-2 px-1 py-4">
                     <AppIcon slug={a.slug} name={a.name} size={52} />
@@ -178,7 +178,7 @@ export default function SoftwarePartnerPage() {
                   </li>
                 ))}
                 <li className="col-span-3 flex flex-col justify-center gap-1 px-4 py-4">
-                  <span className="hud text-foreground">13 Apps · 1 Preis</span>
+                  <span className="hud text-foreground">14 Apps · 1 Preis</span>
                   <span className="hud">{PRICE} einmalig · kein Abo</span>
                 </li>
               </ul>
@@ -194,7 +194,7 @@ export default function SoftwarePartnerPage() {
               Einmal zahlen. Kein <span className="text-highlight">Abo</span>.
             </h2>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted" data-reveal>
-              Zahle einmal <span className="whitespace-nowrap">{PRICE}</span> und nutze alle 13 Apps auf bis zu 3 Geräten. Erst testen?{" "}
+              Zahle einmal <span className="whitespace-nowrap">{PRICE}</span> und nutze alle 14 Apps auf bis zu 3 Geräten. Erst testen?{" "}
               {TRIAL_DAYS} Tage kostenlos.
             </p>
 
@@ -266,7 +266,7 @@ export default function SoftwarePartnerPage() {
 
         {/* 03 Lineup (not linked: the app pages sell through a different checkout) */}
         <section id="apps" className="rail crosshairs scroll-mt-12">
-          <SectionBar index="03" label="Die Apps" meta="Alle 13 enthalten" />
+          <SectionBar index="03" label="Die Apps" meta="Alle 14 enthalten" />
           <div className="cells -mx-0 border-b border-border max-sm:flex max-sm:snap-x max-sm:snap-mandatory max-sm:overflow-x-auto max-sm:overflow-y-hidden max-sm:overscroll-x-contain sm:grid-cols-2 lg:grid-cols-4">
             {APPS.map((app, i) => {
               const ink = appInk(app.color);
@@ -308,7 +308,7 @@ export default function SoftwarePartnerPage() {
                 <p className="display text-3xl">
                   Probier es mit <span className="text-highlight">deinen</span> Dateien.
                 </p>
-                <p className="mt-3 max-w-lg text-muted">Alle 13 Apps {TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.</p>
+                <p className="mt-3 max-w-lg text-muted">Alle 14 Apps {TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.</p>
               </div>
               <div>
                 <DownloadButton source="partner-mid" />
@@ -316,7 +316,7 @@ export default function SoftwarePartnerPage() {
             </div>
           </div>
           <div className={`flex flex-col gap-4 py-8 sm:hidden ${pad}`}>
-            <p className="hud">Wischen für alle 13 Apps →</p>
+            <p className="hud">Wischen für alle 14 Apps →</p>
             <DownloadButton source="partner-mid" />
           </div>
         </section>
@@ -435,7 +435,7 @@ export default function SoftwarePartnerPage() {
             <h2 className="display mt-8 max-w-4xl text-[clamp(2.2rem,5vw,4.4rem)]" data-reveal>
               Dein Kreativ- und Büro-Paket für einmal <span className="whitespace-nowrap text-highlight">{PRICE}</span>.
             </h2>
-            <p className="mt-5 max-w-xl text-lg text-muted">13 Apps in einem Paket. Einmal zahlen, keine Verlängerung, nichts zu kündigen.</p>
+            <p className="mt-5 max-w-xl text-lg text-muted">14 Apps in einem Paket. Einmal zahlen, keine Verlängerung, nichts zu kündigen.</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <DigistoreBuyButton source="final-cta" />
               <DownloadButton source="partner-final-cta" variant="secondary" label={`${TRIAL_DAYS} Tage kostenlos testen`} />

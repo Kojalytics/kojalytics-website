@@ -319,7 +319,7 @@ export default async function ArticlePage({ params }: Props) {
                     })}
                   </div>
                   <p className="display mt-7 text-[clamp(1.7rem,3.2vw,2.5rem)]">
-                    Alle 13 <span className="whitespace-nowrap">Koja-Apps</span> <span className="whitespace-nowrap">{TRIAL_DAYS} Tage</span> <span className="text-highlight">kostenlos</span> testen
+                    Alle 14 <span className="whitespace-nowrap">Koja-Apps</span> <span className="whitespace-nowrap">{TRIAL_DAYS} Tage</span> <span className="text-highlight">kostenlos</span> testen
                   </p>
                   <p className="mt-4 leading-relaxed text-muted">
                     Danach {planText("monthly", "de", "EUR", prices).label} im Monat, jederzeit online kündbar. Oder einmalig {planText("lifetime", "de", "EUR", prices).label}. Für macOS und Windows, ohne Konto.
