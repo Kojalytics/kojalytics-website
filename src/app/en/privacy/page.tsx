@@ -33,7 +33,7 @@ export default async function PrivacyPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Privacy policy
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Last updated: 9 December 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Last updated: 12 December 2026</p>
             <p className="rise-in mt-8 max-w-3xl border border-border border-t-2 border-t-foreground p-4 text-sm leading-relaxed text-muted [--i:2]">
               This English version is a courtesy translation. Only the{" "}
               <Link href="/datenschutz" className="text-foreground underline underline-offset-4">
@@ -367,6 +367,70 @@ export default async function PrivacyPage() {
                 with these requests. GitHub processes this data as an independent controller. {USA_TRANSFER} The legal
                 basis is the performance of the contract (Art. 6(1)(b) GDPR) and our legitimate interest in providing you
                 with up-to-date and secure software (Art. 6(1)(f) GDPR).
+              </P>
+            </Section>
+
+            <Section title="8a. Koja Mail: signing in to your email provider (Google, Microsoft and others)">
+              <P>
+                Koja Mail is an email program that runs on your device. When you add an email account, you sign in
+                directly on your provider&apos;s page, for example Google (Gmail) or Microsoft (Outlook, Hotmail). Koja
+                Mail receives an access token, not your password. For providers without this kind of sign-in, you enter
+                your password or app password in Koja Mail.
+              </P>
+              <P>
+                <B>What data:</B> With the access token, Koja Mail retrieves your emails and folders, and, where your
+                provider offers them, contacts, calendars and tasks, and sends, moves and deletes emails on your behalf.
+                For a Google account, Koja Mail requests access to Gmail (https://mail.google.com/) and your email
+                address (openid, email). Koja Mail uses the Gmail API only to move emails between Gmail&apos;s
+                categories.
+              </P>
+              <P>
+                <B>Where the data stays:</B> Koja Mail stores your emails only on your device. Access tokens and
+                passwords are kept in the Keychain (macOS) or the Credential Manager (Windows). Koja Mail connects
+                directly to your provider&apos;s servers. Kojalytics runs no server for this and receives neither your
+                emails nor your sign-in data. Your provider processes the data as an independent controller under its
+                own privacy policy.
+              </P>
+              <P>
+                <B>Setup:</B> To find your account&apos;s server settings, Koja Mail looks up only the part of your
+                address after the @ (the domain) during setup: with the DNS services of Cloudflare (USA) and Google
+                (USA), with that domain&apos;s servers and in Mozilla&apos;s public directory
+                (autoconfig.thunderbird.net). The part before the @ is not sent. {USA_TRANSFER} The legal basis is the
+                performance of the contract (Art. 6(1)(b) GDPR), because Koja Mail cannot set up your account without
+                these lookups.
+              </P>
+              <P>
+                <B>No sharing, no advertising:</B> We do not share data from your email account with third parties and
+                do not sell it. We use it neither for advertising nor to train AI models.
+              </P>
+              <P>
+                <B>Revoking access and deletion:</B> When you remove an account in Koja Mail, Koja Mail deletes the
+                emails and access tokens stored for it on your device. Nothing changes on your provider&apos;s server.
+                You can also revoke Koja Mail&apos;s access at any time: for Google at{" "}
+                <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">
+                  myaccount.google.com/permissions
+                </a>
+                , for Microsoft at{" "}
+                <a href="https://account.live.com/consent/Manage" target="_blank" rel="noopener noreferrer">
+                  account.live.com/consent/Manage
+                </a>{" "}
+                (personal account) or{" "}
+                <a href="https://myapps.microsoft.com" target="_blank" rel="noopener noreferrer">
+                  myapps.microsoft.com
+                </a>{" "}
+                (work or school account).
+              </P>
+              <P>
+                Koja Mail&apos;s use and transfer to any other app of information received from Google APIs will adhere
+                to the{" "}
+                <a
+                  href="https://developers.google.com/terms/api-services-user-data-policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google API Services User Data Policy
+                </a>
+                , including the Limited Use requirements.
               </P>
             </Section>
 
