@@ -132,7 +132,7 @@ export default async function PrivacyPage() {
                 load any of these services, and they cannot set cookies.
               </P>
               <P>
-                We store your choice (all, necessary only, statistics only or marketing only) in your browser's local storage
+                We store your choice (all, necessary only, statistics only or marketing only) in your browser’s local storage
                 (localStorage) under the key <code className="font-mono text-[0.92em]">kj-consent-v1</code>. This entry is
                 not a cookie, is not transmitted to us and remains stored until you delete it in your browser or change
                 your choice. It is technically necessary so that we do not ask you again every time you open a page
@@ -339,7 +339,7 @@ export default async function PrivacyPage() {
               <P>
                 When you activate your license key in the Kojalytics Launcher, the Launcher sends the following to our
                 server: the license key, a pseudonymous device ID (a hash value) and, if transmitted, the device name
-                (which may contain your name, e.g. “Max's MacBook”), the app and its version. We check whether the key is
+                (which may contain your name, e.g. “Max’s MacBook”), the app and its version. We check whether the key is
                 valid and whether the limit of 3 devices has been reached, and store the activation with its time in our
                 database at Supabase (section 7). In the process, our host Vercel also processes your IP address (section
                 2).
@@ -395,7 +395,7 @@ export default async function PrivacyPage() {
                 We send both emails via Resend (section 7). We create the reminder at Resend for sending the next day;
                 until then, Resend stores your email address and the content of the email. We do not store your email
                 address in our own database. Resend stores delivery data (e.g. recipient, subject, time and delivery
-                status) according to its own retention periods. To prevent misuse, we count in our server's memory how
+                status) according to its own retention periods. To prevent misuse, we count in our server’s memory how
                 often the same email address and the same IP address request a link; this count is not stored
                 permanently (Art. 6(1)(f) GDPR).
               </P>
@@ -580,7 +580,7 @@ export default async function PrivacyPage() {
                     </li>
                     <li>
                       <B>Consent:</B> The transfer only takes place after you have given your explicit consent during the
-                      app's onboarding (legal basis: Art. 6(1)(a), Art. 9(2)(a) GDPR).
+                      app’s onboarding (legal basis: Art. 6(1)(a), Art. 9(2)(a) GDPR).
                     </li>
                     <li>
                       Google processes the images in accordance with the{" "}
@@ -609,7 +609,7 @@ export default async function PrivacyPage() {
                 On your device (locally):
               </p>
               <List className="mt-2">
-                <li>Generated portraits and thumbnails in the app's storage</li>
+                <li>Generated portraits and thumbnails in the app’s storage</li>
                 <li>
                   Purchase receipts and settings in the encrypted iOS keychain
                 </li>
