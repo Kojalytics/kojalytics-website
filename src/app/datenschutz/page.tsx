@@ -30,7 +30,7 @@ export default function DatenschutzPage() {
             <h1 className="display rise-in hyphens-auto break-words text-[clamp(2rem,4vw,3.2rem)]">
               Datenschutzerklärung
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Stand: 9. Dezember 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Stand: 12. Dezember 2026</p>
             <p className="rise-in mt-6 max-w-3xl text-lg leading-relaxed text-muted [--i:2]">
               Hier erfährst du, welche personenbezogenen Daten wir verarbeiten,
               wenn du kojalytics.com besuchst, die Koja-Apps kaufst und nutzt oder
@@ -404,6 +404,86 @@ export default function DatenschutzPage() {
                 dir aktuelle und sichere Software bereitzustellen (Art. 6 Abs. 1
                 lit. f DSGVO).
               </P>
+            </Section>
+
+            <Section title="8a. Koja Mail: Anmeldung bei deinem E-Mail-Anbieter (Google, Microsoft und andere)">
+              <P>
+                Koja Mail ist ein E-Mail-Programm, das auf deinem Gerät läuft.
+                Wenn du ein E-Mail-Konto hinzufügst, meldest du dich direkt auf
+                der Seite deines Anbieters an, zum Beispiel bei Google (Gmail)
+                oder Microsoft (Outlook, Hotmail). Koja Mail erhält dabei einen
+                Zugangsschlüssel (Token), nicht dein Passwort. Bei Anbietern ohne
+                diese Anmeldung gibst du dein Passwort oder App-Passwort in Koja
+                Mail ein.
+              </P>
+              <P>
+                <B>Welche Daten:</B> Mit dem Zugangsschlüssel ruft Koja Mail deine
+                E-Mails und Ordner ab, soweit dein Anbieter sie bereitstellt auch
+                Kontakte, Kalender und Aufgaben, und sendet, verschiebt und
+                löscht E-Mails in deinem Auftrag. Bei einem Google-Konto fragt
+                Koja Mail dafür den Zugriff auf Gmail an
+                (https://mail.google.com/) sowie deine E-Mail-Adresse (openid,
+                email). Die Gmail-Schnittstelle nutzt Koja Mail nur, um E-Mails
+                zwischen den Gmail-Kategorien zu verschieben.
+              </P>
+              <P>
+                <B>Wo die Daten bleiben:</B> Deine E-Mails speichert Koja Mail
+                nur auf deinem Gerät. Zugangsschlüssel und Passwörter liegen im
+                Schlüsselbund (macOS) bzw. in der Anmeldeinformationsverwaltung
+                (Windows). Koja Mail verbindet sich direkt mit den Servern deines
+                Anbieters. Kojalytics betreibt dafür keinen Server und erhält
+                weder deine E-Mails noch deine Zugangsdaten. Dein Anbieter
+                verarbeitet die Daten in eigener Verantwortung nach seiner
+                Datenschutzerklärung.
+              </P>
+              <P>
+                <B>Einrichtung:</B> Um die Servereinstellungen deines Kontos zu
+                finden, fragt Koja Mail beim Einrichten nur den Teil deiner
+                Adresse hinter dem @ (die Domain) ab: bei den DNS-Diensten von
+                Cloudflare (USA) und Google (USA), bei den Servern dieser Domain
+                und im öffentlichen Verzeichnis von Mozilla
+                (autoconfig.thunderbird.net). Der Teil vor dem @ wird dabei nicht
+                gesendet. {USA_TRANSFER} Rechtsgrundlage ist die Erfüllung des
+                Vertrags (Art. 6 Abs. 1 lit. b DSGVO), denn ohne diese Abfragen
+                kann Koja Mail dein Konto nicht einrichten.
+              </P>
+              <P>
+                <B>Keine Weitergabe, keine Werbung:</B> Daten aus deinem
+                E-Mail-Konto geben wir nicht an Dritte weiter und verkaufen sie
+                nicht. Wir nutzen sie weder für Werbung noch zum Trainieren von
+                KI-Modellen.
+              </P>
+              <P>
+                <B>Widerruf und Löschung:</B> Wenn du ein Konto in Koja Mail
+                entfernst, löscht Koja Mail die dafür gespeicherten E-Mails und
+                Zugangsschlüssel auf deinem Gerät. Auf dem Server deines Anbieters
+                bleibt alles unverändert. Den Zugriff von Koja Mail kannst du
+                außerdem jederzeit widerrufen: bei Google unter{" "}
+                <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">
+                  myaccount.google.com/permissions
+                </a>
+                , bei Microsoft unter{" "}
+                <a href="https://account.live.com/consent/Manage" target="_blank" rel="noopener noreferrer">
+                  account.live.com/consent/Manage
+                </a>{" "}
+                (privates Konto) bzw.{" "}
+                <a href="https://myapps.microsoft.com" target="_blank" rel="noopener noreferrer">
+                  myapps.microsoft.com
+                </a>{" "}
+                (Arbeits- oder Schulkonto).
+              </P>
+              <p lang="en">
+                Koja Mail&apos;s use and transfer to any other app of information
+                received from Google APIs will adhere to the{" "}
+                <a
+                  href="https://developers.google.com/terms/api-services-user-data-policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google API Services User Data Policy
+                </a>
+                , including the Limited Use requirements.
+              </p>
             </Section>
 
             <Section title="9. Download und Download-Link per E-Mail">
