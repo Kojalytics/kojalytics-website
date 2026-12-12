@@ -28,8 +28,8 @@ import { MONTHLY, currencyFor } from "@/lib/currency";
 import { AppName } from "@/components/ui/app-name";
 
 const de = {
-  offerMonthly: "Monatlich, alle 13 Koja-Apps",
-  offerOnce: "Dauerhaft, alle 13 Koja-Apps",
+  offerMonthly: "Monatlich, alle 14 Koja-Apps",
+  offerOnce: "Dauerhaft, alle 14 Koja-Apps",
   crumbs: "Brotkrumen",
   kindFor: (kind: string) => `${kind} für macOS und Windows`,
   inLauncher: (name: string) => `Im Launcher: ${name}`,
@@ -69,7 +69,7 @@ const de = {
   fitNo: "Eher nicht, wenn …",
   formats: "Dateiformate",
   pkgLabel: "Im Paket",
-  pkgMeta: "13 Apps · 1 Preis",
+  pkgMeta: "14 Apps · 1 Preis",
   pkgTitle: (
     <>
       Plus 12 weitere Apps <span className="text-highlight">ohne</span> Aufpreis
@@ -85,7 +85,7 @@ const de = {
   ),
   priceText: (once: string, monthly: string): ReactNode => (
     <>
-      Einmalig <span className="whitespace-nowrap">{once}</span> für alle 13 Apps, ohne Abo. Oder{" "}
+      Einmalig <span className="whitespace-nowrap">{once}</span> für alle 14 Apps, ohne Abo. Oder{" "}
       <span className="whitespace-nowrap">{monthly}</span> im Monat, jederzeit online kündbar. Vorher {TRIAL_DAYS} Tage kostenlos testen.
     </>
   ),
@@ -103,7 +103,7 @@ const de = {
   ),
   finalText: (monthly: string, once: string): ReactNode => (
     <>
-      Mit deinen eigenen Dateien, ohne Zahlungsdaten. Danach <span className="whitespace-nowrap">{monthly}</span> im Monat für alle 13 Apps oder
+      Mit deinen eigenen Dateien, ohne Zahlungsdaten. Danach <span className="whitespace-nowrap">{monthly}</span> im Monat für alle 14 Apps oder
       einmalig <span className="whitespace-nowrap">{once}</span>.
     </>
   ),
@@ -112,8 +112,8 @@ const de = {
 };
 
 const en: typeof de = {
-  offerMonthly: "Monthly, all 13 Koja apps",
-  offerOnce: "One-time purchase, all 13 Koja apps",
+  offerMonthly: "Monthly, all 14 Koja apps",
+  offerOnce: "One-time purchase, all 14 Koja apps",
   crumbs: "Breadcrumb",
   kindFor: (kind: string) => `${kind} for macOS and Windows`,
   inLauncher: (name: string) => `In the launcher: ${name}`,
@@ -153,7 +153,7 @@ const en: typeof de = {
   fitNo: "Probably not if …",
   formats: "File formats",
   pkgLabel: "In the bundle",
-  pkgMeta: "13 apps · 1 price",
+  pkgMeta: "14 apps · 1 price",
   pkgTitle: (
     <>
       Plus 12 more apps at <span className="text-highlight">no</span> extra cost
@@ -169,7 +169,7 @@ const en: typeof de = {
   ),
   priceText: (once: string, monthly: string): ReactNode => (
     <>
-      <span className="whitespace-nowrap">{once}</span> once for all 13 apps, no subscription. Or{" "}
+      <span className="whitespace-nowrap">{once}</span> once for all 14 apps, no subscription. Or{" "}
       <span className="whitespace-nowrap">{monthly}</span> a month, cancel online any time. Try it free for {TRIAL_DAYS} days first.
     </>
   ),
@@ -187,7 +187,7 @@ const en: typeof de = {
   ),
   finalText: (monthly: string, once: string): ReactNode => (
     <>
-      With your own files, no payment details. Then <span className="whitespace-nowrap">{monthly}</span> a month for all 13 apps or{" "}
+      With your own files, no payment details. Then <span className="whitespace-nowrap">{monthly}</span> a month for all 14 apps or{" "}
       <span className="whitespace-nowrap">{once}</span> once.
     </>
   ),

@@ -1,4 +1,4 @@
-// The 13 Koja apps. Fixed facts live here; the page copy lives in src/content/apps/<slug>.json (German) and
+// The 14 Koja apps. Fixed facts live here; the page copy lives in src/content/apps/<slug>.json (German) and
 // src/content/apps/en/<slug>.json (English, same structure).
 
 import type { Lang } from "@/lib/i18n";
@@ -15,6 +15,7 @@ import sound from "@/content/apps/sound-koja.json";
 import word from "@/content/apps/word-koja.json";
 import grid from "@/content/apps/grid-koja.json";
 import deck from "@/content/apps/deck-koja.json";
+import mail from "@/content/apps/mail-koja.json";
 import pdf from "@/content/apps/pdf-koja.json";
 import cad from "@/content/apps/cad-koja.json";
 import photoEn from "@/content/apps/en/photo-koja.json";
@@ -28,6 +29,7 @@ import soundEn from "@/content/apps/en/sound-koja.json";
 import wordEn from "@/content/apps/en/word-koja.json";
 import gridEn from "@/content/apps/en/grid-koja.json";
 import deckEn from "@/content/apps/en/deck-koja.json";
+import mailEn from "@/content/apps/en/mail-koja.json";
 import pdfEn from "@/content/apps/en/pdf-koja.json";
 import cadEn from "@/content/apps/en/cad-koja.json";
 import extraEn from "@/content/apps/en/extra.json";
@@ -78,11 +80,12 @@ type AppBase = {
   familiar: { product: string; owner: string };
 };
 
-// Order of the apps everywhere on the site (owner's choice): Office first, then video/audio, design, photo, CAD.
+// Order of the apps everywhere on the site (owner's choice): Write, Tables, Present, Mail, PDF, Photo, Video, then the rest.
 const BASE: AppBase[] = [
   { slug: "word-koja", name: "Koja Write", word: "Write", launcherName: "WordKoja", upstream: "WordCraft", group: "Büro & Technik", color: "#3c5bdc", familiar: { product: "Microsoft Word", owner: "Microsoft Corporation" } },
   { slug: "grid-koja", name: "Koja Tables", word: "Tables", launcherName: "GridKoja", upstream: "GridCraft", group: "Büro & Technik", color: "#1d9d54", familiar: { product: "Microsoft Excel", owner: "Microsoft Corporation" } },
   { slug: "deck-koja", name: "Koja Present", word: "Present", launcherName: "DeckKoja", upstream: "DeckCraft", group: "Büro & Technik", color: "#ef641b", familiar: { product: "Microsoft PowerPoint", owner: "Microsoft Corporation" } },
+  { slug: "mail-koja", name: "Koja Mail", word: "Mail", launcherName: "Koja Mail", upstream: "MailCraft", group: "Büro & Technik", color: "#179dc9", familiar: { product: "Microsoft Outlook", owner: "Microsoft Corporation" } },
   { slug: "pdf-koja", name: "Koja PDF", word: "PDF", launcherName: "PdfKoja", upstream: "PdfCraft", group: "Büro & Technik", color: "#11a58a", familiar: { product: "Adobe Acrobat", owner: "Adobe Inc." } },
   { slug: "photo-koja", name: "Koja Photo", word: "Photo", launcherName: "PhotoKoja", upstream: "PhotoCraft", group: "Foto & Design", color: "#2f7bf5", familiar: { product: "Photoshop", owner: "Adobe Inc." } },
   { slug: "film-koja", name: "Koja Video", word: "Video", launcherName: "FilmKoja", upstream: "FilmCraft", group: "Video & Audio", color: "#8a5cf6", familiar: { product: "Premiere Pro", owner: "Adobe Inc." } },
@@ -107,6 +110,7 @@ const CONTENT: Record<string, AppContent> = {
   "word-koja": word,
   "grid-koja": grid,
   "deck-koja": deck,
+  "mail-koja": mail,
   "pdf-koja": pdf,
   "cad-koja": cad,
 };
@@ -119,6 +123,7 @@ const CARD_ALT: Record<string, string> = {
   "word-koja": "Illustration: Koja Write mit einer Bewerbung, Kommentaren und Formatvorlagen",
   "grid-koja": "Illustration: Koja Tables mit einem Haushaltsbuch, SUMME-Formel und Ringdiagramm",
   "deck-koja": "Illustration: Koja Present mit einer Folie zum Quartalsbericht und dem Übergang Morph",
+  "mail-koja": "Illustration: Koja Mail mit Posteingang, geöffneter Nachricht und Kalender",
   "pdf-koja": "Illustration: Koja PDF beim Ordnen von PDF-Seiten und Schützen mit Passwort",
   "photo-koja": "Illustration: Koja Photo mit einem Plakat, Ebenen und Schlagschatten",
   "film-koja": "Illustration: Koja Video mit Vorschau, Timeline und Farbkorrektur",
@@ -155,6 +160,7 @@ const CONTENT_EN: Record<string, AppContent> = {
   "word-koja": wordEn,
   "grid-koja": gridEn,
   "deck-koja": deckEn,
+  "mail-koja": mailEn,
   "pdf-koja": pdfEn,
   "cad-koja": cadEn,
 };

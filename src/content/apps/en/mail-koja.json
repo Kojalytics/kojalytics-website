@@ -1,0 +1,175 @@
+{
+  "kind": "Email client",
+  "benefit": "Email, calendar, contacts and tasks on your Mac or PC in one program, laid out like Outlook, with .pst import.",
+  "keyword": "Outlook alternative",
+  "metaTitle": "Outlook Alternative for Mac and Windows: Koja Mail",
+  "metaDescription": "Koja Mail is an Outlook alternative for Mac and Windows: email, calendar, contacts and .pst import. Try it free for 3 days, then pay €49 once.",
+  "h1": "Outlook alternative for Mac and Windows, with a calendar and .pst import",
+  "lead": "Koja Mail is an Outlook alternative for Mac and Windows: email, calendar, contacts and tasks in one window, with the Ribbon, folder pane and reading pane you know from Outlook. You connect Microsoft 365, Outlook.com and IMAP mailboxes and bring in your old Outlook data file (.pst). Try Koja Mail free for 3 days, then pay €19.99 a month or €49 once.",
+  "highlights": [
+    "Mail, calendar, contacts, tasks",
+    "Imports Outlook .pst files",
+    "Microsoft 365, Outlook.com and IMAP"
+  ],
+  "features": [
+    {
+      "title": "Laid out like Outlook",
+      "text": "On the left, the bar with Mail, Calendar, People and Tasks, next to it the folder pane with Favorites, the message list grouped by date, and the reading pane on the right, at the bottom or off. The Ribbon comes as a single row or the classic three rows. Conversations, flags with due dates, color categories, importance and pinning work as you’d expect. You can undo every step, and Koja Mail asks before anything is deleted for good."
+    },
+    {
+      "title": "Microsoft 365, Outlook.com and IMAP",
+      "text": "You sign in to Outlook.com and Microsoft 365 on Microsoft’s own sign-in page. Koja Mail then brings down your mail, keeps the calendar up to date in both directions, downloads your contacts and takes over your Favorites from Outlook, and you set Automatic Replies right in Koja Mail. Other mailboxes connect over IMAP and SMTP, always encrypted with TLS or STARTTLS, and JMAP servers work too. During setup, Koja Mail recognizes the provider from the address, and new mail shows up by itself."
+    },
+    {
+      "title": "Writing with signatures and spell check",
+      "text": "You write new mail, replies and forwards with bold, italic, colors, fonts, lists and links. Koja Mail suggests recipients as you type, from your contacts and the people you’ve exchanged mail with. You set up signatures with a logo, one for new mail and one for replies. Drafts are saved, you can write several messages at once in windows of their own, and you can request a read receipt. The spell check marks typos as you write and offers suggestions on right-click.",
+      "screenshot": "compose.webp"
+    },
+    {
+      "title": "Calendar with meetings and recurring events",
+      "text": "You see the calendar by day, work week, week or month. To make an appointment, click an empty time and type; drag to move or resize it. Series repeat daily, weekly, monthly or yearly, reminders come up in a window of their own, and several calendars sit side by side or overlaid. With a Microsoft account, every change is on the server at once, the server sends invitations, updates and cancellations, and you accept, tentatively accept or decline right from the Inbox.",
+      "screenshot": "calendar.webp"
+    },
+    {
+      "title": "Bring your Outlook data along",
+      "text": "You import your old Outlook data file (.pst) with its mail, contacts, calendar, tasks, notes and journal, even if it’s password-protected. The mail goes into a folder of its own on your computer, and at the end you see what came in and what didn’t. Koja Mail also reads and writes .eml, .mbox, .ics and .vcf. Files tucked inside a winmail.dat are unpacked and shown as separate attachments."
+    },
+    {
+      "title": "Rules, search and tasks",
+      "text": "Rules sort new mail by sender, recipient, words in the subject or body, attachments, size and more. They move, categorize, flag, mark as read or alert you, and can also run on mail that’s already there. In the search box you combine terms like from:, has:attachment or is:unread, in one folder or across every mailbox. A flagged message becomes a task with a due date that links back to the message."
+    },
+    {
+      "title": "Read safely, sign and encrypt",
+      "text": "Koja Mail shows HTML mail with its tables, colors and attached pictures, without running anything in it. Pictures from the web load only when you want them to, and links show where they lead. **S/MIME and OpenPGP** signatures are checked as you read, you sign and encrypt your own mail when you send it, and you open encrypted mail directly. Your keys stay in the Windows certificate store, the macOS keychain or GnuPG, and passwords in the keychain or Windows Credential Manager."
+    },
+    {
+      "title": "Native, offline and printable",
+      "text": "Koja Mail is a native app without Electron or a web view and runs on Macs with Apple silicon and with Intel, and on Windows. Your mailbox lives on your computer, you can work offline, and you choose per account how far back mail is kept in full. You print messages, the days in your calendar, contacts and tasks, or save them as a PDF."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "hero.webp",
+      "alt": "Koja Mail: folder pane with the Inbox and other folders, the message list grouped by date and an open message in the reading pane",
+      "caption": "Folder pane, message list and reading pane: laid out the way you know from Outlook."
+    },
+    {
+      "file": "compose.webp",
+      "alt": "Koja Mail: window for a new message with recipient, subject, formatted text and a signature",
+      "caption": "Writing a new message: with formatting, a signature and recipients suggested as you type."
+    },
+    {
+      "file": "calendar.webp",
+      "alt": "Koja Mail: calendar in week view with several appointments",
+      "caption": "The calendar in week view: click to make an appointment, drag to move it."
+    }
+  ],
+  "switching": {
+    "title": "From Outlook to Koja Mail: how to try the Outlook alternative on your Mac or PC",
+    "paragraphs": [
+      "A lot will feel familiar: the bar with Mail, Calendar, People and Tasks, the folder pane with Favorites, the message list with its reading pane, flags, color categories, rules and the Ribbon, as a single row or the classic three rows. The keyboard works the calendar as it does in Outlook, too. The interface is in English, with German and other languages available as previews in the options.",
+      "There are two ways to bring your mailbox along. With Outlook.com, Microsoft 365 and IMAP accounts, your mail stays on the server and comes down once you’ve set up the account. Older mail from a .pst file you import; it then sits in a folder of its own on your computer. Koja Mail doesn’t read .msg, .ost or .olm files. With a Microsoft work or school account, an administrator may need to approve Koja Mail once; Koja Mail tells you what to do if so.",
+      "Not included yet: POP accounts, syncing calendars and contacts over CalDAV and CardDAV, Quick Steps, search folders, contact groups, voting buttons, add-ins and a grammar check. Contacts from Microsoft accounts are only downloaded, not written back. A company’s own Exchange server can so far only be connected as a preview, and on Windows you print through the system’s PDF viewer. Koja Mail is the newest app in the bundle and still in beta: you get updates and new features automatically and free of charge.",
+      "Here’s how to find out in 3 days whether it suits you: download the Kojalytics Launcher, install Koja Mail and set up your account while Outlook keeps running. Write a few messages, make an appointment, import a copy of your .pst file and check that everything arrives. Only cancel Microsoft 365 once you’re sure. The guide [Cancelling Microsoft 365](/ratgeber/microsoft-365-kuendigen) explains how."
+    ]
+  },
+  "comparison": {
+    "rows": [
+      {
+        "label": "Price",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
+        "other": "Microsoft 365 Personal: $99.99 a year or $9.99 a month (with Word, Excel, PowerPoint and Outlook). Office Home & Business 2024 with Outlook: one-time purchase for 1 PC or Mac. Outlook on the web: free"
+      },
+      {
+        "label": "Billing and cancellation",
+        "koja": "Monthly, cancel online any time, no fee. Or pay once and keep using it.",
+        "other": "Microsoft 365 subscriptions renew automatically at the regular price unless you cancel. Office Home & Business 2024 is a one-time purchase."
+      },
+      {
+        "label": "Account required",
+        "koja": "No Koja account. You sign in to your mailbox with your email provider",
+        "other": "Yes, a Microsoft account (also for Outlook on the web)"
+      },
+      {
+        "label": "Works offline",
+        "koja": "Yes, your mailbox lives on your computer. Sending and receiving need the internet",
+        "other": "Desktop app yes, Outlook on the web online only"
+      },
+      {
+        "label": "Mailboxes",
+        "koja": "Microsoft 365, Outlook.com, IMAP/SMTP and JMAP. Exchange servers as a preview, no POP",
+        "other": "Microsoft 365, Outlook.com, Exchange and IMAP"
+      },
+      {
+        "label": "Calendar and contact sync",
+        "koja": "With Microsoft accounts: calendar both ways, contacts download only. Subscribe to internet calendars, no CalDAV or CardDAV",
+        "other": "Both ways with Microsoft accounts and Exchange"
+      },
+      {
+        "label": "Key file formats",
+        "koja": "Import .pst, read and write .eml, .mbox, .ics and .vcf. No .msg or .ost",
+        "other": ".pst, .ost and .msg (native formats), plus .ics and .vcf"
+      },
+      {
+        "label": "Platforms",
+        "koja": "macOS (Apple silicon and Intel) and Windows, on up to 3 devices",
+        "other": "Windows, macOS, iPhone, iPad, Android and web"
+      },
+      {
+        "label": "Development",
+        "koja": "New in the bundle, in beta, free updates",
+        "other": "On the market for many years"
+      }
+    ],
+    "note": "As of December 2026. US prices from the manufacturer’s website, before sales tax, without guarantee."
+  },
+  "forWho": [
+    "you want your mail, appointments, contacts and tasks on a Mac or PC in one program that’s laid out like Outlook",
+    "your mailbox is with Outlook.com, Microsoft 365 or an IMAP provider and you don’t want to pay for Outlook through a subscription",
+    "you want to bring older Outlook mail, contacts and appointments along from a .pst file",
+    "you want to keep your mail on your own computer and need documents, spreadsheets and presentations as well as email, because all 14 Koja apps are included in the price"
+  ],
+  "notFor": [
+    "your email provider only offers POP, or you sync calendars and contacts over CalDAV or CardDAV: Koja Mail can’t do either yet",
+    "at work you depend on your own Exchange server, add-ins, Quick Steps or voting buttons: Exchange servers are only a preview so far, and the rest is missing",
+    "you mostly read mail on a phone, an iPad or in the browser: Koja Mail is available for Mac and Windows"
+  ],
+  "formats": [
+    ".pst Outlook data file (import, password-protected too)",
+    ".eml (read and write)",
+    ".mbox (read and write, whole folder trees import too)",
+    ".ics iCalendar (read and write)",
+    "Internet calendars over https or webcal (subscribe, read only)",
+    ".vcf vCard 2.1, 3.0 and 4.0 (read, write as 3.0)",
+    "winmail.dat (attachments unpacked)",
+    "S/MIME and OpenPGP (check, sign, encrypt, open)",
+    "PDF (print and save as PDF)",
+    ".msg, .ost, .olm (not supported)"
+  ],
+  "faq": [
+    {
+      "q": "Is Koja Mail a full Outlook alternative?",
+      "a": "For everyday mail, calendar, contacts and tasks, much of it is there: the Ribbon, conversations, flags, categories, rules, signatures, a calendar with recurring events and meetings, and .pst import. Missing, among other things, are POP accounts, CalDAV and CardDAV, Quick Steps, add-ins and a grammar check, and a company’s own Exchange server can only be connected as a preview. Koja Mail is new in the bundle and still in beta, and you get updates free of charge. So test it with your own account before you switch."
+    },
+    {
+      "q": "Can I bring my mail, contacts and appointments over from Outlook?",
+      "a": "Yes. If your mailbox is with Outlook.com, Microsoft 365 or an IMAP provider, Koja Mail brings your mail straight down from the server, and with Microsoft accounts the calendar and contacts too. Older data from an Outlook data file (.pst) you import with its mail, contacts, calendar, tasks, notes and journal, password-protected files included. Single messages, calendars and contacts come in as .eml, .mbox, .ics and .vcf. Koja Mail doesn’t read .msg, .ost or .olm files."
+    },
+    {
+      "q": "Does Koja Mail work with Gmail and other providers?",
+      "a": "Yes, over IMAP and SMTP, always encrypted with TLS or STARTTLS. You set up a Gmail account with an app password from Google, Koja Mail shows you the steps for it, and Gmail’s labels appear on the messages. JMAP servers work too. Koja Mail can’t set up POP-only mailboxes yet, and it doesn’t sync calendars and contacts over CalDAV or CardDAV yet. You can, however, subscribe to a calendar on the web as an internet calendar."
+    },
+    {
+      "q": "Which languages does Koja Mail’s spell check cover?",
+      "a": "On Mac and Windows, Koja Mail checks spelling with the operating system’s dictionaries, in the languages your system has them for. A US English dictionary is also built in and works offline everywhere. Mistakes are marked in the text and the subject, and F7 walks you through them one by one. There’s no grammar check yet. The interface is in English, with German and other languages as previews."
+    },
+    {
+      "q": "Can I buy Koja Mail without a subscription?",
+      "a": "Yes. You pay €49 once and keep using all 14 Koja apps on up to 3 devices, including [Koja Write](/software/word-koja) for documents and [Koja Tables](/software/grid-koja) for spreadsheets. If you’d rather pay monthly, it’s €19.99 a month, and you can cancel online any time. For comparison: Microsoft 365 Personal, which includes Outlook, costs $99.99 a year, and Office Home & Business 2024 with Outlook is a one-time purchase."
+    },
+    {
+      "q": "Outlook is free in the browser. Why Koja Mail?",
+      "a": "You can use Outlook on the web with a free Microsoft account, but only in the browser with an internet connection. Koja Mail is a desktop app for Mac and Windows: your mailbox lives on your computer, you can work offline, and pictures from the web only load when you want them to. You can also bring mailboxes from different providers together in one program. If Outlook on the web is enough for you and the account and browser don’t bother you, it’s a good free option."
+    }
+  ]
+}

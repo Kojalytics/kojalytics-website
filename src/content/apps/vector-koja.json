@@ -76,7 +76,7 @@
     "rows": [
       {
         "label": "Preis",
-        "koja": "19,99 € im Monat für alle 13 Apps oder 49 € einmalig",
+        "koja": "19,99 € im Monat für alle 14 Apps oder 49 € einmalig",
         "other": "25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung, 38,98 € im Monats-Abo"
       },
       {
@@ -151,7 +151,7 @@
     },
     {
       "q": "Kann ich Koja Vector ohne Abo kaufen?",
-      "a": "Ja, neben dem Abo für 19,99 € im Monat gibt es eine dauerhafte Lizenz für 49 € einmalig. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten. Zum Vergleich: Illustrator allein kostet bei Adobe 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Alle Optionen findest du unter [Preise](/software#preise)."
+      "a": "Ja, neben dem Abo für 19,99 € im Monat gibt es eine dauerhafte Lizenz für 49 € einmalig. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten. Zum Vergleich: Illustrator allein kostet bei Adobe 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Alle Optionen findest du unter [Preise](/software#preise)."
     },
     {
       "q": "Öffnet Koja Vector auch Affinity-Dateien?",

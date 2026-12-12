@@ -400,7 +400,7 @@ body {
 
 /*
  * The /software hero: one h1 (wordmark "Koja Office" and the headline), the solar system (SolarSystem.tsx: the box as
- * the sun above a tilted plane, 13 app icons on three orbits) on its own stage, then the buttons. Phones and tablets:
+ * the sun above a tilted plane, 14 app icons on three orbits) on its own stage, then the buttons. Phones and tablets:
  * h1, stage, buttons in one column. From lg: copy on the left, stage on the right, both centred on the first screen.
  * No icon or orbit line ever reaches the type: the stage is its own box (the orbits fit inside it at every width).
  */

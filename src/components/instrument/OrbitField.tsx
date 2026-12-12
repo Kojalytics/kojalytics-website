@@ -8,7 +8,7 @@ export type OrbitApp = { slug: string; name: string; kind: string };
 
 /**
  * Background of the /software hero: the app icons ride on elliptical orbits around the centre, so all
- * 13 are on screen at once (CSS motion paths; icons stay upright). Hairline rings with tick marks and
+ * 14 are on screen at once (CSS motion paths; icons stay upright). Hairline rings with tick marks and
  * darker arcs sweeping along them complete the instrument look. On scroll the field widens and the
  * icons fade out. Reduced motion: icons stand still, evenly spread on their orbits.
  *
@@ -26,7 +26,7 @@ const LAYOUTS: Layout[] = [
     key: "wide",
     orbits: [
       { rx: 470, ry: 290, dur: 55, count: 6 },
-      { rx: 640, ry: 375, dur: 70, reverse: true, count: 7 },
+      { rx: 640, ry: 375, dur: 70, reverse: true, count: 8 },
     ],
     rings: [[300, 190], [470, 290], [640, 375], [830, 490], [1030, 610]],
     ticks: [[470, 290], [830, 490]],
@@ -37,7 +37,7 @@ const LAYOUTS: Layout[] = [
     key: "phone",
     orbits: [
       { rx: 230, ry: 200, dur: 40, count: 5 },
-      { rx: 350, ry: 330, dur: 52, reverse: true, count: 8 },
+      { rx: 350, ry: 330, dur: 52, reverse: true, count: 9 },
     ],
     rings: [[130, 120], [230, 200], [350, 330], [480, 450], [620, 580]],
     ticks: [[230, 200], [480, 450]],

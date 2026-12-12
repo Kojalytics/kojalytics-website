@@ -28,7 +28,7 @@ const de = {
   firstText: "lädt die App einige Sekunden (rund 15–20 MB). Danach startet sie schneller.",
   desktop: "Die Desktop-Version",
   desktopText: "läuft schneller, offline und mit allen Funktionen. Dazu gehören auch Koja Video, Koja Motion und Koja RAW.",
-  all: "Alle 13 Apps",
+  all: "Alle 14 Apps",
   allText: (price: string) => `für Mac und Windows bekommst du für einmal ${price}, kein Abo.`,
   prices: "Zu den Preisen",
 };
@@ -48,7 +48,7 @@ const en: typeof de = {
   firstText: "the app takes a few seconds to load (about 15–20 MB). After that it starts faster.",
   desktop: "The desktop version",
   desktopText: "is faster, works offline and has every feature. It also includes Koja Video, Koja Motion and Koja RAW.",
-  all: "All 13 apps",
+  all: "All 14 apps",
   allText: (price: string) => `for Mac and Windows are yours for ${price} once, no subscription.`,
   prices: "See pricing",
 };

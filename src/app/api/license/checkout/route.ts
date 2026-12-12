@@ -36,19 +36,19 @@ const PRODUCT_IMAGE = `${SITE_URL}/checkout/koja-office-box.jpg`;
 function productText(plan: Plan, fromOffice: boolean, lang: Lang) {
   if (lang === 'en') {
     return {
-      name: plan === 'monthly' ? 'Koja apps · Monthly' : fromOffice ? 'Koja Office 2026 · One-time purchase' : 'Koja apps · One-time purchase',
+      name: plan === 'monthly' ? 'Koja Office · Monthly' : fromOffice ? 'Koja Office 2026 · One-time purchase' : 'Koja Office · One-time purchase',
       description:
         plan === 'monthly'
-          ? `All 13 Koja apps for Mac and Windows with free updates, on up to ${LICENSE_DEVICES} devices. Billed monthly and renews for one month at a time until you cancel. Cancel online at any time, effective at the end of the billing month.`
-          : `All 13 Koja apps for Mac and Windows with free updates, on up to ${LICENSE_DEVICES} devices. One-time payment, no renewal, no expiry date.`,
+          ? `All 14 Koja apps for Mac and Windows with free updates, on up to ${LICENSE_DEVICES} devices. Billed monthly and renews for one month at a time until you cancel. Cancel online at any time, effective at the end of the billing month.`
+          : `All 14 Koja apps for Mac and Windows with free updates, on up to ${LICENSE_DEVICES} devices. One-time payment, no renewal, no expiry date.`,
     };
   }
   return {
-    name: plan === 'monthly' ? 'Koja-Apps · Monatlich' : fromOffice ? 'Koja Office 2026 · Einmalkauf' : 'Koja-Apps · Einmalkauf',
+    name: plan === 'monthly' ? 'Koja Office · Monatlich' : fromOffice ? 'Koja Office 2026 · Einmalkauf' : 'Koja Office · Einmalkauf',
     description:
       plan === 'monthly'
-        ? `Alle 13 Koja-Apps für Mac und Windows mit kostenlosen Updates, auf bis zu ${LICENSE_DEVICES} Geräten. Läuft monatlich und verlängert sich jeweils um einen Monat, bis du kündigst. Jederzeit zum Ende des Abrechnungsmonats online kündbar.`
-        : `Alle 13 Koja-Apps für Mac und Windows mit kostenlosen Updates, auf bis zu ${LICENSE_DEVICES} Geräten. Einmalzahlung, keine Verlängerung, ohne Ablaufdatum.`,
+        ? `Alle 14 Koja-Apps für Mac und Windows mit kostenlosen Updates, auf bis zu ${LICENSE_DEVICES} Geräten. Läuft monatlich und verlängert sich jeweils um einen Monat, bis du kündigst. Jederzeit zum Ende des Abrechnungsmonats online kündbar.`
+        : `Alle 14 Koja-Apps für Mac und Windows mit kostenlosen Updates, auf bis zu ${LICENSE_DEVICES} Geräten. Einmalzahlung, keine Verlängerung, ohne Ablaufdatum.`,
   };
 }
 

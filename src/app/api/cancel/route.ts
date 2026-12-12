@@ -22,9 +22,9 @@ const de = {
   greeting: (name: string) => `Hallo ${name},`,
   received: (when: string) => `wir haben deine Kündigung am ${when} Uhr erhalten.`,
   kind: (kind: string) => `Art der Kündigung: ${kind}`,
-  ends: (dates: string) => `Dein Koja-Apps-Abo endet am ${dates}. Danach buchen wir nichts mehr ab. Bis dahin kannst du die Apps weiter nutzen.`,
+  ends: (dates: string) => `Dein Koja-Office-Abo endet am ${dates}. Danach buchen wir nichts mehr ab. Bis dahin kannst du die Apps weiter nutzen.`,
   noneFound:
-    'Zu dieser E-Mail-Adresse haben wir kein laufendes Koja-Apps-Abo gefunden. Falls du mit einer anderen Adresse bezahlt hast, antworte bitte auf diese E-Mail. Wir ordnen deine Kündigung dann zu.',
+    'Zu dieser E-Mail-Adresse haben wir kein laufendes Koja-Office-Abo gefunden. Falls du mit einer anderen Adresse bezahlt hast, antworte bitte auf diese E-Mail. Wir ordnen deine Kündigung dann zu.',
   extraordinaryNote: 'Deine außerordentliche Kündigung prüfen wir und melden uns, falls das Abo früher enden soll.',
   keep: 'Bitte bewahre diese E-Mail auf.',
   signature: 'Kojalytics · https://www.kojalytics.com',
@@ -42,9 +42,9 @@ const en: typeof de = {
   greeting: (name) => `Hello ${name},`,
   received: (when) => `We received your cancellation on ${when} (Berlin time).`,
   kind: (kind) => `Type of cancellation: ${kind}`,
-  ends: (dates) => `Your Koja apps subscription ends on ${dates}. After that, we will not charge you again. You can keep using the apps until then.`,
+  ends: (dates) => `Your Koja Office subscription ends on ${dates}. After that, we will not charge you again. You can keep using the apps until then.`,
   noneFound:
-    'We could not find an active Koja apps subscription for this email address. If you paid with a different address, please reply to this email and we will match your cancellation to it.',
+    'We could not find an active Koja Office subscription for this email address. If you paid with a different address, please reply to this email and we will match your cancellation to it.',
   extraordinaryNote: 'We will review your extraordinary cancellation and let you know if the subscription is to end earlier.',
   keep: 'Please keep this email.',
   signature: 'Kojalytics · https://www.kojalytics.com/en',

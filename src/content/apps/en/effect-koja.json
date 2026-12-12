@@ -67,7 +67,7 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "$22.99 a month on an annual plan paid monthly"
       },
       {
@@ -146,7 +146,7 @@
     },
     {
       "q": "Can I buy Koja Motion as a one-time purchase, without a subscription?",
-      "a": "Yes, besides €19.99 a month there’s a one-time purchase for €79. Both cover all 13 Koja apps on up to 3 devices; you’ll find all options under [Pricing](/software#preise). For comparison: After Effects alone costs $22.99 a month at Adobe on an annual plan paid monthly."
+      "a": "Yes, besides €19.99 a month there’s a one-time purchase for €79. Both cover all 14 Koja apps on up to 3 devices; you’ll find all options under [Pricing](/software#preise). For comparison: After Effects alone costs $22.99 a month at Adobe on an annual plan paid monthly."
     },
     {
       "q": "What do I get for my money?",
