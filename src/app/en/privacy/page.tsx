@@ -145,7 +145,7 @@ export default async function PrivacyPage() {
                 Art. 6(1)(f) GDPR).
               </P>
               <P>
-                The apps in the browser (/en/web) are a test of 5 minutes in total. To make that work we store two
+                The apps in the browser (/en/web) are a test of 20 minutes in total. To make that work we store two
                 technically necessary entries without consent: in your browser&apos;s local storage, under the key{" "}
                 <code className="font-mono text-[0.92em]">kj-web-used</code>, the seconds already used, and once the test time
                 is over the cookie <code className="font-mono text-[0.92em]">kj_wo</code> (two years). It contains the time at

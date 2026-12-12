@@ -15,14 +15,14 @@ import { AppName } from "@/components/ui/app-name";
 
 const de = {
   label: "Im Browser",
-  meta: "5 Minuten kostenlos · ohne Konto · ohne Installation",
+  meta: "20 Minuten kostenlos · ohne Konto · ohne Installation",
   title: (
     <>
       Koja-Apps im Browser <span className="text-highlight">testen</span>.
     </>
   ),
   intro:
-    "Öffne eine App und leg los: kein Konto, keine Installation. Deine Dateien öffnest und speicherst du direkt auf deinem Gerät, nichts wird hochgeladen. Das klappt auch am Handy, am Computer hast du mehr Platz. Der Test im Browser dauert insgesamt 5 Minuten; danach geht es mit der kostenlosen 3-Tage-Testversion auf deinem Computer weiter.",
+    "Öffne eine App und leg los: kein Konto, keine Installation. Deine Dateien öffnest und speicherst du direkt auf deinem Gerät, nichts wird hochgeladen. Das klappt auch am Handy, am Computer hast du mehr Platz. Der Test im Browser dauert insgesamt 20 Minuten; danach geht es mit der kostenlosen 3-Tage-Testversion auf deinem Computer weiter.",
   open: "Im Browser öffnen",
   first: "Beim ersten Start",
   firstText: "lädt die App einige Sekunden (rund 15–20 MB). Danach startet sie schneller.",
@@ -35,14 +35,14 @@ const de = {
 
 const en: typeof de = {
   label: "In your browser",
-  meta: "5 minutes free · no account · no installation",
+  meta: "20 minutes free · no account · no installation",
   title: (
     <>
       Try the Koja apps in your <span className="text-highlight">browser</span>.
     </>
   ),
   intro:
-    "Open an app and get started: no account, no installation. You open and save your files directly on your device, nothing is uploaded. It works on your phone too; on a computer you have more room. The browser test lasts 5 minutes in total; after that you carry on with the free 3-day trial on your computer.",
+    "Open an app and get started: no account, no installation. You open and save your files directly on your device, nothing is uploaded. It works on your phone too; on a computer you have more room. The browser test lasts 20 minutes in total; after that you carry on with the free 3-day trial on your computer.",
   open: "Open in browser",
   first: "The first time",
   firstText: "the app takes a few seconds to load (about 15–20 MB). After that it starts faster.",

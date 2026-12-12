@@ -23,7 +23,7 @@ export default function AdminHome() {
     {
       href: "/admin/web",
       title: "Browser-Apps",
-      text: "Wie viele Nutzer die Apps im Browser testen, welche App, wie lange, und was sie nach den 5 Minuten tun: Testversion laden oder kaufen.",
+      text: "Wie viele Nutzer die Apps im Browser testen, welche App, wie lange, und was sie nach den 20 Minuten tun: Testversion laden oder kaufen.",
     },
   ];
   return (

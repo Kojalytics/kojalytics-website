@@ -1,5 +1,5 @@
 /*
- * The browser apps are a five-minute test (owner decision, Dec 2026; the rules are in src/lib/web-limit.ts).
+ * The browser apps are a twenty-minute test (owner decision, Dec 2026; the rules are in src/lib/web-limit.ts).
  * Loaded by every public/web/<app>/index.html as <script src="/web/kj-limit.js" data-app="<slug>" defer>
  * (scripts/web-limit.py adds the tag). This file
  *   - counts the seconds an app is really in use (loaded and its tab visible), for all apps together, in this
@@ -16,8 +16,11 @@
   var me = document.currentScript;
   var app = me && me.getAttribute("data-app");
   if (!app) return;
+  // Test copies (Vercel preview deployments, a local server) have no limit, so the apps can be tried
+  // on a phone for as long as it takes. The live site keeps it.
+  if (/\.vercel\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) return;
 
-  var LIMIT = 300; // seconds; the same number as WEB_LIMIT_SECONDS in src/lib/web-limit.ts
+  var LIMIT = 1200; // seconds; the same number as WEB_LIMIT_SECONDS in src/lib/web-limit.ts
   var WARN = 60;
   var KEY = "kj-web-used";
   var en = document.documentElement.lang === "en";
@@ -29,7 +32,7 @@
         leftTitle: "Time left in the browser test",
         warn: "<b>1 minute left</b> in the browser test. Save your file now.",
         hud: "Browser test finished",
-        title: "Your 5 minutes in the browser are up.",
+        title: "Your 20 minutes in the browser are up.",
         intro: "Carry on on your computer: faster, offline and with all 13 apps.",
         free: "Free",
         trialTitle: "Try it for 3 days",
@@ -62,7 +65,7 @@
         leftTitle: "Restzeit im Browser-Test",
         warn: "<b>Noch 1 Minute</b> im Browser-Test. Speichere jetzt deine Datei.",
         hud: "Browser-Test beendet",
-        title: "Deine 5 Minuten im Browser sind um.",
+        title: "Deine 20 Minuten im Browser sind um.",
         intro: "Weiter geht es auf deinem Computer: schneller, offline und mit allen 13 Apps.",
         free: "Kostenlos",
         trialTitle: "3 Tage testen",

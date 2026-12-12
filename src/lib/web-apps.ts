@@ -7,6 +7,7 @@ export const WEB_APPS = [
   "word-koja",
   "grid-koja",
   "deck-koja",
+  "mail-koja",
   "pdf-koja",
   "photo-koja",
   "vector-koja",
