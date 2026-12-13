@@ -121,6 +121,9 @@ const de = {
       </>
     ),
   otherApps: "Weitere Koja-Apps im Browser testen",
+  bundleTitle: "Alle 14 Apps in einem Kauf",
+  bundleText: (name: string, named: string[], more: number) =>
+    `Der Preis gilt für das ganze Paket: ${name} plus ${named.join(", ")} und ${more} weitere Apps, für Mac und Windows.`,
   trademark: (product: string, owner: string, name: string) =>
     `${product} ist eine Marke von ${owner}${owner.endsWith(".") ? "" : "."} ${name} steht in keiner Verbindung zu ${owner} und wird von ${owner} weder unterstützt noch empfohlen.`,
 };
@@ -216,11 +219,47 @@ const en: typeof de = {
       </>
     ),
   otherApps: "Try other Koja apps in your browser",
+  bundleTitle: "All 14 apps in one purchase",
+  bundleText: (name: string, named: string[], more: number) =>
+    `The price covers the whole bundle: ${name} plus ${named.join(", ")} and ${more} more apps, for Mac and Windows.`,
   trademark: (product: string, owner: string, name: string) =>
     `${product} is a trademark of ${owner}${owner.endsWith(".") ? "" : "."} ${name} is not affiliated with ${owner} and is not endorsed or sponsored by ${owner}${owner.endsWith(".") ? "" : "."}`,
 };
 
 const T = { de, en };
+
+/**
+ * Under the buy button: what the price buys. Visitors on an app page easily think they buy that one app; the line says
+ * it is all 14, with the next apps' icons as a stack. No price in it, so it never disagrees with the button.
+ */
+function BundleNote({
+  app,
+  others,
+  lang,
+  center = false,
+}: {
+  app: { name: string };
+  others: { slug: string; name: string; word: string }[];
+  lang: "de" | "en";
+  center?: boolean;
+}) {
+  const t = T[lang];
+  const shown = others.slice(0, 4);
+  return (
+    <div className={`bundle-note ${center ? "bundle-note-center" : ""}`}>
+      <span className="bundle-stack" aria-hidden>
+        {shown.map((a) => (
+          <AppIcon key={a.slug} slug={a.slug} name={a.name} size={30} lang={lang} />
+        ))}
+        <span className="bundle-more">+{others.length - shown.length}</span>
+      </span>
+      <p>
+        <strong>{t.bundleTitle}</strong>
+        <span>{t.bundleText(app.name, shown.map((a) => a.word), others.length - shown.length)}</span>
+      </p>
+    </div>
+  );
+}
 
 const pad = "px-5 md:px-10";
 const two = (n: number) => String(n).padStart(2, "0");
@@ -375,6 +414,9 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                   ) : (
                     <WebTestButton label={t.otherApps} />
                   )}
+                </div>
+                <div className="rise-in [--i:5]">
+                  <BundleNote app={app} others={others} lang={lang} />
                 </div>
                 <p className="hh-assure rise-in [--i:5]">
                   <span>
@@ -722,6 +764,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 <BuyButton source={`app-${app.slug}-final`} base="hh-buy" />
                 {hasWebApp(app.slug) ? <WebTestButton app={app.slug} label={t.tryApp(app.name)} /> : <WebTestButton label={t.otherApps} />}
               </div>
+              <BundleNote app={app} others={others} lang={lang} center />
             </div>
             <div className={`border-t border-border py-8 ${pad}`}>
               <p className="max-w-4xl text-xs leading-relaxed text-muted">
