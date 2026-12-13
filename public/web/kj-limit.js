@@ -5,8 +5,8 @@
  *   - counts the seconds an app is really in use (loaded and its tab visible), for all apps together, in this
  *     browser's localStorage, and shows the time left in the bar from the first second;
  *   - says so a minute before the end, so nobody loses a file;
- *   - locks the page when the time is used up and shows a window with two ways on: the free 3-day trial on the
- *     computer, or the purchase. The window asks /api/web/offer for the one-time offer (once per browser, signed
+ *   - locks the page when the time is used up and shows a window with the purchase (no download trial any more,
+ *     owner decision 13 Dec 2026: test in the browser, then buy). The window asks /api/web/offer for the one-time offer (once per browser, signed
  *     cookie, 15 minutes); what it shows about the offer is what the server enforces;
  *   - reports start, leave, limit and the clicks to /api/web/event (no identifier is stored for that).
  * Plain script, no build step: keep it ES5.
@@ -33,20 +33,7 @@
         warn: "<b>1 minute left</b> in the browser test. Save your file now.",
         hud: "Browser test finished",
         title: "Your 20 minutes in the browser are up.",
-        intro: "Carry on on your computer: faster, offline and with all 14 apps.",
-        free: "Free",
-        trialTitle: "Try it for 3 days",
-        trialText: "All 14 apps on your Mac or Windows PC. No account, no payment details.",
-        mac: "Download free for Mac",
-        win: "Download free for Windows",
-        otherMac: "Download for Mac instead",
-        otherWin: "Download for Windows instead",
-        started: "The download has started. Open the file and install the Kojalytics Launcher.",
-        mailLabel: "Your email address",
-        mailText: "Apps can't be installed on a phone. Send the download link to yourself and open it on your computer.",
-        mailButton: "Send the link to my computer",
-        mailSent: "Sent. Open the email on your computer.",
-        mailFail: "That didn't work. Please try again.",
+        intro: "Like it? Buy all 14 apps once and carry on on your computer: faster, offline, no subscription.",
         offerHud: "One-time offer",
         now: "Only now",
         offerText: function (time) {
@@ -66,20 +53,7 @@
         warn: "<b>Noch 1 Minute</b> im Browser-Test. Speichere jetzt deine Datei.",
         hud: "Browser-Test beendet",
         title: "Deine 20 Minuten im Browser sind um.",
-        intro: "Weiter geht es auf deinem Computer: schneller, offline und mit allen 14 Apps.",
-        free: "Kostenlos",
-        trialTitle: "3 Tage testen",
-        trialText: "Alle 14 Apps auf deinem Mac oder Windows-PC. Ohne Konto, ohne Zahlungsdaten.",
-        mac: "Kostenlos für Mac laden",
-        win: "Kostenlos für Windows laden",
-        otherMac: "Stattdessen für Mac laden",
-        otherWin: "Stattdessen für Windows laden",
-        started: "Der Download läuft. Öffne die Datei und installiere den Kojalytics Launcher.",
-        mailLabel: "Deine E-Mail-Adresse",
-        mailText: "Am Handy lassen sich die Apps nicht installieren. Schick dir den Download-Link und öffne ihn am Computer.",
-        mailButton: "Link an meinen Computer senden",
-        mailSent: "Gesendet. Öffne die E-Mail an deinem Computer.",
-        mailFail: "Das hat nicht geklappt. Bitte versuche es erneut.",
+        intro: "Gefällt es dir? Kauf alle 14 Apps einmal und arbeite auf deinem Computer weiter: schneller, offline, ohne Abo.",
         offerHud: "Einmal-Angebot",
         now: "Nur jetzt",
         offerText: function (time) {
@@ -148,11 +122,11 @@
     "#kj-warn{position:fixed;top:calc(var(--kjbar) + 10px);left:50%;transform:translateX(-50%);z-index:9;max-width:calc(100% - 24px);box-sizing:border-box;background:#ffd84d;color:#0e0e10;font:14px/1.35 system-ui,-apple-system,sans-serif;padding:10px 14px;box-shadow:0 6px 24px rgba(14,14,16,.25)}" +
     "#kj-lock{position:fixed;left:0;right:0;bottom:0;top:var(--kjbar);z-index:9;display:flex;align-items:flex-start;justify-content:center;overflow:auto;-webkit-overflow-scrolling:touch;background:rgba(246,246,245,.9);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);font:16px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;color:#0e0e10;padding:28px 14px;box-sizing:border-box}" +
     "#kj-lock *{box-sizing:border-box}" +
-    ".kjl-card{width:100%;max-width:760px;margin:auto;background:#fff;border:1px solid #c9c9c6;box-shadow:0 30px 80px rgba(14,14,16,.18);padding:30px 30px 22px;outline:none}" +
+    ".kjl-card{width:100%;max-width:520px;margin:auto;background:#fff;border:1px solid #c9c9c6;box-shadow:0 30px 80px rgba(14,14,16,.18);padding:30px 30px 22px;outline:none}" +
     ".kjl-hud{margin:0;font:600 12px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:#5a5a60;display:flex;align-items:center;gap:8px}" +
     ".kjl-card h2{margin:10px 0 0;font-size:30px;line-height:1.1;letter-spacing:-.025em;font-weight:800}" +
     ".kjl-p{margin:10px 0 0;color:#3a3a40}" +
-    ".kjl-opts{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;border:1px solid #e3e3e1}" +
+    ".kjl-opts{margin-top:22px;display:grid;grid-template-columns:1fr;border:1px solid #e3e3e1}" +
     ".kjl-opt{padding:20px;display:flex;flex-direction:column;min-width:0}" +
     ".kjl-opt+.kjl-opt{border-left:1px solid #e3e3e1}" +
     ".kjl-opt.kjl-offer{background:#f4f3ff;box-shadow:inset 0 0 0 2px #5145e5}" +
@@ -217,87 +191,6 @@
     e.stopImmediatePropagation();
   }
   var EVENTS = ["keydown", "keyup", "keypress", "wheel", "pointerdown", "pointerup", "pointermove", "mousedown", "mouseup", "mousemove", "click", "dblclick", "contextmenu", "touchstart", "touchmove", "touchend", "paste", "copy", "cut", "drop", "dragover"];
-
-  function platform() {
-    var ua = navigator.userAgent;
-    if (/Windows NT/.test(ua)) return "windows";
-    if (/Macintosh/.test(ua) && navigator.maxTouchPoints < 2) return "mac";
-    return "other";
-  }
-
-  function trialOption() {
-    var o = el("div", "kjl-opt");
-    o.appendChild(el("p", "kjl-hud", T.free));
-    o.appendChild(el("h3", "", T.trialTitle));
-    var os = platform();
-    if (os === "other") {
-      o.appendChild(el("p", "kjl-t", T.mailText));
-      var form = el("form", "");
-      form.noValidate = true;
-      var input = el("input", "kjl-in");
-      input.type = "email";
-      input.required = true;
-      input.autocomplete = "email";
-      input.placeholder = T.mailLabel;
-      input.setAttribute("aria-label", T.mailLabel);
-      // The hidden field of the site's forms: people leave it empty (src/lib/form-guard.ts).
-      var trap = el("input", "kjl-hp");
-      trap.type = "text";
-      trap.name = "website";
-      trap.tabIndex = -1;
-      trap.autocomplete = "off";
-      trap.setAttribute("aria-hidden", "true");
-      var button = el("button", "kjl-btn kjl-dark", T.mailButton);
-      button.type = "submit";
-      var note = el("p", "kjl-note");
-      note.setAttribute("role", "status");
-      form.appendChild(input);
-      form.appendChild(trap);
-      form.appendChild(button);
-      form.appendChild(note);
-      form.addEventListener("submit", function (e) {
-        e.preventDefault();
-        if (button.disabled) return;
-        button.disabled = true;
-        note.className = "kjl-note";
-        note.textContent = "";
-        send("trial");
-        fetch("/api/send-link", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: input.value, lang: lang, website: trap.value, fillMs: Date.now() - shownAt })
-        })
-          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
-          .then(function (res) {
-            if (res.ok) { note.textContent = T.mailSent; return; }
-            note.className = "kjl-note kjl-err";
-            note.textContent = (res.d && res.d.error) || T.mailFail;
-            button.disabled = false;
-          })
-          .catch(function () {
-            note.className = "kjl-note kjl-err";
-            note.textContent = T.mailFail;
-            button.disabled = false;
-          });
-      });
-      o.appendChild(form);
-      return o;
-    }
-    o.appendChild(el("p", "kjl-t", T.trialText));
-    var mac = os === "mac";
-    var a = el("a", "kjl-btn kjl-dark", mac ? T.mac : T.win);
-    a.href = mac ? "/download/mac" : "/download/windows";
-    var note2 = el("p", "kjl-note");
-    note2.setAttribute("role", "status");
-    a.addEventListener("click", function () { send("trial"); note2.textContent = T.started; });
-    var other = el("a", "kjl-link", mac ? T.otherWin : T.otherMac);
-    other.href = mac ? "/download/windows" : "/download/mac";
-    other.addEventListener("click", function () { send("trial"); note2.textContent = T.started; });
-    o.appendChild(a);
-    o.appendChild(note2);
-    o.appendChild(other);
-    return o;
-  }
 
   function buyOption(data) {
     var o = el("div", "kjl-opt");
@@ -377,7 +270,6 @@
     card.appendChild(h);
     card.appendChild(el("p", "kjl-p", T.intro));
     var opts = el("div", "kjl-opts");
-    opts.appendChild(trialOption());
     var buySlot = buyOption(null);
     opts.appendChild(buySlot);
     card.appendChild(opts);

@@ -161,10 +161,9 @@ html.js [data-reveal].is-in .why-mac .file {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
   color: var(--color-success);
 }
 .why-mac .offline .dot {

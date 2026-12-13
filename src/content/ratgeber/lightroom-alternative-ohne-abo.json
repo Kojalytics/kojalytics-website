@@ -188,11 +188,11 @@
         {
           "type": "app",
           "app": "light-koja",
-          "text": "Wenn du Bibliothek und RAW-Entwicklung in einer App suchst, ist Koja RAW einen Test wert. Probier es mit der Kopie eines echten Shootings deiner Kamera aus."
+          "text": "Wenn du Bibliothek und RAW-Entwicklung in einer App suchst, schau dir Koja RAW an. Prüf es gleich nach dem Kauf mit der Kopie eines echten Shootings deiner Kamera, du hast 14 Tage Widerrufsrecht."
         },
         {
           "type": "p",
-          "text": "Koja RAW ist eine von 14 Koja-Apps für macOS und Windows. Nach 3 kostenlosen Testtagen zahlst du 19,99 € pro Monat inkl. MwSt. für alle 14 Apps, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar und ohne Gebühr. Alternativ gibt es für einmalig 49 € eine dauerhafte Lizenz, siehe [Preise](/software#preise). Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC), ein Konto brauchst du nicht. Internet ist nur für Download und Aktivierung nötig. Eine Web-Version gibt es nicht."
+          "text": "Koja RAW ist eine von 14 Koja-Apps für macOS und Windows. Du zahlst 19,99 € pro Monat inkl. MwSt. für alle 14 Apps, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar und ohne Gebühr. Alternativ gibt es für einmalig 49 € eine dauerhafte Lizenz, siehe [Preise](/preise). Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC), ein Konto brauchst du nicht. Internet ist nur für Download und Aktivierung nötig. Eine Web-Version gibt es nicht, nach dem Kauf hast du aber 14 Tage Widerrufsrecht."
         },
         {
           "type": "p",
@@ -201,7 +201,7 @@
         {
           "type": "app",
           "app": "photo-koja",
-          "text": "Koja Photo öffnet und speichert Photoshop-Dateien mit Ebenen und bietet Einstellungsebenen, Ebenenstile und Masken. Nicht jede Photoshop-Funktion ist enthalten, prüfe deshalb deine typischen Arbeitsschritte im Test."
+          "text": "Koja Photo öffnet und speichert Photoshop-Dateien mit Ebenen und bietet Einstellungsebenen, Ebenenstile und Masken. Nicht jede Photoshop-Funktion ist enthalten, prüfe deshalb deine typischen Arbeitsschritte im kostenlosen [Test im Browser](/web/photo-koja)."
         }
       ]
     },
@@ -274,7 +274,7 @@
             "**Du willst viel Kontrolle, aber kein Geld ausgeben:** darktable, sofern dein Mac einen Apple-Chip hat. Plane etwas Einarbeitung ein.",
             "**Du retuschierst viel und brauchst Ebenen:** Affinity kostenlos oder Pixelmator Pro für 59,99 €, ergänzt um Apple Fotos zum Ordnen.",
             "**Du fotografierst beruflich:** DxO PhotoLab oder Capture One. Beide sind auf RAW-Entwicklung spezialisiert. Teste vor dem Kauf mit Dateien deiner eigenen Kamera, bei DxO zum Beispiel mit der kostenlosen Testversion.",
-            "**Du willst Bibliothek und RAW-Entwicklung in einer App und weitere Kreativ-Apps im selben günstigen Paket:** Koja RAW 3 Tage kostenlos testen."
+            "**Du willst Bibliothek und RAW-Entwicklung in einer App und weitere Kreativ-Apps im selben günstigen Paket:** Koja RAW, mit 14 Tagen Widerrufsrecht nach dem Kauf."
           ]
         }
       ]
@@ -332,7 +332,7 @@
     },
     {
       "q": "Ist Koja RAW ein vollwertiger Ersatz für Lightroom?",
-      "a": "Für viele Fotografen ja: Bibliothek, RAW-Entwicklung, Masken, Presets und Export sind dabei. Nicht enthalten sind gemessene Kamerafarben, eigene Objektivprofile, Super-Auflösung und generatives Füllen. Teste es 3 Tage kostenlos mit deinen eigenen RAW-Dateien, bevor du dich entscheidest."
+      "a": "Für viele Fotografen ja: Bibliothek, RAW-Entwicklung, Masken, Presets und Export sind dabei. Nicht enthalten sind gemessene Kamerafarben, eigene Objektivprofile, Super-Auflösung und generatives Füllen. Prüf es gleich nach dem Kauf mit deinen eigenen RAW-Dateien, du hast 14 Tage Widerrufsrecht."
     }
   ],
   "apps": [

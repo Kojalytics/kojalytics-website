@@ -6,7 +6,6 @@ import SectionBar from "@/components/instrument/SectionBar";
 import OfferDiscount from "@/components/software/OfferDiscount";
 import BuyButton from "@/components/software/BuyButton";
 import WebTestButton from "@/components/software/WebTestButton";
-import DownloadButton from "@/components/software/DownloadButton";
 import LifetimePrice from "@/components/software/LifetimePrice";
 import TrackView from "@/components/software/TrackView";
 import Faq, { faqJsonLd } from "@/components/software/Faq";
@@ -20,7 +19,7 @@ import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
 import { MONTHLY, currencyFor, money } from "@/lib/currency";
 import { YEAR_PRICES } from "@/lib/subscription-prices";
-import { SITE_URL, jsonLd } from "@/lib/site";
+import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
 import "@/components/pricing/pricing.css";
 
@@ -152,7 +151,7 @@ const en: typeof de = {
     </>
   ),
   faqLabel: "Questions",
-  faqMeta: "About pricing and the trial",
+  faqMeta: "About pricing and testing",
   faqTitle: (
     <>
       Frequently asked <span className="text-highlight">questions</span>
@@ -201,11 +200,14 @@ export default async function PricingView({ lang }: { lang: Lang }) {
   const offersJsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    // Same id and category as on / and /en (HomeView.tsx): one product.
+    "@id": KOJA_OFFICE_ID,
     name: "Koja Office",
     applicationCategory: "BusinessApplication",
     operatingSystem: "macOS, Windows",
     inLanguage: lang,
     url,
+    publisher: ORGANIZATION_REF,
     offers: [
       { "@type": "Offer", name: t.offerOnce, price: (chargedIn(prices, cur) / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },
       { "@type": "Offer", name: t.offerMonthly, price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },
@@ -280,7 +282,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
             <div className="pr-try rise-in [--i:5]">
               <span>{t.tryFirst}</span>
               <WebTestButton />
-              <DownloadButton source="pricing-trial" variant="try" mobile="none" />
             </div>
           </div>
         </section>
@@ -435,7 +436,7 @@ export default async function PricingView({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* 04 Questions about pricing and the trial */}
+        {/* 04 Questions about pricing and testing */}
         <section className="rail crosshairs">
           <SectionBar index="04" label={t.faqLabel} meta={t.faqMeta} />
           <div className={`py-14 md:py-20 ${pad}`}>

@@ -191,7 +191,7 @@
         {
           "type": "app",
           "app": "photo-koja",
-          "text": "Passt, wenn du Photoshop vor allem für Ebenen, Masken, Einstellungsebenen und PSD-Dateien nutzt. Teste es 3 Tage mit deinen eigenen Dateien."
+          "text": "Passt, wenn du Photoshop vor allem für Ebenen, Masken, Einstellungsebenen und PSD-Dateien nutzt. Teste es kostenlos [im Browser](/web/photo-koja) mit deinen eigenen Dateien."
         },
         {
           "type": "h3",
@@ -221,7 +221,7 @@
         },
         {
           "type": "p",
-          "text": "[Koja Layout](/software/design-koja) ist ein Layoutprogramm mit Musterseiten, verketteten Textrahmen, Absatz- und Zeichenformaten und Export als PDF/X-4. Es importiert IDML- und INDD-Dateien; prüfe wichtige Dateien vorab im Test. Für deutsche Texte wichtig: Eine deutsche Silbentrennung gibt es nicht."
+          "text": "[Koja Layout](/software/design-koja) ist ein Layoutprogramm mit Musterseiten, verketteten Textrahmen, Absatz- und Zeichenformaten und Export als PDF/X-4. Es importiert IDML- und INDD-Dateien; prüfe wichtige Dateien vorab im kostenlosen [Test im Browser](/web/design-koja). Für deutsche Texte wichtig: Eine deutsche Silbentrennung gibt es nicht."
         }
       ]
     },
@@ -273,11 +273,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Kojalytics bietet 14 Koja-Apps für macOS und Windows an, darunter die oben genannten Alternativen zu Photoshop, Lightroom, Illustrator, InDesign, Premiere, After Effects, Audition und Acrobat. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach kosten alle 14 Apps zusammen 19,99 € pro Monat inkl. MwSt., jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, ohne Gebühr. Alternativ zahlst du 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC)."
+          "text": "Kojalytics bietet 14 Koja-Apps für macOS und Windows an, darunter die oben genannten Alternativen zu Photoshop, Lightroom, Illustrator, InDesign, Premiere, After Effects, Audition und Acrobat. Elf davon testest du kostenlos [im Browser](/web), ohne Installation. Zusammen kosten alle 14 Apps 19,99 € pro Monat inkl. MwSt., jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, ohne Gebühr. Alternativ zahlst du 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC)."
         },
         {
           "type": "p",
-          "text": "Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig. Die Apps gibt es für macOS und Windows, nicht im Browser. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Keine Koja-App bietet jede Funktion eines Adobe-Programms."
+          "text": "Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig. Zum Arbeiten gibt es die Apps für macOS und Windows, im Browser testest du sie nur. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Keine Koja-App bietet jede Funktion eines Adobe-Programms."
         },
         {
           "type": "h3",
@@ -305,7 +305,7 @@
         },
         {
           "type": "p",
-          "text": "Zum Vergleich: Creative Cloud Pro kostet aufs Jahr gerechnet 935,88 €, die Koja-Apps 239,88 €. Der Preisunterschied ist groß, der Unterschied im Funktionsumfang aber auch. Teste deshalb in den 3 Tagen mit deinen eigenen Dateien. Alle Details findest du auf der [Preisseite](/software#preise) und in der [Übersicht aller Koja-Apps](/software)."
+          "text": "Zum Vergleich: Creative Cloud Pro kostet aufs Jahr gerechnet 935,88 €, die Koja-Apps 239,88 €. Der Preisunterschied ist groß, der Unterschied im Funktionsumfang aber auch. Teste deshalb vorher im Browser mit deinen eigenen Dateien. Alle Details findest du auf der [Preisseite](/preise) und in der [Übersicht aller Koja-Apps](/#apps)."
         }
       ]
     },
@@ -323,7 +323,7 @@
             "Bestandsaufnahme: Schreib auf, welche Adobe-Programme du in den letzten Monaten wirklich genutzt hast und wofür.",
             "Dateien sichern, solange das Abo läuft: Speichere InDesign-Dokumente zusätzlich als IDML über „Datei“ > „Speichern“ und das Format „InDesign CS4 oder später (IDML)“. Premiere-Projekte exportierst du über „Datei“ > „Exportieren“ > „Final Cut Pro XML“. Laut Adobe werden dabei nur wenige Effekte übertragen.",
             "Cloud-Dateien herunterladen: Lade alles, was in der Creative Cloud liegt, vorsorglich auf deinen Mac oder eine externe Festplatte.",
-            "Mit eigenen Dateien testen: Affinity, DaVinci Resolve, GIMP und darktable sind kostenlos, Apple Creator Studio kannst du als neuer Abonnent einen Monat gratis testen, die Koja-Apps 3 Tage. Öffne dabei deine komplexesten PSD-, AI- und IDML-Dateien.",
+            "Mit eigenen Dateien testen: Affinity, DaVinci Resolve, GIMP und darktable sind kostenlos, Apple Creator Studio kannst du als neuer Abonnent einen Monat gratis testen, elf der 14 Koja-Apps kostenlos im Browser. Öffne dabei deine komplexesten PSD-, AI- und IDML-Dateien.",
             "Zum richtigen Zeitpunkt kündigen: Innerhalb von 14 Tagen nach der Erstbestellung erstattet Adobe alle Zahlungen. Danach kostet der vorzeitige Ausstieg aus dem Jahres-Abo mit monatlicher Abrechnung 50 % des restlichen Vertragswerts. Beim Jahres-Abo mit Vorauszahlung gibt es nach 14 Tagen kein Geld zurück. Ohne Kündigung verlängern sich Jahres-Abos laut Adobe automatisch. Für Verbraucher in Deutschland darf sich ein Abo nach § 309 Nr. 9 BGB aber nach der ersten Laufzeit nur noch auf unbestimmte Zeit verlängern und muss dann jederzeit mit einer Frist von höchstens einem Monat kündbar sein. Das gilt für Verträge, die seit dem 1. März 2022 geschlossen wurden."
           ]
         },

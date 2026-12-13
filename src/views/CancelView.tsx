@@ -1,7 +1,7 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
-import CancelForm from "@/app/kuendigen/CancelForm";
+import CancelForm from "@/app/(de)/kuendigen/CancelForm";
 import type { Lang } from "@/lib/i18n";
 
 const de = {

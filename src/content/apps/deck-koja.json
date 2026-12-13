@@ -3,7 +3,7 @@
   "benefit": "PowerPoint-Dateien im PPTX-Format auf dem Mac oder PC öffnen, bearbeiten und präsentieren, mit Morph und Referentenansicht.",
   "keyword": "PowerPoint Alternative Mac",
   "metaTitle": "PowerPoint-Alternative für Mac und Windows: Koja Present",
-  "metaDescription": "Koja Present ist eine PowerPoint-Alternative für Mac und Windows: PPTX öffnen und speichern, Morph, Referentenansicht. 3 Tage gratis testen, dann 19,99 € im Monat.",
+  "metaDescription": "Koja Present ist eine PowerPoint-Alternative für Mac und Windows: PPTX bearbeiten, Morph, Referentenansicht. Gratis im Browser testen, dann 19,99 € im Monat.",
   "h1": "PowerPoint-Alternative für Mac und Windows: PPTX öffnen, bearbeiten, präsentieren",
   "hook": "Präsentieren wie mit PowerPoint. Einmal zahlen.",
   "lead": "Öffnet und speichert PPTX, mit Folienmastern, Morph und Referentenansicht, Oberfläche auf Englisch. Microsoft 365 kostet 99 € im Jahr, Koja Office zahlst du einmal.",
@@ -69,9 +69,9 @@
     "title": "Von PowerPoint zu Koja Present wechseln: die Alternative für Mac und Windows",
     "paragraphs": [
       "Der Aufbau ist dir vertraut: ein Menüband mit Registern, eine Folienleiste mit Abschnitten, eine Notizleiste und ein Formatbereich für Formen. Folienmaster, Layouts, Übergänge und die Referentenansicht funktionieren nach demselben Prinzip. Die Oberfläche ist allerdings auf Englisch, die Register heißen also „Home“ statt „Start“ und „Shape Format“ statt „Formformat“. Für Texte und Tabellen sind [Koja Write](/software/word-koja) und [Koja Tables](/software/grid-koja) im Preis enthalten, ob im Monatsabo oder mit der Einmal-Lizenz.",
-      "Deine Präsentationen nimmst du als PPTX mit: Koja Present öffnet sie direkt und speichert sie auch wieder als PPTX, damit du sie mit Leuten austauschen kannst, die PowerPoint nutzen. Ältere PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet Koja Present nicht, speichere sie deshalb als PPTX, solange du PowerPoint noch hast. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video und das Zurückspulen von Animationen verloren, und Schriften nutzt Koja Present in den Schnitten Normal, Fett und Kursiv. Prüfe aufwendige Firmenvorlagen, SmartArt und eingebettete Schriften deshalb im Test.",
+      "Deine Präsentationen nimmst du als PPTX mit: Koja Present öffnet sie direkt und speichert sie auch wieder als PPTX, damit du sie mit Leuten austauschen kannst, die PowerPoint nutzen. Ältere PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet Koja Present nicht, speichere sie deshalb als PPTX, solange du PowerPoint noch hast. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video und das Zurückspulen von Animationen verloren, und Schriften nutzt Koja Present in den Schnitten Normal, Fett und Kursiv. Prüfe aufwendige Firmenvorlagen, SmartArt und eingebettete Schriften deshalb im kostenlosen Test im Browser.",
       "Das solltest du vor dem Wechsel kennen: Drucken und ein Export als MP4- oder MOV-Video sind nicht enthalten, und das animierte GIF zeigt keine Übergänge. Für SmartArt gibt es 15 Layouts, der Formatbereich bietet weniger Optionen als in PowerPoint, und es gibt keine Grammatikprüfung, keine Add-ins, keine VBA-Makros und kein Copilot. Wichtig im Alltag: Schließt du eine geänderte Präsentation, verwirft Koja Present die Änderungen ohne Nachfrage, nur beim Beenden der App wird gefragt. Speichere also regelmäßig.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere Koja Present und schau dir zuerst eine der sechs mitgelieferten Beispielpräsentationen an. Danach öffnest du eine echte PPTX-Datei aus deinem Alltag, prüfst Layout, Schriften, Diagramme und Animationen, speicherst sie als PPTX und öffnest sie dort, wo sie später gezeigt wird. Zum Schluss probst du einen Vortrag mit Referentenansicht am zweiten Bildschirm. Passt es nicht, zahlst du nichts."
+      "So testest du in rund 20 Minuten: Starte [Koja Present im Browser](/web/deck-koja), ohne Installation und ohne Konto, und schau dir zuerst eine der sechs mitgelieferten Beispielpräsentationen an. Danach öffnest du eine echte PPTX-Datei aus deinem Alltag, prüfst Layout, Schriften, Diagramme und Animationen, speicherst sie als PPTX und öffnest sie dort, wo sie später gezeigt wird. Der Test kostet nichts, und passt es, kaufst du direkt unter [Preise](/preise)."
     ]
   },
   "comparison": {
@@ -141,11 +141,11 @@
   "faq": [
     {
       "q": "Ist Koja Present eine vollwertige PowerPoint-Alternative?",
-      "a": "Für viele Vorträge ja: PPTX öffnen und speichern, Folienmaster, Formen, Diagramme, Morph und die Referentenansicht sind dabei. Nicht enthalten sind Drucken, Videoexport, eine deutsche Oberfläche, Grammatikprüfung, Add-ins und Copilot. Koja Present wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe komplexe Firmenvorlagen im kostenlosen Test."
+      "a": "Für viele Vorträge ja: PPTX öffnen und speichern, Folienmaster, Formen, Diagramme, Morph und die Referentenansicht sind dabei. Nicht enthalten sind Drucken, Videoexport, eine deutsche Oberfläche, Grammatikprüfung, Add-ins und Copilot. Koja Present wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe komplexe Firmenvorlagen im kostenlosen [Test im Browser](/web/deck-koja)."
     },
     {
       "q": "Kann ich PPTX-Dateien auf dem Mac oder PC ohne PowerPoint öffnen und bearbeiten?",
-      "a": "Ja. Koja Present öffnet PPTX-Dateien, du bearbeitest sie und speicherst sie wieder als PPTX. POTX- und PPSX-Dateien öffnet Koja Present auch, speichert sie aber als normales PPTX; alte PPT-Dateien, ODP und PPTM gehen nicht. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video verloren, prüfe deine wichtigsten Dateien deshalb im kostenlosen Test."
+      "a": "Ja. Koja Present öffnet PPTX-Dateien, du bearbeitest sie und speicherst sie wieder als PPTX. POTX- und PPSX-Dateien öffnet Koja Present auch, speichert sie aber als normales PPTX; alte PPT-Dateien, ODP und PPTM gehen nicht. Beim Speichern gehen die Wiedergabeoptionen von Audio und Video verloren, prüfe deine wichtigsten Dateien deshalb im kostenlosen Test im Browser."
     },
     {
       "q": "Kann ich PowerPoint auf dem Mac oder PC ohne Abo nutzen?",
@@ -161,7 +161,7 @@
     },
     {
       "q": "Gibt es Koja Present kostenlos?",
-      "a": "Du kannst Koja Present 3 Tage kostenlos testen, zusammen mit den anderen 12 Koja-Apps und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos. Das Abo für 19,99 € im Monat kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
+      "a": "Du kannst Koja Present kostenlos [im Browser testen](/web/deck-koja), ohne Installation und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos. Das Abo für 19,99 € im Monat kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
     }
   ]
 }

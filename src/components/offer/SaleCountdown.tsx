@@ -49,7 +49,7 @@ export default function SaleCountdown({ dark = false, className = "" }: { dark?:
         {t.units.map((u, i) => (
           <span key={u} aria-hidden className={`grid w-[62px] place-items-center border py-2 ${box}`}>
             <span className="font-mono text-[1.35rem] font-semibold leading-none tabular-nums">{parts ? two(parts[i]) : "––"}</span>
-            <span className={`mt-1.5 font-mono text-[10px] uppercase tracking-[0.14em] ${unit}`}>{u}</span>
+            <span className={`mt-1.5 text-[11px] font-medium ${unit}`}>{u}</span>
           </span>
         ))}
       </div>

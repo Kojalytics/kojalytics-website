@@ -3,7 +3,7 @@
   "benefit": "Briefe, Berichte und Hausarbeiten am Mac oder PC schreiben, mit Menüband und direkter Bearbeitung von .docx-Dateien.",
   "keyword": "word alternative mac",
   "metaTitle": "Word-Alternative für Mac und Windows: Koja Write",
-  "metaDescription": "Koja Write ist eine Word-Alternative für Mac und Windows: .docx öffnen und speichern, offline und ohne Konto. 3 Tage kostenlos testen, dann 49 € einmalig.",
+  "metaDescription": "Koja Write ist eine Word-Alternative für Mac und Windows: .docx öffnen und speichern, offline und ohne Konto. Kostenlos im Browser testen, dann 49 € einmalig.",
   "h1": "Word-Alternative für Mac und Windows, mit Menüband und .docx",
   "hook": "Deine Word-Dateien. Ohne Microsoft-Abo.",
   "lead": "Öffnet und speichert .docx, mit Menüband, Formatvorlagen und „Änderungen nachverfolgen“. Microsoft 365 kostet 99 € im Jahr, Koja Office zahlst du einmal.",
@@ -77,7 +77,7 @@
       "Vieles kennst du schon: das Menüband mit Registerkarten für Einfügen, Layout, Referenzen und Überprüfen, die Formatvorlagen-Galerie, den Navigationsbereich und Kürzel wie ⌘B, F4 oder F7. Ab Werk bringt Koja Write 140 Tastenkürzel mit, nicht jedes Kürzel aus Word ist dabei. Die Oberfläche gibt es auf Deutsch, und sie folgt der Sprache deines Macs. Die Screenshots auf dieser Seite zeigen die englische Oberfläche.",
       "Deine .docx-Dateien öffnest du direkt und speicherst sie auch wieder als .docx. Teste wichtige Dateien am besten zuerst mit einer Kopie. Alte .doc-Dateien kannst du öffnen, aber nicht wieder als .doc speichern. Rechne damit, dass Zeilen- und Seitenumbrüche von Word abweichen können, etwa weil es für die Schrift Aptos keinen maßgleichen Ersatz gibt. Diagramme aus Word kannst du ansehen, aber nicht bearbeiten, und Makros in .docm-Dateien werden mitgespeichert, aber nicht ausgeführt.",
       "Nicht enthalten sind eine deutsche Rechtschreib- und Grammatikprüfung (für Deutsch gibt es die Silbentrennung), Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit, VBA-Makros, Office-Add-ins und ein KI-Schreibassistent. Serienbriefe erstellst du aus CSV-Dateien, nicht aus Outlook-Kontakten, Access oder anderen Datenbanken, und Serien-E-Mails gibt es nicht. Koja Write wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen, ob es für dich passt: Lade den Kojalytics Launcher, installiere Koja Write und öffne drei echte Dateien, zum Beispiel einen Brief, ein langes Dokument mit Inhaltsverzeichnis und eines mit Kommentaren. Vergleiche die Seitenumbrüche, speichere als .docx, exportiere ein PDF und arbeite dabei mit Kopien. Kündige Microsoft 365 erst, wenn du sicher bist. Welche Wege es zu Office ohne Abo gibt, steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
+      "So testest du in rund 20 Minuten, ob es für dich passt: Starte [Koja Write im Browser](/web/word-koja), ohne Installation und ohne Konto, und öffne drei echte Dateien, zum Beispiel einen Brief, ein langes Dokument mit Inhaltsverzeichnis und eines mit Kommentaren. Vergleiche die Seitenumbrüche, speichere als .docx, exportiere ein PDF und arbeite dabei mit Kopien. Kündige Microsoft 365 erst, wenn du sicher bist. Welche Wege es zu Office ohne Abo gibt, steht im Ratgeber [Office für Mac ohne Abo](/ratgeber/office-fuer-mac-ohne-abo)."
     ]
   },
   "comparison": {
@@ -148,7 +148,7 @@
   "faq": [
     {
       "q": "Ist Koja Write eine vollwertige Microsoft-Word-Alternative?",
-      "a": "Für viele Aufgaben ja: Menüband, Formatvorlagen, Tabellen, „Änderungen nachverfolgen“, Verzeichnisse und Serienbriefe sind dabei. Nicht enthalten sind unter anderem eine deutsche Rechtschreibprüfung, Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit und VBA-Makros, außerdem können Seitenumbrüche von Word abweichen. Koja Write wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für dich reicht, prüfst du im kostenlosen Test mit deinen eigenen Dateien."
+      "a": "Für viele Aufgaben ja: Menüband, Formatvorlagen, Tabellen, „Änderungen nachverfolgen“, Verzeichnisse und Serienbriefe sind dabei. Nicht enthalten sind unter anderem eine deutsche Rechtschreibprüfung, Cloud-Speicher, gemeinsames Bearbeiten in Echtzeit und VBA-Makros, außerdem können Seitenumbrüche von Word abweichen. Koja Write wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für dich reicht, prüfst du im kostenlosen [Test im Browser](/web/word-koja) mit deinen eigenen Dateien."
     },
     {
       "q": "Kann ich mit Koja Write .docx-Dateien auf dem Mac oder PC öffnen und bearbeiten?",

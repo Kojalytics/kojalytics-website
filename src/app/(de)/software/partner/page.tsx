@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { BadgeEuro, Check, CloudOff, FileText, Lock, ShieldCheck, Zap } from "lucide-react";
+import { BadgeEuro, Check, CloudOff, FileText, Lock, MonitorPlay, ShieldCheck, Zap } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import AppIcon from "@/components/ui/app-icon";
-import DownloadButton from "@/components/software/DownloadButton";
 import DigistoreBuyButton from "@/components/software/DigistoreBuyButton";
 import DigistoreStickyBuyBar from "@/components/software/DigistoreStickyBuyBar";
 import TrackView from "@/components/software/TrackView";
@@ -13,7 +12,7 @@ import Faq from "@/components/software/Faq";
 import SectionBar from "@/components/instrument/SectionBar";
 import OrbitField from "@/components/instrument/OrbitField";
 import { APPS, appInk, getApp } from "@/lib/apps";
-import { PLANS, TRIAL_DAYS } from "@/lib/pricing";
+import { PLANS } from "@/lib/pricing";
 import { PARTNER_FAQ } from "@/lib/software-faq";
 import { OG_BASE, SITE_URL } from "@/lib/site";
 import { AppName } from "@/components/ui/app-name";
@@ -28,13 +27,13 @@ const PRICE = PLANS.lifetime.label;
 
 export const metadata: Metadata = {
   title: { absolute: "Koja Office 2026 – Office-Paket ohne Abo für Windows und Mac, einmal zahlen | Kojalytics" },
-  description: `14 Apps für Mac und Windows: Textverarbeitung, Tabellen, Präsentationen, PDF, Bildbearbeitung, Video, Audio und CAD. Einmal ${PRICE} statt Abo, offline und ohne Konto. ${TRIAL_DAYS} Tage kostenlos testen.`,
+  description: `14 Apps für Mac und Windows: Textverarbeitung, Tabellen, Präsentationen, PDF, Bildbearbeitung, Video, Audio und CAD. Einmal ${PRICE} statt Abo, offline und ohne Konto. Kostenlos im Browser testen.`,
   alternates: { canonical: `${SITE_URL}/software` },
   robots: { index: false, follow: true },
   openGraph: {
     ...OG_BASE,
     title: `Koja Office 2026: 14 Apps für Mac und Windows, einmal ${PRICE}, kein Abo.`,
-    description: `Office, PDF, Foto, Video, Audio und CAD. Offline, ohne Konto, einmal ${PRICE}. ${TRIAL_DAYS} Tage kostenlos testen.`,
+    description: `Office, PDF, Foto, Video, Audio und CAD. Offline, ohne Konto, einmal ${PRICE}. Kostenlos im Browser testen.`,
     url: "/software/partner",
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "Die Koja-Apps auf dem Mac" }],
   },
@@ -131,7 +130,9 @@ export default function SoftwarePartnerPage() {
             </h1>
             <div className="pointer-events-auto rise-in mt-6 flex w-full flex-col justify-center gap-3 [--i:2] sm:w-auto sm:flex-row md:mt-8">
               <DigistoreBuyButton source="hero" />
-              <DownloadButton source="partner-hero" variant="secondary" label={`${TRIAL_DAYS} Tage kostenlos testen`} />
+              <Link href="/web" className="btn-secondary">
+                <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> Kostenlos im Browser testen
+              </Link>
             </div>
             <TrustLine className="rise-in mt-4 max-w-md justify-center text-left [--i:2]" />
             <p className="rise-in mt-6 max-w-xl text-[17px] leading-relaxed text-muted [--i:3] md:text-lg">
@@ -195,7 +196,7 @@ export default function SoftwarePartnerPage() {
             </h2>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted" data-reveal>
               Zahle einmal <span className="whitespace-nowrap">{PRICE}</span> und nutze alle 14 Apps auf bis zu 3 Geräten. Erst testen?{" "}
-              {TRIAL_DAYS} Tage kostenlos.
+              Kostenlos im Browser.
             </p>
 
             <div className="cells mt-12 border border-border md:grid-cols-2">
@@ -248,10 +249,12 @@ export default function SoftwarePartnerPage() {
                 <div className="mt-auto border-t border-border pt-6 max-md:mt-8">
                   <p className="text-[15px]">
                     <span className="hud mr-2 text-foreground">Erst testen?</span>
-                    <span className="text-muted">Lade die Apps und nutze sie {TRIAL_DAYS} Tage lang kostenlos, ohne Zahlungsdaten.</span>
+                    <span className="text-muted">11 der 14 Apps laufen kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.</span>
                   </p>
                   <div className="mt-4">
-                    <DownloadButton source="partner-pricing" label="Kostenlos laden" />
+                    <Link href="/web" className="btn-primary">
+                      <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> Im Browser testen
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -259,7 +262,7 @@ export default function SoftwarePartnerPage() {
 
             <p className="mt-4 text-xs leading-relaxed text-muted">
               Die Koja-Apps werden laufend weiterentwickelt. Updates und neue Funktionen bekommst du automatisch und kostenlos. Teste die Apps vor
-              dem Kauf {TRIAL_DAYS} Tage kostenlos mit deinen eigenen Dateien.
+              dem Kauf kostenlos im Browser mit deinen eigenen Dateien.
             </p>
           </div>
         </section>
@@ -308,16 +311,20 @@ export default function SoftwarePartnerPage() {
                 <p className="display text-3xl">
                   Probier es mit <span className="text-highlight">deinen</span> Dateien.
                 </p>
-                <p className="mt-3 max-w-lg text-muted">Alle 14 Apps {TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.</p>
+                <p className="mt-3 max-w-lg text-muted">11 der 14 Apps kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.</p>
               </div>
               <div>
-                <DownloadButton source="partner-mid" />
+                <Link href="/web" className="btn-primary">
+                  <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> Kostenlos im Browser testen
+                </Link>
               </div>
             </div>
           </div>
           <div className={`flex flex-col gap-4 py-8 sm:hidden ${pad}`}>
             <p className="hud">Wischen für alle 14 Apps →</p>
-            <DownloadButton source="partner-mid" />
+            <Link href="/web" className="btn-primary">
+              <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> Kostenlos im Browser testen
+            </Link>
           </div>
         </section>
 
@@ -378,8 +385,8 @@ export default function SoftwarePartnerPage() {
               <p className="mt-6 text-lg leading-relaxed text-muted">
                 Kojalytics ist ein Software-Studio aus Hamburg. Wir entwickeln, prüfen und signieren die Koja-Apps und liefern sie mit Launcher,
                 Aktivierung und automatischen Updates für Mac und Windows aus. Deine E-Mails beantworten wir selbst. Die Apps werden laufend
-                weiterentwickelt, Updates und neue Funktionen bekommst du automatisch und kostenlos. Teste alles {TRIAL_DAYS} Tage
-                kostenlos, bevor du zahlst.
+                weiterentwickelt, Updates und neue Funktionen bekommst du automatisch und kostenlos. Teste die Apps
+                kostenlos im Browser, bevor du zahlst.
               </p>
               <ul className="mt-6 grid gap-2.5">
                 {["Sichere Bestellung und Zahlung über Digistore24", "Lizenzschlüssel sofort per E-Mail", "Unternehmen mit Sitz in Hamburg"].map((t) => (
@@ -438,7 +445,9 @@ export default function SoftwarePartnerPage() {
             <p className="mt-5 max-w-xl text-lg text-muted">14 Apps in einem Paket. Einmal zahlen, keine Verlängerung, nichts zu kündigen.</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <DigistoreBuyButton source="final-cta" />
-              <DownloadButton source="partner-final-cta" variant="secondary" label={`${TRIAL_DAYS} Tage kostenlos testen`} />
+              <Link href="/web" className="btn-secondary">
+                <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> Kostenlos im Browser testen
+              </Link>
             </div>
             <TrustLine className="mt-5 max-w-md text-left" />
           </div>

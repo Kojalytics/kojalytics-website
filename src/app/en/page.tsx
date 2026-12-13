@@ -15,13 +15,13 @@ export async function generateMetadata(): Promise<Metadata> {
   // The search people type ("Adobe alternative", "Microsoft Office alternative") first, the brand last.
   title: { absolute: "Adobe & Microsoft Office Alternative, No Subscription | Koja Office" },
   description:
-    `Koja Office is the alternative to Adobe and Microsoft Office without a subscription: 14 apps for Mac and Windows, offline, no account. ${once} once. Try it free for 3 days.`,
+    `Koja Office is the alternative to Adobe and Microsoft Office without a subscription: 14 apps for Mac and Windows, offline, no account. ${once} once. Try it free in your browser.`,
   alternates: alternates("en", "/"),
   openGraph: {
     ...OG_BASE,
     locale: "en_US",
     title: `Koja Office: the alternative to Adobe and Microsoft Office. ${once} once, no subscription.`,
-    description: "Photo, video, design, audio, office, PDF and CAD. Works offline, no account, cancel online any time. Try it free for 3 days.",
+    description: "Photo, video, design, audio, office, PDF and CAD. Works offline, no account, cancel online any time. Try it free in your browser.",
     url: "/en",
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "The Koja apps on a Mac" }],
   },

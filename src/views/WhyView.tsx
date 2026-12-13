@@ -10,6 +10,7 @@ import {
   Lock,
   Mail,
   MapPin,
+  MonitorPlay,
   MousePointerClick,
   RefreshCw,
   ScanSearch,
@@ -21,8 +22,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import BuyButton from "@/components/software/BuyButton";
-import DownloadButton from "@/components/software/DownloadButton";
-import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { planText } from "@/lib/pricing";
 import { currencyFor } from "@/lib/currency";
 import { getPrices } from "@/lib/price-store";
 import { href, type Lang } from "@/lib/i18n";
@@ -95,8 +95,8 @@ const de = {
     { icon: Mail, t: "support@kojalytics.com, von uns beantwortet" },
   ],
   ctaTitle: "Selbst ausprobieren?",
-  ctaText: `Alle 14 Apps ${TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.`,
-  trial: `${TRIAL_DAYS} Tage kostenlos testen`,
+  ctaText: "11 der 14 Apps laufen kostenlos im Browser, ohne Installation und ohne Konto.",
+  trial: "Kostenlos im Browser testen",
   apps: "Alle 14 Apps ansehen",
 };
 
@@ -162,8 +162,8 @@ const en: typeof de = {
     { icon: Mail, t: "support@kojalytics.com, answered by us" },
   ],
   ctaTitle: "Try it yourself?",
-  ctaText: `All 14 apps free for ${TRIAL_DAYS} days, no payment details.`,
-  trial: `${TRIAL_DAYS}-day free trial`,
+  ctaText: "11 of the 14 apps run free in your browser, with no installation and no account.",
+  trial: "Try it free in your browser",
   apps: "See all 14 apps",
 };
 
@@ -248,7 +248,7 @@ export default async function WhyView({ lang }: { lang: Lang }) {
         {/* 02 Built for your computer */}
         <section className="rail crosshairs">
           <SectionBar index="02" label={t.s2Label} meta={t.s2Meta} />
-          <div className={`grid gap-12 py-14 md:py-20 lg:grid-cols-2 lg:items-center ${pad}`}>
+          <div className={`grid gap-12 py-14 md:py-20 lg:grid-cols-2 lg:items-center [overflow-x:clip] ${pad}`}>
             <h2 className="display text-[clamp(2rem,4.2vw,3.4rem)]" data-reveal>
               {t.s2Title}
             </h2>
@@ -338,7 +338,9 @@ export default async function WhyView({ lang }: { lang: Lang }) {
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row" data-reveal>
               <BuyButton source="why-cta" />
-              <DownloadButton source="why-cta" variant="secondary" label={t.trial} mobile="send" />
+              <Link href={href(lang, "/web")} className="btn-secondary">
+                <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> {t.trial}
+              </Link>
             </div>
             <Link href={href(lang, "/#apps")} className="link-hud mt-8">
               {t.apps} <ArrowUpRight size={14} aria-hidden />

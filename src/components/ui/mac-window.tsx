@@ -11,7 +11,7 @@ export function WindowFrame({ label, className = "", children }: { label?: strin
         <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
         <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
         <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
-        {label && <span className="ml-auto truncate font-mono text-[9.5px] uppercase tracking-[0.14em] text-faint">{label}</span>}
+        {label && <span className="ml-auto truncate text-[11.5px] font-medium text-faint">{label}</span>}
       </div>
       {children}
     </div>

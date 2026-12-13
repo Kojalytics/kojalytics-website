@@ -23,7 +23,16 @@ const nextConfig: NextConfig = {
   experimental: { turbopackFileSystemCacheForDev: false },
   // Customer-voice clips and posters (public/stimmen) carry their version in the file name: cache them for a year.
   async headers() {
-    return [{ source: '/stimmen/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] }];
+    // Thin pages search engines should not list: the browser apps themselves (/web/<slug>; the overview /web and
+    // /en/web stay indexed), the Etsy Sync page and the privacy pages of the clipboard apps.
+    const noindex = [{ key: 'X-Robots-Tag', value: 'noindex' }];
+    return [
+      { source: '/stimmen/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
+      { source: '/web/:slug', headers: noindex },
+      { source: '/etsy-sync', headers: noindex },
+      { source: '/clipboard/:path*', headers: noindex },
+      { source: '/copypastepro/:path*', headers: noindex },
+    ];
   },
   async redirects() {
     // Exact paths come before the :path* rules: the first match wins, so nothing redirects twice.

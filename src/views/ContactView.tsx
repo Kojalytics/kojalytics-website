@@ -2,7 +2,7 @@ import { Mail, MapPin } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
-import ContactForm from "@/app/kontakt/ContactForm";
+import ContactForm from "@/app/(de)/kontakt/ContactForm";
 import type { Lang } from "@/lib/i18n";
 
 const pad = "px-5 md:px-10";

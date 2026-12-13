@@ -4,7 +4,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import type { Metadata } from "next";
-import { alternates, href } from "@/lib/i18n";
+import { alternates, href, ogLocale } from "@/lib/i18n";
+import { DEFAULT_OG_IMAGE, OG_BASE } from "@/lib/site";
 import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   description:
     "Privacy policy of Kojalytics: which data the website, the Koja apps and AI Headshot process, which services we use and what rights you have.",
   alternates: alternates("en", "/datenschutz"),
+  openGraph: { ...OG_BASE, locale: ogLocale("en"), url: "/en/privacy", images: [{ ...DEFAULT_OG_IMAGE, alt: "Koja Office on a Mac" }] },
 };
 
 const USA_TRANSFER =

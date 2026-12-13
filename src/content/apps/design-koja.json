@@ -3,7 +3,7 @@
   "benefit": "Flyer, Broschüren und Magazine auf dem Mac oder PC layouten, mit Musterseiten, Absatzformaten und PDF/X-4-Export.",
   "keyword": "indesign alternative mac",
   "metaTitle": "InDesign-Alternative für Mac und Windows: Koja Layout",
-  "metaDescription": "Koja Layout ist eine InDesign-Alternative für Mac und Windows: Musterseiten, verkettete Textrahmen, IDML, PDF/X-4. Teste 3 Tage gratis, danach 19,99 € im Monat.",
+  "metaDescription": "Koja Layout ist eine InDesign-Alternative für Mac und Windows: Musterseiten, verkettete Textrahmen, IDML, PDF/X-4. Gratis im Browser testen, dann 19,99 € im Monat.",
   "h1": "InDesign-Alternative für Mac und Windows: Musterseiten, IDML und PDF/X-4",
   "hook": "Layouts wie in InDesign. Ohne Abo.",
   "lead": "Musterseiten, verkettete Textrahmen, IDML und PDF/X-4 für Flyer, Broschüren und Magazine. InDesign gibt es nur im Abo für 25,99 € im Monat, Koja Office zahlst du einmal.",
@@ -65,7 +65,7 @@
       "Die Grundbegriffe bleiben gleich: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss. Wenn du mit InDesign gearbeitet hast, kennst du das Prinzip also schon. Bilder bearbeitest du in [Koja Photo](/software/photo-koja), Logos und Grafiken in [Koja Vector](/software/vector-koja), beide sind im Preis enthalten, ob im Monatsabo oder mit der Einmal-Lizenz.",
       "Deine Layouts nimmst du am besten als IDML mit: Exportiere sie in InDesign als IDML und öffne sie in Koja Layout. INDD-Dateien kann Koja Layout auch direkt öffnen, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler, etwa Rahmen, die nicht angezeigt werden, oder Schriften, die als fehlend gemeldet werden. Exportiere deine wichtigen Dokumente deshalb als IDML und PDF, solange dein Adobe-Abo noch läuft. Wie du das Abo beendest, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen).",
       "Das solltest du vor dem Wechsel kennen: Silbentrennung gibt es für fünf Sprachen, Deutsch ist nicht dabei, und die Rechtschreibprüfung kann nur Englisch. PDF/X-1a, PDF/X-3 und Adobe-PDF-Vorgaben (.joboptions) sind nicht enthalten, ebenso PostScript-Ausgabe, Druckvorgaben und Separationen beim Drucken. InDesign-Skripte und Plug-ins laufen nicht. Der automatische Textfluss über den Primärtextrahmen fügt Seiten ein, die sich nicht löschen lassen; manuelles Verketten funktioniert. Beim Speichern von Änderungen an Absatzformaten gibt es bekannte Fehler, und installierte Schriften werden nicht immer gefunden, etwa aus Benutzer-Schriftordnern oder Schriftverwaltungen. Koja Layout wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher, installiere Koja Layout und öffne zuerst das mitgelieferte vierseitige Beispieldokument. Danach nimmst du eine IDML-Datei aus einem echten Projekt, prüfst Schriften, Umbrüche und Farben und exportierst ein PDF/X-4 für deine Druckerei. Auf manchen Intel-Macs stürzt die App wegen eines bekannten Grafikfehlers schon beim Start ab; das merkst du also sofort. Passt es nicht, zahlst du nichts."
+      "So testest du in rund 20 Minuten: Starte [Koja Layout im Browser](/web/design-koja), ohne Installation und ohne Konto, und öffne zuerst das mitgelieferte vierseitige Beispieldokument. Danach nimmst du eine IDML-Datei aus einem echten Projekt, prüfst Schriften, Umbrüche und Farben und exportierst ein PDF/X-4 für deine Druckerei. Auf manchen Intel-Macs stürzt die Desktop-App wegen eines bekannten Grafikfehlers schon beim Start ab; mit einem Intel-Mac prüfst du das gleich nach dem Kauf, du hast 14 Tage Widerrufsrecht. Der Test im Browser kostet nichts, und passt es, kaufst du direkt unter [Preise](/preise)."
     ]
   },
   "comparison": {
@@ -132,11 +132,11 @@
   "faq": [
     {
       "q": "Ist Koja Layout eine vollwertige InDesign-Alternative?",
-      "a": "Für Flyer, Broschüren und eigene Layouts ja: Musterseiten, verkettete Textrahmen, Formate, Tabellen und PDF/X-4-Export sind dabei. Nicht enthalten sind deutsche Silbentrennung, PDF/X-1a, InDesign-Skripte und Plug-ins, und einige Funktionen haben bekannte Fehler. Koja Layout wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe deine Druckaufträge im kostenlosen Test."
+      "a": "Für Flyer, Broschüren und eigene Layouts ja: Musterseiten, verkettete Textrahmen, Formate, Tabellen und PDF/X-4-Export sind dabei. Nicht enthalten sind deutsche Silbentrennung, PDF/X-1a, InDesign-Skripte und Plug-ins, und einige Funktionen haben bekannte Fehler. Koja Layout wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüfe deine Druckaufträge im kostenlosen [Test im Browser](/web/design-koja)."
     },
     {
       "q": "Kann ich IDML- und INDD-Dateien auf dem Mac oder PC ohne InDesign öffnen?",
-      "a": "IDML-Dateien öffnest du in Koja Layout direkt und kannst sie auch wieder als IDML exportieren. INDD-Dateien öffnet Koja Layout über eine eingebaute Import-Bibliothek, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler. Prüf deine wichtigsten Dateien deshalb im kostenlosen Test, bevor du dich darauf verlässt."
+      "a": "IDML-Dateien öffnest du in Koja Layout direkt und kannst sie auch wieder als IDML exportieren. INDD-Dateien öffnet Koja Layout über eine eingebaute Import-Bibliothek, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler. Prüf deine wichtigsten Dateien deshalb im kostenlosen Test im Browser, bevor du dich darauf verlässt."
     },
     {
       "q": "Welche PDFs bekommt meine Druckerei aus Koja Layout?",
@@ -152,7 +152,7 @@
     },
     {
       "q": "Gibt es Koja Layout kostenlos?",
-      "a": "Du kannst Koja Layout 3 Tage kostenlos testen, zusammen mit den anderen 12 Koja-Apps und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail."
+      "a": "Du kannst Koja Layout kostenlos [im Browser testen](/web/design-koja), ohne Installation und ohne Konto. Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail."
     }
   ]
 }

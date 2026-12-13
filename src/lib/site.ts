@@ -20,9 +20,16 @@ const SOCIAL_ALL: { id: SocialId; label: string; url: string }[] = [
 ];
 export const SOCIAL = SOCIAL_ALL.filter((c) => c.url);
 
+/** JSON-LD ids: the company (root layout, every page) and Koja Office (the product on /, /en, /preise, /en/pricing). */
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+export const KOJA_OFFICE_ID = `${SITE_URL}/#koja-office`;
+/** The company as publisher of a product or the website: points at the Organization in the root layout. */
+export const ORGANIZATION_REF = { "@type": "Organization", "@id": ORGANIZATION_ID, name: SITE_NAME };
+
 export const ORGANIZATION_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": ORGANIZATION_ID,
   name: SITE_NAME,
   url: SITE_URL,
   logo: `${SITE_URL}/icon.png`,
@@ -38,9 +45,11 @@ export const ORGANIZATION_JSON_LD = {
 export const WEBSITE_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: SITE_NAME,
+  "@id": `${SITE_URL}/#website`,
+  name: "Koja Office",
   url: SITE_URL,
-  inLanguage: "de",
+  inLanguage: ["de", "en"],
+  publisher: ORGANIZATION_REF,
 };
 
 /** Renders a JSON-LD block. Escapes `<` so the data can never close the script tag. */

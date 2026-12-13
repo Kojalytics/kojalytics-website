@@ -169,7 +169,7 @@ export default async function CompareView({ lang }: { lang: Lang }) {
               {/* "All guides" closes the grid, so no row ends in an empty cell */}
               <li data-reveal style={{ ["--i" as string]: guides.length % 3 }}>
                 <Link href="/ratgeber" className="group flex min-h-[72px] items-center justify-between gap-4 bg-foreground px-5 py-4 text-white md:px-8">
-                  <span className="font-mono text-[12px] font-medium uppercase tracking-[0.14em]">{t.all}</span>
+                  <span className="text-[14px] font-semibold">{t.all}</span>
                   <ArrowUpRight size={16} className="shrink-0" aria-hidden />
                 </Link>
               </li>

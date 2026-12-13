@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { locales, defaultLocale, type Locale } from './i18n/config';
+import { defaultLocale, type Locale } from './i18n/config';
 import { href, isEnglishPath } from './lib/i18n';
 
 const localeMap: Record<string, Locale> = {
@@ -55,7 +55,11 @@ function getPreferredLocale(request: NextRequest): Locale {
 const LANG_COOKIE = 'kj-lang';
 /** German Koja Office pages that have an English version and where visitors arrive from outside. */
 const KOJA_ENTRY = /^\/(office|web|kontakt|support|support\/windows-installation|software\/[a-z]+-koja)?$/;
-const BOTS = /bot|crawl|spider|slurp|facebookexternalhit|preview|lighthouse|headless/i;
+/**
+ * Crawlers and AI fetchers (Perplexity-User, Claude-User, ChatGPT-User, GoogleOther …) get the page they asked for.
+ * Not "duckduck" or "bing": the DuckDuckGo browser and the Bing app are browsers people use (their crawlers say "bot").
+ */
+const BOTS = /bot|crawl|spider|slurp|facebookexternalhit|preview|lighthouse|headless|perplexity|claude|anthropic|chatgpt|openai|gpt|google|mistral|cohere/i;
 
 const sameSite = (request: NextRequest, referer: string | null) => {
   try {

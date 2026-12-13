@@ -15,12 +15,12 @@ export async function generateMetadata(): Promise<Metadata> {
   // The search people type ("Alternative zu Adobe", "Alternative zu Microsoft Office") first, the brand last.
   title: { absolute: "Alternative zu Adobe & Microsoft Office ohne Abo | Koja Office" },
   description:
-    `Koja Office ist die Alternative zu Adobe und Microsoft Office ohne Abo: 14 Apps für Mac und Windows, offline, ohne Konto. Einmal ${once} statt Abo. 3 Tage kostenlos testen.`,
+    `Koja Office ist die Alternative zu Adobe und Microsoft Office ohne Abo: 14 Apps für Mac und Windows, offline, ohne Konto. Einmal ${once} statt Abo. Kostenlos im Browser testen.`,
   alternates: alternates("de", "/"),
   openGraph: {
     ...OG_BASE,
     title: `Koja Office: die Alternative zu Adobe und Microsoft Office. Einmal ${once}, kein Abo.`,
-    description: "Foto, Video, Design, Audio, Office, PDF und CAD. Offline, ohne Konto, jederzeit online kündbar. 3 Tage kostenlos testen.",
+    description: "Foto, Video, Design, Audio, Office, PDF und CAD. Offline, ohne Konto, jederzeit online kündbar. Kostenlos im Browser testen.",
     url: "/",
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "Die Koja-Apps auf dem Mac" }],
   },

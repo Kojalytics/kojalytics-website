@@ -3,7 +3,7 @@
   "benefit": "Musik und Podcasts am Mac oder PC schneiden und mischen, mit Edit- und Mix-Fenster.",
   "keyword": "pro tools alternative mac",
   "metaTitle": "Pro-Tools-Alternative für Mac und Windows: Koja Audio",
-  "metaDescription": "Koja Audio ist eine Pro-Tools-Alternative für Mac und Windows: Edit- und Mix-Fenster, MIDI, Surround bis 9.1.6. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
+  "metaDescription": "Koja Audio ist eine Pro-Tools-Alternative für Mac und Windows: Edit- und Mix-Fenster, MIDI, Surround bis 9.1.6. Gratis im Browser testen, dann 19,99 € im Monat.",
   "h1": "Pro-Tools-Alternative für Mac und Windows: aufnehmen, schneiden, mischen",
   "hook": "Mischen wie in Pro Tools. Ohne Abo.",
   "lead": "Edit- und Mix-Fenster, Automation und deine CLAP-, VST3- und AU-Plugins, Oberfläche auf Englisch. Pro Tools Studio kostet 34,99 US-$ im Monat, Koja Office zahlst du einmal.",
@@ -65,7 +65,7 @@
       "Vieles bleibt, wie du es kennst: ein Edit-Fenster zum Arrangieren und Schneiden, ein Mix-Fenster zum Mischen, die Modi Shuffle, Slip, Spot und Grid und Werkzeuge wie Smart Tool, Trim, Grabber und Pencil. Auch Playlists, Memory Locations, AudioSuite, Beat Detective, Elastic-Warping und Automation mit Write, Touch, Latch und Trim sind dabei, ebenso Einzeltasten-Befehle im Commands-Focus-Modus. 482 der 512 Menüpunkte von Pro Tools Ultimate gibt es auch in Koja Audio (Stand: November 2026).",
       "Zu deinen Dateien: Pro-Tools-Sessions (.ptx) öffnet Koja Audio nicht, und auch AAF und OMF werden nicht unterstützt. Exportiere deshalb in Pro Tools deine Spuren als WAV-Dateien, die alle am selben Startpunkt beginnen, und MIDI-Spuren als Standard-MIDI-Datei, dann importierst du alles in Koja Audio. WAV, BWF, RF64, AIFF, AIFC und FLAC importiert Koja Audio in jeder Abtastrate und Bittiefe und kann sie auch schreiben; MP3, AAC, ALAC, Ogg Vorbis, CAF und den Ton aus MP4- und MOV-Videos liest es nur ein. Plugin-Einstellungen, Routing und Automation baust du neu auf.",
       "Gut zu wissen: Aufgenommen wird über das Standard-Audiogerät deines Macs mit einer festen Puffergröße von 512 Samples, ein Audio-Interface wählst du in der App nicht aus. MIDI-Aufnahme per Keyboard, der Export als MP3 oder AAC und Zusammenarbeit über die Cloud sind nicht enthalten, Hardware wie Control Surfaces wird nur eingeschränkt unterstützt. Die Oberfläche ist auf Englisch. Koja Audio wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere Koja Audio und importiere die Spuren eines echten Songs oder Podcasts. Schneide eine Passage, mische sie mit den eingebauten Plugins und deinen AU-, VST3- oder CLAP-Plugins und bounce das Ergebnis als WAV, inklusive LUFS-Messung. Passt es, nutzt du alle 14 Apps für 19,99 € im Monat weiter, [jederzeit kündbar](/kuendigen), oder zahlst einmalig 49 €. Pro Tools behältst du am besten, bis du sicher bist."
+      "So testest du in rund 20 Minuten: Starte [Koja Audio im Browser](/web/sound-koja), ohne Installation und ohne Konto, und importiere die Spuren eines echten Songs oder Podcasts. Schneide eine Passage, mische sie mit den eingebauten Plugins und bounce das Ergebnis als WAV, inklusive LUFS-Messung. Deine AU-, VST3- oder CLAP-Plugins nutzt du in der Desktop-App. Passt es, nutzt du alle 14 Apps für 19,99 € im Monat, [jederzeit kündbar](/kuendigen), oder zahlst einmalig 49 €. Pro Tools behältst du am besten, bis du sicher bist."
     ]
   },
   "comparison": {
@@ -136,7 +136,7 @@
   "faq": [
     {
       "q": "Ist Koja Audio eine vollwertige Pro-Tools-Alternative?",
-      "a": "Für Songs, Demos und Podcasts aus vorhandenen Aufnahmen ja: Edit- und Mix-Fenster, Automation, Plugins und Bounce sind dabei. Nicht enthalten sind unter anderem die Auswahl des Audio-Interfaces, MIDI-Aufnahme per Keyboard und der Austausch per .ptx, AAF oder OMF. Koja Audio wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste es am besten 3 Tage kostenlos mit eigenem Material."
+      "a": "Für Songs, Demos und Podcasts aus vorhandenen Aufnahmen ja: Edit- und Mix-Fenster, Automation, Plugins und Bounce sind dabei. Nicht enthalten sind unter anderem die Auswahl des Audio-Interfaces, MIDI-Aufnahme per Keyboard und der Austausch per .ptx, AAF oder OMF. Koja Audio wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste es am besten kostenlos [im Browser](/web/sound-koja) mit eigenem Material."
     },
     {
       "q": "Kann ich meine Pro-Tools-Sessions in Koja Audio öffnen?",
@@ -144,7 +144,7 @@
     },
     {
       "q": "Gibt es eine Pro-Tools-Alternative ohne Abo?",
-      "a": "Ja: Koja Audio kaufst du für 49 € einmalig mit dauerhafter Lizenz, oder du nutzt es für 19,99 € im Monat, jederzeit kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten. Bei Pro Tools ist die Version Intro kostenlos, aber auf je 8 Audio-, Instrumenten- und MIDI-Spuren begrenzt; Artist, Studio und Ultimate kosten laut Avid-Preisliste im Jahres-Abo 99, 299 bzw. 599 US-$. Alle Details findest du bei den [Preisen](/software#preise)."
+      "a": "Ja: Koja Audio kaufst du für 49 € einmalig mit dauerhafter Lizenz, oder du nutzt es für 19,99 € im Monat, jederzeit kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten. Bei Pro Tools ist die Version Intro kostenlos, aber auf je 8 Audio-, Instrumenten- und MIDI-Spuren begrenzt; Artist, Studio und Ultimate kosten laut Avid-Preisliste im Jahres-Abo 99, 299 bzw. 599 US-$. Alle Details findest du bei den [Preisen](/preise)."
     },
     {
       "q": "Kann ich mit Koja Audio über mein Audio-Interface aufnehmen?",
@@ -156,7 +156,7 @@
     },
     {
       "q": "Was bekomme ich für mein Geld?",
-      "a": "Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail. Dazu bekommst du 12 weitere Apps zum selben Preis, etwa [Koja Video](/software/film-koja) für den Videoschnitt. Einen Überblick findest du unter [Software](/software)."
+      "a": "Kojalytics entwickelt, prüft und signiert die Koja-Apps und liefert sie mit Launcher, Aktivierung und automatischen Updates aus. Updates und neue Funktionen bekommst du kostenlos, dazu Support per E-Mail. Dazu bekommst du 12 weitere Apps zum selben Preis, etwa [Koja Video](/software/film-koja) für den Videoschnitt. Einen Überblick findest du unter [Software](/#apps)."
     }
   ]
 }

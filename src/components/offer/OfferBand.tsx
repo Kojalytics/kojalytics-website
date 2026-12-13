@@ -1,9 +1,7 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MonitorPlay } from "lucide-react";
 import SectionBar from "@/components/instrument/SectionBar";
 import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
-import DownloadButton from "@/components/software/DownloadButton";
-import { TRIAL_DAYS } from "@/lib/pricing";
 import { BandOfferPrice, BandRegularPrice } from "@/components/offer/BandPrice";
 import { isOfferRunning, offerText, percentText } from "@/lib/offer";
 import { getPrices } from "@/lib/price-store";
@@ -26,7 +24,7 @@ const T = {
     applied: "gilt automatisch, ohne Code",
     appliedCode: "wird automatisch angewendet",
     see: "Koja Office ansehen",
-    trial: `${TRIAL_DAYS} Tage kostenlos testen`,
+    trial: "Kostenlos im Browser testen",
     facts: (
       <>
         Einmalzahlung · <span className="whitespace-nowrap">auf bis zu 3 Geräten</span> ·{" "}
@@ -48,7 +46,7 @@ const T = {
     applied: "no code needed",
     appliedCode: "applied automatically",
     see: "See Koja Office",
-    trial: `Try it free for ${TRIAL_DAYS} days`,
+    trial: "Try it free in your browser",
     facts: (
       <>
         One-time payment · <span className="whitespace-nowrap">on up to 3 devices</span> ·{" "}
@@ -119,12 +117,9 @@ export default async function OfferBand({ lang = "de" }: { lang?: Lang }) {
             <Link href={href(lang, "/")} className={`btn-buy btn-lg ${over}`}>
               {t.see} <ArrowRight size={16} strokeWidth={2.2} aria-hidden />
             </Link>
-            <DownloadButton
-              source="offer-band"
-              variant="secondary"
-              label={t.trial}
-              className="btn-lg"
-            />
+            <Link href={href(lang, "/web")} className="btn-secondary btn-lg">
+              <MonitorPlay size={16} strokeWidth={2.2} aria-hidden /> {t.trial}
+            </Link>
           </div>
           <p className="hud mt-5 !text-[13px] !tracking-[0.1em]">
             {t.facts}

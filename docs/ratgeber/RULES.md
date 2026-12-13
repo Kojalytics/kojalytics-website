@@ -16,8 +16,11 @@ Published automatically (owner decision, 28 Nov 2026): the article must be right
 ## Facts (most important)
 - Every price and product claim about other companies is checked on the vendor's official page **today**; the source goes
   into `sources` and the table caption says "Stand: <date>". Prices in euros incl. VAT for Germany.
-- Koja prices: 49 € one-time or 19,99 € a month, all 13 apps, up to 3 devices (Mac or Windows PC), updates free, 3-day
-  free trial. Never mention discount codes or offers.
+- Koja prices: 49 € one-time or 19,99 € a month, all 14 apps, up to 3 devices (Mac or Windows PC), updates free. Testing is
+  free in the browser at [Im Browser testen](/web) (11 of the 14 apps, no installation, no account; Koja Video, Koja Motion
+  and Koja RAW are desktop only), then people buy directly; every purchase has a 14-day right of withdrawal. There is no
+  download trial any more (owner decision, 13 Dec 2026): never write "3 Tage kostenlos testen". Link prices to
+  [Preise](/preise). Never mention discount codes or offers.
 - No "#1", "beste", "besser als Adobe/Microsoft", no claims of full compatibility: file formats open, "Layout und Umbrüche
   können abweichen". Name free alternatives honestly (macOS tools, LibreOffice, GIMP, etc.); Koja is one option.
 - App names: always the website names from `src/lib/apps.ts` (`name`: "Koja Write", "Koja Tables", "Koja Present",

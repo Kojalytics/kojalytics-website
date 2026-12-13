@@ -3,7 +3,7 @@
   "benefit": "Bearbeite Fotos und PSD-Dateien mit Ebenen, Masken und Einstellungsebenen.",
   "keyword": "photoshop alternative mac",
   "metaTitle": "Photoshop-Alternative für Mac und Windows: Koja Photo",
-  "metaDescription": "Koja Photo ist eine Photoshop-Alternative für Mac und Windows: PSD-Dateien mit Ebenen und Masken bearbeiten. 3 Tage kostenlos testen, dann 49 € einmalig.",
+  "metaDescription": "Koja Photo ist eine Photoshop-Alternative für Mac und Windows: PSD-Dateien mit Ebenen und Masken bearbeiten. Kostenlos im Browser testen, dann 49 € einmalig.",
   "h1": "Photoshop-Alternative für Mac und Windows: PSD, Ebenen und Masken",
   "hook": "PSD, Ebenen, Masken. Ohne Photoshop-Abo.",
   "lead": "Öffnet und speichert PSD-Dateien, mit Einstellungsebenen und Ebenenstilen, offline und ohne Konto. Photoshop kostet 25,99 € im Monat, Koja Office zahlst du einmal.",
@@ -71,7 +71,7 @@
       "Das meiste kennst du schon: die Werkzeugleiste links, Ebenen und Eigenschaften in Bedienfeldern, Einstellungsebenen, Masken, Smartobjekte und Ebenenstile nach demselben Prinzip. Kürzel wie ⌘J, ⇧⌘D oder ⌘Y liegen dort, wo du sie erwartest. Die Oberfläche ist englisch beschriftet (File, Edit, Image, Layer …), die Begriffe entsprechen also der englischen Photoshop-Ausgabe.",
       "Deine PSD- und PSB-Dateien öffnest du direkt, mit Ebenen, Textebenen, Ebenenstilen und Formebenen. Dateien aus GIMP, Krita und Affinity kann Koja Photo lesen, aber nicht in diesen Formaten speichern. Zum Weitergeben gibt es „Export As“ mit Format, Qualität, Transparenz, Skalierung, Vorschau und Schätzung der Dateigröße.",
       "Nicht enthalten sind generative KI, Photoshop-Plug-ins und 15 Photoshop-Werkzeuge. Bei Typografie und Profi-Workflows bietet Photoshop mehr. Koja Photo wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen, ob es für dich reicht: Lade den Kojalytics Launcher herunter, installiere Koja Photo und öffne zwei, drei echte PSD-Dateien aus deinen Projekten. Prüf, ob Ebenen, Text und Stile so aussehen wie in Photoshop, und mach eine typische Bearbeitung von Anfang bis Ende. Kündige dein Adobe-Abo erst, wenn du sicher bist. Wie das ohne böse Überraschung klappt, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+      "So testest du in rund 20 Minuten, ob es für dich reicht: Starte [Koja Photo im Browser](/web/photo-koja), ohne Installation und ohne Konto, und öffne zwei, drei echte PSD-Dateien aus deinen Projekten. Prüf, ob Ebenen, Text und Stile so aussehen wie in Photoshop, und mach eine typische Bearbeitung von Anfang bis Ende. Kündige dein Adobe-Abo erst, wenn du sicher bist. Wie das ohne böse Überraschung klappt, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -142,7 +142,7 @@
   "faq": [
     {
       "q": "Ist Koja Photo eine vollwertige Photoshop-Alternative?",
-      "a": "Für viele Aufgaben ja: Ebenen, Masken, 16 Einstellungsebenen, Ebenenstile, Text und PSD-Dateien sind dabei. Nicht enthalten sind 15 Photoshop-Werkzeuge, generative KI und Plug-ins. Koja Photo wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für deine Arbeit reicht, findest du in den 3 kostenlosen Testtagen mit deinen eigenen Dateien heraus."
+      "a": "Für viele Aufgaben ja: Ebenen, Masken, 16 Einstellungsebenen, Ebenenstile, Text und PSD-Dateien sind dabei. Nicht enthalten sind 15 Photoshop-Werkzeuge, generative KI und Plug-ins. Koja Photo wird laufend weiterentwickelt, Updates bekommst du kostenlos. Ob das für deine Arbeit reicht, findest du im kostenlosen [Test im Browser](/web/photo-koja) mit deinen eigenen Dateien heraus."
     },
     {
       "q": "Kann ich mit Koja Photo PSD-Dateien auf dem Mac oder PC öffnen und bearbeiten?",
@@ -150,7 +150,7 @@
     },
     {
       "q": "Gibt es Koja Photo ohne Abo?",
-      "a": "Ja. Nach 3 kostenlosen Testtagen zahlst du einmalig 49 € und nutzt alle 14 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [Koja RAW](/software/light-koja) für deine Fotobibliothek und RAW-Dateien. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Mehr Hintergrund liefert der Ratgeber [Photoshop ohne Abo: alle Optionen](/ratgeber/photoshop-ohne-abo)."
+      "a": "Ja. Du zahlst einmalig 49 € und nutzt alle 14 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [Koja RAW](/software/light-koja) für deine Fotobibliothek und RAW-Dateien. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Mehr Hintergrund liefert der Ratgeber [Photoshop ohne Abo: alle Optionen](/ratgeber/photoshop-ohne-abo)."
     },
     {
       "q": "Funktionieren meine Photoshop-Tastenkürzel?",

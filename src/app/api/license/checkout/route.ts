@@ -59,7 +59,7 @@ export async function POST(request: NextRequest) {
 /*
  * A plain link straight into Checkout: the buy button in the bar of the browser apps (public/web/*\/index.html) opens
  * /api/license/checkout?lang=en and lands on Stripe's page right away, one-time purchase, at the price from
- * /admin/preise (the sale price while a sale is on). On any error it goes to the prices on the home page instead.
+ * /admin/preise (the sale price while a sale is on). On any error it goes to the pricing page instead.
  * With &offer=web (the window after the test minutes, public/web/kj-limit.js) it charges the one-time offer price,
  * as long as this browser's offer is open (src/lib/web-limit.ts); otherwise the normal price.
  */
@@ -67,7 +67,7 @@ export async function GET(request: NextRequest) {
   const lang: Lang = request.nextUrl.searchParams.get('lang') === 'en' ? 'en' : 'de';
   const offer = request.nextUrl.searchParams.get('offer') === 'web' ? 'web' : undefined;
   const data = await (await checkout(request, { plan: 'lifetime', lang, from: 'web', offer })).json().catch(() => ({}));
-  const to = typeof data?.url === 'string' ? data.url : `${SITE_URL}${href(lang, '/#preise')}`;
+  const to = typeof data?.url === 'string' ? data.url : `${SITE_URL}${href(lang, '/preise')}`;
   return NextResponse.redirect(to, 303);
 }
 

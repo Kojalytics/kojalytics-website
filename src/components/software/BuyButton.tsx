@@ -91,7 +91,7 @@ export default function BuyButton({
       window.location.href = url;
     } catch {
       setBusy(false);
-      window.location.href = href(lang, "/#preise");
+      window.location.href = href(lang, "/preise");
     }
   }
 

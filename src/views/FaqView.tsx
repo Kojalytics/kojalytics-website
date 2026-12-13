@@ -1,17 +1,15 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, MonitorPlay } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import Faq, { faqJsonLd, type FaqItem } from "@/components/software/Faq";
 import BuyButton from "@/components/software/BuyButton";
-import DownloadButton from "@/components/software/DownloadButton";
 import { AppName } from "@/components/ui/app-name";
 import { purchaseFaq, softwareFaq } from "@/lib/software-faq";
 import { appsFor } from "@/lib/apps";
 import { currencyFor } from "@/lib/currency";
 import { getPrices } from "@/lib/price-store";
-import { TRIAL_DAYS } from "@/lib/pricing";
 import { jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
 import { supportFaq } from "@/views/SupportView";
@@ -45,7 +43,7 @@ const T = {
     top: "Zum Inhalt",
     more: "Noch eine Frage? Schreib an",
     guides: "Zu den Ratgebern",
-    trial: `${TRIAL_DAYS} Tage kostenlos testen`,
+    trial: "Kostenlos im Browser testen",
   },
   en: {
     hud: "FAQ",
@@ -62,7 +60,7 @@ const T = {
     groups: {
       buy: "Buying, price and subscription",
       apps: "The apps",
-      trial: "Trial, account and data",
+      trial: "Testing, account and data",
       install: "Installation and license",
       windows: "Installing on Windows",
     },
@@ -70,7 +68,7 @@ const T = {
     top: "Back to contents",
     more: "Another question? Write to",
     guides: "",
-    trial: `Try it free for ${TRIAL_DAYS} days`,
+    trial: "Try it free in your browser",
   },
 };
 
@@ -206,7 +204,9 @@ export default async function FaqView({ lang }: { lang: Lang }) {
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <BuyButton source="faq" />
-              <DownloadButton source="faq" variant="secondary" label={t.trial} mobile="send" />
+              <Link href={href(lang, "/web")} className="btn-secondary">
+                <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> {t.trial}
+              </Link>
               <a href="#inhalt" className="link-hud sm:ml-4">
                 {t.top}
               </a>

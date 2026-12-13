@@ -3,7 +3,7 @@
   "benefit": "Read, organize, merge and password-protect PDFs on your Mac or PC, offline and without an account.",
   "keyword": "Adobe Acrobat alternative Mac",
   "metaTitle": "Adobe Acrobat Alternative for Mac and Windows: Koja PDF",
-  "metaDescription": "Koja PDF is an Adobe Acrobat alternative for Mac and Windows: organize, merge and protect PDFs offline. Try it free for 3 days, then €19.99 a month.",
+  "metaDescription": "Koja PDF is an Adobe Acrobat alternative for Mac and Windows: organize, merge and protect PDFs offline. Try it free in your browser, then €19.99 a month.",
   "h1": "Adobe Acrobat alternative for Mac and Windows – offline and without an account",
   "hook": "Edit PDFs like in Acrobat. No subscription.",
   "lead": "Read, organize, merge and password-protect, offline and without a cloud. Acrobat Pro costs $19.99 a month; Koja Office is a one-time payment.",
@@ -71,7 +71,7 @@
       "The layout is reminiscent of Acrobat: the tools are sorted by task in a catalog, such as Combine, Organize Pages, Comments, Fill and Protect, and ⌘K finds any command by keyword. The interface is in English, as in the screenshots on this page. In Settings you can switch it to another language or to “Auto”, which follows your Mac’s language.",
       "Your files stay normal PDFs. Koja PDF saves changes according to the PDF standard and leaves a file’s original data untouched, and encrypted PDFs stay encrypted. So you can keep opening your documents in Acrobat or Preview, and the way back stays open.",
       "What you should know beforehand: the app doesn’t convert Word, Excel or PowerPoint files to PDF, export to Word loses the layout, and editing existing text is limited. Text recognition (OCR) only works for Latin script, and token-based signatures, preflight, PDF/X, PDF/UA and full XFA forms aren’t included. Koja PDF doesn’t offer Adobe’s cloud features such as Document Cloud storage, signature requests via Acrobat Sign, shared review or the AI Assistant. Koja PDF is in active development: you get updates and new features automatically and free of charge.",
-      "How to test the switch in 3 days: download the Kojalytics Launcher, use it to install Koja PDF and open copies of your typical PDFs. Merge two files, reorder pages, fill in a form and set a password, then check the result in a second PDF app. If everything fits, choose between €19.99 a month for all 14 apps and a [one-time purchase for €49](/software#preise). What to keep in mind when ending your Acrobat subscription is covered in the [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen)."
+      "How to test the switch in about 20 minutes: start [Koja PDF in your browser](/web/pdf-koja), with no installation and no account, and open copies of your typical PDFs. Merge two files, reorder pages, fill in a form and set a password, then check the result in a second PDF app. If everything fits, choose between €19.99 a month for all 14 apps and a [one-time purchase for €49](/preise). What to keep in mind when ending your Acrobat subscription is covered in the [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -152,7 +152,7 @@
     },
     {
       "q": "Can I get Koja PDF without a subscription?",
-      "a": "Yes. For €49 once, you get Koja PDF and the 12 other Koja apps as a one-time purchase, valid on up to 3 devices. For comparison: Acrobat Pro costs $19.99 a month on an annual plan billed monthly, which comes to $239.88 a year. If you’d rather pay monthly, take the subscription for €19.99 a month, which you can cancel online any time with no fee: [see both options](/software#preise)."
+      "a": "Yes. For €49 once, you get Koja PDF and the 12 other Koja apps as a one-time purchase, valid on up to 3 devices. For comparison: Acrobat Pro costs $19.99 a month on an annual plan billed monthly, which comes to $239.88 a year. If you’d rather pay monthly, take the subscription for €19.99 a month, which you can cancel online any time with no fee: [see both options](/preise)."
     },
     {
       "q": "Does Koja PDF work offline, and which languages does it support?",

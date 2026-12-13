@@ -2,7 +2,7 @@ import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
 /**
  * The browser versions of the apps (/web/<app>) are a short test: twenty minutes per visitor, all apps together, then
- * the page locks and a window offers the 3-day trial on the computer or the purchase (public/web/kj-limit.js, which
+ * the page locks and a window offers the purchase (public/web/kj-limit.js, which
  * repeats WEB_LIMIT_SECONDS; its bar counts the time down from the first second).
  *
  * With the window comes one offer (owner decision, Dec 2026): the one-time licence for 44,95 € / $44.95, once per

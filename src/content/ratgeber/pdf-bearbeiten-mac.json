@@ -310,11 +310,11 @@
         {
           "type": "app",
           "app": "pdf-koja",
-          "text": "Koja PDF ergänzt Vorschau beim Ordnen, Aufteilen und Schützen von PDFs und läuft offline ohne Konto. Teste die App zuerst 3 Tage kostenlos."
+          "text": "Koja PDF ergänzt Vorschau beim Ordnen, Aufteilen und Schützen von PDFs und läuft offline ohne Konto. Teste die App zuerst kostenlos [im Browser](/web/pdf-koja)."
         },
         {
           "type": "p",
-          "text": "Alle 14 Koja-Apps lädst du kostenlos über den Kojalytics Launcher und testest sie 3 Tage. Danach kosten sie zusammen 19,99 € pro Monat inkl. MwSt., jederzeit ohne Gebühr kündbar, oder 49 € einmalig für eine dauerhafte Lizenz, jeweils für bis zu 3 Geräte. Die Apps gibt es für macOS und Windows. Details stehen unter [Preise](/software#preise)."
+          "text": "Koja PDF testest du kostenlos im Browser, ohne Installation und ohne Konto. Danach kosten alle 14 Koja-Apps zusammen 19,99 € pro Monat inkl. MwSt., jederzeit ohne Gebühr kündbar, oder 49 € einmalig für eine dauerhafte Lizenz, jeweils für bis zu 3 Geräte. Die Apps gibt es für macOS und Windows. Details stehen unter [Preise](/preise)."
         }
       ]
     }

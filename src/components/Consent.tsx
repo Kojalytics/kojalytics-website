@@ -183,9 +183,10 @@ export default function Consent() {
       {granted.ads && <AdTags stats={granted.stats} />}
       {granted.stats && <Clarity />}
       {/* Centred dialog over a dimmed page, on phones too. Server-rendered and without animation, so it is there
-          with the first paint. */}
+          with the first paint. data-nosnippet: search engines don't quote the cookie text as the page's description. */}
       {open && (
         <div
+          data-nosnippet=""
           className={`kj-consent fixed inset-0 z-[60] flex items-center justify-center bg-[rgba(14,14,16,0.55)] p-4 ${
             pending ? "kj-consent-pending" : ""
           }`}
@@ -200,9 +201,10 @@ export default function Consent() {
             className="flex max-h-[min(40rem,calc(100dvh-2rem))] w-full max-w-[34rem] flex-col overflow-hidden rounded-2xl bg-white shadow-[0_24px_60px_-20px_rgba(14,14,16,0.45)] outline-none"
           >
             <div className="overflow-y-auto px-6 pb-5 pt-6 sm:px-7 sm:pt-7">
-              <h2 id="kj-consent-title" className="text-[1.3rem] font-bold leading-snug text-foreground sm:text-[1.45rem]">
+              {/* Not a heading: crawlers would take it for a heading of every page. The dialog is named by aria-labelledby. */}
+              <div id="kj-consent-title" className="text-[1.3rem] font-bold leading-snug text-foreground sm:text-[1.45rem]">
                 {title}
-              </h2>
+              </div>
               {step === "main" && (
                 <p id="kj-consent-text" className="mt-3 text-[14.5px] leading-relaxed text-foreground/80">
                   {t.text}

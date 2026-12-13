@@ -203,7 +203,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Tables](/software/grid-koja) für Tabellen, [Koja Present](/software/deck-koja) für Präsentationen und [Koja PDF](/software/pdf-koja) für PDFs. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Koja Write testest du kostenlos [im Browser](/web/word-koja), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Tables](/software/grid-koja) für Tabellen, [Koja Present](/software/deck-koja) für Präsentationen und [Koja PDF](/software/pdf-koja) für PDFs. Alle Details stehen auf der [Preisseite](/preise)."
         }
       ]
     },
@@ -217,7 +217,7 @@
             "Du schreibst nur ab und zu einen Brief oder öffnest eine Word-Datei: TextEdit, Pages oder Word im Web reichen meist.",
             "Du willst nichts bezahlen, aber eine installierte App mit vielen Funktionen: Nimm LibreOffice Writer oder Pages und prüf wichtige Dokumente vor dem Versenden.",
             "Deine Dokumente enthalten Makros, oder die Umbrüche müssen bei anderen exakt gleich aussehen: Kauf Office Home 2024 für 149 €.",
-            "Du willst .docx direkt bearbeiten, mit vertrautem Menüband, Änderungsverfolgung und Verzeichnissen, auf Mac und Windows-PC: Teste Koja Write 3 Tage kostenlos."
+            "Du willst .docx direkt bearbeiten, mit vertrautem Menüband, Änderungsverfolgung und Verzeichnissen, auf Mac und Windows-PC: Teste [Koja Write kostenlos im Browser](/web/word-koja)."
           ]
         },
         {
@@ -263,7 +263,7 @@
     },
     {
       "q": "Was kostet Koja Write?",
-      "a": "Du kannst Koja Write 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 14 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "a": "Du kannst Koja Write kostenlos [im Browser testen](/web/word-koja). Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 14 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["word-koja", "grid-koja", "deck-koja"],

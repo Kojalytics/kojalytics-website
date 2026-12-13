@@ -3,13 +3,15 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
-import { alternates } from "@/lib/i18n";
+import { alternates, ogLocale } from "@/lib/i18n";
+import { DEFAULT_OG_IMAGE, OG_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Imprint",
   description:
     "Imprint of Kojalytics: provider identification under § 5 DDG with address, contact details and the person responsible for the content of this website.",
   alternates: alternates("en", "/impressum"),
+  openGraph: { ...OG_BASE, locale: ogLocale("en"), url: "/en/imprint", images: [{ ...DEFAULT_OG_IMAGE, alt: "Koja Office on a Mac" }] },
 };
 
 const pad = "px-5 md:px-10";

@@ -3,7 +3,7 @@
   "benefit": "Edit Excel spreadsheets on your Mac or PC with formulas, PivotTables and charts, with no Microsoft subscription.",
   "keyword": "Excel alternative Mac",
   "metaTitle": "Excel Alternative for Mac and Windows: Koja Tables",
-  "metaDescription": "Excel alternative for Mac and Windows: Koja Tables edits XLSX with formulas and PivotTables. Try it free for 3 days, then €19.99 a month or €49 once.",
+  "metaDescription": "Excel alternative for Mac and Windows: Koja Tables edits XLSX with formulas and PivotTables. Try it free in your browser, then €19.99 a month or €49 once.",
   "h1": "Excel alternative for Mac and Windows: formulas, PivotTables, XLSX",
   "hook": "Works like Excel. Without the yearly bill.",
   "lead": "Opens and saves XLSX, with 500+ functions, PivotTables and charts. Microsoft 365 costs $99.99 a year; Koja Office is a one-time payment.",
@@ -71,7 +71,7 @@
       "A lot will feel familiar: the Ribbon, formula bar, Name Box, sheet tabs and fill handle are where you expect them, and so are “Format Cells” and “Paste Special”. Modern formulas with dynamic arrays, LET, LAMBDA and structured table references work. The interface is in English, and you write formulas with the English function names, such as SUM and IF.",
       "You open and save your XLSX files directly. Styles, formulas, tables, conditional formats, data validation, comments, images, sparklines, PivotTables and print settings are kept. With charts, the chart type and options can be lost when you save. So work with copies at first and check important files in Excel. Koja Tables opens older XLS files with values, formulas and number formats, but without other formatting and objects. From XLSB and ODS it only takes the values.",
       "Good to know: macros (VBA) are not planned, and Power Query and the Data Model are only partly available. Very large workbooks of around 100 MB don’t open, and there’s no built-in AI assistant. Koja Tables is in active development: you get updates and new features automatically and free of charge.",
-      "Here’s how to find out in 3 days whether it’s enough for you: download the Kojalytics Launcher, install Koja Tables and open two or three real workbooks, such as your household budget or a report with a PivotTable. Check that the formulas give the same results, and save a copy. Only cancel Microsoft 365 once you’re sure. The guide [Office for Mac without a subscription](/ratgeber/office-fuer-mac-ohne-abo) covers your options for Word and PowerPoint."
+      "Here’s how to find out in about 20 minutes whether it’s enough for you: start [Koja Tables in your browser](/web/grid-koja), with no installation and no account, and open two or three real workbooks, such as your household budget or a report with a PivotTable. Check that the formulas give the same results, and save a copy. Only cancel Microsoft 365 once you’re sure. The guide [Office for Mac without a subscription](/ratgeber/office-fuer-mac-ohne-abo) covers your options for Word and PowerPoint."
     ]
   },
   "comparison": {
@@ -137,7 +137,7 @@
   "faq": [
     {
       "q": "Is Koja Tables a full Excel alternative?",
-      "a": "For many tasks, yes: formulas, PivotTables, conditional formatting, 17 chart types and XLSX as the default format are included. Not included are, among other things, macros (VBA), large parts of Power Query and support for very large workbooks. Koja Tables is in active development, and you get updates free of charge. The free trial with your own files shows you whether it’s enough for your spreadsheets."
+      "a": "For many tasks, yes: formulas, PivotTables, conditional formatting, 17 chart types and XLSX as the default format are included. Not included are, among other things, macros (VBA), large parts of Power Query and support for very large workbooks. Koja Tables is in active development, and you get updates free of charge. The free [browser test](/web/grid-koja) with your own files shows you whether it’s enough for your spreadsheets."
     },
     {
       "q": "Can I open and edit XLSX files on a Mac or PC without Excel?",
@@ -145,7 +145,7 @@
     },
     {
       "q": "Is Koja Tables free, and can I get it without a subscription?",
-      "a": "You can try Koja Tables free for 3 days. If you want to keep using it after that, you either pay €49 once for all 14 Koja apps on up to 3 devices, with no subscription at all, or €19.99 a month, which you can cancel online any time. The price also includes [Koja Write](/software/word-koja) for documents and [Koja Present](/software/deck-koja) for presentations. For comparison: Microsoft 365 Personal costs $99.99 a year, and Office Home 2024 costs $179.99 one-time for one Mac."
+      "a": "You can try Koja Tables free [in your browser](/web/grid-koja). If you then want to use it on your Mac or PC, you either pay €49 once for all 14 Koja apps on up to 3 devices, with no subscription at all, or €19.99 a month, which you can cancel online any time. The price also includes [Koja Write](/software/word-koja) for documents and [Koja Present](/software/deck-koja) for presentations. For comparison: Microsoft 365 Personal costs $99.99 a year, and Office Home 2024 costs $179.99 one-time for one Mac."
     },
     {
       "q": "Can I create PivotTables with Koja Tables on a Mac or PC?",

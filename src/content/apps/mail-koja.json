@@ -3,7 +3,7 @@
   "benefit": "E-Mails, Termine, Kontakte und Aufgaben am Mac oder PC in einem Programm, aufgebaut wie Outlook und mit Import von .pst-Dateien.",
   "keyword": "Outlook Alternative",
   "metaTitle": "Outlook-Alternative für Mac und Windows: Koja Mail",
-  "metaDescription": "Koja Mail ist eine Outlook-Alternative für Mac und Windows: Mail, Kalender, Kontakte und .pst-Import. 3 Tage kostenlos testen, dann 49 € einmalig.",
+  "metaDescription": "Koja Mail ist eine Outlook-Alternative für Mac und Windows: Mail, Kalender, Kontakte und .pst-Import. Kostenlos im Browser testen, dann 49 € einmalig.",
   "h1": "Outlook-Alternative für Mac und Windows, mit Kalender und .pst-Import",
   "hook": "Wie Outlook. Nur ohne Office-Abo.",
   "lead": "Mail, Kalender, Kontakte und Aufgaben in einem Fenster, mit .pst-Import für Microsoft 365, Outlook.com und IMAP. Koja Office zahlst du einmal statt jedes Jahr.",
@@ -72,7 +72,7 @@
       "Vieles kennst du schon: die Leiste mit Mail, Kalender, Kontakten und Aufgaben, den Ordnerbereich mit Favoriten, die Nachrichtenliste mit Lesebereich, Kennzeichnungen, Farbkategorien, Regeln und das Menüband, auf Wunsch einzeilig oder klassisch dreizeilig. Auch im Kalender funktioniert die Tastatur wie in Outlook. Die Oberfläche gibt es auf Englisch und als Vorschau auf Deutsch, die Sprache wählst du in den Optionen.",
       "Dein Postfach nimmst du auf zwei Wegen mit. Bei Outlook.com, Microsoft 365 und IMAP-Konten bleiben die Mails auf dem Server und kommen nach dem Einrichten herunter. Ältere Mails aus einer .pst-Datei importierst du, sie liegen danach in einem eigenen Ordner auf deinem Rechner. .msg-, .ost- und .olm-Dateien liest Koja Mail nicht. Bei Arbeits- oder Schulkonten von Microsoft kann es sein, dass ein Administrator Koja Mail einmal freigeben muss; Koja Mail sagt dir dann, was zu tun ist.",
       "Noch nicht enthalten sind POP-Konten, der Abgleich von Kalendern und Kontakten per CalDAV und CardDAV, QuickSteps, Suchordner, Kontaktgruppen, Abstimmungsschaltflächen, Add-ins und eine Grammatikprüfung. Kontakte von Microsoft-Konten werden nur heruntergeladen, nicht zurückgeschrieben. Den eigenen Exchange-Server einer Firma bindest du bisher nur als Vorschau an, und unter Windows druckst du über das PDF-Programm des Systems. Koja Mail ist die neueste App im Paket und noch in der Beta-Phase: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du in 3 Tagen, ob es für dich passt: Lade den Kojalytics Launcher, installiere Koja Mail und richte dein Konto ein, während Outlook weiterläuft. Schreib ein paar Mails, leg einen Termin an, importiere eine Kopie deiner .pst-Datei und prüf, ob alles ankommt. Kündige Microsoft 365 erst, wenn du sicher bist. Wie das geht, steht im Ratgeber [Microsoft 365 kündigen](/ratgeber/microsoft-365-kuendigen)."
+      "So testest du in rund 20 Minuten, ob es für dich passt: Starte [Koja Mail im Browser](/web/mail-koja), ganz ohne Installation, und probier mit den Beispiel-Mails aus, wie Posteingang, Kalender und Kontakte funktionieren. Dein eigenes Konto richtest du nach dem Kauf in der Desktop-App ein, während Outlook weiterläuft: Importiere eine Kopie deiner .pst-Datei und prüf, ob alles ankommt, du hast 14 Tage Widerrufsrecht. Kündige Microsoft 365 erst, wenn du sicher bist. Wie das geht, steht im Ratgeber [Microsoft 365 kündigen](/ratgeber/microsoft-365-kuendigen)."
     ]
   },
   "comparison": {

@@ -3,7 +3,7 @@
 import { useId, useRef, useState, useSyncExternalStore } from "react";
 import dynamic from "next/dynamic";
 import { Download, MousePointerClick, Send } from "lucide-react";
-import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS, TRIAL_DAYS } from "@/lib/pricing";
+import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS } from "@/lib/pricing";
 import { hasWebApp } from "@/lib/web-apps";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
@@ -11,13 +11,13 @@ import { track } from "@/lib/track";
 import DownloadToast from "./DownloadToast";
 
 const de = {
-  label: `Kostenlos laden · ${TRIAL_DAYS} Tage testen`,
+  label: "Kojalytics Launcher laden",
   webApps: "Apps im Browser testen",
   webNow: "Sofort im Browser testen",
   send: "Link für den Computer senden",
 };
 const en: typeof de = {
-  label: `Download free · ${TRIAL_DAYS}-day trial`,
+  label: "Download the Kojalytics Launcher",
   webApps: "Try the apps in your browser",
   webNow: "Try it in your browser",
   send: "Send the link to your computer",

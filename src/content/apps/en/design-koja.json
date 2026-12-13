@@ -3,7 +3,7 @@
   "benefit": "Lay out flyers, brochures and magazines on your Mac or PC, with master pages, paragraph styles and PDF/X-4 export.",
   "keyword": "InDesign alternative Mac",
   "metaTitle": "InDesign Alternative for Mac and Windows: Koja Layout",
-  "metaDescription": "Koja Layout is an InDesign alternative for Mac and Windows: master pages, threaded text frames, IDML, PDF/X-4. Try it free for 3 days, then €19.99 a month.",
+  "metaDescription": "Koja Layout is an InDesign alternative for Mac and Windows: master pages, threaded text frames, IDML, PDF/X-4. Try it free in your browser, then €19.99 a month.",
   "h1": "InDesign alternative for Mac and Windows: master pages, IDML and PDF/X-4",
   "hook": "Layouts like in InDesign. No subscription.",
   "lead": "Master pages, threaded text frames, IDML and PDF/X-4 for flyers, brochures and magazines. InDesign is subscription-only at $22.99 a month; Koja Office is a one-time payment.",
@@ -65,7 +65,7 @@
       "The basic concepts stay the same: spreads, master pages, text frames that you thread, paragraph and character styles, swatches and a Properties panel for columns, gutter and text wrap. If you’ve worked with InDesign, you already know the principle. You edit images in [Koja Photo](/software/photo-koja) and logos and graphics in [Koja Vector](/software/vector-koja); both are included in the price, whether you pay monthly or make the one-time purchase.",
       "The best way to bring your layouts over is as IDML: export them from InDesign as IDML and open them in Koja Layout. Koja Layout can also open INDD files directly, but IDML is the more reliable route. IDML import also has known bugs, such as frames that aren’t displayed or fonts reported as missing. So export your important documents as IDML and PDF while your Adobe subscription is still running. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end it.",
       "What you should know before switching: hyphenation is available for five languages, not including German, and the spell check only covers English. PDF/X-1a, PDF/X-3 and Adobe PDF presets (.joboptions) aren’t included, and neither are PostScript output, print presets and separations when printing. InDesign scripts and plug-ins don’t run. Automatic text flow via the primary text frame adds pages that can’t be deleted; manual threading works. There are known bugs when saving changes to paragraph styles, and installed fonts aren’t always found, for example from user font folders or font managers. Koja Layout is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install Koja Layout and first open the included four-page sample document. Then take an IDML file from a real project, check fonts, breaks and colors, and export a PDF/X-4 for your print shop. On some Intel Macs the app crashes right at launch because of a known graphics bug, so you’ll notice that immediately. If it doesn’t suit you, you pay nothing."
+      "How to test in about 20 minutes: start [Koja Layout in your browser](/web/design-koja), with no installation and no account, and first open the included four-page sample document. Then take an IDML file from a real project, check fonts, breaks and colors, and export a PDF/X-4 for your print shop. On some Intel Macs the desktop app crashes right at launch because of a known graphics bug; if you have an Intel Mac, check this right after buying, within the 14-day withdrawal period. The browser test costs nothing, and if it suits you, you buy directly under [Pricing](/preise)."
     ]
   },
   "comparison": {
@@ -132,11 +132,11 @@
   "faq": [
     {
       "q": "Is Koja Layout a full InDesign alternative?",
-      "a": "For flyers, brochures and your own layouts, yes: master pages, threaded text frames, styles, tables and PDF/X-4 export are included. Not included are German hyphenation, PDF/X-1a, InDesign scripts and plug-ins, and some features have known bugs. Koja Layout is in active development, and you get updates free of charge. Check your print jobs in the free trial."
+      "a": "For flyers, brochures and your own layouts, yes: master pages, threaded text frames, styles, tables and PDF/X-4 export are included. Not included are German hyphenation, PDF/X-1a, InDesign scripts and plug-ins, and some features have known bugs. Koja Layout is in active development, and you get updates free of charge. Check your print jobs in the free [browser test](/web/design-koja)."
     },
     {
       "q": "Can I open IDML and INDD files on a Mac or PC without InDesign?",
-      "a": "You open IDML files in Koja Layout directly and can export them back to IDML. Koja Layout opens INDD files via a built-in import library, but IDML is the more reliable route. IDML import also has known bugs. So check your most important files in the free trial before you rely on it."
+      "a": "You open IDML files in Koja Layout directly and can export them back to IDML. Koja Layout opens INDD files via a built-in import library, but IDML is the more reliable route. IDML import also has known bugs. So check your most important files in the free browser test before you rely on it."
     },
     {
       "q": "What kind of PDFs does my print shop get from Koja Layout?",
@@ -152,7 +152,7 @@
     },
     {
       "q": "Is Koja Layout free?",
-      "a": "You can try Koja Layout free for 3 days, together with the other 12 Koja apps and without an account. Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email."
+      "a": "You can try Koja Layout free [in your browser](/web/design-koja), with no installation and no account. Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email."
     }
   ]
 }

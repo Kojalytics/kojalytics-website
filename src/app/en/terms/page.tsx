@@ -5,13 +5,15 @@ import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import { TRIAL_DAYS, planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
-import { alternates, href } from "@/lib/i18n";
+import { alternates, href, ogLocale } from "@/lib/i18n";
+import { DEFAULT_OG_IMAGE, OG_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms and conditions for the Koja apps",
   description:
     "General terms and conditions (AGB) for the Koja apps: monthly subscription, one-time license, cancellation and right of withdrawal.",
   alternates: alternates("en", "/agb"),
+  openGraph: { ...OG_BASE, locale: ogLocale("en"), url: "/en/terms", images: [{ ...DEFAULT_OG_IMAGE, alt: "Koja Office on a Mac" }] },
   robots: { index: false },
 };
 
