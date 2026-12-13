@@ -712,7 +712,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 {t.priceText(once, monthly, hasWebApp(app.slug))}
               </p>
               <div className="mt-12">
-                <PricingCards source={`app-${app.slug}-pricing`} />
+                <PricingCards source={`app-${app.slug}-pricing`} app={{ slug: app.slug, name: app.name }} />
               </div>
             </div>
           </section>

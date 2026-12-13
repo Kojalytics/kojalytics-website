@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { ArrowRight, Download, Monitor } from "lucide-react";
+import { ArrowRight, Monitor } from "lucide-react";
 import { BASE } from "@/lib/app-base";
 import { hasWebApp } from "@/lib/web-apps";
 import { href } from "@/lib/i18n";
@@ -105,11 +105,6 @@ export default function AppLauncher() {
                     <span className="launcher-icon">
                       {/* eslint-disable-next-line @next/next/no-img-element -- the optimiser's 96px file, loaded only when the panel opens */}
                       <img src={`/_next/image?url=${encodeURIComponent(`/apps/${app.slug}/icon.webp`)}&w=96&q=75`} alt="" width={44} height={44} decoding="async" />
-                      {!web && (
-                        <i aria-hidden>
-                          <Download size={10} strokeWidth={2.8} />
-                        </i>
-                      )}
                     </span>
                     <AppName word={app.word} />
                   </a>

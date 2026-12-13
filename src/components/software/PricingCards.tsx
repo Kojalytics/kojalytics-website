@@ -10,6 +10,7 @@ import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { discountLabel } from "@/lib/discount-text";
 import { href } from "@/lib/i18n";
+import { hasWebApp } from "@/lib/web-apps";
 import { useLang } from "@/lib/use-lang";
 import { track, hasTrackingConsent } from "@/lib/track";
 import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
@@ -52,7 +53,9 @@ const de = {
   ],
   trialTitle: "Erst testen?",
   trial: "11 der 14 Apps laufen kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.",
+  trialApp: (name: string) => `Teste ${name} kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.`,
   download: "Im Browser testen",
+  tryApp: (name: string) => `${name} im Browser testen`,
   choose: "Wähle deine Option",
   haveCode: "Rabattcode einlösen",
   included_title: "Das ist dabei",
@@ -92,7 +95,9 @@ const en: typeof de = {
   ],
   trialTitle: "Try first?",
   trial: "11 of the 14 apps run free in your browser, with no installation and no payment details.",
+  trialApp: (name: string) => `Try ${name} free in your browser, with no installation and no payment details.`,
   download: "Try in your browser",
+  tryApp: (name: string) => `Try ${name} in your browser`,
   choose: "Choose your option",
   haveCode: "Redeem a discount code",
   included_title: "What you get",
@@ -101,8 +106,10 @@ const en: typeof de = {
 // The one-time purchase is the plan we recommend; it comes first and gets the dark button.
 const ORDER: Plan[] = ["lifetime", "monthly"];
 
-export default function PricingCards({ source }: { source: string }) {
+/** On an app page `app` is that app: the "Erst testen?" box then opens it right in the browser, if it has a browser version. */
+export default function PricingCards({ source, app }: { source: string; app?: { slug: string; name: string } }) {
   const lang = useLang();
+  const testApp = app && hasWebApp(app.slug) ? app : null;
   const cur = useCurrency();
   const vat = vatIncluded(cur);
   const t = lang === "de" ? de : en;
@@ -343,11 +350,11 @@ export default function PricingCards({ source }: { source: string }) {
       <div className="flex flex-col items-start gap-4 border border-border p-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[15px]">
           <span className="hud mr-2 text-foreground">{t.trialTitle}</span>
-          <span className="text-muted">{t.trial}</span>
+          <span className="text-muted">{testApp ? t.trialApp(testApp.name) : t.trial}</span>
         </p>
-        <Link href={href(lang, "/web")} onClick={() => track("Lead", { content_name: `${source}-web` })} className="btn-secondary sm:whitespace-nowrap">
-          <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> {t.download}
-        </Link>
+        <a href={href(lang, testApp ? `/web/${testApp.slug}` : "/web")} onClick={() => track("Lead", { content_name: `${source}-web` })} className="btn-secondary sm:whitespace-nowrap">
+          <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> {testApp ? t.tryApp(testApp.name) : t.download}
+        </a>
       </div>
     </div>
   );

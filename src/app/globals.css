@@ -1997,19 +1997,6 @@ html:not([data-offer-over]) .offer-over {
 .launcher-grid a:hover img {
   transform: translateY(-2px);
 }
-.launcher-icon i {
-  position: absolute;
-  right: -4px;
-  bottom: -4px;
-  display: grid;
-  place-items: center;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: #0e0e10;
-  color: #fff;
-  border: 2px solid #fff;
-}
 .launcher-all {
   display: flex;
   align-items: center;
