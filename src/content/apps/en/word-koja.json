@@ -3,7 +3,7 @@
   "benefit": "Write letters, reports and term papers on your Mac or PC, with a Ribbon and direct editing of .docx files.",
   "keyword": "Word alternative Mac",
   "metaTitle": "Word Alternative for Mac and Windows: Koja Write",
-  "metaDescription": "Koja Write is a Word alternative for Mac and Windows: open and save .docx, offline, no account needed. Try it free for 3 days, then pay €49 once.",
+  "metaDescription": "Koja Write is a Word alternative for Mac and Windows: open and save .docx, offline, no account needed. Try it free in your browser, then pay €49 once.",
   "h1": "Word alternative for Mac and Windows, with a Ribbon and .docx",
   "hook": "Your Word files. No Microsoft subscription.",
   "lead": "Opens and saves .docx, with a Ribbon, styles and Track Changes. Microsoft 365 costs $99.99 a year; Koja Office is a one-time payment.",
@@ -77,7 +77,7 @@
       "A lot will feel familiar: the Ribbon with tabs for Insert, Layout, References and Review, the styles gallery, the Navigation pane and shortcuts like ⌘B, F4 or F7. Koja Write comes with 140 keyboard shortcuts out of the box, though not every Word shortcut is included. The interface is in English, as in the screenshots on this page.",
       "You open your .docx files directly and save them back as .docx. It’s best to test important files with a copy first. You can open old .doc files, but not save them as .doc again. Expect line and page breaks to differ from Word, for example because there’s no metric-compatible substitute for the Aptos font. You can view charts from Word but not edit them, and macros in .docm files are kept when you save but not run.",
       "Not included: German spelling and grammar checking (for German there’s hyphenation), cloud storage, real-time co-editing, VBA macros, Office add-ins and an AI writing assistant. You create mail merges from CSV files, not from Outlook contacts, Access or other databases, and there’s no email merge. Koja Write is in active development: you get updates and new features automatically and free of charge.",
-      "Here’s how to find out in 3 days whether it suits you: download the Kojalytics Launcher, install Koja Write and open three real files, for example a letter, a long document with a table of contents and one with comments. Compare the page breaks, save as .docx, export a PDF, and work with copies throughout. Only cancel Microsoft 365 once you’re sure. The guide [Office for Mac without a subscription](/ratgeber/office-fuer-mac-ohne-abo) covers the ways to get Office with no subscription."
+      "Here’s how to find out in about 20 minutes whether it suits you: start [Koja Write in your browser](/web/word-koja), with no installation and no account, and open three real files, for example a letter, a long document with a table of contents and one with comments. Compare the page breaks, save as .docx, export a PDF, and work with copies throughout. Only cancel Microsoft 365 once you’re sure. The guide [Office for Mac without a subscription](/ratgeber/office-fuer-mac-ohne-abo) covers the ways to get Office with no subscription."
     ]
   },
   "comparison": {
@@ -148,7 +148,7 @@
   "faq": [
     {
       "q": "Is Koja Write a full Microsoft Word alternative?",
-      "a": "For many tasks, yes: the Ribbon, styles, tables, “Track Changes”, tables of contents and mail merge are all there. Not included are, among other things, a German spell check, cloud storage, real-time co-editing and VBA macros, and page breaks can differ from Word. Koja Write is in active development, and you get updates free of charge. Use the free trial with your own files to check whether it’s enough for you."
+      "a": "For many tasks, yes: the Ribbon, styles, tables, “Track Changes”, tables of contents and mail merge are all there. Not included are, among other things, a German spell check, cloud storage, real-time co-editing and VBA macros, and page breaks can differ from Word. Koja Write is in active development, and you get updates free of charge. Use the free [browser test](/web/word-koja) with your own files to check whether it’s enough for you."
     },
     {
       "q": "Can I open and edit .docx files on a Mac or PC with Koja Write?",

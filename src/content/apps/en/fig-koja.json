@@ -3,7 +3,7 @@
   "benefit": "Design app and web interfaces with Auto Layout, components and prototypes, offline on your Mac or PC.",
   "keyword": "Figma alternative Mac",
   "metaTitle": "Figma Alternative for Mac and Windows: Koja Interface",
-  "metaDescription": "Koja Interface is a Figma alternative for Mac and Windows: Auto Layout, components, prototypes, offline, no account. Try it free for 3 days, then €19.99 a month.",
+  "metaDescription": "Koja Interface is a Figma alternative for Mac and Windows: Auto Layout, components, prototypes, offline. Try it free in your browser, then €19.99 a month.",
   "h1": "Figma alternative for Mac and Windows: offline and without an account",
   "hook": "Design like in Figma. Your files stay with you.",
   "lead": "Auto Layout, components, variables and prototypes, offline on your computer. A Figma Professional seat costs US$16 a month; Koja Office is a one-time payment.",
@@ -65,7 +65,7 @@
       "**What stays the same:** the toolbar, Layers panel, Design panel and menus are where you’d expect them from Figma, and the keyboard shortcuts follow the same pattern. You know the terms too: frames, Auto Layout with Hug, Fill and Fixed, components with variants, variables with modes, prototype connections and Dev Mode. So you’re not learning a new way of thinking, just a few new moves.",
       "**Your files:** Koja Interface opens Figma files in .fig format with limitations, so expect differences. Alternatively, you import designs as JSON from Figma’s public REST API, including prototypes and variables. You bring in SVG, PDF, PNG, JPG and WebP directly. Koja Interface saves locally on your Mac or PC and exports any layer as PNG, JPG, WebP, SVG or PDF.",
       "**Good to know:** live collaboration is available as a preview, without accounts, teams or cloud. Figma plugins don’t run, because Koja Interface has its own plugin system based on WebAssembly. The interface is in English. Koja Interface is in active development: you get updates and new features automatically and free of charge.",
-      "**How to test in 3 days:** on day one, download the Kojalytics Launcher, install Koja Interface and open one of the eight starter templates, for example for a mobile app, a dashboard or a wireframe kit. On day two, bring in a real project and rebuild your most important components. On day three, click through a prototype and check the code in Dev Mode. Then decide on [€19.99 a month or €49 once](/software#preise), both for all 14 apps; you can cancel the monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
+      "**How to test in about 20 minutes:** start [Koja Interface in your browser](/web/fig-koja), with no installation and no account, and open one of the eight starter templates, for example for a mobile app, a dashboard or a wireframe kit. Next, bring in a real project and rebuild one of your most important components. Finally, click through a prototype and check the code in Dev Mode. If it suits you, decide on [€19.99 a month or €49 once](/preise), both for all 14 apps; you can cancel the monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
     ]
   },
   "comparison": {
@@ -116,7 +116,7 @@
   ],
   "notFor": [
     "your team works live in the same files every day, or you depend on Figma plugins.",
-    "you need to work in the browser: Koja Interface is only available as a desktop app for Mac and Windows."
+    "you need to work in the browser: there you can only try Koja Interface; for your work, it’s a desktop app for Mac and Windows."
   ],
   "formats": [
     "SVG (import and export)",
@@ -135,7 +135,7 @@
   "faq": [
     {
       "q": "Is Koja Interface a full Figma alternative?",
-      "a": "For many designs, yes: the editor works end to end, with Auto Layout, components, variables, prototypes and Dev Mode. Not included are Figma plugins and live collaboration with accounts and cloud. Koja Interface is in active development, and you get updates free of charge. So try Koja Interface free for 3 days with your own designs before you decide."
+      "a": "For many designs, yes: the editor works end to end, with Auto Layout, components, variables, prototypes and Dev Mode. Not included are Figma plugins and live collaboration with accounts and cloud. Koja Interface is in active development, and you get updates free of charge. So try Koja Interface free [in your browser](/web/fig-koja) with your own designs before you decide."
     },
     {
       "q": "Can I open my Figma files in Koja Interface?",
@@ -151,7 +151,7 @@
     },
     {
       "q": "How much does Koja Interface cost compared to Figma?",
-      "a": "After 3 free trial days, Koja Interface costs €19.99 a month, and that includes all 14 Koja apps. Alternatively, you pay €49 once as a one-time purchase; both cover up to 3 devices. With Figma, the Starter plan is free but only allows 3 files in a team; on the Professional plan, a Full seat costs US$16 a month, billed annually. You can cancel the Koja Interface monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
+      "a": "The browser test is free; after that, Koja Interface costs €19.99 a month, and that includes all 14 Koja apps. Alternatively, you pay €49 once as a one-time purchase; both cover up to 3 devices. With Figma, the Starter plan is free but only allows 3 files in a team; on the Professional plan, a Full seat costs US$16 a month, billed annually. You can cancel the Koja Interface monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
     },
     {
       "q": "What do I get for my money?",

@@ -3,7 +3,7 @@
   "benefit": "Verwalte deine Fotos und entwickle RAW-Dateien lokal auf dem Mac oder PC, ohne dass deine Originale verändert werden.",
   "keyword": "lightroom alternative mac",
   "metaTitle": "Lightroom-Alternative für Mac und Windows: Koja RAW",
-  "metaDescription": "Koja RAW ist eine Lightroom-Alternative für Mac und Windows: RAW-Fotos verwalten und entwickeln, 49 € einmalig oder 19,99 € im Monat. 3 Tage kostenlos testen.",
+  "metaDescription": "Koja RAW ist eine Lightroom-Alternative für Mac und Windows: RAW-Fotos verwalten und entwickeln, 49 € einmalig oder 19,99 € im Monat. 14 Tage Widerrufsrecht.",
   "h1": "Lightroom-Alternative für Mac und Windows: RAW-Fotos entwickeln und verwalten",
   "hook": "Entwickeln wie in Lightroom. Ohne Cloud-Abo.",
   "lead": "RAW von Canon, Nikon, Sony und Fuji, mit Masken und Color Grading, lokal auf deinem Rechner. Lightroom kostet 14,49 € im Monat, Koja Office zahlst du einmal.",
@@ -66,12 +66,12 @@
     }
   ],
   "switching": {
-    "title": "Von Lightroom zu Koja RAW wechseln: so testest du die Alternative",
+    "title": "Von Lightroom zu Koja RAW wechseln: so gelingt der Umstieg",
     "paragraphs": [
       "Vieles wirkt vertraut. Links die Bibliothek mit Alben, Sternen und Markierungen, rechts die Regler: Belichtung, Kontrast, Lichter, Tiefen, Weiß und Schwarz, darunter Kurve, Farbe, Color Grading und Effekte. Auch einige Tastenkürzel kennst du vielleicht schon: V für Schwarzweiß, \\ für die Vorher-Ansicht, Y für den Vergleich nebeneinander. Die Oberfläche stellst du im Menü unter „Edit > Language“ auf Deutsch um.",
       "Deine Bearbeitungen aus Lightroom Classic kannst du teilweise mitnehmen. Koja RAW liest und schreibt XMP-Sidecars und liest die darin gespeicherten Entwicklungseinstellungen (crs:). Wenn du in Lightroom Classic vorher „Metadaten in Datei speichern“ ausführst, liegen diese XMP-Dateien neben deinen RAWs. Umfangreiche Bearbeitungen legt Lightroom Classic inzwischen teils in separaten ACR-Dateien ab, prüf deshalb an ein paar Fotos, was ankommt. Weil Koja RAW deine Originale nie verändert, bleibt der Weg zurück jederzeit offen.",
       "Gut zu wissen: Gemessene Kamerafarbprofile sind nicht enthalten. Für Sony, Nikon, Panasonic, Fujifilm und Canon CR3 werden die Farben aus Kamera-JPEGs geschätzt, andere RAWs nutzen eine neutrale Farbmatrix. Profile für die automatische Objektivkorrektur bringt Koja RAW nicht mit, KI-Entrauschen ist in Arbeit. Generatives Füllen, Super-Auflösung, Videobearbeitung und die Module Karte und Buch sind nicht enthalten, und Drucklayouts speicherst du als PDF statt über den macOS-Druckdialog. Koja RAW wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "So testest du den Umstieg in 3 Tagen: Lade den Kojalytics Launcher herunter, installiere Koja RAW und importiere die Kopie eines aktuellen Shootings. Prüf, ob deine Kamera-RAWs sauber geöffnet werden, bearbeite ein paar typische Fotos und exportiere sie so, wie du sie brauchst. Passt es, wählst du zwischen 19,99 € im Monat für alle 14 Apps und einer [dauerhaften Lizenz für 49 €](/software#preise). Worauf du beim Beenden deines Adobe-Abos achten musst, steht in unserem [Ratgeber zur Adobe-Kündigung](/ratgeber/adobe-abo-kuendigen)."
+      "So prüfst du den Umstieg nach dem Kauf: Lade den Kojalytics Launcher herunter, installiere Koja RAW und importiere die Kopie eines aktuellen Shootings. Prüf, ob deine Kamera-RAWs sauber geöffnet werden, bearbeite ein paar typische Fotos und exportiere sie so, wie du sie brauchst. Zur Wahl stehen 19,99 € im Monat für alle 14 Apps und eine [dauerhafte Lizenz für 49 €](/preise), beides mit 14 Tagen Widerrufsrecht. Die meisten anderen Koja-Apps kannst du vorher kostenlos [im Browser testen](/web). Worauf du beim Beenden deines Adobe-Abos achten musst, steht in unserem [Ratgeber zur Adobe-Kündigung](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -142,19 +142,19 @@
   "faq": [
     {
       "q": "Ist Koja RAW eine vollwertige Lightroom-Alternative?",
-      "a": "Für viele Fotografen ja: Bibliothek, RAW-Entwicklung, Masken, Presets, HDR, Panorama und Export sind dabei. Nicht enthalten sind gemessene Kamerafarbprofile, Profile für die Objektivkorrektur, Super-Auflösung und generatives Füllen. Koja RAW wird laufend weiterentwickelt, Updates bekommst du kostenlos. Teste Koja RAW deshalb mit deinen eigenen Fotos, bevor du dich entscheidest."
+      "a": "Für viele Fotografen ja: Bibliothek, RAW-Entwicklung, Masken, Presets, HDR, Panorama und Export sind dabei. Nicht enthalten sind gemessene Kamerafarbprofile, Profile für die Objektivkorrektur, Super-Auflösung und generatives Füllen. Koja RAW wird laufend weiterentwickelt, Updates bekommst du kostenlos. Prüf Koja RAW deshalb gleich nach dem Kauf mit deinen eigenen Fotos, du hast 14 Tage Widerrufsrecht."
     },
     {
       "q": "Welche Kameras und Dateiformate unterstützt Koja RAW?",
-      "a": "Koja RAW öffnet RAW-Dateien von Canon (CR2, CR3), Nikon (NEF), Sony (ARW), Fujifilm (RAF inkl. X-Trans), Panasonic und Leica (RW2, RWL), Pentax (PEF), Olympus (ORF) und Samsung (SRW), dazu DNG, JPEG, PNG, TIFF, WebP, JPEG XL und PSD. Einige CR3-Varianten, komprimierte ORF- und SRW-Dateien sowie Nikon HE NEF entwickelt Koja RAW nicht; in dem Fall zeigt Koja RAW die eingebettete Vorschau, sofern vorhanden. Exportieren kannst du unter anderem als JPEG, TIFF, PSD, AVIF, JPEG XL und DNG. Ob sich deine iPhone-Fotos im HEIC-Format öffnen lassen, prüfst du am besten im kostenlosen Test."
+      "a": "Koja RAW öffnet RAW-Dateien von Canon (CR2, CR3), Nikon (NEF), Sony (ARW), Fujifilm (RAF inkl. X-Trans), Panasonic und Leica (RW2, RWL), Pentax (PEF), Olympus (ORF) und Samsung (SRW), dazu DNG, JPEG, PNG, TIFF, WebP, JPEG XL und PSD. Einige CR3-Varianten, komprimierte ORF- und SRW-Dateien sowie Nikon HE NEF entwickelt Koja RAW nicht; in dem Fall zeigt Koja RAW die eingebettete Vorschau, sofern vorhanden. Exportieren kannst du unter anderem als JPEG, TIFF, PSD, AVIF, JPEG XL und DNG. Ob sich deine iPhone-Fotos im HEIC-Format öffnen lassen, prüfst du am besten gleich nach dem Kauf, du hast 14 Tage Widerrufsrecht."
     },
     {
       "q": "Kann ich meine Bearbeitungen aus Lightroom mitnehmen?",
-      "a": "Teilweise. Koja RAW liest und schreibt XMP-Sidecars und liest die darin gespeicherten Entwicklungseinstellungen (crs:), außerdem öffnet es XMP-Presets. Prüf im Test an ein paar typischen Bildern, wie genau deine Einstellungen übernommen werden. Mehr zum Umstieg steht im Ratgeber [Lightroom-Alternativen ohne Abo im Vergleich](/ratgeber/lightroom-alternative-ohne-abo)."
+      "a": "Teilweise. Koja RAW liest und schreibt XMP-Sidecars und liest die darin gespeicherten Entwicklungseinstellungen (crs:), außerdem öffnet es XMP-Presets. Prüf nach dem Kauf an ein paar typischen Bildern, wie genau deine Einstellungen übernommen werden. Mehr zum Umstieg steht im Ratgeber [Lightroom-Alternativen ohne Abo im Vergleich](/ratgeber/lightroom-alternative-ohne-abo)."
     },
     {
       "q": "Gibt es Koja RAW ohne Abo?",
-      "a": "Ja. Für 49 € einmalig bekommst du eine dauerhafte Lizenz für Koja RAW und die 12 anderen Koja-Apps, gültig auf bis zu 3 Geräten. Zum Vergleich: Lightroom kostet im Jahresabo mit Vorauszahlung 141,94 € pro Jahr. Wenn du lieber monatlich zahlst, nimmst du das Abo für 19,99 € im Monat, das du jederzeit online und ohne Gebühr kündigst: [beide Optionen ansehen](/software#preise)."
+      "a": "Ja. Für 49 € einmalig bekommst du eine dauerhafte Lizenz für Koja RAW und die 12 anderen Koja-Apps, gültig auf bis zu 3 Geräten. Zum Vergleich: Lightroom kostet im Jahresabo mit Vorauszahlung 141,94 € pro Jahr. Wenn du lieber monatlich zahlst, nimmst du das Abo für 19,99 € im Monat, das du jederzeit online und ohne Gebühr kündigst: [beide Optionen ansehen](/preise)."
     },
     {
       "q": "Läuft Koja RAW auf meinem Mac und auf Deutsch?",

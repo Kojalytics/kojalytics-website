@@ -210,7 +210,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Write](/software/word-koja) für Texte und [Koja Tables](/software/grid-koja) für Tabellen. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Koja Present testest du kostenlos [im Browser](/web/deck-koja), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Write](/software/word-koja) für Texte und [Koja Tables](/software/grid-koja) für Tabellen. Alle Details stehen auf der [Preisseite](/preise)."
         }
       ]
     },
@@ -248,7 +248,7 @@
             "Du arbeitest mit anderen gleichzeitig an Folien: Google Präsentationen oder PowerPoint im Web.",
             "Du willst nichts bezahlen, aber eine installierte App auf Windows, Mac oder Linux: Nimm LibreOffice Impress und prüf wichtige Dateien vor dem Versenden.",
             "Deine Präsentationen enthalten Makros oder müssen bei anderen exakt gleich aussehen: Kauf Office Home 2024 für 149 €.",
-            "Du willst PPTX offline bearbeiten, mit Menüband, Morph und Referentenansicht, auf Mac und Windows-PC: Teste Koja Present 3 Tage kostenlos."
+            "Du willst PPTX offline bearbeiten, mit Menüband, Morph und Referentenansicht, auf Mac und Windows-PC: Teste [Koja Present kostenlos im Browser](/web/deck-koja)."
           ]
         },
         {
@@ -290,7 +290,7 @@
     },
     {
       "q": "Was kostet Koja Present?",
-      "a": "Du kannst Koja Present 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 14 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "a": "Du kannst Koja Present kostenlos [im Browser testen](/web/deck-koja). Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 14 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["deck-koja", "word-koja", "grid-koja"],

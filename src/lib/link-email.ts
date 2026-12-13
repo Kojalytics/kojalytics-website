@@ -1,7 +1,7 @@
 import { currencyFor } from '@/lib/currency';
 import { href, type Lang } from '@/lib/i18n';
 import { FAINT, GREEN, HUD, INK, LINE, MUTED, SANS, SITE, SURFACE, TABLE, button, link } from '@/lib/license-email';
-import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS, TRIAL_DAYS, planText, textPrices } from '@/lib/pricing';
+import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS, planText, textPrices } from '@/lib/pricing';
 import type { PriceSettings } from '@/lib/price-settings';
 
 /**
@@ -10,7 +10,7 @@ import type { PriceSettings } from '@/lib/price-settings';
  *
  * The reminder is scheduled when the link is requested, so it also reaches people who have bought in the meantime.
  * Both emails therefore say what applies to buyers, and name the prices as an option, not as something that follows:
- * nothing is charged after the trial. Prices are the visitor's (dollars on the English pages) and the current ones.
+ * nothing is charged automatically. Prices are the visitor's (dollars on the English pages) and the current ones.
  */
 const SUPPORT = 'support@kojalytics.com';
 
@@ -29,7 +29,7 @@ const de = {
   warningLink: 'So geht es weiter',
   newTitle: 'Noch nicht gekauft?',
   newText: (once: string, monthly: string) =>
-    `Du testest alle Apps ${TRIAL_DAYS} Tage kostenlos. Wir fragen keine Zahlungsdaten ab und buchen nichts automatisch ab. Willst du danach weitermachen, kostet es einmalig ${once} oder ${monthly} im Monat.`,
+    `Teste die Apps am Computer zuerst kostenlos im Browser auf kojalytics.com/web, ohne Installation und ohne Konto. Passt alles, kaufst du alle 14 Apps einmalig für ${once} oder nimmst sie für ${monthly} im Monat.`,
   boughtTitle: 'Schon gekauft?',
   boughtText: 'Trag im Launcher den Lizenzschlüssel aus deiner Kauf-E-Mail ein. Damit ist alles bezahlt, es kommt nichts dazu.',
   overview: 'Alle Apps im Überblick',
@@ -57,7 +57,7 @@ const en: typeof de = {
   warningLink: "Here's what to do",
   newTitle: "Haven't bought yet?",
   newText: (once: string, monthly: string) =>
-    `You try all apps free for ${TRIAL_DAYS} days. We don't ask for payment details and nothing is charged automatically. If you want to carry on afterwards, it's ${once} one-time or ${monthly} a month.`,
+    `Try the apps free in your browser on your computer first at kojalytics.com/web, with no installation and no account. If everything fits, buy all 14 apps for ${once} once or take them for ${monthly} a month.`,
   boughtTitle: 'Already bought?',
   boughtText: 'Enter the license key from your purchase email in the launcher. Everything is paid with that; nothing is added.',
   overview: 'All apps at a glance',

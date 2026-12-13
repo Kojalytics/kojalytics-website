@@ -3,7 +3,7 @@
   "benefit": "Edit, grade and mix videos on your Mac or PC with Source and Program Monitors, Effect Controls and a multitrack timeline.",
   "keyword": "Premiere Pro alternative Mac",
   "metaTitle": "Premiere Pro Alternative for Mac and Windows: Koja Video",
-  "metaDescription": "Premiere Pro alternative for Mac and Windows: Koja Video with timeline, trimming, color and audio. Try it free for 3 days, then €19.99 a month. Download now.",
+  "metaDescription": "Premiere Pro alternative for Mac and Windows: Koja Video with timeline, trimming, color and audio. €19.99 a month, 14-day right of withdrawal. Download now.",
   "h1": "Premiere Pro alternative for Mac and Windows: edit, grade, mix",
   "hook": "Edit like in Premiere. No Creative Cloud.",
   "lead": "Multitrack timeline, color correction and audio mixer, Premiere projects via XML or AAF. Premiere Pro costs $22.99 a month; Koja Office is a one-time payment.",
@@ -65,7 +65,7 @@
       "The basic principle stays the same: Source and Program Monitors, bins and a multitrack timeline with source patching and track targeting. You set In and Out points, insert or overwrite, and trim with Ripple and Roll or dynamically with J, K and L. In the keyboard shortcut editor you choose the standard layout of professional editing apps, and it shows you conflicts right away.",
       "You bring Premiere projects over via XML or AAF; Koja Video doesn’t open .prproj files directly. So export your sequence from Premiere Pro as Final Cut Pro XML or AAF and import it into Koja Video, which also reads FCPXML, OpenTimelineIO, EDL and OMF. You open your media files directly, such as MP4 or MOV with H.264, HEVC or ProRes, and MXF with DNxHR. Check effects and color corrections carefully after importing, because interchange formats don’t carry every setting.",
       "Good to know: there are no plugins (VST3, Audio Units, OpenFX), no camera RAW and no AV1 export. You export H.265 via your Mac’s hardware encoder in 8-bit SDR. Color correction and export rendering run on the CPU, which slows things down with heavy footage. There are hardly any AI features. Koja Video is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install Koja Video and import a sequence from a real project, ideally with original files from your camera or smartphone. Edit, grade and mix a short piece and export it in your target format. Then decide: €19.99 a month for all 14 apps, which you can [cancel](/kuendigen) online any time, or €49 once. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end a running Adobe subscription."
+      "How to check the switch after buying: download the Kojalytics Launcher, install Koja Video and import a sequence from a real project, ideally with original files from your camera or smartphone. Edit, grade and mix a short piece and export it in your target format. You can choose €19.99 a month for all 14 apps, which you can [cancel](/kuendigen) online any time, or €49 once, both with a 14-day right of withdrawal. You can [try most of the other Koja apps in your browser](/web) for free beforehand. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end a running Adobe subscription."
     ]
   },
   "comparison": {
@@ -135,7 +135,7 @@
   "faq": [
     {
       "q": "Is Koja Video a full Premiere Pro alternative?",
-      "a": "For many projects, yes: editing, trimming, multicam, color correction, keyframes, titles, subtitles, audio mixing and export are included. Not included are, among other things, plugins, camera RAW and opening .prproj files directly. Koja Video is in active development, and you get updates free of charge. So test Koja Video with your own footage before you commit."
+      "a": "For many projects, yes: editing, trimming, multicam, color correction, keyframes, titles, subtitles, audio mixing and export are included. Not included are, among other things, plugins, camera RAW and opening .prproj files directly. Koja Video is in active development, and you get updates free of charge. So check Koja Video with your own footage right after buying, within the 14-day withdrawal period."
     },
     {
       "q": "Can I open my Premiere Pro projects in Koja Video?",
@@ -147,7 +147,7 @@
     },
     {
       "q": "How much does Koja Video cost compared to Premiere Pro?",
-      "a": "Adobe Premiere (formerly Premiere Pro) costs $22.99 a month as a single app on an annual plan paid monthly, and if you cancel after 14 days, you pay 50% of the remaining contract value. After 3 free trial days, Koja Video costs €19.99 a month, and that includes all 14 Koja apps. You can cancel online any time with no fee, or pay €49 once as a one-time purchase; both cover up to 3 devices. You’ll find all the details under [Pricing](/software#preise)."
+      "a": "Adobe Premiere (formerly Premiere Pro) costs $22.99 a month as a single app on an annual plan paid monthly, and if you cancel after 14 days, you pay 50% of the remaining contract value. Koja Video costs €19.99 a month with a 14-day right of withdrawal, and that includes all 14 Koja apps. You can cancel online any time with no fee, or pay €49 once as a one-time purchase; both cover up to 3 devices. You’ll find all the details under [Pricing](/preise)."
     },
     {
       "q": "Can I get Premiere Pro without a subscription?",

@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Check, ShoppingBag, Tag, X } from "lucide-react";
-import { TRIAL_DAYS, planText, type Plan } from "@/lib/pricing";
+import { Check, MonitorPlay, ShoppingBag, Tag, X } from "lucide-react";
+import { planText, type Plan } from "@/lib/pricing";
 import { applyDiscount, clearDiscount, useDiscount } from "@/lib/discount-store";
 import { MONTHLY, money, vatIncluded } from "@/lib/currency";
 import { usePrices } from "@/lib/use-prices";
@@ -13,7 +13,6 @@ import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 import { track, hasTrackingConsent } from "@/lib/track";
 import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
-import DownloadButton from "./DownloadButton";
 import SaleCoupon from "@/components/offer/SaleCoupon";
 
 // The one-time price pays off after this many months of the subscription.
@@ -52,8 +51,8 @@ const de = {
     ".",
   ],
   trialTitle: "Erst testen?",
-  trial: ["Lade die Apps und nutze sie ", " Tage lang kostenlos, ohne Zahlungsdaten."],
-  download: "Kostenlos laden",
+  trial: "11 der 14 Apps laufen kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.",
+  download: "Im Browser testen",
   choose: "Wähle deine Option",
   haveCode: "Rabattcode einlösen",
   included_title: "Das ist dabei",
@@ -92,8 +91,8 @@ const en: typeof de = {
     " apply.",
   ],
   trialTitle: "Try first?",
-  trial: ["Download the apps and use them free for ", " days, no payment details needed."],
-  download: "Download free",
+  trial: "11 of the 14 apps run free in your browser, with no installation and no payment details.",
+  download: "Try in your browser",
   choose: "Choose your option",
   haveCode: "Redeem a discount code",
   included_title: "What you get",
@@ -344,9 +343,11 @@ export default function PricingCards({ source }: { source: string }) {
       <div className="flex flex-col items-start gap-4 border border-border p-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[15px]">
           <span className="hud mr-2 text-foreground">{t.trialTitle}</span>
-          <span className="text-muted">{t.trial[0]}{TRIAL_DAYS}{t.trial[1]}</span>
+          <span className="text-muted">{t.trial}</span>
         </p>
-        <DownloadButton source={source} label={t.download} mobile="send" />
+        <Link href={href(lang, "/web")} onClick={() => track("Lead", { content_name: `${source}-web` })} className="btn-secondary sm:whitespace-nowrap">
+          <MonitorPlay size={15} strokeWidth={2.2} aria-hidden /> {t.download}
+        </Link>
       </div>
     </div>
   );

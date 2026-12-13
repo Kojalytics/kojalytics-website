@@ -3,7 +3,7 @@
   "benefit": "Email, calendar, contacts and tasks on your Mac or PC in one program, laid out like Outlook, with .pst import.",
   "keyword": "Outlook alternative",
   "metaTitle": "Outlook Alternative for Mac and Windows: Koja Mail",
-  "metaDescription": "Koja Mail is an Outlook alternative for Mac and Windows: email, calendar, contacts and .pst import. Try it free for 3 days, then pay €49 once.",
+  "metaDescription": "Koja Mail is an Outlook alternative for Mac and Windows: email, calendar, contacts and .pst import. Try it free in your browser, then pay €49 once.",
   "h1": "Outlook alternative for Mac and Windows, with a calendar and .pst import",
   "hook": "Feels like Outlook. Minus the Office subscription.",
   "lead": "Mail, calendar, contacts and tasks in one window, with .pst import for Microsoft 365, Outlook.com and IMAP. Pay for Koja Office once instead of every year.",
@@ -72,7 +72,7 @@
       "A lot will feel familiar: the bar with Mail, Calendar, People and Tasks, the folder pane with Favorites, the message list with its reading pane, flags, color categories, rules and the Ribbon, as a single row or the classic three rows. The keyboard works the calendar as it does in Outlook, too. The interface is in English, with German and other languages available as previews in the options.",
       "There are two ways to bring your mailbox along. With Outlook.com, Microsoft 365 and IMAP accounts, your mail stays on the server and comes down once you’ve set up the account. Older mail from a .pst file you import; it then sits in a folder of its own on your computer. Koja Mail doesn’t read .msg, .ost or .olm files. With a Microsoft work or school account, an administrator may need to approve Koja Mail once; Koja Mail tells you what to do if so.",
       "Not included yet: POP accounts, syncing calendars and contacts over CalDAV and CardDAV, Quick Steps, search folders, contact groups, voting buttons, add-ins and a grammar check. Contacts from Microsoft accounts are only downloaded, not written back. A company’s own Exchange server can so far only be connected as a preview, and on Windows you print through the system’s PDF viewer. Koja Mail is the newest app in the bundle and still in beta: you get updates and new features automatically and free of charge.",
-      "Here’s how to find out in 3 days whether it suits you: download the Kojalytics Launcher, install Koja Mail and set up your account while Outlook keeps running. Write a few messages, make an appointment, import a copy of your .pst file and check that everything arrives. Only cancel Microsoft 365 once you’re sure. The guide [Cancelling Microsoft 365](/ratgeber/microsoft-365-kuendigen) explains how."
+      "Here’s how to find out in about 20 minutes whether it suits you: start [Koja Mail in your browser](/web/mail-koja), with no installation, and use the sample emails to see how the inbox, calendar and contacts work. You set up your own account after buying, in the desktop app, while Outlook keeps running: import a copy of your .pst file and check that everything arrives; you have a 14-day right of withdrawal. Only cancel Microsoft 365 once you’re sure. The guide [Cancelling Microsoft 365](/ratgeber/microsoft-365-kuendigen) explains how."
     ]
   },
   "comparison": {

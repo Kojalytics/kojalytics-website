@@ -3,7 +3,7 @@
   "benefit": "Create floor plans and technical 2D drawings on your Mac or PC, with a command line, common CAD aliases and DWG import.",
   "keyword": "AutoCAD alternative Mac",
   "metaTitle": "AutoCAD Alternative for Mac and Windows: Koja CAD",
-  "metaDescription": "Koja CAD is an AutoCAD alternative for Mac and Windows: command line, layers, dimensions, DWG and DXF. Try it free for 3 days, then €19.99 a month.",
+  "metaDescription": "Koja CAD is an AutoCAD alternative for Mac and Windows: command line, layers, dimensions, DWG and DXF. Try it free in your browser, then €19.99 a month.",
   "h1": "AutoCAD alternative for Mac and Windows: 2D drawings with DWG and DXF",
   "hook": "2D drawings like in AutoCAD. For a fraction of the price.",
   "lead": "Command line, object snap, layers and dimensions, DWG and DXF, plot to PDF. AutoCAD LT costs $540 a year; Koja Office is a one-time payment.",
@@ -59,7 +59,7 @@
       "A lot stays the way you know it: you work with the command line and English command names plus aliases, such as LINE, OFFSET, TRIM, FILLET, DIMSTYLE, MLEADER, BLOCK, INSERT and PLOT. There’s also object snap, polar tracking, Ortho, grips, the Layer Properties Manager, the Properties palette, and the tabs for Model and layouts.",
       "About your files: Koja CAD opens DWG files from versions R13 to 2018 and DXF files from R12 to 2018, as ASCII or binary. It saves DWG and DXF in the older R2000 format. Elements that Koja CAD doesn’t recognize are lost in the process. So work with copies and check saved DWG files in AutoCAD before you pass them on. Koja CAD doesn’t read SHX fonts; such text appears in a substitute font. You can export as PDF, SVG and PNG.",
       "Good to know: Koja CAD is a 2D program, with hardly any 3D. External references (Xrefs), the Block Editor, dynamic blocks and AutoLISP aren’t available, and neither is automatic saving and recovery. Plot styles are ignored when plotting, and there’s no object snap tracking. Some command options, for example in TRIM, OFFSET and PLINE, are incomplete, and ellipses and splines aren’t geometrically exact. The interface is in English. Koja CAD is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install Koja CAD and open a copy of a real DWG or DXF file from your everyday work. Redraw a room or a part with LINE, TRIM and dimensions, set up a layout and plot it to PDF. Save regularly as you go. If it suits you, continue for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. Only cancel an existing AutoCAD subscription once your most important drawings work in Koja CAD."
+      "How to test in about 20 minutes: start [Koja CAD in your browser](/web/cad-koja), with no installation and no account, and open a copy of a real DWG or DXF file from your everyday work. Redraw a room or a part with LINE, TRIM and dimensions, set up a layout and plot it to PDF. Save regularly as you go. If it suits you, use Koja CAD for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. Only cancel an existing AutoCAD subscription once your most important drawings work in Koja CAD."
     ]
   },
   "comparison": {
@@ -127,7 +127,7 @@
   "faq": [
     {
       "q": "Is Koja CAD a full AutoCAD alternative?",
-      "a": "For 2D drawings yes, for 3D no. Koja CAD is designed for 2D: command line, object snaps, layers, dimensions, hatching, blocks and layouts are included. Not included are, among other things, Xrefs, dynamic blocks and AutoLISP. Koja CAD is in active development, and you get updates free of charge. Try it for 3 days with your own drawings."
+      "a": "For 2D drawings yes, for 3D no. Koja CAD is designed for 2D: command line, object snaps, layers, dimensions, hatching, blocks and layouts are included. Not included are, among other things, Xrefs, dynamic blocks and AutoLISP. Koja CAD is in active development, and you get updates free of charge. Try it free [in your browser](/web/cad-koja) with your own drawings."
     },
     {
       "q": "Can I open DWG and DXF files on a Mac or PC with Koja CAD?",
@@ -139,7 +139,7 @@
     },
     {
       "q": "Is Koja CAD an alternative to AutoCAD LT?",
-      "a": "In its approach, yes, because like AutoCAD LT, Koja CAD focuses on 2D drawing. AutoCAD LT costs $540 a year or $70 on a monthly plan at Autodesk; Koja CAD costs €19.99 a month or €49 once. Not included are, for example, Xrefs, dynamic blocks and AutoLISP. So try it for 3 days with your own drawings."
+      "a": "In its approach, yes, because like AutoCAD LT, Koja CAD focuses on 2D drawing. AutoCAD LT costs $540 a year or $70 on a monthly plan at Autodesk; Koja CAD costs €19.99 a month or €49 once. Not included are, for example, Xrefs, dynamic blocks and AutoLISP. So try it free in your browser with your own drawings."
     },
     {
       "q": "What language is Koja CAD in?",
@@ -147,7 +147,7 @@
     },
     {
       "q": "What do I get for my money?",
-      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. On top of that, you get 12 more apps, for €19.99 a month or €49 once. You’ll find all options under [Pricing](/software#preise)."
+      "a": "Kojalytics develops, tests and signs the Koja apps and delivers them with a launcher, activation and automatic updates. You get updates and new features free of charge, plus support by email. On top of that, you get 12 more apps, for €19.99 a month or €49 once. You’ll find all options under [Pricing](/preise)."
     }
   ]
 }

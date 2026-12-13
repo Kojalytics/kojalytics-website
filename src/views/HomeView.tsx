@@ -10,17 +10,15 @@ import ReplaceGrid, { SWAP } from "@/components/home/ReplaceGrid";
 import HeroFilm from "@/components/home/HeroFilm";
 import TrustBar from "@/components/trust/TrustBar";
 import SaleCountdown from "@/components/offer/SaleCountdown";
-import Link from "next/link";
-import { ArrowUpRight, Mail, MonitorPlay, ShieldCheck } from "lucide-react";
+import { Mail, MonitorPlay, ShieldCheck } from "lucide-react";
 import { shownActivations } from "@/lib/trust-stats";
 import LifetimePrice, { ActiveDiscountNote } from "@/components/software/LifetimePrice";
-import PricingCards from "@/components/software/PricingCards";
 import TrackView from "@/components/software/TrackView";
 import Reviews, { Stars } from "@/components/reviews/Reviews";
 import { configured, publishedSummary, type ReviewSummary } from "@/lib/reviews";
 import SectionBar from "@/components/instrument/SectionBar";
 import { appsFor } from "@/lib/apps";
-import { TRIAL_DAYS, planText, textPrices } from "@/lib/pricing";
+import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn, type PriceSettings } from "@/lib/price-settings";
 import { SITE_URL, jsonLd } from "@/lib/site";
@@ -92,36 +90,10 @@ const de = {
   allApps: "Alle 14 Apps",
   onePrice: "14 Apps · 1 Preis",
   priceLine: (monthly: string, once: string) => `${monthly} / Monat · ${once} einmalig`,
-  morePages: [
-    { path: "/preise", label: "Alle Preise und Vorteile" },
-    { path: "/nach-dem-kauf", label: "Was nach dem Kauf passiert" },
-    { path: "/preisvergleich", label: "Preisvergleich: Abo oder einmal zahlen" },
-    { path: "/fragen", label: "Alle Fragen und Antworten" },
-  ],
-  s3Label: "Preise",
-  s3Meta: "Einmal oder monatlich · Mac und Windows",
-  s3Title: (
-    <>
-      Einmal kaufen. <span className="text-highlight">Für immer.</span>
-    </>
-  ),
-  s3Text: (once: string, monthly: string) => (
-    <>
-      Zahle einmal <span className="whitespace-nowrap">{once}</span> und nutze alle 14 Apps ohne Ablaufdatum. Oder bleib für{" "}
-      <span className="whitespace-nowrap">{monthly}</span> im Monat und kündige, wann du willst. Erst testen? {TRIAL_DAYS} Tage kostenlos.
-    </>
-  ),
   s4Label: "Die Apps",
   s4Meta: "Wähle eine App",
   more: (name: string) => `Mehr zu ${name}`,
   next: "Nächster Schritt",
-  tryTitle: (
-    <>
-      Probier es mit <span className="text-highlight">deinen</span> Dateien.
-    </>
-  ),
-  tryText: `Alle 14 Apps ${TRIAL_DAYS} Tage kostenlos, ohne Zahlungsdaten.`,
-  download: `Kostenlos laden · ${TRIAL_DAYS} Tage testen`,
   prevApp: "Vorherige App",
   nextApp: "Nächste App",
 };
@@ -190,36 +162,10 @@ const en: typeof de = {
   allApps: "All 14 apps",
   onePrice: "14 apps · 1 price",
   priceLine: (monthly: string, once: string) => `${monthly} / month · ${once} once`,
-  morePages: [
-    { path: "/preise", label: "All prices and benefits" },
-    { path: "/nach-dem-kauf", label: "What happens after you buy" },
-    { path: "/preisvergleich", label: "Price comparison: subscription or pay once" },
-    { path: "/fragen", label: "All questions and answers" },
-  ],
-  s3Label: "Pricing",
-  s3Meta: "Once or monthly · Mac and Windows",
-  s3Title: (
-    <>
-      Buy once. <span className="text-highlight">Keep it for good.</span>
-    </>
-  ),
-  s3Text: (once: string, monthly: string) => (
-    <>
-      Pay <span className="whitespace-nowrap">{once}</span> once and use all 14 apps with no expiry date. Or stay for{" "}
-      <span className="whitespace-nowrap">{monthly}</span> a month and cancel whenever you like. Want to try first? {TRIAL_DAYS} days free.
-    </>
-  ),
   s4Label: "The apps",
   s4Meta: "Pick an app",
   more: (name: string) => `More about ${name}`,
   next: "Next step",
-  tryTitle: (
-    <>
-      Try it with <span className="text-highlight">your</span> files.
-    </>
-  ),
-  tryText: `All 14 apps free for ${TRIAL_DAYS} days, no payment details.`,
-  download: `Free download · ${TRIAL_DAYS}-day trial`,
   prevApp: "Previous app",
   nextApp: "Next app",
 };
@@ -244,7 +190,7 @@ const productJsonLd = (lang: Lang, reviews: ReviewSummary | null, cur: Currency,
       name: planText("monthly", lang, cur, prices).name,
       price: (MONTHLY[cur] / 100).toFixed(2),
       priceCurrency: cur,
-      url: `${SITE_URL}${href(lang, "/#preise")}`,
+      url: `${SITE_URL}${href(lang, "/preise")}`,
       availability: "https://schema.org/InStock",
       priceSpecification: { "@type": "UnitPriceSpecification", price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, billingDuration: "P1M", unitCode: "MON" },
     },
@@ -254,7 +200,7 @@ const productJsonLd = (lang: Lang, reviews: ReviewSummary | null, cur: Currency,
       // What the checkout charges today: the sale price while a sale from /admin/preise is on.
       price: (chargedIn(prices, cur) / 100).toFixed(2),
       priceCurrency: cur,
-      url: `${SITE_URL}${href(lang, "/#preise")}`,
+      url: `${SITE_URL}${href(lang, "/preise")}`,
       availability: "https://schema.org/InStock",
     },
   ],
@@ -291,11 +237,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const cur = currencyFor(lang);
   const prices = await getPrices();
   const APPS = appsFor(lang, cur, prices);
-  const monthly = planText("monthly", lang, cur, prices).label;
-  // In running text the price a buyer pays today: the sale price while a sale is on (textPrices).
-  const once = planText("lifetime", lang, cur, textPrices(prices)).label;
   // Section numbers run on without gaps.
-  const sections = ["replace", "reviews", "pricing"];
+  const sections = ["replace", "reviews"];
   const num = (id: string) => two(sections.indexOf(id) + 1);
   // Counted from the licence database; null until there are enough to show (src/lib/trust-stats.ts).
   const activations = await shownActivations();
@@ -317,7 +260,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             { id: "start", label: "Koja Office" },
             { id: "apps", label: t.replaceLabel },
             { id: "bewertungen", label: lang === "de" ? "Bewertungen" : "Reviews" },
-            { id: "preise", label: t.s3Label },
           ]}
         />
 
@@ -495,31 +437,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
             <Reviews lang={lang} initial={reviews} />
           </section>
 
-          {/* Pricing */}
-          <section id="preise" className="rail crosshairs scroll-mt-12">
-            <SectionBar index={num("pricing")} label={t.s3Label} meta={t.s3Meta} />
-            <div className={`py-14 md:py-20 ${pad}`}>
-              <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
-                {t.s3Title}
-              </h2>
-              <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted" data-reveal>
-                {t.s3Text(once, monthly)}
-              </p>
-              <div className="mt-12">
-                <PricingCards source="software-pricing" />
-              </div>
-              {/* What used to follow here has its own pages now: after the purchase, the price comparison, all questions */}
-              <ul className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-x-8">
-                {t.morePages.map((l) => (
-                  <li key={l.path}>
-                    <Link href={href(lang, l.path)} className="link-hud">
-                      {l.label} <ArrowUpRight size={14} aria-hidden />
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
 
 
         </main>

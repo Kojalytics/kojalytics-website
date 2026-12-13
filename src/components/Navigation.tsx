@@ -6,7 +6,6 @@ import { money } from "@/lib/currency";
 import { ArrowRight, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import DownloadButton from "@/components/software/DownloadButton";
 import AppLauncher from "@/components/AppLauncher";
 import BuyButton from "@/components/software/BuyButton";
 import DigistoreBuyButton from "@/components/software/DigistoreBuyButton";
@@ -256,7 +255,7 @@ function useHeaderTint(header: React.RefObject<HTMLElement | null>) {
 /**
  * `cta`: the right side of the header. "download" (default), "contact" and "buy" all show the black offer button while the
  * offer runs (src/lib/offer.ts), straight to checkout, otherwise the buy button. "buy-ds24" (the Digistore24 partner page) keeps its own setup: "Preise" to the price section of that page, the
- * Digistore24 buy button, the trial button on phones and no site links, so partner buyers stay on that page.
+ * Digistore24 buy button, the browser test button on phones and no site links, so partner buyers stay on that page.
  */
 export default function Navigation({ cta = "download" }: { cta?: "download" | "contact" | "buy" | "buy-ds24" }) {
   const pathname = usePathname();
@@ -315,12 +314,9 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
                   {t.prices}
                 </Link>
                 <DigistoreBuyButton source="nav" className="hidden !min-h-full !border-0 !px-5 !text-[11.5px] lg:inline-flex" />
-                <DownloadButton
-                  source="nav-mobile"
-                  label="Testen"
-                  webLabel="Testen"
-                  className="!min-h-full !gap-2 !border-0 !px-4 !text-[11px] lg:!hidden"
-                />
+                <Link href="/web" className="btn-primary !min-h-full !gap-2 !border-0 !px-4 !text-[11px] lg:!hidden">
+                  Testen
+                </Link>
               </>
             ) : !isOfferRunning(prices) ? (
               <HeaderBuy />

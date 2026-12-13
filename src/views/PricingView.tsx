@@ -6,7 +6,6 @@ import SectionBar from "@/components/instrument/SectionBar";
 import OfferDiscount from "@/components/software/OfferDiscount";
 import BuyButton from "@/components/software/BuyButton";
 import WebTestButton from "@/components/software/WebTestButton";
-import DownloadButton from "@/components/software/DownloadButton";
 import LifetimePrice from "@/components/software/LifetimePrice";
 import TrackView from "@/components/software/TrackView";
 import Faq, { faqJsonLd } from "@/components/software/Faq";
@@ -152,7 +151,7 @@ const en: typeof de = {
     </>
   ),
   faqLabel: "Questions",
-  faqMeta: "About pricing and the trial",
+  faqMeta: "About pricing and testing",
   faqTitle: (
     <>
       Frequently asked <span className="text-highlight">questions</span>
@@ -280,7 +279,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
             <div className="pr-try rise-in [--i:5]">
               <span>{t.tryFirst}</span>
               <WebTestButton />
-              <DownloadButton source="pricing-trial" variant="try" mobile="none" />
             </div>
           </div>
         </section>
@@ -435,7 +433,7 @@ export default async function PricingView({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* 04 Questions about pricing and the trial */}
+        {/* 04 Questions about pricing and testing */}
         <section className="rail crosshairs">
           <SectionBar index="04" label={t.faqLabel} meta={t.faqMeta} />
           <div className={`py-14 md:py-20 ${pad}`}>

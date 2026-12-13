@@ -181,7 +181,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Write](/software/word-koja) für Texte und [Koja Present](/software/deck-koja) für Präsentationen. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Koja Tables testest du kostenlos [im Browser](/web/grid-koja), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Write](/software/word-koja) für Texte und [Koja Present](/software/deck-koja) für Präsentationen. Alle Details stehen auf der [Preisseite](/preise)."
         }
       ]
     },
@@ -218,7 +218,7 @@
             "Du öffnest nur ab und zu eine Excel-Datei: Numbers oder Excel im Web reichen meist.",
             "Du willst nichts bezahlen, aber eine installierte App mit vielen Funktionen: Nimm LibreOffice Calc und prüf wichtige Dateien vor dem Versenden.",
             "Deine Tabellen enthalten Makros oder müssen bei anderen exakt gleich aussehen: Kauf Office Home 2024 für 149 €.",
-            "Du willst XLSX direkt bearbeiten, mit Pivot-Tabellen und vertrautem Menüband, auf Mac und Windows-PC: Teste Koja Tables 3 Tage kostenlos."
+            "Du willst XLSX direkt bearbeiten, mit Pivot-Tabellen und vertrautem Menüband, auf Mac und Windows-PC: Teste [Koja Tables kostenlos im Browser](/web/grid-koja)."
           ]
         },
         {
@@ -260,7 +260,7 @@
     },
     {
       "q": "Was kostet Koja Tables?",
-      "a": "Du kannst Koja Tables 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 14 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "a": "Du kannst Koja Tables kostenlos [im Browser testen](/web/grid-koja). Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 14 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["grid-koja", "word-koja", "deck-koja"],

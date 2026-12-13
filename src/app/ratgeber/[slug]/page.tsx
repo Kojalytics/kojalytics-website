@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowUpRight, Lightbulb } from "lucide-react";
+import { ArrowUpRight, Lightbulb, MonitorPlay } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import RichText from "@/components/RichText";
 import AppIcon from "@/components/ui/app-icon";
 import MacWindow from "@/components/ui/mac-window";
-import DownloadButton from "@/components/software/DownloadButton";
 import Faq, { faqJsonLd } from "@/components/software/Faq";
 import SectionBar from "@/components/instrument/SectionBar";
 import { ARTICLES, getArticle, type Block } from "@/lib/ratgeber";
 import { getApp, shotFor } from "@/lib/apps";
-import { TRIAL_DAYS, planText } from "@/lib/pricing";
+import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { localizeAll } from "@/lib/currency";
 import { OG_BASE, SITE_URL, jsonLd } from "@/lib/site";
@@ -319,13 +318,15 @@ export default async function ArticlePage({ params }: Props) {
                     })}
                   </div>
                   <p className="display mt-7 text-[clamp(1.7rem,3.2vw,2.5rem)]">
-                    Alle 14 <span className="whitespace-nowrap">Koja-Apps</span> <span className="whitespace-nowrap">{TRIAL_DAYS} Tage</span> <span className="text-highlight">kostenlos</span> testen
+                    Die <span className="whitespace-nowrap">Koja-Apps</span> <span className="text-highlight">kostenlos</span> im Browser testen
                   </p>
                   <p className="mt-4 leading-relaxed text-muted">
-                    Danach {planText("monthly", "de", "EUR", prices).label} im Monat, jederzeit online kündbar. Oder einmalig {planText("lifetime", "de", "EUR", prices).label}. Für macOS und Windows, ohne Konto.
+                    Ohne Installation und ohne Konto. Passt es, kaufst du alle 14 Apps einmalig für {planText("lifetime", "de", "EUR", prices).label} oder nimmst sie für {planText("monthly", "de", "EUR", prices).label} im Monat, jederzeit online kündbar. Für macOS und Windows.
                   </p>
                   <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                    <DownloadButton source={`ratgeber-${article.slug}`} />
+                    <Link href="/web" className="btn-primary">
+                      <MonitorPlay size={16} strokeWidth={2.2} aria-hidden /> Kostenlos im Browser testen
+                    </Link>
                     <Link href="/" className="btn-secondary">
                       Alle Apps ansehen
                     </Link>

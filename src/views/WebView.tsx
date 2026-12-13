@@ -21,7 +21,7 @@ const de = {
   ),
   intro: "Öffne eine App und leg los: kostenlos, ohne Konto, ohne Installation. Deine Dateien bleiben auf deinem Gerät.",
   open: "Im Browser öffnen",
-  desktop: "Als Desktop-App testen",
+  desktop: "Nur als Desktop-App",
 };
 
 const en: typeof de = {
@@ -34,7 +34,7 @@ const en: typeof de = {
   ),
   intro: "Open an app and get started: free, no account, no installation. Your files stay on your device.",
   open: "Open in browser",
-  desktop: "Try the desktop app",
+  desktop: "Desktop app only",
 };
 
 const T = { de, en };
@@ -43,7 +43,7 @@ const pad = "px-5 md:px-10";
 
 /**
  * The browser versions of the Koja apps (/web and /en/web). All 14 apps are listed: the ones with a browser version open
- * it, Koja Video, Koja Motion and Koja RAW (desktop only, see src/lib/web-apps.ts) lead to their page with the trial.
+ * it, Koja Video, Koja Motion and Koja RAW (desktop only, see src/lib/web-apps.ts) lead to their page.
  */
 export default async function WebView({ lang }: { lang: Lang }) {
   const t = T[lang];

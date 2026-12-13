@@ -1,5 +1,5 @@
 import type { FaqItem } from "@/components/software/Faq";
-import { PLANS, TRIAL_DAYS } from "@/lib/pricing";
+import { PLANS } from "@/lib/pricing";
 import type { Lang } from "@/lib/i18n";
 import { localizeAll, type Currency } from "@/lib/currency";
 import type { PriceSettings } from "@/lib/price-settings";
@@ -27,7 +27,7 @@ const data: FaqItem = {
 
 const german: FaqItem = {
   q: "Sind die Apps auf Deutsch?",
-  a: "Teilweise. Koja Write, Koja PDF, Koja Vector und Koja RAW gibt es mit deutscher Oberfläche. Bei Koja Tables, Koja CAD und Koja Interface ist sie teilweise übersetzt, bei Koja Motion sind die Effektparameter größtenteils englisch. Koja Photo, Koja Present und Koja Audio sind englisch beschriftet. Prüf im kostenlosen Test, ob dich das stört.",
+  a: "Teilweise. Koja Write, Koja PDF, Koja Vector und Koja RAW gibt es mit deutscher Oberfläche. Bei Koja Tables, Koja CAD und Koja Interface ist sie teilweise übersetzt, bei Koja Motion sind die Effektparameter größtenteils englisch. Koja Photo, Koja Present und Koja Audio sind englisch beschriftet. Prüf kostenlos im Browser, ob dich das stört.",
 };
 
 const APP_LIST =
@@ -39,8 +39,8 @@ export const SOFTWARE_FAQ: FaqItem[] = [
     a: `Alle 14 Koja-Apps für Mac und Windows: ${APP_LIST}. Alle Updates sind inklusive, und du nutzt die Apps auf bis zu 3 Geräten, Mac und Windows-PC gemischt.`,
   },
   {
-    q: "Wie funktioniert der kostenlose Test?",
-    a: `Du lädst den Kojalytics Launcher, klickst dort unter Einstellungen › Lizenz auf „${TRIAL_DAYS} Tage kostenlos testen“ und installierst die Apps, die du brauchst. ${TRIAL_DAYS} Tage lang nutzt du alle Apps kostenlos, ohne Zahlungsdaten und ohne Konto. Danach entscheidest du dich für 19,99 € im Monat oder 49 € einmalig. Wenn du nichts tust, endet der Test einfach und du zahlst nichts.`,
+    q: "Kann ich die Apps vor dem Kauf testen?",
+    a: "Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Passt alles, kaufst du direkt: 49 € einmalig oder 19,99 € im Monat. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer. Für jeden Kauf gilt das 14-tägige Widerrufsrecht.",
   },
   {
     q: "Wie kündige ich?",
@@ -72,8 +72,8 @@ export const PARTNER_FAQ: FaqItem[] = [
     a: "Du bestellst und bezahlst sicher über Digistore24, zum Beispiel per PayPal, Kreditkarte, SEPA-Lastschrift oder Klarna. Deinen Lizenzschlüssel bekommst du sofort per E-Mail. Im Kojalytics Launcher fügst du ihn unter Einstellungen › Lizenz ein und klickst auf „Aktivieren“.",
   },
   {
-    q: "Wie funktioniert der kostenlose Test?",
-    a: `Du lädst den Kojalytics Launcher, klickst dort unter Einstellungen › Lizenz auf „${TRIAL_DAYS} Tage kostenlos testen“ und installierst die Apps, die du brauchst. ${TRIAL_DAYS} Tage lang nutzt du alle Apps kostenlos, ohne Zahlungsdaten und ohne Konto. Überzeugen sie dich, kaufst du die Lizenz für ${PLANS.lifetime.label} einmalig. Wenn du nichts tust, endet der Test einfach und du zahlst nichts.`,
+    q: "Kann ich die Apps vor dem Kauf testen?",
+    a: `Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Überzeugen sie dich, kaufst du die Lizenz für ${PLANS.lifetime.label} einmalig. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer.`,
   },
   replaces,
   {
@@ -93,8 +93,8 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
     a: "All 14 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, email, PDF and CAD. All updates are included, and you can use the apps on up to 3 devices, Mac and Windows PCs mixed.",
   },
   {
-    q: "How does the free trial work?",
-    a: `Download the Kojalytics Launcher, click “Try free for ${TRIAL_DAYS} days” under Settings › License and install the apps you need. For ${TRIAL_DAYS} days you use all apps for free, without payment details and without an account. Then you choose €19.99 a month or €49 once. If you do nothing, the trial simply ends and you pay nothing. You can also try 11 of the apps right in your browser first, without installing anything.`,
+    q: "Can I try the apps before I buy?",
+    a: "Yes, free in your browser: at [Try in your browser](/en/web) you open 11 of the 14 apps right on our website, with no installation, no account and no payment details, also with your own files. If everything fits, buy directly: €49 once or €19.99 a month. Koja Video, Koja Motion and Koja RAW run only on the computer. Every purchase comes with a 14-day right of withdrawal.",
   },
   {
     q: "How do I cancel?",
@@ -122,7 +122,7 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   },
   {
     q: "Which language are the apps in?",
-    a: "The apps are built in English, so their interface is English. Some also have translations, for example Koja Write, Koja PDF, Koja Vector and Koja RAW in German. Check in the free trial whether everything is clear to you.",
+    a: "The apps are built in English, so their interface is English. Some also have translations, for example Koja Write, Koja PDF, Koja Vector and Koja RAW in German. Check for free in your browser whether everything is clear to you.",
   },
 ];
 

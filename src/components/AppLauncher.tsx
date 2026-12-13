@@ -42,7 +42,7 @@ function Dots() {
 
 /**
  * The app launcher in the header: four dots open a panel with the 14 app icons. A tap opens the app's browser version
- * (/web/<slug>); Koja Video, Koja Motion and Koja RAW have none and open their page with the trial download. The icons
+ * (/web/<slug>); Koja Video, Koja Motion and Koja RAW have none and open their page. The icons
  * load only when the panel opens.
  */
 export default function AppLauncher() {

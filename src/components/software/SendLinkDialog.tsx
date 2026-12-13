@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
 import { HONEYPOT, MIN_FILL_MS } from "@/lib/form-guard";
-import { TRIAL_DAYS } from "@/lib/pricing";
 import { href } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 import { track } from "@/lib/track";
@@ -12,7 +11,7 @@ import { track } from "@/lib/track";
 const de = {
   failed: "Das hat nicht geklappt. Bitte versuche es erneut.",
   shareTitle: "Koja-Apps für Mac und Windows",
-  shareText: `Koja-Apps für Mac und Windows: laden und ${TRIAL_DAYS} Tage kostenlos testen.`,
+  shareText: "Koja-Apps für Mac und Windows: kostenlos im Browser testen, einmal kaufen.",
   close: "Schließen",
   title: "Link an deinen Computer schicken",
   text: "Die Apps laufen auf Mac und Windows. Wir schicken dir den Download-Link, öffne ihn am Computer.",
@@ -30,7 +29,7 @@ const de = {
 const en: typeof de = {
   failed: "That didn't work. Please try again.",
   shareTitle: "Koja apps for Mac and Windows",
-  shareText: `Koja apps for Mac and Windows: download them and try them free for ${TRIAL_DAYS} days.`,
+  shareText: "Koja apps for Mac and Windows: try them free in your browser, buy once.",
   close: "Close",
   title: "Send the link to your computer",
   text: "The apps run on Mac and Windows. We'll email you the download link; open it on your computer.",

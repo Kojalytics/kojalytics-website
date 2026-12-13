@@ -3,7 +3,7 @@
   "benefit": "Create titles, animations and effects on your Mac or PC, with layers, keyframes and a timeline.",
   "keyword": "After Effects alternative Mac",
   "metaTitle": "After Effects Alternative for Mac and Windows: Koja Motion",
-  "metaDescription": "After Effects alternative for Mac and Windows: Koja Motion with keyframes, 3D and more than 250 effects. Try it free for 3 days, then €19.99 a month.",
+  "metaDescription": "After Effects alternative for Mac and Windows: Koja Motion with keyframes, 3D and more than 250 effects. €19.99 a month, 14-day right of withdrawal.",
   "h1": "After Effects alternative for Mac and Windows: motion graphics and 3D",
   "hook": "Animate like in After Effects. No subscription.",
   "lead": "Compositions, keyframes, Graph Editor and more than 250 effects, export as ProRes, MP4 or Lottie. After Effects costs $22.99 a month; Koja Office is a one-time payment.",
@@ -61,7 +61,7 @@
       "The layout will be familiar: Project, Composition, Timeline, Effect Controls, Graph Editor and Render Queue. Layers, keyframes, Easy Ease with F9, parenting, track mattes, adjustment layers and expressions with wiggle or loopOut work on the same principle.",
       "About your files: Koja Motion can’t open After Effects projects (.aep and .aepx), so you rebuild ongoing projects. But you can bring your material over: you import PSD, Illustrator, SVG and PDF files as footage or as a composition. You can also import videos in H.264, ProRes, HEVC and AV1, image sequences such as PNG or OpenEXR files, Lottie JSON, and 3D models as glTF, OBJ, STL or FBX (without animation). Koja Motion saves your own projects as readable JSON files.",
       "Good to know: plug-ins, .mogrt templates and .ffx presets from After Effects can’t be used; the app comes with 54 animation presets of its own. Videos are encoded without hardware acceleration, playback can stutter, and moved footage files can’t be relinked. The interface, including the effect parameters, is in English. Koja Motion is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in 3 days: download the Kojalytics Launcher, install Koja Motion and rebuild a small project from your everyday work, such as a lower third with a text animator or a logo from an Illustrator or PSD file. Export it as ProRes or H.264 and check it in your editing app, for example in [Koja Video](/software/film-koja). If everything fits, keep using Koja Motion for €19.99 a month, [cancel any time](/kuendigen), or pay €49 once. Only cancel your Adobe subscription once you’re sure, and check the terms first: on the annual plan billed monthly, canceling after 14 days costs a one-off fee of 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
+      "How to check the switch after buying: download the Kojalytics Launcher, install Koja Motion and rebuild a small project from your everyday work, such as a lower third with a text animator or a logo from an Illustrator or PSD file. Export it as ProRes or H.264 and check it in your editing app, for example in [Koja Video](/software/film-koja). Koja Motion costs €19.99 a month, [cancel any time](/kuendigen), or €49 once, both with a 14-day right of withdrawal. You can [try most of the other Koja apps in your browser](/web) for free beforehand. Only cancel your Adobe subscription once you’re sure, and check the terms first: on the annual plan billed monthly, canceling after 14 days costs a one-off fee of 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
@@ -131,7 +131,7 @@
   "faq": [
     {
       "q": "Is Koja Motion a full After Effects alternative?",
-      "a": "For titles, lower thirds, logo animations and explainer videos, yes: compositions, keyframes, Graph Editor, expressions and more than 250 effects are included. Koja Motion doesn’t open After Effects projects, and plug-ins for After Effects don’t run. Koja Motion is in active development, and you get updates free of charge. Try the app free for 3 days with a small project of your own before you decide."
+      "a": "For titles, lower thirds, logo animations and explainer videos, yes: compositions, keyframes, Graph Editor, expressions and more than 250 effects are included. Koja Motion doesn’t open After Effects projects, and plug-ins for After Effects don’t run. Koja Motion is in active development, and you get updates free of charge. So check the app with a small project of your own right after buying, within the 14-day withdrawal period."
     },
     {
       "q": "Can Koja Motion open After Effects projects and my files?",
@@ -147,7 +147,7 @@
     },
     {
       "q": "Can I buy Koja Motion as a one-time purchase, without a subscription?",
-      "a": "Yes, besides €19.99 a month there’s a one-time purchase for €79. Both cover all 14 Koja apps on up to 3 devices; you’ll find all options under [Pricing](/software#preise). For comparison: After Effects alone costs $22.99 a month at Adobe on an annual plan paid monthly."
+      "a": "Yes, besides €19.99 a month there’s a one-time purchase for €79. Both cover all 14 Koja apps on up to 3 devices; you’ll find all options under [Pricing](/preise). For comparison: After Effects alone costs $22.99 a month at Adobe on an annual plan paid monthly."
     },
     {
       "q": "What do I get for my money?",

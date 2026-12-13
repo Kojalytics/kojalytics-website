@@ -3,7 +3,7 @@
   "benefit": "Manage your photos and develop RAW files locally on your Mac or PC, without your originals being changed.",
   "keyword": "Lightroom alternative Mac",
   "metaTitle": "Lightroom Alternative for Mac and Windows: Koja RAW",
-  "metaDescription": "Koja RAW is a Lightroom alternative for Mac and Windows: manage and develop RAW photos, €49 once or €19.99 a month. Try it free for 3 days.",
+  "metaDescription": "Koja RAW is a Lightroom alternative for Mac and Windows: manage and develop RAW photos, €49 once or €19.99 a month. 14-day right of withdrawal.",
   "h1": "Lightroom alternative for Mac and Windows: develop and manage RAW photos",
   "hook": "Develop like in Lightroom. No cloud subscription.",
   "lead": "RAW from Canon, Nikon, Sony and Fuji, with masks and color grading, locally on your computer. Lightroom costs $11.99 a month; Koja Office is a one-time payment.",
@@ -66,12 +66,12 @@
     }
   ],
   "switching": {
-    "title": "Switching from Lightroom to Koja RAW: how to try the alternative",
+    "title": "Switching from Lightroom to Koja RAW: how to make the move",
     "paragraphs": [
       "A lot feels familiar. The library with albums, stars and flags on the left, the sliders on the right: Exposure, Contrast, Highlights, Shadows, Whites and Blacks, with Curve, Color, Color Grading and Effects below. You may already know some keyboard shortcuts too: V for black and white, \\ for the before view, Y for side-by-side comparison. The interface is in English; under “Edit > Language” you can switch it to another language.",
       "You can partly bring your edits over from Lightroom Classic. Koja RAW reads and writes XMP sidecars and reads the develop settings stored in them (crs:). If you run “Save Metadata to File” in Lightroom Classic first, these XMP files sit next to your RAWs. Lightroom Classic now partly stores extensive edits in separate ACR files, so check on a few photos what comes across. Because Koja RAW never changes your originals, the way back always stays open.",
       "Good to know: measured camera color profiles aren’t included. For Sony, Nikon, Panasonic, Fujifilm and Canon CR3, colors are estimated from camera JPEGs; other RAWs use a neutral color matrix. Koja RAW doesn’t come with profiles for automatic lens correction, and AI denoise is in the works. Generative fill, Super Resolution, video editing and the Map and Book modules aren’t included, and you save print layouts as PDF instead of using the macOS print dialog. Koja RAW is in active development: you get updates and new features automatically and free of charge.",
-      "How to test the switch in 3 days: download the Kojalytics Launcher, install Koja RAW and import a copy of a recent shoot. Check that your camera RAWs open cleanly, edit a few typical photos and export them the way you need them. If it suits you, choose between €19.99 a month for all 14 apps and a [one-time purchase for €49](/software#preise). Our [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen) covers what to watch out for when ending your Adobe subscription."
+      "How to check the switch after buying: download the Kojalytics Launcher, install Koja RAW and import a copy of a recent shoot. Check that your camera RAWs open cleanly, edit a few typical photos and export them the way you need them. You can choose between €19.99 a month for all 14 apps and a [one-time purchase for €49](/preise), both with a 14-day right of withdrawal. You can [try most of the other Koja apps in your browser](/web) for free beforehand. Our [guide to canceling Adobe](/ratgeber/adobe-abo-kuendigen) covers what to watch out for when ending your Adobe subscription."
     ]
   },
   "comparison": {
@@ -142,19 +142,19 @@
   "faq": [
     {
       "q": "Is Koja RAW a full Lightroom alternative?",
-      "a": "For many photographers, yes: library, RAW development, masks, presets, HDR, panorama and export are included. Not included are measured camera color profiles, profiles for lens correction, Super Resolution and generative fill. Koja RAW is in active development, and you get updates free of charge. So test Koja RAW with your own photos before you decide."
+      "a": "For many photographers, yes: library, RAW development, masks, presets, HDR, panorama and export are included. Not included are measured camera color profiles, profiles for lens correction, Super Resolution and generative fill. Koja RAW is in active development, and you get updates free of charge. So check Koja RAW with your own photos right after buying, within the 14-day withdrawal period."
     },
     {
       "q": "Which cameras and file formats does Koja RAW support?",
-      "a": "Koja RAW opens RAW files from Canon (CR2, CR3), Nikon (NEF), Sony (ARW), Fujifilm (RAF incl. X-Trans), Panasonic and Leica (RW2, RWL), Pentax (PEF), Olympus (ORF) and Samsung (SRW), plus DNG, JPEG, PNG, TIFF, WebP, JPEG XL and PSD. Koja RAW doesn’t develop some CR3 variants, compressed ORF and SRW files, or Nikon HE NEF; in that case it shows the embedded preview, if there is one. You can export as JPEG, TIFF, PSD, AVIF, JPEG XL and DNG, among others. Whether your iPhone photos in HEIC format open is best checked in the free trial."
+      "a": "Koja RAW opens RAW files from Canon (CR2, CR3), Nikon (NEF), Sony (ARW), Fujifilm (RAF incl. X-Trans), Panasonic and Leica (RW2, RWL), Pentax (PEF), Olympus (ORF) and Samsung (SRW), plus DNG, JPEG, PNG, TIFF, WebP, JPEG XL and PSD. Koja RAW doesn’t develop some CR3 variants, compressed ORF and SRW files, or Nikon HE NEF; in that case it shows the embedded preview, if there is one. You can export as JPEG, TIFF, PSD, AVIF, JPEG XL and DNG, among others. Whether your iPhone photos in HEIC format open is best checked right after buying, within the 14-day withdrawal period."
     },
     {
       "q": "Can I bring my edits over from Lightroom?",
-      "a": "Partly. Koja RAW reads and writes XMP sidecars and reads the develop settings stored in them (crs:), and it also opens XMP presets. In the trial, check on a few typical images how accurately your settings come across. The guide [Lightroom alternatives without a subscription compared](/ratgeber/lightroom-alternative-ohne-abo) has more on switching."
+      "a": "Partly. Koja RAW reads and writes XMP sidecars and reads the develop settings stored in them (crs:), and it also opens XMP presets. After buying, check on a few typical images how accurately your settings come across. The guide [Lightroom alternatives without a subscription compared](/ratgeber/lightroom-alternative-ohne-abo) has more on switching."
     },
     {
       "q": "Can I get Koja RAW without a subscription?",
-      "a": "Yes. For €49 once, you get Koja RAW and the 12 other Koja apps as a one-time purchase, valid on up to 3 devices. For comparison: Lightroom costs $119.88 a year on an annual plan paid upfront. If you’d rather pay monthly, take the subscription for €19.99 a month, which you can cancel online any time with no fee: [see both options](/software#preise)."
+      "a": "Yes. For €49 once, you get Koja RAW and the 12 other Koja apps as a one-time purchase, valid on up to 3 devices. For comparison: Lightroom costs $119.88 a year on an annual plan paid upfront. If you’d rather pay monthly, take the subscription for €19.99 a month, which you can cancel online any time with no fee: [see both options](/preise)."
     },
     {
       "q": "Does Koja RAW run on my Mac, and in which languages?",
