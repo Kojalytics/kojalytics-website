@@ -122,7 +122,12 @@ export default function AppShowcase({ apps, lang }: { apps: ShowcaseApp[]; lang:
 
   return (
     <div>
-      <div role="tablist" aria-label={t.tabs} className="relative flex overflow-x-auto overscroll-x-contain border-y border-border [scrollbar-width:none] lg:grid lg:grid-cols-[repeat(13,minmax(0,1fr))] lg:overflow-visible">
+      <div
+        role="tablist"
+        aria-label={t.tabs}
+        style={{ "--tabs": apps.length } as React.CSSProperties}
+        className="relative flex overflow-x-auto overscroll-x-contain border-y border-border [scrollbar-width:none] lg:grid lg:grid-cols-[repeat(var(--tabs),minmax(0,1fr))] lg:overflow-visible"
+      >
         {apps.map((a, i) => (
           <button
             key={a.slug}
