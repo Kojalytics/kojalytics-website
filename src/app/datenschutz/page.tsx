@@ -127,11 +127,12 @@ export default function DatenschutzPage() {
               <P>
                 Beim ersten Besuch fragen wir dich in einem Banner, ob du Google
                 Ads, das Meta-Pixel, das TikTok-Pixel und Microsoft Clarity
-                erlaubst (Abschnitte 4 bis 6). Solange du nicht auf „Akzeptieren“ geklickt hast, laden
-                wir keinen dieser Dienste, und sie können keine Cookies setzen.
+                erlaubst (Abschnitte 4 bis 6). Unter „Anpassen“ kannst du Statistik (Microsoft Clarity) und
+                Marketing (Google Ads, Meta-Pixel, TikTok-Pixel) auch einzeln erlauben. Solange du nicht
+                zugestimmt hast, laden wir keinen dieser Dienste, und sie können keine Cookies setzen.
               </P>
               <P>
-                Deine Auswahl („Akzeptieren“ oder „Ablehnen“) speichern wir im
+                Deine Auswahl (alle, nur notwendige, nur Statistik oder nur Marketing) speichern wir im
                 lokalen Speicher deines Browsers (localStorage) unter dem
                 Schlüssel <code className="font-mono text-[0.92em]">kj-consent-v1</code>. Dieser Eintrag ist kein
                 Cookie, wird nicht an uns übertragen und bleibt gespeichert, bis
@@ -166,7 +167,7 @@ export default function DatenschutzPage() {
                 deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1
                 TDDDG). Sie ist freiwillig. Du kannst sie jederzeit mit Wirkung
                 für die Zukunft widerrufen: Klicke im Footer auf
-                „Cookie-Einstellungen“ und dann auf „Ablehnen“. Die Seite lädt
+                „Cookie-Einstellungen“ und dann auf „Nur notwendige Cookies“. Die Seite lädt
                 danach ohne diese Dienste neu. Cookies, die die Dienste bereits
                 gesetzt haben, bleiben bis zu ihrem Ablauf in deinem Browser; du
                 kannst sie in den Browser-Einstellungen löschen. Der Widerruf

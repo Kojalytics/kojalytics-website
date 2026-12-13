@@ -130,5 +130,17 @@
   "cad-koja/hero.webp": {
     "width": 1400,
     "height": 856
+  },
+  "mail-koja/hero.webp": {
+    "width": 1372,
+    "height": 877
+  },
+  "mail-koja/compose.webp": {
+    "width": 1372,
+    "height": 877
+  },
+  "mail-koja/calendar.webp": {
+    "width": 1372,
+    "height": 877
   }
 }

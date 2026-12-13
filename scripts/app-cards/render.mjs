@@ -1,4 +1,4 @@
-// Renders the 13 app card pictures (scripts/app-cards/card.html) to public/apps/<slug>/karte.webp.
+// Renders the 14 app card pictures (scripts/app-cards/card.html) to public/apps/<slug>/karte.webp.
 // Usage: node scripts/app-cards/render.mjs [slug]   (needs Google Chrome and network for the fonts)
 // Slugs, names and colours come from src/lib/apps.ts, so the pictures follow the app list.
 
@@ -14,7 +14,7 @@ const root = path.resolve(here, "../..");
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const only = process.argv[2];
 
-const apps = [...readFileSync(path.join(root, "src/lib/apps.ts"), "utf8").matchAll(/slug: "([\w-]+)", name: "(\w+)",.*?color: "#(\w{6})"/g)].map(
+const apps = [...readFileSync(path.join(root, "src/lib/apps.ts"), "utf8").matchAll(/slug: "([\w-]+)", name: "([^"]+)",.*?color: "#(\w{6})"/g)].map(
   ([, slug, name, color]) => ({ slug, name, color }),
 );
 
@@ -23,7 +23,7 @@ try {
   for (const app of apps) {
     if (only && app.slug !== only) continue;
     const png = path.join(profile, `${app.slug}.png`);
-    const url = `file://${path.join(here, "card.html")}?app=${app.slug}&c=${app.color}&name=${app.name}`;
+    const url = `file://${path.join(here, "card.html")}?app=${app.slug}&c=${app.color}&name=${encodeURIComponent(app.name)}`;
     // A fresh profile per run, so this never touches (or blocks) the user's own Chrome.
     execFileSync(CHROME, [
       "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run", `--user-data-dir=${profile}`,

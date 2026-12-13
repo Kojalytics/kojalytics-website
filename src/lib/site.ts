@@ -28,7 +28,7 @@ export const ORGANIZATION_JSON_LD = {
   logo: `${SITE_URL}/icon.png`,
   email: "support@kojalytics.com",
   description:
-    "Kojalytics aus Hamburg entwickelt Koja Office: 13 Apps für Mac und Windows, einmal zahlen, kein Abo.",
+    "Kojalytics aus Hamburg entwickelt Koja Office: 14 Apps für Mac und Windows, einmal zahlen, kein Abo.",
   telephone: "+49 1520 1482416",
   address: { "@type": "PostalAddress", streetAddress: "Am Diggen 40i", postalCode: "21077", addressLocality: "Hamburg", addressCountry: "DE" },
   contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: "support@kojalytics.com", telephone: "+49 1520 1482416", availableLanguage: ["de", "en"] },

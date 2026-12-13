@@ -9,8 +9,8 @@ type Contract = "monthly" | "lifetime" | "unknown";
 
 const de = {
   contract: {
-    monthly: "Koja-Apps · Monatlich (Abo)",
-    lifetime: "Koja-Apps · Dauerhaft (Einmalkauf)",
+    monthly: "Koja Office · Monatlich (Abo)",
+    lifetime: "Koja Office · Einmalkauf",
     unknown: "Weiß ich nicht genau",
   } as Record<Contract, string>,
   failed: "Das hat nicht geklappt. Bitte versuche es erneut.",
@@ -35,8 +35,8 @@ const de = {
 };
 const en: typeof de = {
   contract: {
-    monthly: "Koja apps · Monthly (subscription)",
-    lifetime: "Koja apps · One-time purchase",
+    monthly: "Koja Office · Monthly (subscription)",
+    lifetime: "Koja Office · One-time purchase",
     unknown: "I'm not sure",
   },
   failed: "That didn't work. Please try again.",

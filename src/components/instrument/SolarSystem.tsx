@@ -7,7 +7,7 @@ import { href, type Lang } from "@/lib/i18n";
 export type SolarApp = { slug: string; name: string; kind: string };
 
 /**
- * The /software hero stage: the Koja Office box as the sun, hovering above a tilted orbital plane, and the 13 app icons
+ * The /software hero stage: the Koja Office box as the sun, hovering above a tilted orbital plane, and the 14 app icons
  * on three orbits around it. CSS only, no client JavaScript (styles: .solar in globals.css).
  *
  * Every length is a multiple of --u, the size of an icon at the front, set per breakpoint; the orbits are circles seen

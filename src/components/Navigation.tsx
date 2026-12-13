@@ -7,6 +7,7 @@ import { ArrowRight, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import DownloadButton from "@/components/software/DownloadButton";
+import AppLauncher from "@/components/AppLauncher";
 import BuyButton from "@/components/software/BuyButton";
 import DigistoreBuyButton from "@/components/software/DigistoreBuyButton";
 import RevealManager from "@/components/instrument/RevealManager";
@@ -16,7 +17,7 @@ import { planText } from "@/lib/pricing";
 import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
 import { roundedPercent } from "@/lib/price-settings";
 import { usePrices } from "@/lib/use-prices";
-import { href, switchPath, type Lang } from "@/lib/i18n";
+import { href, type Lang } from "@/lib/i18n";
 import { useLang } from "@/lib/use-lang";
 
 // Links by their German address; href() turns them into the English ones. The guides are German only.
@@ -26,8 +27,9 @@ const T = {
       { href: "/", label: "Koja Office" },
       { href: "/#apps", label: "Apps" },
       { href: "/web", label: "Im Browser testen" },
-      { href: "/#preise", label: "Preise" },
+      { href: "/preise", label: "Preise" },
       { href: "/ratgeber", label: "Ratgeber" },
+      { href: "/fragen", label: "FAQ" },
       { href: "/support", label: "Support" },
     ],
     home: "Koja Office Startseite",
@@ -35,23 +37,23 @@ const T = {
     offerCaption: (label: string, end: string | null) => (end ? `${label} · bis ${end}` : `${label} · Rabattaktion`),
     buyHead: "Einmalkauf · kein Abo",
     buyLong: (price: string) => `Koja Office kaufen · ${price}`,
-    menuPlain: (price: string) => `13 Apps für Mac und Windows, einmal ${price}, kein Abo.`,
+    menuPlain: (price: string) => `14 Apps für Mac und Windows, einmal ${price}, kein Abo.`,
     seeFull: "Koja Office ansehen",
     intro: (end: string | null) => (end ? `Aktionspreis bis ${end}` : "Aktionspreis"),
-    menuOffer: "13 Apps für Mac und Windows, einmal",
+    menuOffer: "14 Apps für Mac und Windows, einmal",
     instead: "statt",
     prices: "Preise",
     nav: "Hauptnavigation",
     close: "Menü schließen",
     open: "Menü öffnen",
-    other: { short: "EN", long: "English", title: "This page in English" },
   },
   en: {
     links: [
       { href: "/", label: "Koja Office" },
       { href: "/#apps", label: "Apps" },
       { href: "/web", label: "Try in browser" },
-      { href: "/#preise", label: "Pricing" },
+      { href: "/preise", label: "Pricing" },
+      { href: "/fragen", label: "FAQ" },
       { href: "/support", label: "Support" },
     ],
     home: "Koja Office home",
@@ -59,16 +61,15 @@ const T = {
     offerCaption: (label: string, end: string | null) => (end ? `${label} · until ${end}` : `${label} · Sale`),
     buyHead: "One-time purchase · no subscription",
     buyLong: (price: string) => `Buy Koja Office · ${price}`,
-    menuPlain: (price: string) => `13 apps for Mac and Windows, ${price} once, no subscription.`,
+    menuPlain: (price: string) => `14 apps for Mac and Windows, ${price} once, no subscription.`,
     seeFull: "See Koja Office",
     intro: (end: string | null) => (end ? `Sale price until ${end}` : "Sale price"),
-    menuOffer: "13 apps for Mac and Windows, once",
+    menuOffer: "14 apps for Mac and Windows, once",
     instead: "instead of",
     prices: "Pricing",
     nav: "Main navigation",
     close: "Close menu",
     open: "Open menu",
-    other: { short: "DE", long: "Deutsch", title: "Diese Seite auf Deutsch" },
   },
 };
 
@@ -267,9 +268,6 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
   const links = ds24 ? [] : navLinks;
   // The phone menu opens with the Koja Office row (MenuOffer), so its plain item would be a second "Koja Office".
   const menuLinks = ds24 ? [{ href: "#preise", label: t.prices }] : navLinks.slice(1);
-  // The same page in the other language; none on the partner page and on German-only pages (guides).
-  const otherHref = switchPath(pathname ?? "/", lang === "de" ? "en" : "de");
-  const other = ds24 || otherHref === pathname ? null : { href: otherHref, hrefLang: lang === "de" ? "en" : "de" };
   const home = href(lang, "/");
   const [openFor, setOpenFor] = useState<string | null>(null);
   const headerRef = useRef<HTMLElement>(null);
@@ -285,17 +283,18 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
       <ScrollRuler />
       <header ref={headerRef} className="site-header fixed inset-x-0 top-0 z-50 h-12 border-b border-border bg-white/95 backdrop-blur-md">
         <nav className="flex h-full items-stretch" aria-label={t.nav}>
-          <div className={`flex items-center border-r border-border md:px-5 ${ds24 ? "px-4" : "px-3 min-[400px]:px-4"}`}>
+          <div className={`flex items-center border-r border-border md:px-5 lg:shrink-0 ${ds24 ? "px-4" : "px-3 min-[400px]:px-4"}`}>
             <Logo header={!ds24} lang={lang} />
           </div>
 
           <ul className="hidden items-stretch lg:flex">
-            {links.map((link) => (
-              <li key={link.href} className="flex items-center px-1 first:pl-3 xl:px-1.5">
+            {/* Below 1280px the "Koja Office" item gives way (the logo beside it goes home too), so the rest fits on one line each. */}
+            {links.map((link, i) => (
+              <li key={link.href} className={`items-center px-0.5 xl:px-1.5 ${i === 0 ? "hidden pl-3 xl:flex" : "flex max-xl:[&:nth-child(2)]:pl-3"}`}>
                 <Link
                   href={link.href}
                   aria-current={isActive(link.href) ? "page" : undefined}
-                  className={`px-2 py-1 font-mono text-[11.5px] font-medium uppercase tracking-[0.14em] transition-colors ${
+                  className={`whitespace-nowrap px-1.5 py-1 font-mono text-[11.5px] xl:px-2 font-medium uppercase tracking-[0.14em] transition-colors ${
                     isActive(link.href) ? "bg-foreground text-white" : "text-muted hover:text-foreground"
                   }`}
                 >
@@ -303,18 +302,6 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
                 </Link>
               </li>
             ))}
-            {other && (
-              <li className="flex items-center px-1 xl:px-1.5">
-                <Link
-                  href={other.href}
-                  hrefLang={other.hrefLang}
-                  title={t.other.title}
-                  className="px-2 py-1 font-mono text-[11.5px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground"
-                >
-                  {t.other.short}
-                </Link>
-              </li>
-            )}
           </ul>
 
           {/* Below 360px the logo is the K alone and the offer fills the space up to the menu button. */}
@@ -340,6 +327,7 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
             ) : (
               <OfferCheckout />
             )}
+            {!ds24 && <AppLauncher />}
             <button
               onClick={() => setOpenFor(mobileOpen ? null : pathname)}
               className="grid w-12 place-items-center border-l border-border text-foreground max-lg:text-white lg:hidden"
@@ -364,14 +352,6 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
                 </Link>
               </li>
             ))}
-            {other && (
-              <li className="border-t border-border">
-                <Link href={other.href} hrefLang={other.hrefLang} onClick={() => setOpenFor(null)} className="flex items-center justify-between px-5 py-5">
-                  <span className="display text-2xl">{t.other.long}</span>
-                  <span className="hud text-faint">{t.other.short}</span>
-                </Link>
-              </li>
-            )}
           </ul>
         </div>
       )}

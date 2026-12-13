@@ -33,11 +33,11 @@ const mono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Koja Office 2026: 13 Apps für Mac & Windows ohne Abo",
+    default: "Koja Office 2026: 14 Apps für Mac & Windows ohne Abo",
     template: "%s | Koja Office",
   },
   description:
-    "Koja Office: 13 Apps für Mac und Windows, von Office und PDF bis Foto, Video und CAD. Einmal zahlen, kein Abo, läuft offline.",
+    "Koja Office: 14 Apps für Mac und Windows, von Office und PDF bis Foto, Video und CAD. Einmal zahlen, kein Abo, läuft offline.",
   openGraph: {
     siteName: SITE_NAME,
     type: "website",

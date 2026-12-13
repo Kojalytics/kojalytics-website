@@ -5,7 +5,8 @@
   "metaTitle": "AutoCAD Alternative for Mac and Windows: Koja CAD",
   "metaDescription": "Koja CAD is an AutoCAD alternative for Mac and Windows: command line, layers, dimensions, DWG and DXF. Try it free for 3 days, then €19.99 a month.",
   "h1": "AutoCAD alternative for Mac and Windows: 2D drawings with DWG and DXF",
-  "lead": "Koja CAD is an AutoCAD alternative for Mac and Windows, designed for 2D: command line, object snaps, layers, dimensions, hatching, blocks and layouts. You plot drawings to scale as PDF. Try the app free for 3 days with your own drawings.",
+  "hook": "2D drawings like in AutoCAD. For a fraction of the price.",
+  "lead": "Command line, object snap, layers and dimensions, DWG and DXF, plot to PDF. AutoCAD LT costs $540 a year; Koja Office is a one-time payment.",
   "highlights": [
     "Command line with CAD aliases",
     "Open DWG and DXF",
@@ -65,7 +66,7 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 13 apps, or €49 as a one-time purchase",
+        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
         "other": "$2,095 a year or $260 on a monthly plan; AutoCAD LT: $540 a year or $70 a month"
       },
       {

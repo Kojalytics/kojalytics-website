@@ -8,6 +8,7 @@ import { regularIn } from "@/lib/price-settings";
 import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { useLang } from "@/lib/use-lang";
+import { YEAR_PRICES } from "@/lib/subscription-prices";
 import "./run-numbers.css";
 
 /*
@@ -18,12 +19,6 @@ import "./run-numbers.css";
  */
 
 const YEARS = 5;
-// One year of each subscription in cents: Germany incl. VAT, USA before sales tax (manufacturers' sites, November 2026).
-const YEAR_PRICES = {
-  EUR: { adobe: 93588, ms: 9900 }, // 12 × 77,99 € (Creative Cloud Pro, annual plan billed monthly); Microsoft 365 Single, paid yearly
-  USD: { adobe: 83988, ms: 9999 }, // 12 × $69.99; Microsoft 365 Personal, paid yearly
-};
-
 type Mark = "yes" | "no" | "part";
 
 const de = {
@@ -40,7 +35,7 @@ const de = {
       In 5 Jahren sparst du <b>{adobe}</b> gegenüber Adobe und <b>{ms}</b> gegenüber Microsoft 365.
     </>
   ),
-  apps: ["13 Apps", "20+ Programme", "5 Apps"],
+  apps: ["14 Apps", "20+ Programme", "5 Apps"],
   facts: [
     { label: "Einmal zahlen möglich", marks: ["yes", "no", "no"] as Mark[], notes: ["", "nur Abo", "nur Abo"] },
     { label: "Ohne Konto", marks: ["yes", "no", "no"] as Mark[], notes: ["", "Adobe-Konto", "Microsoft-Konto"] },
@@ -63,7 +58,7 @@ const en: typeof de = {
       Over 5 years you save <b>{adobe}</b> compared to Adobe and <b>{ms}</b> compared to Microsoft 365.
     </>
   ),
-  apps: ["13 apps", "20+ programs", "5 apps"],
+  apps: ["14 apps", "20+ programs", "5 apps"],
   facts: [
     { label: "Pay once", marks: ["yes", "no", "no"] as Mark[], notes: ["", "subscription only", "subscription only"] },
     { label: "No account", marks: ["yes", "no", "no"] as Mark[], notes: ["", "Adobe account", "Microsoft account"] },

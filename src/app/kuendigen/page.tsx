@@ -4,7 +4,7 @@ import { alternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "Verträge hier kündigen",
-  description: "Kündige dein Koja-Apps-Abo online: Name und E-Mail eingeben, „Jetzt kündigen“ klicken. Ohne Login, ohne Gebühr, mit Eingangsbestätigung per E-Mail.",
+  description: "Kündige dein Koja-Office-Abo online: Name und E-Mail eingeben, „Jetzt kündigen“ klicken. Ohne Login, ohne Gebühr, mit Eingangsbestätigung per E-Mail.",
   alternates: alternates("de", "/kuendigen"),
 };
 

@@ -3,6 +3,7 @@ import { Facebook, Instagram, Youtube } from "lucide-react";
 import { appsFor } from "@/lib/apps";
 import { ARTICLES } from "@/lib/ratgeber";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
+import LanguageSwitch from "@/components/LanguageSwitch";
 import SectionBar from "@/components/instrument/SectionBar";
 import { Logo } from "@/components/Navigation";
 import OfferBand from "@/components/offer/OfferBand";
@@ -30,7 +31,7 @@ const T = {
   de: {
     office: [
       { href: "/web", label: "Im Browser testen" },
-      { href: "/#preise", label: "Preise" },
+      { href: "/preise", label: "Preise" },
       { href: "/warum-koja", label: "Warum Koja Office" },
       { href: "/fragen", label: "Häufige Fragen" },
       { href: "/kontakt", label: "Kontakt" },
@@ -44,19 +45,19 @@ const T = {
       { href: "/datenschutz", label: "Datenschutz" },
     ],
     by: "von Kojalytics aus Hamburg",
-    tagline: "Koja Office: 13 Apps für Mac und Windows. Einmal zahlen, kein Abo, läuft offline.",
+    tagline: "Koja Office: 14 Apps für Mac und Windows. Einmal zahlen, kein Abo, läuft offline.",
     apps: "Koja-Apps für Mac und Windows",
     guides: "Ratgeber",
     helpTitle: "Hilfe & Recht",
     note: "Koja Office ist ein Angebot von Kojalytics. Genannte Produktnamen anderer Unternehmen sind Marken ihrer Inhaber.",
-    other: { href: "/en", label: "English version" },
+    language: "Sprache",
     follow: "Kojalytics auf",
     pay: "Sichere Zahlung über Stripe: Karte, PayPal oder Klarna. 14 Tage Widerrufsrecht.",
   },
   en: {
     office: [
       { href: "/web", label: "Try in your browser" },
-      { href: "/#preise", label: "Pricing" },
+      { href: "/preise", label: "Pricing" },
       { href: "/warum-koja", label: "Why Koja Office" },
       { href: "/fragen", label: "FAQ" },
       { href: "/kontakt", label: "Contact" },
@@ -70,12 +71,12 @@ const T = {
       { href: "/datenschutz", label: "Privacy" },
     ],
     by: "by Kojalytics, Hamburg, Germany",
-    tagline: "Koja Office: 13 apps for Mac and Windows. Pay once, no subscription, works offline.",
+    tagline: "Koja Office: 14 apps for Mac and Windows. Pay once, no subscription, works offline.",
     apps: "Koja apps for Mac and Windows",
     guides: "",
     helpTitle: "Help & legal",
     note: "Koja Office is offered by Kojalytics. Product names of other companies are trademarks of their owners.",
-    other: { href: "/", label: "Deutsche Version" },
+    language: "Language",
     follow: "Kojalytics on",
     pay: "Secure payment through Stripe: card, PayPal or Klarna. 14-day right of withdrawal.",
   },
@@ -186,17 +187,15 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
                 <li>
                   <CookieSettingsButton />
                 </li>
-                <li>
-                  <Link href={t.other.href} hrefLang={lang === "de" ? "en" : "de"} className={linkCls}>
-                    {t.other.label}
-                  </Link>
-                </li>
               </ul>
             </div>
           </div>
 
           <div className="flex flex-col gap-3 px-5 py-6 text-xs leading-relaxed text-muted md:flex-row md:justify-between md:px-10">
-            <p className="hud">&copy; {new Date().getFullYear()} Kojalytics</p>
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
+              <p className="hud">&copy; {new Date().getFullYear()} Kojalytics</p>
+              {!legalOnly && <LanguageSwitch lang={lang} label={t.language} />}
+            </div>
             <p className="max-w-2xl md:text-right">
               {!legalOnly && <>{t.pay} </>}
               {t.note}

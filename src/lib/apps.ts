@@ -1,4 +1,4 @@
-// The 13 Koja apps. Fixed facts live here; the page copy lives in src/content/apps/<slug>.json (German) and
+// The 14 Koja apps. Fixed facts live here; the page copy lives in src/content/apps/<slug>.json (German) and
 // src/content/apps/en/<slug>.json (English, same structure).
 
 import type { Lang } from "@/lib/i18n";
@@ -15,6 +15,7 @@ import sound from "@/content/apps/sound-koja.json";
 import word from "@/content/apps/word-koja.json";
 import grid from "@/content/apps/grid-koja.json";
 import deck from "@/content/apps/deck-koja.json";
+import mail from "@/content/apps/mail-koja.json";
 import pdf from "@/content/apps/pdf-koja.json";
 import cad from "@/content/apps/cad-koja.json";
 import photoEn from "@/content/apps/en/photo-koja.json";
@@ -28,14 +29,16 @@ import soundEn from "@/content/apps/en/sound-koja.json";
 import wordEn from "@/content/apps/en/word-koja.json";
 import gridEn from "@/content/apps/en/grid-koja.json";
 import deckEn from "@/content/apps/en/deck-koja.json";
+import mailEn from "@/content/apps/en/mail-koja.json";
 import pdfEn from "@/content/apps/en/pdf-koja.json";
 import cadEn from "@/content/apps/en/cad-koja.json";
 import extraEn from "@/content/apps/en/extra.json";
 import { href } from "@/lib/i18n";
+import { BASE, type AppBase, type AppGroup } from "@/lib/app-base";
 import { localizeAll, type Currency } from "@/lib/currency";
 import { BASE_LIFETIME, regularIn, type PriceSettings } from "@/lib/price-settings";
 
-export type AppGroup = "Foto & Design" | "Video & Audio" | "Büro & Technik";
+export type { AppGroup } from "@/lib/app-base";
 
 /** German page copy, one JSON file per app. */
 export type AppContent = {
@@ -45,7 +48,11 @@ export type AppContent = {
   metaTitle: string;
   metaDescription: string;
   h1: string;
+  /** The big headline of the app page: what it does like the familiar program, then why it costs less ("… Ohne Abo."). */
+  hook: string;
   lead: string;
+  /** Optional note under the hero buttons on where the app stands today (Koja Mail until it is in the launcher). */
+  status?: string;
   highlights: string[];
   features: { title: string; text: string; screenshot?: string }[];
   screenshots: { file: string; alt: string; caption: string }[];
@@ -57,43 +64,7 @@ export type AppContent = {
   faq: { q: string; a: string }[];
 };
 
-type AppBase = {
-  slug: string;
-  /**
-   * The app's name on the website, in running text and wherever a picture can't stand: "Koja Write". Where a name is
-   * shown as a label (tiles, headings, lists) the site sets it as the K mark followed by `word`: <AppName />.
-   */
-  name: string;
-  /** The plain word after the K mark: "Write". */
-  word: string;
-  /**
-   * What the app calls itself in its own window, in the launcher and in the emails about them: "Koja Write". The
-   * website names are for the website only (owner decision, Dec 2026); the apps were not renamed.
-   */
-  launcherName: string;
-  upstream: string;
-  group: AppGroup;
-  color: string;
-  /** The product people search an alternative for, with its owner for the trademark note. */
-  familiar: { product: string; owner: string };
-};
 
-// Order of the apps everywhere on the site (owner's choice): Office first, then video/audio, design, photo, CAD.
-const BASE: AppBase[] = [
-  { slug: "word-koja", name: "Koja Write", word: "Write", launcherName: "WordKoja", upstream: "WordCraft", group: "Büro & Technik", color: "#3c5bdc", familiar: { product: "Microsoft Word", owner: "Microsoft Corporation" } },
-  { slug: "grid-koja", name: "Koja Tables", word: "Tables", launcherName: "GridKoja", upstream: "GridCraft", group: "Büro & Technik", color: "#1d9d54", familiar: { product: "Microsoft Excel", owner: "Microsoft Corporation" } },
-  { slug: "deck-koja", name: "Koja Present", word: "Present", launcherName: "DeckKoja", upstream: "DeckCraft", group: "Büro & Technik", color: "#ef641b", familiar: { product: "Microsoft PowerPoint", owner: "Microsoft Corporation" } },
-  { slug: "pdf-koja", name: "Koja PDF", word: "PDF", launcherName: "PdfKoja", upstream: "PdfCraft", group: "Büro & Technik", color: "#11a58a", familiar: { product: "Adobe Acrobat", owner: "Adobe Inc." } },
-  { slug: "photo-koja", name: "Koja Photo", word: "Photo", launcherName: "PhotoKoja", upstream: "PhotoCraft", group: "Foto & Design", color: "#2f7bf5", familiar: { product: "Photoshop", owner: "Adobe Inc." } },
-  { slug: "film-koja", name: "Koja Video", word: "Video", launcherName: "FilmKoja", upstream: "FilmCraft", group: "Video & Audio", color: "#8a5cf6", familiar: { product: "Premiere Pro", owner: "Adobe Inc." } },
-  { slug: "sound-koja", name: "Koja Audio", word: "Audio", launcherName: "SoundKoja", upstream: "SoundCraft", group: "Video & Audio", color: "#2fa8c0", familiar: { product: "Pro Tools", owner: "Avid Technology, Inc." } },
-  { slug: "design-koja", name: "Koja Layout", word: "Layout", launcherName: "DesignKoja", upstream: "DesignCraft", group: "Foto & Design", color: "#7ab51b", familiar: { product: "InDesign", owner: "Adobe Inc." } },
-  { slug: "fig-koja", name: "Koja Interface", word: "Interface", launcherName: "FigKoja", upstream: "FigCraft", group: "Foto & Design", color: "#02c98a", familiar: { product: "Figma", owner: "Figma, Inc." } },
-  { slug: "vector-koja", name: "Koja Vector", word: "Vector", launcherName: "VectorKoja", upstream: "VectorCraft", group: "Foto & Design", color: "#e7573e", familiar: { product: "Illustrator", owner: "Adobe Inc." } },
-  { slug: "light-koja", name: "Koja RAW", word: "RAW", launcherName: "LightKoja", upstream: "LightCraft", group: "Foto & Design", color: "#f3a617", familiar: { product: "Lightroom", owner: "Adobe Inc." } },
-  { slug: "effect-koja", name: "Koja Motion", word: "Motion", launcherName: "EffectKoja", upstream: "EffectCraft", group: "Video & Audio", color: "#e03690", familiar: { product: "After Effects", owner: "Adobe Inc." } },
-  { slug: "cad-koja", name: "Koja CAD", word: "CAD", launcherName: "CADKoja", upstream: "CADCraft", group: "Büro & Technik", color: "#13a4c7", familiar: { product: "AutoCAD", owner: "Autodesk, Inc." } },
-];
 
 const CONTENT: Record<string, AppContent> = {
   "photo-koja": photo,
@@ -107,6 +78,7 @@ const CONTENT: Record<string, AppContent> = {
   "word-koja": word,
   "grid-koja": grid,
   "deck-koja": deck,
+  "mail-koja": mail,
   "pdf-koja": pdf,
   "cad-koja": cad,
 };
@@ -119,6 +91,7 @@ const CARD_ALT: Record<string, string> = {
   "word-koja": "Illustration: Koja Write mit einer Bewerbung, Kommentaren und Formatvorlagen",
   "grid-koja": "Illustration: Koja Tables mit einem Haushaltsbuch, SUMME-Formel und Ringdiagramm",
   "deck-koja": "Illustration: Koja Present mit einer Folie zum Quartalsbericht und dem Übergang Morph",
+  "mail-koja": "Illustration: Koja Mail mit Posteingang, geöffneter Nachricht und Kalender",
   "pdf-koja": "Illustration: Koja PDF beim Ordnen von PDF-Seiten und Schützen mit Passwort",
   "photo-koja": "Illustration: Koja Photo mit einem Plakat, Ebenen und Schlagschatten",
   "film-koja": "Illustration: Koja Video mit Vorschau, Timeline und Farbkorrektur",
@@ -155,6 +128,7 @@ const CONTENT_EN: Record<string, AppContent> = {
   "word-koja": wordEn,
   "grid-koja": gridEn,
   "deck-koja": deckEn,
+  "mail-koja": mailEn,
   "pdf-koja": pdfEn,
   "cad-koja": cadEn,
 };

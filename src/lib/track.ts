@@ -34,7 +34,8 @@ const TIKTOK_NAMES: Record<Event, string | null> = {
 /** Whether the visitor accepted tracking in the cookie banner (Consent.tsx). */
 export function hasTrackingConsent(): boolean {
   try {
-    return localStorage.getItem("kj-consent-v1") === "granted";
+    const v = localStorage.getItem("kj-consent-v1");
+    return v === "granted" || v === "marketing";
   } catch {
     return false;
   }

@@ -20,7 +20,7 @@ async function og(out, title, sub, shots, bar) {
       .join("") +
     `
     <text x="68" y="${bottom + 52}" font-family="${SANS}" font-size="25" fill="${MUTED}">${esc(sub)}</text>`;
-  const icons = ["photo-koja", "light-koja", "vector-koja", "design-koja", "word-koja", "grid-koja", "deck-koja", "pdf-koja"];
+  const icons = ["word-koja", "grid-koja", "deck-koja", "mail-koja", "pdf-koja", "photo-koja", "film-koja", "sound-koja"];
   const iconBufs = await Promise.all(icons.map((s) => sharp(P(`apps/${s}/icon.webp`)).resize(50, 50).png().toBuffer()));
   const w1 = await windowShot(sharp, P(shots[0]), 560);
   const w2 = await windowShot(sharp, P(shots[1]), 330);
@@ -35,6 +35,6 @@ async function og(out, title, sub, shots, bar) {
     .toFile(P(out));
 }
 
-await og("og/software.jpg", ["13 Apps für Mac", "und Windows,", "19,99 € im Monat"], "Foto, Video, Office, PDF und CAD.", ["apps/photo-koja/hero.webp", "apps/grid-koja/hero.webp"], { index: "01", label: "Koja-Apps für Mac und Windows", meta: "13 Apps · macOS · Windows" });
+await og("og/software.jpg", ["14 Apps für Mac", "und Windows,", "19,99 € im Monat"], "Office, Mail, PDF, Foto, Video.", ["apps/photo-koja/hero.webp", "apps/grid-koja/hero.webp"], { index: "01", label: "Koja-Apps für Mac und Windows", meta: "14 Apps · macOS · Windows" });
 await og("og/kojalytics.jpg", ["Software-Studio", "aus Hamburg"], "Apps für Kunden, Mac und Windows.", ["apps/design-koja/hero.webp", "apps/word-koja/hero.webp"], { index: "01", label: "Kojalytics", meta: "iOS · Web · KI · macOS · Windows" });
 console.log("ok");

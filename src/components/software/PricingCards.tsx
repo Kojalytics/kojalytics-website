@@ -21,8 +21,8 @@ const breakEven = (lifetimeCents: number, monthlyCents: number) => Math.ceil(lif
 
 const de = {
   included: {
-    monthly: ["Alle 13 Koja-Apps", "Alle Updates inklusive", "Auf bis zu 3 Geräten (Mac oder Windows-PC)", "Jederzeit online kündbar"],
-    lifetime: ["Alle 13 Koja-Apps, ohne Ablaufdatum", "Updates über den Kojalytics Launcher", "Auf bis zu 3 Geräten (Mac oder Windows-PC)", "Einmal zahlen, keine Verlängerung"],
+    monthly: ["Alle 14 Koja-Apps", "Alle Updates inklusive", "Auf bis zu 3 Geräten (Mac oder Windows-PC)", "Jederzeit online kündbar"],
+    lifetime: ["Alle 14 Koja-Apps, ohne Ablaufdatum", "Updates über den Kojalytics Launcher", "Auf bis zu 3 Geräten (Mac oder Windows-PC)", "Einmal zahlen, keine Verlängerung"],
   } as Record<Plan, string[]>,
   note: (plan: Plan, months: number, vat: boolean) =>
     plan === "monthly"
@@ -61,8 +61,8 @@ const de = {
 
 const en: typeof de = {
   included: {
-    monthly: ["All 13 Koja apps", "All updates included", "On up to 3 devices (Mac or Windows PC)", "Cancel online at any time"],
-    lifetime: ["All 13 Koja apps, no expiry date", "Updates through the Kojalytics Launcher", "On up to 3 devices (Mac or Windows PC)", "Pay once, no renewal"],
+    monthly: ["All 14 Koja apps", "All updates included", "On up to 3 devices (Mac or Windows PC)", "Cancel online at any time"],
+    lifetime: ["All 14 Koja apps, no expiry date", "Updates through the Kojalytics Launcher", "On up to 3 devices (Mac or Windows PC)", "Pay once, no renewal"],
   },
   note: (plan: Plan, months: number, vat: boolean) =>
     plan === "monthly"

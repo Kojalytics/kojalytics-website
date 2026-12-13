@@ -29,7 +29,7 @@
             ["LibreOffice Writer", "kostenlos", "lädt und speichert DOCX", "Änderungsverfolgung, Verzeichnisse, Tabellen und Spalten brauchen oft Nacharbeit"],
             ["Word im Web", "kostenlos", "Word im Browser", "nur online, Microsoft-Konto nötig, zum Teilen Dateien auf OneDrive"],
             ["Office Home 2024", "149 € einmalig", "echtes Word, dazu Excel, PowerPoint, OneNote", "1 Gerät, Support nur bis 10. Oktober 2029"],
-            ["Koja Write", "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps", "DOCX lesen und speichern", "keine deutsche Rechtschreibprüfung, Umbrüche können abweichen"]
+            ["Koja Write", "49 € einmalig oder 19,99 € im Monat, alle 14 Koja-Apps", "DOCX lesen und speichern", "keine deutsche Rechtschreibprüfung, Umbrüche können abweichen"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller-Websites, Stand: 30. November 2026."
         },
@@ -203,7 +203,7 @@
         },
         {
           "type": "p",
-          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Tables](/software/grid-koja) für Tabellen, [Koja Present](/software/deck-koja) für Präsentationen und [Koja PDF](/software/pdf-koja) für PDFs. Alle Details stehen auf der [Preisseite](/software#preise)."
+          "text": "Du kannst alle Koja-Apps 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Updates bekommst du kostenlos. Im Preis stecken zum Beispiel auch [Koja Tables](/software/grid-koja) für Tabellen, [Koja Present](/software/deck-koja) für Präsentationen und [Koja PDF](/software/pdf-koja) für PDFs. Alle Details stehen auf der [Preisseite](/software#preise)."
         }
       ]
     },
@@ -263,7 +263,7 @@
     },
     {
       "q": "Was kostet Koja Write?",
-      "a": "Du kannst Koja Write 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 13 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
+      "a": "Du kannst Koja Write 3 Tage kostenlos testen. Danach zahlst du 49 € einmalig oder 19,99 € im Monat, jederzeit online kündbar. Im Preis sind alle 14 Koja-Apps enthalten, auf bis zu 3 Geräten (Mac oder Windows-PC), Updates kostenlos."
     }
   ],
   "apps": ["word-koja", "grid-koja", "deck-koja"],

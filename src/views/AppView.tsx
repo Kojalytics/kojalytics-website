@@ -1,7 +1,9 @@
 import type { ReactNode } from "react";
+import { existsSync } from "node:fs";
+import path from "node:path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowUpRight, Check, Minus } from "lucide-react";
+import { ArrowUpRight, Check, Info, Mail, Minus, ShieldCheck } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import OfferDiscount from "@/components/software/OfferDiscount";
@@ -9,8 +11,10 @@ import RichText from "@/components/RichText";
 import MacWindow from "@/components/ui/mac-window";
 import AppIcon from "@/components/ui/app-icon";
 import DownloadButton from "@/components/software/DownloadButton";
+import BuyButton from "@/components/software/BuyButton";
 import WebTestButton from "@/components/software/WebTestButton";
 import AppDemo from "@/components/software/AppDemo";
+import HeroFilm from "@/components/home/HeroFilm";
 import PricingCards from "@/components/software/PricingCards";
 import TrackView from "@/components/software/TrackView";
 import Faq, { faqJsonLd } from "@/components/software/Faq";
@@ -28,14 +32,13 @@ import { MONTHLY, currencyFor } from "@/lib/currency";
 import { AppName } from "@/components/ui/app-name";
 
 const de = {
-  offerMonthly: "Monatlich, alle 13 Koja-Apps",
-  offerOnce: "Dauerhaft, alle 13 Koja-Apps",
+  offerMonthly: "Monatlich, alle 14 Koja-Apps",
+  offerOnce: "Dauerhaft, alle 14 Koja-Apps",
   crumbs: "Brotkrumen",
-  kindFor: (kind: string) => `${kind} für macOS und Windows`,
-  inLauncher: (name: string) => `Im Launcher: ${name}`,
-  tryApp: (name: string) => `${name} sofort testen`,
-  seePrices: "Preise ansehen",
-  heroHud: `macOS und Windows · ${TRIAL_DAYS} Tage kostenlos · ohne Konto · jederzeit online kündbar`,
+  film: (name: string) => `Film: ${name} auf einem Laptop, bei einer echten Aufgabe`,
+  tryApp: (name: string) => `${name} sofort im Browser testen`,
+  heroKey: "Lizenzschlüssel sofort per E-Mail",
+  heroWithdraw: "14 Tage Widerrufsrecht",
   keyPoints: "Das Wichtigste",
   demoLabel: "In Aktion",
   demoMeta: (name: string, seconds: number) => `${name} · ${seconds} Sekunden`,
@@ -59,7 +62,6 @@ const de = {
       So sieht <span className="text-highlight">{name}</span> aus
     </>
   ),
-  galText: "Bildschirmfotos der aktuellen Version. Die Oberfläche kann sich mit Updates noch ändern.",
   swLabel: "Umstieg",
   swMeta: (from: string, to: string) => `Von ${from} zu ${to}`,
   cmpTitle: (name: string, other: string) => `${name} und ${other} im Vergleich`,
@@ -69,7 +71,7 @@ const de = {
   fitNo: "Eher nicht, wenn …",
   formats: "Dateiformate",
   pkgLabel: "Im Paket",
-  pkgMeta: "13 Apps · 1 Preis",
+  pkgMeta: "14 Apps · 1 Preis",
   pkgTitle: (
     <>
       Plus 12 weitere Apps <span className="text-highlight">ohne</span> Aufpreis
@@ -85,7 +87,7 @@ const de = {
   ),
   priceText: (once: string, monthly: string): ReactNode => (
     <>
-      Einmalig <span className="whitespace-nowrap">{once}</span> für alle 13 Apps, ohne Abo. Oder{" "}
+      Einmalig <span className="whitespace-nowrap">{once}</span> für alle 14 Apps, ohne Abo. Oder{" "}
       <span className="whitespace-nowrap">{monthly}</span> im Monat, jederzeit online kündbar. Vorher {TRIAL_DAYS} Tage kostenlos testen.
     </>
   ),
@@ -103,7 +105,7 @@ const de = {
   ),
   finalText: (monthly: string, once: string): ReactNode => (
     <>
-      Mit deinen eigenen Dateien, ohne Zahlungsdaten. Danach <span className="whitespace-nowrap">{monthly}</span> im Monat für alle 13 Apps oder
+      Mit deinen eigenen Dateien, ohne Zahlungsdaten. Danach <span className="whitespace-nowrap">{monthly}</span> im Monat für alle 14 Apps oder
       einmalig <span className="whitespace-nowrap">{once}</span>.
     </>
   ),
@@ -112,14 +114,13 @@ const de = {
 };
 
 const en: typeof de = {
-  offerMonthly: "Monthly, all 13 Koja apps",
-  offerOnce: "One-time purchase, all 13 Koja apps",
+  offerMonthly: "Monthly, all 14 Koja apps",
+  offerOnce: "One-time purchase, all 14 Koja apps",
   crumbs: "Breadcrumb",
-  kindFor: (kind: string) => `${kind} for macOS and Windows`,
-  inLauncher: (name: string) => `In the launcher: ${name}`,
-  tryApp: (name: string) => `Try ${name} now`,
-  seePrices: "See pricing",
-  heroHud: `macOS and Windows · ${TRIAL_DAYS} days free · no account · cancel online any time`,
+  film: (name: string) => `Film: ${name} on a laptop, doing a real task`,
+  tryApp: (name: string) => `Try ${name} in your browser`,
+  heroKey: "License key by email right away",
+  heroWithdraw: "14-day right of withdrawal",
   keyPoints: "Key points",
   demoLabel: "In action",
   demoMeta: (name: string, seconds: number) => `${name} · ${seconds} seconds`,
@@ -143,7 +144,6 @@ const en: typeof de = {
       What <span className="text-highlight">{name}</span> looks like
     </>
   ),
-  galText: "Screenshots of the current version. The interface may still change with updates.",
   swLabel: "Switching",
   swMeta: (from: string, to: string) => `From ${from} to ${to}`,
   cmpTitle: (name: string, other: string) => `${name} and ${other} compared`,
@@ -153,7 +153,7 @@ const en: typeof de = {
   fitNo: "Probably not if …",
   formats: "File formats",
   pkgLabel: "In the bundle",
-  pkgMeta: "13 apps · 1 price",
+  pkgMeta: "14 apps · 1 price",
   pkgTitle: (
     <>
       Plus 12 more apps at <span className="text-highlight">no</span> extra cost
@@ -169,7 +169,7 @@ const en: typeof de = {
   ),
   priceText: (once: string, monthly: string): ReactNode => (
     <>
-      <span className="whitespace-nowrap">{once}</span> once for all 13 apps, no subscription. Or{" "}
+      <span className="whitespace-nowrap">{once}</span> once for all 14 apps, no subscription. Or{" "}
       <span className="whitespace-nowrap">{monthly}</span> a month, cancel online any time. Try it free for {TRIAL_DAYS} days first.
     </>
   ),
@@ -187,7 +187,7 @@ const en: typeof de = {
   ),
   finalText: (monthly: string, once: string): ReactNode => (
     <>
-      With your own files, no payment details. Then <span className="whitespace-nowrap">{monthly}</span> a month for all 13 apps or{" "}
+      With your own files, no payment details. Then <span className="whitespace-nowrap">{monthly}</span> a month for all 14 apps or{" "}
       <span className="whitespace-nowrap">{once}</span> once.
     </>
   ),
@@ -226,6 +226,17 @@ function Highlight({ text, word }: { text: string; word: string }) {
   );
 }
 
+/** The hook from the content files ("PDFs bearbeiten wie in Acrobat. Ohne Abo."): the part after the first sentence is highlighted. */
+function Hook({ text }: { text: string }) {
+  const i = text.indexOf(". ");
+  if (i < 0) return <>{keepShortCompounds(text)}</>;
+  return (
+    <>
+      {keepShortCompounds(text.slice(0, i + 1))} <span className="text-highlight">{keepShortCompounds(text.slice(i + 2))}</span>
+    </>
+  );
+}
+
 /** The page of one Koja app (/software/<slug> and /en/software/<slug>). */
 export default async function AppView({ slug, lang }: { slug: string; lang: Lang }) {
   const t = T[lang];
@@ -239,6 +250,8 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
   const once = planText("lifetime", lang, cur, prices).label;
 
   const hero = app.shots[0];
+  // The film of the app at work (public/app-films, made in Kojalytics-Film), where there is one; otherwise the screenshot.
+  const film = existsSync(path.join(process.cwd(), "public", "app-films", `${app.slug}-poster.webp`));
   // Screenshots not already shown next to a feature.
   const used = new Set(app.features.map((f) => f.screenshot).filter(Boolean));
   const gallery = app.shots.slice(1).filter((s) => !used.has(s.src.split("/").pop()));
@@ -318,27 +331,40 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                       <AppName word={app.word} />
                     </p>
                     <div className="mt-1.5 flex flex-wrap items-center gap-2">
-                      <span className="hud">{t.kindFor(app.kind)}</span>
-                      {/* The apps kept their own names: say which entry of the launcher this page is about. */}
-                      <span className="hud">{t.inLauncher(app.launcherName)}</span>
+                      {/* What people search for ("Word-Alternative für Mac und Windows"): the start of the SEO headline in the content file */}
+                      <span className="hud">{app.h1.split(/[:,–]/)[0].trim()}</span>
                     </div>
                   </div>
                 </div>
                 <h1 className="display rise-in mt-8 text-[clamp(2rem,5.4vw,3.15rem)] [--i:2] lg:text-[clamp(2rem,3.6vw,3.15rem)]">
-                  <Highlight text={app.h1} word="Mac" />
+                  <Hook text={app.hook} />
                 </h1>
                 <p className="rise-in mt-6 max-w-xl text-lg leading-relaxed text-muted [--i:3] max-sm:order-1">{app.lead}</p>
-                <div className="rise-in mt-9 flex flex-col gap-3 [--i:4] sm:flex-row">
-                  <DownloadButton source={`app-${app.slug}`} app={app.slug} mobile={hasWebApp(app.slug) ? "none" : "web"} />
+                {/* The buttons of the Koja Office hero: buy, and try the app in the browser (or download the trial of a desktop-only app) */}
+                <div className="hh-ctas rise-in flex-wrap [--i:4]">
+                  <BuyButton source={`app-${app.slug}`} base="hh-buy" />
                   {hasWebApp(app.slug) ? (
-                    <WebTestButton app={app.slug} className="whitespace-nowrap" label={t.tryApp(app.name)} />
+                    <WebTestButton app={app.slug} label={t.tryApp(app.name)} />
                   ) : (
-                    <Link href="#preise" className="btn-secondary whitespace-nowrap">
-                      {t.seePrices}
-                    </Link>
+                    <DownloadButton source={`app-${app.slug}`} app={app.slug} variant="try" />
                   )}
                 </div>
-                <p className="hud rise-in mt-5 [--i:5]">{t.heroHud}</p>
+                <p className="hh-assure rise-in [--i:5]">
+                  <span>
+                    <Mail size={15} strokeWidth={2.2} aria-hidden />
+                    {t.heroKey}
+                  </span>
+                  <span>
+                    <ShieldCheck size={15} strokeWidth={2.2} aria-hidden />
+                    {t.heroWithdraw}
+                  </span>
+                </p>
+                {app.status && (
+                  <p className="rise-in mt-5 flex max-w-xl gap-2.5 rounded-xl border border-[#cfd9f3] bg-[#f3f6fd] px-4 py-3 text-[15px] leading-relaxed text-foreground [--i:5]">
+                    <Info size={18} strokeWidth={2.2} className="mt-0.5 flex-none text-[#2a66d8]" aria-hidden />
+                    <span>{app.status}</span>
+                  </p>
+                )}
                 <ul className="rise-in mt-6 flex flex-wrap gap-2 [--i:6] max-sm:order-2" aria-label={t.keyPoints}>
                   {app.highlights.map((h) => (
                     <li key={h} className="tag whitespace-normal text-foreground">
@@ -347,10 +373,13 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                   ))}
                 </ul>
               </div>
-              {hero && (
+              {film ? (
+                <figure className="rise-in m-0 min-w-0 [--i:3]">
+                  <HeroFilm className="app-film" base={`/app-films/${app.slug}`} loopAt={0} width={1200} height={960} label={t.film(app.name)} />
+                </figure>
+              ) : hero && (
                 <figure className="rise-in m-0 min-w-0 [--i:3]">
                   <MacWindow src={hero.src} alt={hero.alt} width={hero.width} height={hero.height} priority sizes="(max-width: 1024px) 100vw, 55vw" label={app.name} />
-                  <figcaption className="mt-3 text-sm leading-relaxed text-muted">{hero.caption}</figcaption>
                 </figure>
               )}
             </div>
@@ -401,7 +430,6 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                       {shot && (
                         <figure className={`m-0 min-w-0 ${i % 2 ? "lg:order-1" : ""}`}>
                           <MacWindow src={shot.src} alt={shot.alt} width={shot.width} height={shot.height} sizes="(max-width: 1024px) 100vw, 50vw" label={app.name} />
-                          <figcaption className="mt-3 text-sm leading-relaxed text-muted">{shot.caption}</figcaption>
                         </figure>
                       )}
                     </div>
@@ -434,9 +462,6 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 <h2 id="galerie" className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
                   {t.galTitle(app.name)}
                 </h2>
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted" data-reveal>
-                  {t.galText}
-                </p>
               </div>
               <div className={`cells border-y border-border ${gallery.length === 3 ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
                 {gallery.map((s, i) => (
@@ -447,7 +472,6 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                     style={{ ["--i" as string]: i % 3 }}
                   >
                     <MacWindow src={s.src} alt={s.alt} width={s.width} height={s.height} sizes={gallery.length === 3 ? "(max-width: 768px) 100vw, 33vw" : "(max-width: 768px) 100vw, 50vw"} label={app.name} />
-                    <figcaption className="mt-3 text-sm leading-relaxed text-muted">{s.caption}</figcaption>
                   </figure>
                 ))}
               </div>
@@ -667,8 +691,9 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
                 {t.finalText(monthly, once)}
               </p>
-              <div className="mt-9">
-                <DownloadButton source={`app-${app.slug}-final`} app={app.slug} />
+              <div className="hh-ctas flex-wrap justify-center">
+                <BuyButton source={`app-${app.slug}-final`} base="hh-buy" />
+                <DownloadButton source={`app-${app.slug}-final`} app={app.slug} variant="try" />
               </div>
             </div>
             <div className={`border-t border-border py-8 ${pad}`}>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 340">
+  <!-- The Koja Office K, traced from the box (public/office/box-front.webp). Source of the site icons: scripts/brand/icons.mjs -->
+  <defs>
+    <linearGradient id="stem" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#30333d"/>
+      <stop offset="0.3" stop-color="#1c1d23"/>
+      <stop offset="0.6" stop-color="#161714"/>
+      <stop offset="1" stop-color="#08090d"/>
+    </linearGradient>
+    <linearGradient id="arm" x1="1" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#2a2d35"/>
+      <stop offset="1" stop-color="#0c0e14"/>
+    </linearGradient>
+    <linearGradient id="leg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7479f0"/>
+      <stop offset="0.5" stop-color="#595bda"/>
+      <stop offset="1" stop-color="#393692"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="78" height="340" rx="15" fill="url(#stem)"/>
+  <rect x="14" y="2" width="50" height="3" rx="1.5" fill="#6b6e78" opacity="0.7"/>
+  <path d="M154 208 222 148 328 340 237 340Z" fill="url(#leg)"/>
+  <path d="M154 208 222 148 236 172 168 232Z" fill="#a3a7ff" opacity="0.45"/>
+  <path d="M238 0H328L200 169H110Z" fill="url(#arm)"/>
+  <path d="M240 0H326L324 3H238Z" fill="#6b6e78" opacity="0.7"/>
+</svg>

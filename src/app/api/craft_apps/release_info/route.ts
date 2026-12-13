@@ -20,7 +20,7 @@ import { NextResponse } from 'next/server';
 export const dynamic = 'force-dynamic';
 
 const TOKEN = process.env.GITHUB_TOKEN?.trim();
-// Without a token: 14 repos every 30 minutes stay below the 60 an hour.
+// Without a token: 15 repos every 30 minutes stay below the 60 an hour.
 const CDN_SECONDS = TOKEN ? 300 : 1800;
 
 // Ids and repos as in the launcher's catalog (crates/core/src/catalog.rs), plus the launcher itself.
@@ -34,6 +34,7 @@ const APPS = [
   { id: 'designcraft', name: 'DesignKoja', repo: 'Kojalytics/designcraft' },
   { id: 'wordcraft', name: 'WordKoja', repo: 'Kojalytics/wordcraft' },
   { id: 'deckcraft', name: 'DeckKoja', repo: 'Kojalytics/deckcraft' },
+  { id: 'mailcraft', name: 'Koja Mail', repo: 'Kojalytics/mailcraft' },
   { id: 'gridcraft', name: 'GridKoja', repo: 'Kojalytics/gridcraft' },
   { id: 'cadcraft', name: 'CADKoja', repo: 'Kojalytics/cadcraft' },
   { id: 'soundcraft', name: 'SoundKoja', repo: 'Kojalytics/soundcraft' },

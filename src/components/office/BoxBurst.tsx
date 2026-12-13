@@ -8,7 +8,7 @@ const MARKS = ["cc", "word", "ps", "excel", "ai", "ppt", "pr", "ms"] as const;
 
 /**
  * The show around the Koja Office box on the homepage: the marks of the programs it replaces circle the box slowly
- * enough to be recognised (upright) and are then pulled into it, a flash, and the 13 Koja app icons burst out and keep
+ * enough to be recognised (upright) and are then pulled into it, a flash, and the 14 Koja app icons burst out and keep
  * orbiting the box, behind it at the top of their path and in front of it at the bottom. Styles and timing:
  * ./box-burst.css.
  *

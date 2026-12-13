@@ -3,8 +3,8 @@ import FaqView from "@/views/FaqView";
 import { alternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
-  title: "Koja Office FAQ: price, licence, devices",
-  description: "Answers about Koja Office: what it costs, how many devices, whether you need an account, which file formats, how to cancel.",
+  title: "Koja Office FAQ: price, license, installation and all 14 apps",
+  description: "All questions and answers about Koja Office: price, one-time purchase or subscription, license and devices, installing on Windows, privacy and the questions about each of the 14 apps.",
   alternates: alternates("en", "/fragen"),
 };
 

@@ -201,7 +201,7 @@
             ],
             [
               "Koja Write, Koja Tables, Koja Present",
-              "49 € einmalig oder 19,99 € im Monat, alle 13 Koja-Apps",
+              "49 € einmalig oder 19,99 € im Monat, alle 14 Koja-Apps",
               "bis zu 3 Geräte, Mac oder Windows-PC",
               "öffnet und speichert .docx, .xlsx, .pptx, aber nicht jede Office-Funktion"
             ]
@@ -321,11 +321,11 @@
         },
         {
           "type": "p",
-          "text": "Für Tabellen gibt es [Koja Tables](/software/grid-koja): Es liest und schreibt .xlsx, mit über 500 Funktionen, Pivot-Tabellen und 17 Diagrammtypen. Sehr große Arbeitsmappen öffnen nicht, und Diagramme können beim Speichern Typ und Optionen verlieren. Für Präsentationen gibt es [Koja Present](/software/deck-koja): Es öffnet und speichert .pptx, mit Übergängen wie Morph und einer Referentenansicht. Alte .ppt-Dateien öffnet es nicht."
+          "text": "Für Tabellen gibt es [Koja Tables](/software/grid-koja): Es liest und schreibt .xlsx, mit über 500 Funktionen, Pivot-Tabellen und 17 Diagrammtypen. Sehr große Arbeitsmappen öffnen nicht, und Diagramme können beim Speichern Typ und Optionen verlieren. Für Präsentationen gibt es [Koja Present](/software/deck-koja): Es öffnet und speichert .pptx, mit Übergängen wie Morph und einer Referentenansicht. Alte .ppt-Dateien öffnet es nicht. Statt Outlook gibt es [Koja Mail](/software/mail-koja) für E-Mail, Kalender und Kontakte: Es verbindet Postfächer von Microsoft 365, Outlook.com und IMAP und übernimmt alte Outlook-Datendateien (.pst). Koja Mail ist noch eine öffentliche Beta, die deutsche Oberfläche gibt es erst als Vorschau."
         },
         {
           "type": "p",
-          "text": "Alle 13 Koja-Apps lädst du kostenlos über den Kojalytics Launcher und testest sie 3 Tage lang gratis. Danach kosten sie zusammen 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC), ohne Konto, Updates sind kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
+          "text": "Alle 14 Koja-Apps lädst du kostenlos über den Kojalytics Launcher und testest sie 3 Tage lang gratis. Danach kosten sie zusammen 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC), ohne Konto, Updates sind kostenlos. Details stehen in der [Preisübersicht](/software#preise)."
         },
         {
           "type": "p",
@@ -363,7 +363,8 @@
   "apps": [
     "word-koja",
     "grid-koja",
-    "deck-koja"
+    "deck-koja",
+    "mail-koja"
   ],
   "sources": [
     {

@@ -25,6 +25,14 @@
       { "file": "dark-mode.webp", "box": [0, 62, 1140, 132], "label": "Einfügen", "text": "Tabellen, Bilder, Diagramme und Video." },
       { "file": "dark-mode.webp", "box": [380, 320, 1240, 690], "label": "Diagramme", "text": "Direkt auf der Folie bearbeiten, auch im Dunkelmodus." }
     ],
+    "mail-koja": [
+      { "file": "hero.webp", "box": [48, 128, 278, 520], "label": "Ordnerbereich", "text": "Posteingang, Favoriten und eigene Ordner." },
+      { "file": "hero.webp", "box": [282, 140, 656, 845], "label": "Nachrichtenliste", "text": "Nach Datum gruppiert, mit Flaggen und Kategorien." },
+      { "file": "hero.webp", "box": [660, 128, 1372, 530], "label": "Lesebereich", "text": "Nachricht und Anhänge lesen, ohne sie zu öffnen." },
+      { "file": "compose.webp", "box": [48, 70, 1372, 120], "label": "Menüband", "text": "Formatieren, anhängen und kennzeichnen wie in Outlook." },
+      { "file": "compose.webp", "box": [660, 128, 1372, 620], "label": "Antworten", "text": "Die Antwort direkt im Lesebereich schreiben." },
+      { "file": "calendar.webp", "box": [280, 128, 1372, 845], "label": "Kalender", "text": "Termine und Besprechungen in der Wochenansicht." }
+    ],
     "pdf-koja": [
       { "file": "hero.webp", "box": [0, 100, 258, 715], "label": "Alle Werkzeuge", "text": "Exportieren, bearbeiten, schützen und mehr." },
       { "file": "hero.webp", "box": [412, 486, 640, 522], "label": "Markieren", "text": "Wichtige Stellen farbig hervorheben." },

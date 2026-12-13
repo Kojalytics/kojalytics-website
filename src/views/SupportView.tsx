@@ -144,6 +144,9 @@ const en: typeof de = {
 
 const T = { de, en };
 
+/** The Koja questions of the support page, also gathered on /fragen. */
+export const supportFaq = (lang: Lang): FaqItem[] => T[lang].kojaFaq;
+
 const pad = "px-5 md:px-10";
 
 export default function SupportView({ lang }: { lang: Lang }) {

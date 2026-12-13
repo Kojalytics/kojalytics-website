@@ -144,7 +144,7 @@ const de = {
     <>
       Der <strong className="text-foreground">Kojalytics Launcher</strong> öffnet sich. Öffne{" "}
       <Key>Einstellungen › Lizenz</Key>, füge deinen Schlüssel aus der Kauf-E-Mail ein und klicke auf{" "}
-      <Key>Aktivieren</Key>. Dann wählst du, welche der 13 Apps du installieren möchtest. Fertig.
+      <Key>Aktivieren</Key>. Dann wählst du, welche der 14 Apps du installieren möchtest. Fertig.
     </>
   ),
   blockedTitle: "Die Installation wird ganz blockiert, ohne „Trotzdem ausführen“?",
@@ -284,7 +284,7 @@ const en: typeof de = {
   step4Text: (
     <>
       The <strong className="text-foreground">Kojalytics Launcher</strong> opens. Open <Key>Settings › License</Key>, paste the key from
-      your purchase email and click <Key>Activate</Key>. Then choose which of the 13 apps you want to install. Done.
+      your purchase email and click <Key>Activate</Key>. Then choose which of the 14 apps you want to install. Done.
     </>
   ),
   blockedTitle: "Is the installation blocked completely, with no “Run anyway”?",
@@ -330,6 +330,9 @@ const en: typeof de = {
 };
 
 const T = { de, en };
+
+/** The questions about installing on Windows, also gathered on /fragen. */
+export const windowsFaq = (lang: Lang): FaqItem[] => T[lang].faq;
 
 export default function WindowsInstallationView({ lang }: { lang: Lang }) {
   const t = T[lang];

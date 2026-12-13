@@ -16,6 +16,9 @@ const EN_PATHS: Record<string, string> = {
   "/kuendigen": "/en/cancel",
   "/warum-koja": "/en/why-koja",
   "/fragen": "/en/faq",
+  "/nach-dem-kauf": "/en/after-purchase",
+  "/preisvergleich": "/en/price-comparison",
+  "/preise": "/en/pricing",
   "/software/danke": "/en/thanks",
 };
 const DE_PATHS: Record<string, string> = Object.fromEntries(Object.entries(EN_PATHS).map(([de, en]) => [en, de]));

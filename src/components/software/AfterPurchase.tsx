@@ -86,27 +86,32 @@ const en: typeof de = {
 const TRUST_ICONS = [Undo2, Building2, Headset, Receipt, RefreshCw];
 const two = (n: number) => String(n).padStart(2, "0");
 
-export default function AfterPurchase({ lang, film = false }: { lang: Lang; film?: boolean }) {
+/**
+ * `filmLast`: the steps first, the film below them (/nach-dem-kauf, where the section opens the page: a video poster as
+ * the first big picture is scored as a slow page by Lighthouse).
+ */
+export default function AfterPurchase({ lang, film = false, filmLast = false }: { lang: Lang; film?: boolean; filmLast?: boolean }) {
   const t = lang === "de" ? de : en;
+  const filmEl = film && (
+    <figure className="ap-film" data-reveal>
+      <video
+        controls
+        playsInline
+        preload="none"
+        poster={`/office/${FILM[lang]}-poster.webp`}
+        width={1920}
+        height={1080}
+        aria-label={t.film}
+      >
+        <source src={`/office/${FILM[lang]}.mp4`} type="video/mp4" />
+      </video>
+      <figcaption>{t.film}</figcaption>
+    </figure>
+  );
   return (
     <div className="ap">
       <div className="ap-main">
-        {film && (
-          <figure className="ap-film" data-reveal>
-            <video
-              controls
-              playsInline
-              preload="none"
-              poster={`/office/${FILM[lang]}-poster.webp`}
-              width={1920}
-              height={1080}
-              aria-label={t.film}
-            >
-              <source src={`/office/${FILM[lang]}.mp4`} type="video/mp4" />
-            </video>
-            <figcaption>{t.film}</figcaption>
-          </figure>
-        )}
+        {!filmLast && filmEl}
 
         <ol className="ap-steps">
           {t.steps.map((s, i) => (
@@ -119,6 +124,8 @@ export default function AfterPurchase({ lang, film = false }: { lang: Lang; film
             </li>
           ))}
         </ol>
+
+        {filmLast && filmEl}
       </div>
 
       <div className="ap-trust" data-reveal>

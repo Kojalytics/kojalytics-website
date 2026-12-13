@@ -28,7 +28,7 @@
             ["Finder: Übersicht oder Schnellaktion „Markierungen“", "kostenlos, in macOS enthalten", "nein", "schnell unterschreiben, ohne eine App zu öffnen", "nach dem Schließen nicht mehr widerrufbar"],
             ["Adobe Acrobat Reader", "kostenlos", "nein, Desktop-App", "Werkzeug „Ausfüllen und signieren“", "eigene Installation"],
             ["Adobe Acrobat online", "kostenlos", "ja, auf Adobe-Server", "unterschreiben im Browser, ohne Installation", "Upload deiner Dokumente, zum Speichern Anmeldung"],
-            ["Koja PDF", "19,99 € pro Monat für alle 13 Koja-Apps oder 49 € einmalig", "nein", "Formulare samt Unterschriftsfeldern ausfüllen, PDFs ordnen und schützen", "keine Signaturen per Token, keine Signaturanfragen"],
+            ["Koja PDF", "19,99 € pro Monat für alle 14 Koja-Apps oder 49 € einmalig", "nein", "Formulare samt Unterschriftsfeldern ausfüllen, PDFs ordnen und schützen", "keine Signaturen per Token, keine Signaturanfragen"],
             ["Adobe Acrobat Standard oder Pro", "17,99 € bzw. 23,79 € pro Monat im Jahres-Abo", "nein, Desktop-App", "Unterschriften von anderen anfordern und verfolgen", "Abo-Kosten, wenn du nur selbst unterschreibst"]
           ],
           "caption": "Preise inkl. MwSt., Stand: 2. Dezember 2026."
@@ -245,7 +245,7 @@
         },
         {
           "type": "p",
-          "text": "Koja PDF gehört zu den 13 Koja-Apps für macOS und Windows. Du kannst alle Apps 3 Tage kostenlos testen. Danach kostet das Paket 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC). Details stehen in der [Preisübersicht](/software#preise). Unterschreibst du nur gelegentlich ein Formular, brauchst du kein zusätzliches Programm."
+          "text": "Koja PDF gehört zu den 14 Koja-Apps für macOS und Windows. Du kannst alle Apps 3 Tage kostenlos testen. Danach kostet das Paket 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC). Details stehen in der [Preisübersicht](/software#preise). Unterschreibst du nur gelegentlich ein Formular, brauchst du kein zusätzliches Programm."
         }
       ]
     },

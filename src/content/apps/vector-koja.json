@@ -5,7 +5,8 @@
   "metaTitle": "Illustrator-Alternative für Mac und Windows: Koja Vector",
   "metaDescription": "Koja Vector ist eine Illustrator-Alternative für Mac und Windows: Zeichenstift, Pathfinder, SVG, PDF und .ai. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
   "h1": "Illustrator-Alternative für Mac und Windows: Vektorgrafik mit SVG, PDF und .ai",
-  "lead": "Koja Vector ist eine Illustrator-Alternative für Mac und Windows, mit Zeichenstift, Direktauswahl, Pathfinder, Ebenen und deutscher Oberfläche. Teste die App 3 Tage kostenlos mit deinen eigenen Dateien.",
+  "hook": "Zeichnen wie in Illustrator. Ohne Abo.",
+  "lead": "Zeichenstift, Pathfinder und Ebenen, mit SVG, PDF und .ai und deutscher Oberfläche. Illustrator kostet 25,99 € im Monat, Koja Office zahlst du einmal.",
   "highlights": [
     "Zeichenstift, Pathfinder, Ebenen",
     "SVG, PDF, .ai: Import und Export",
@@ -76,7 +77,7 @@
     "rows": [
       {
         "label": "Preis",
-        "koja": "19,99 € im Monat für alle 13 Apps oder 49 € einmalig",
+        "koja": "19,99 € im Monat für alle 14 Apps oder 49 € einmalig",
         "other": "25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung, 38,98 € im Monats-Abo"
       },
       {
@@ -151,7 +152,7 @@
     },
     {
       "q": "Kann ich Koja Vector ohne Abo kaufen?",
-      "a": "Ja, neben dem Abo für 19,99 € im Monat gibt es eine dauerhafte Lizenz für 49 € einmalig. Beides gilt für alle 13 Koja-Apps auf bis zu 3 Geräten. Zum Vergleich: Illustrator allein kostet bei Adobe 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Alle Optionen findest du unter [Preise](/software#preise)."
+      "a": "Ja, neben dem Abo für 19,99 € im Monat gibt es eine dauerhafte Lizenz für 49 € einmalig. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten. Zum Vergleich: Illustrator allein kostet bei Adobe 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Alle Optionen findest du unter [Preise](/software#preise)."
     },
     {
       "q": "Öffnet Koja Vector auch Affinity-Dateien?",
