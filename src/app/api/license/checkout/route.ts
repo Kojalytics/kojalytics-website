@@ -32,23 +32,25 @@ const BRANDING = {
 };
 const PRODUCT_IMAGE = `${SITE_URL}/checkout/koja-office-box.jpg`;
 
-// Shown in Checkout right above the pay button (§ 312j (2) BGB): what, how long, how to end it.
+// Shown in Checkout right above the pay button (§ 312j (2) BGB): what, how long, how to end it. The one-time purchase
+// says plainly that it is all 14 apps for good: "Dauerlizenz" / "lifetime license", time without limit, devices with one.
+// "Kein Abo" comes first because Checkout on phones cuts the description after two lines.
 function productText(plan: Plan, fromOffice: boolean, lang: Lang) {
   if (lang === 'en') {
     return {
-      name: plan === 'monthly' ? 'Koja Office · Monthly' : fromOffice ? 'Koja Office 2026 · One-time purchase' : 'Koja Office · One-time purchase',
+      name: plan === 'monthly' ? 'Koja Office · Monthly' : `Koja Office${fromOffice ? ' 2026' : ''} · All 14 apps · Lifetime license`,
       description:
         plan === 'monthly'
           ? `All 14 Koja apps for Mac and Windows with free updates, on up to ${LICENSE_DEVICES} devices. Billed monthly and renews for one month at a time until you cancel. Cancel online at any time, effective at the end of the billing month.`
-          : `All 14 Koja apps for Mac and Windows with free updates, on up to ${LICENSE_DEVICES} devices. One-time payment, no renewal, no expiry date.`,
+          : `No subscription, no expiry date: pay once and use it for as long as you like. Write, Tables, Present, Mail, PDF and 9 more apps for Mac and Windows, on up to ${LICENSE_DEVICES} devices, updates included. No renewal, no hidden costs.`,
     };
   }
   return {
-    name: plan === 'monthly' ? 'Koja Office · Monatlich' : fromOffice ? 'Koja Office 2026 · Einmalkauf' : 'Koja Office · Einmalkauf',
+    name: plan === 'monthly' ? 'Koja Office · Monatlich' : `Koja Office${fromOffice ? ' 2026' : ''} · Alle 14 Apps · Dauerlizenz`,
     description:
       plan === 'monthly'
         ? `Alle 14 Koja-Apps für Mac und Windows mit kostenlosen Updates, auf bis zu ${LICENSE_DEVICES} Geräten. Läuft monatlich und verlängert sich jeweils um einen Monat, bis du kündigst. Jederzeit zum Ende des Abrechnungsmonats online kündbar.`
-        : `Alle 14 Koja-Apps für Mac und Windows mit kostenlosen Updates, auf bis zu ${LICENSE_DEVICES} Geräten. Einmalzahlung, keine Verlängerung, ohne Ablaufdatum.`,
+        : `Kein Abo, kein Ablaufdatum: einmal zahlen und zeitlich unbegrenzt nutzen. Write, Tables, Present, Mail, PDF und 9 weitere Apps für Mac und Windows, auf bis zu ${LICENSE_DEVICES} Geräten, Updates inklusive. Keine Verlängerung, keine versteckten Kosten.`,
   };
 }
 
