@@ -248,7 +248,7 @@ export default async function WhyView({ lang }: { lang: Lang }) {
         {/* 02 Built for your computer */}
         <section className="rail crosshairs">
           <SectionBar index="02" label={t.s2Label} meta={t.s2Meta} />
-          <div className={`grid gap-12 py-14 md:py-20 lg:grid-cols-2 lg:items-center ${pad}`}>
+          <div className={`grid gap-12 py-14 md:py-20 lg:grid-cols-2 lg:items-center [overflow-x:clip] ${pad}`}>
             <h2 className="display text-[clamp(2rem,4.2vw,3.4rem)]" data-reveal>
               {t.s2Title}
             </h2>

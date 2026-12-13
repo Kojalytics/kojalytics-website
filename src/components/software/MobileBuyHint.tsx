@@ -51,7 +51,7 @@ export default function MobileBuyHint({ source, dark = false }: { source: string
         type="button"
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
-        className={`mt-3.5 inline-flex min-h-11 w-full items-center justify-center gap-2 border font-mono text-[11px] font-semibold uppercase tracking-[0.12em] transition-colors ${
+        className={`mt-3.5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border text-[14px] font-semibold transition-colors ${
           dark ? "border-white/30 text-white hover:bg-white/10" : "border-foreground text-foreground hover:bg-foreground hover:text-white"
         }`}
       >

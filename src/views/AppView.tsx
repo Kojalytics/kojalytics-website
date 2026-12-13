@@ -21,11 +21,11 @@ import SectionBar from "@/components/instrument/SectionBar";
 import { appInk, appsFor, shotFor } from "@/lib/apps";
 import { hasWebApp } from "@/lib/web-apps";
 import { ARTICLES } from "@/lib/ratgeber";
-import { planText, textPrices } from "@/lib/pricing";
+import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
-import { SITE_URL, jsonLd } from "@/lib/site";
+import { ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
 import { MONTHLY, currencyFor } from "@/lib/currency";
 import { AppName } from "@/components/ui/app-name";
@@ -272,8 +272,9 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
   const app = APPS.find((a) => a.slug === slug);
   if (!app) notFound();
   const monthly = planText("monthly", lang, cur, prices).label;
-  // In running text the price a buyer pays today: the sale price while a sale is on (textPrices), as on the buy button.
-  const once = planText("lifetime", lang, cur, textPrices(prices)).label;
+  // Running text names the regular price, like the FAQ and the app copy: it stays right when a sale ends before the page
+  // is built again. The sale price shows only where the page can hide it at the sale's end (data-offer-over).
+  const once = planText("lifetime", lang, cur, prices).label;
 
   const hero = app.shots[0];
   // The film of the app at work (public/app-films, made in Kojalytics-Film), where there is one; otherwise the screenshot.
@@ -310,7 +311,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
     image: `${SITE_URL}/apps/${app.slug}/icon.webp`,
     screenshot: app.shots.map((s) => `${SITE_URL}${s.src}`),
     description: app.metaDescription,
-    publisher: { "@type": "Organization", name: "Kojalytics", url: SITE_URL },
+    publisher: ORGANIZATION_REF,
     offers: [
       { "@type": "Offer", name: t.offerMonthly, price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },
       { "@type": "Offer", name: t.offerOnce, price: (chargedIn(prices, cur) / 100).toFixed(2), priceCurrency: cur, url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },

@@ -19,7 +19,7 @@ import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
 import { MONTHLY, currencyFor, money } from "@/lib/currency";
 import { YEAR_PRICES } from "@/lib/subscription-prices";
-import { SITE_URL, jsonLd } from "@/lib/site";
+import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
 import "@/components/pricing/pricing.css";
 
@@ -200,11 +200,14 @@ export default async function PricingView({ lang }: { lang: Lang }) {
   const offersJsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    // Same id and category as on / and /en (HomeView.tsx): one product.
+    "@id": KOJA_OFFICE_ID,
     name: "Koja Office",
     applicationCategory: "BusinessApplication",
     operatingSystem: "macOS, Windows",
     inLanguage: lang,
     url,
+    publisher: ORGANIZATION_REF,
     offers: [
       { "@type": "Offer", name: t.offerOnce, price: (chargedIn(prices, cur) / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },
       { "@type": "Offer", name: t.offerMonthly, price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },

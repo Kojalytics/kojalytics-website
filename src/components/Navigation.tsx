@@ -10,7 +10,7 @@ import AppLauncher from "@/components/AppLauncher";
 import BuyButton from "@/components/software/BuyButton";
 import DigistoreBuyButton from "@/components/software/DigistoreBuyButton";
 import RevealManager from "@/components/instrument/RevealManager";
-import ScrollRuler from "@/components/instrument/ScrollRuler";
+import LanguageSwitch from "@/components/LanguageSwitch";
 import { useDiscount } from "@/lib/discount-store";
 import { planText } from "@/lib/pricing";
 import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
@@ -34,7 +34,6 @@ const T = {
     home: "Koja Office Startseite",
     buy: "Kaufen",
     offerCaption: (label: string, end: string | null) => (end ? `${label} · bis ${end}` : `${label} · Rabattaktion`),
-    buyHead: "Einmalkauf · kein Abo",
     buyLong: (price: string) => `Koja Office kaufen · ${price}`,
     menuPlain: (price: string) => `14 Apps für Mac und Windows, einmal ${price}, kein Abo.`,
     seeFull: "Koja Office ansehen",
@@ -43,6 +42,7 @@ const T = {
     instead: "statt",
     prices: "Preise",
     nav: "Hauptnavigation",
+    language: "Sprache",
     close: "Menü schließen",
     open: "Menü öffnen",
   },
@@ -58,7 +58,6 @@ const T = {
     home: "Koja Office home",
     buy: "Buy",
     offerCaption: (label: string, end: string | null) => (end ? `${label} · until ${end}` : `${label} · Sale`),
-    buyHead: "One-time purchase · no subscription",
     buyLong: (price: string) => `Buy Koja Office · ${price}`,
     menuPlain: (price: string) => `14 apps for Mac and Windows, ${price} once, no subscription.`,
     seeFull: "See Koja Office",
@@ -67,6 +66,7 @@ const T = {
     instead: "instead of",
     prices: "Pricing",
     nav: "Main navigation",
+    language: "Language",
     close: "Close menu",
     open: "Open menu",
   },
@@ -129,7 +129,7 @@ function OfferCheckout() {
 
 /**
  * The right side of the header while no offer runs: straight to checkout for the one-time licence. Phones and tablets:
- * "79 € · Kaufen"; from lg a small heading line ("Einmalkauf · kein Abo") above "Koja Office kaufen · 79 €".
+ * "79 € · Kaufen"; from lg the small green button "Koja Office kaufen · 79 €".
  * An active discount code shows its price.
  */
 function HeaderBuy() {
@@ -144,14 +144,11 @@ function HeaderBuy() {
       <BuyButton
         source="nav"
         label={`${price} · ${t.buy}`}
-        className="!min-h-full !gap-2 !whitespace-nowrap !border-0 !px-3.5 !text-[11px] !tracking-[0.08em] max-[359px]:flex-1 lg:!hidden"
+        className="!min-h-full !gap-2 !whitespace-nowrap !rounded-none !border-0 !px-3.5 !text-[13px] max-[359px]:flex-1 lg:!hidden"
       />
-      <BuyButton
-        source="nav"
-        label={t.buyLong(price)}
-        caption={t.buyHead}
-        className="hidden !min-h-full !gap-2.5 !whitespace-nowrap !border-0 !px-6 !text-[11.5px] lg:!inline-flex"
-      />
+      <div className="hidden items-center px-3 lg:flex">
+        <BuyButton source="nav" base="nav-buy" label={t.buyLong(price)} />
+      </div>
     </div>
   );
 }
@@ -258,7 +255,8 @@ function useHeaderTint(header: React.RefObject<HTMLElement | null>) {
  * Digistore24 buy button, the browser test button on phones and no site links, so partner buyers stay on that page.
  */
 export default function Navigation({ cta = "download" }: { cta?: "download" | "contact" | "buy" | "buy-ds24" }) {
-  const pathname = usePathname();
+  // The prerendered homepage reports "/index" ("/en/index" in English): that is / (/en).
+  const pathname = (usePathname() ?? "/").replace(/^(\/en)?\/index$/, (_, en: string | undefined) => en || "/");
   const lang = useLang();
   const t = T[lang];
   const prices = usePrices();
@@ -279,23 +277,20 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
   return (
     <>
       <RevealManager />
-      <ScrollRuler />
       <header ref={headerRef} className="site-header fixed inset-x-0 top-0 z-50 h-12 border-b border-border bg-white/95 backdrop-blur-md">
         <nav className="flex h-full items-stretch" aria-label={t.nav}>
-          <div className={`flex items-center border-r border-border md:px-5 lg:shrink-0 ${ds24 ? "px-4" : "px-3 min-[400px]:px-4"}`}>
+          <div className={`flex items-center border-r border-border md:px-5 lg:shrink-0 lg:border-r-0 lg:pl-6 lg:pr-3 ${ds24 ? "px-4" : "px-3 min-[400px]:px-4"}`}>
             <Logo header={!ds24} lang={lang} />
           </div>
 
           <ul className="hidden items-stretch lg:flex">
             {/* Below 1280px the "Koja Office" item gives way (the logo beside it goes home too), so the rest fits on one line each. */}
             {links.map((link, i) => (
-              <li key={link.href} className={`items-center px-0.5 xl:px-1.5 ${i === 0 ? "hidden pl-3 xl:flex" : "flex max-xl:[&:nth-child(2)]:pl-3"}`}>
+              <li key={link.href} className={`items-center ${i === 0 ? "hidden xl:flex" : "flex"}`}>
                 <Link
                   href={link.href}
                   aria-current={isActive(link.href) ? "page" : undefined}
-                  className={`whitespace-nowrap px-1.5 py-1 font-mono text-[11.5px] xl:px-2 font-medium uppercase tracking-[0.14em] transition-colors ${
-                    isActive(link.href) ? "bg-foreground text-white" : "text-muted hover:text-foreground"
-                  }`}
+                  className={`nav-link ${isActive(link.href) ? "nav-link-on" : ""}`}
                 >
                   {link.label}
                 </Link>
@@ -309,12 +304,12 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
               <>
                 <Link
                   href="#preise"
-                  className="hidden items-center border-l border-border px-5 font-mono text-[11.5px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground xl:flex"
+                  className="nav-link my-auto mr-2 hidden xl:flex"
                 >
                   {t.prices}
                 </Link>
-                <DigistoreBuyButton source="nav" className="hidden !min-h-full !border-0 !px-5 !text-[11.5px] lg:inline-flex" />
-                <Link href="/web" className="btn-primary !min-h-full !gap-2 !border-0 !px-4 !text-[11px] lg:!hidden">
+                <DigistoreBuyButton source="nav" className="my-auto mr-3 hidden !min-h-9 !px-4 !text-[14px] lg:inline-flex" />
+                <Link href="/web" className="btn-primary !min-h-full !gap-2 !rounded-none !border-0 !px-4 !text-[13px] lg:!hidden">
                   Testen
                 </Link>
               </>
@@ -339,16 +334,26 @@ export default function Navigation({ cta = "download" }: { cta?: "download" | "c
       {mobileOpen && (
         <div className="fixed inset-0 top-12 z-40 overflow-y-auto bg-white lg:hidden">
           {!ds24 && <MenuOffer onClose={() => setOpenFor(null)} />}
-          <ul className="border-b border-border">
-            {menuLinks.map((link, i) => (
-              <li key={link.href} className="border-t border-border first:border-t-0">
-                <Link href={link.href} onClick={() => setOpenFor(null)} className="flex items-center justify-between px-5 py-5">
-                  <span className="display text-2xl">{link.label}</span>
-                  <span className="hud text-faint">{String(i + 1).padStart(2, "0")}</span>
+          <ul className="px-3 pb-2 pt-1">
+            {menuLinks.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  onClick={() => setOpenFor(null)}
+                  aria-current={isActive(link.href) ? "page" : undefined}
+                  className={`flex items-center justify-between rounded-2xl px-4 py-4 active:bg-surface ${isActive(link.href) ? "bg-[#eef3fd] text-accent" : ""}`}
+                >
+                  <span className="display text-[1.6rem]">{link.label}</span>
+                  <ArrowRight size={18} className="text-faint" aria-hidden />
                 </Link>
               </li>
             ))}
           </ul>
+          {!ds24 && (
+            <div className="mx-7 border-t border-border py-5">
+              <LanguageSwitch lang={lang} label={t.language} />
+            </div>
+          )}
         </div>
       )}
     </>

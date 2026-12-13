@@ -60,21 +60,21 @@ export default async function WebView({ lang }: { lang: Lang }) {
             <h1 className="display max-w-3xl text-[clamp(2rem,4.6vw,4rem)]">{t.title}</h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{t.intro}</p>
 
-            <ul className="cells mt-12 grid-cols-2 border border-border lg:grid-cols-7">
+            <ul className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
               {apps.map((app) => {
                 const web = hasWebApp(app.slug);
                 return (
                   <li key={app.slug}>
                     <a
                       href={href(lang, web ? `/web/${app.slug}` : `/software/${app.slug}`)}
-                      className="group flex h-full flex-col gap-4 p-5 transition-colors hover:bg-[#f6f6f4] md:p-6"
+                      className="group flex h-full flex-col gap-4 rounded-2xl border border-border bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.04)] transition hover:-translate-y-0.5 hover:border-border-strong hover:shadow-[0_12px_28px_-14px_rgba(20,20,40,0.28)] lg:p-4"
                     >
                       <AppIcon slug={app.slug} name={app.name} size={56} lang={lang} />
                       <span>
                         <span className="display block text-xl">
                           <AppName word={app.word} />
                         </span>
-                        <span className="mt-1 block text-sm text-muted">{app.kind}</span>
+                        <span className="mt-1 block hyphens-auto text-sm text-muted [overflow-wrap:anywhere]">{app.kind}</span>
                       </span>
                       <span className={`hud mt-auto flex items-center gap-1 ${web ? "text-foreground" : ""}`}>
                         {web ? t.open : t.desktop}

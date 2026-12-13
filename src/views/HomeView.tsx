@@ -21,7 +21,7 @@ import { appsFor } from "@/lib/apps";
 import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn, type PriceSettings } from "@/lib/price-settings";
-import { SITE_URL, jsonLd } from "@/lib/site";
+import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
 import { MONTHLY, currencyFor, money, type Currency } from "@/lib/currency";
 import { YEAR_PRICES } from "@/lib/subscription-prices";
@@ -172,18 +172,23 @@ const en: typeof de = {
 
 const T = { de, en };
 
+/** The reviews the reviews section shows in the HTML (Reviews.tsx): the page's language first, then the first four. */
+const SHOWN_REVIEWS = 4;
+
 const productJsonLd = (lang: Lang, reviews: ReviewSummary | null, cur: Currency, prices: PriceSettings) => ({
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  // Same id and category as on /preise and /en/pricing (PricingView.tsx): one product.
+  "@id": KOJA_OFFICE_ID,
   name: "Koja Office",
   alternateName: "Koja-Apps",
-  applicationCategory: "MultimediaApplication",
+  applicationCategory: "BusinessApplication",
   operatingSystem: "macOS, Windows",
   inLanguage: lang,
   url: SITE_URL + href(lang, "/").replace(/^\/$/, ""),
   image: `${SITE_URL}/og/software.jpg`,
   description: T[lang].ldDescription,
-  publisher: { "@type": "Organization", name: "Kojalytics", url: SITE_URL },
+  publisher: ORGANIZATION_REF,
   offers: [
     {
       "@type": "Offer",
@@ -204,19 +209,23 @@ const productJsonLd = (lang: Lang, reviews: ReviewSummary | null, cur: Currency,
       availability: "https://schema.org/InStock",
     },
   ],
-  // The customer reviews shown on the page (src/components/reviews), so search engines can show the stars.
+  // The customer reviews (src/components/reviews), so search engines can show the stars: the rating of all of them, and
+  // as single reviews only those the page shows in its HTML.
   ...(reviews && reviews.count > 0
     ? {
         aggregateRating: { "@type": "AggregateRating", ratingValue: reviews.average.toFixed(1), reviewCount: reviews.count, ratingCount: reviews.count, bestRating: "5", worstRating: "1" },
-        review: reviews.reviews.slice(0, 20).map((r) => ({
-          "@type": "Review",
-          author: { "@type": "Person", name: r.name },
-          datePublished: r.reviewed_on,
-          inLanguage: r.lang,
-          ...(r.title && { name: r.title }),
-          reviewBody: r.body,
-          reviewRating: { "@type": "Rating", ratingValue: String(r.rating), bestRating: "5", worstRating: "1" },
-        })),
+        review: [...reviews.reviews]
+          .sort((a, b) => Number(b.lang === lang) - Number(a.lang === lang))
+          .slice(0, SHOWN_REVIEWS)
+          .map((r) => ({
+            "@type": "Review",
+            author: { "@type": "Person", name: r.name },
+            datePublished: r.reviewed_on,
+            inLanguage: r.lang,
+            ...(r.title && { name: r.title }),
+            reviewBody: r.body,
+            reviewRating: { "@type": "Rating", ratingValue: String(r.rating), bestRating: "5", worstRating: "1" },
+          })),
       }
     : {}),
 });
@@ -386,8 +395,9 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <div className="hh-dock">
                   {APPS.map((a) => (
                     <a key={a.slug} href={href(lang, `/software/${a.slug}`)} title={a.name}>
+                      {/* Lazy: 36px icons are never the LCP element, and on phones they sit below the film. */}
                       {/* eslint-disable-next-line @next/next/no-img-element -- the optimiser's 96px file, as the app grid loads it */}
-                      <img src={`/_next/image?url=${encodeURIComponent(`/apps/${a.slug}/icon.webp`)}&w=96&q=75`} alt={a.name} width={36} height={36} decoding="async" />
+                      <img src={`/_next/image?url=${encodeURIComponent(`/apps/${a.slug}/icon.webp`)}&w=96&q=75`} alt={a.name} width={36} height={36} loading="lazy" decoding="async" />
                     </a>
                   ))}
                 </div>

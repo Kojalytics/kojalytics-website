@@ -145,7 +145,7 @@ export default function AppShowcase({ apps, lang }: { apps: ShowcaseApp[]; lang:
             }`}
           >
             <Image src={`/apps/${a.slug}/icon.webp`} alt="" width={32} height={32} className={`rounded-[22%] transition-opacity ${i === active ? "" : "opacity-60"}`} />
-            <span className={`whitespace-nowrap font-mono text-[10px] font-semibold uppercase tracking-[0.1em] ${i === active ? "text-foreground" : "text-muted"}`}>{a.word}</span>
+            <span className={`whitespace-nowrap text-[12.5px] font-semibold ${i === active ? "text-foreground" : "text-muted"}`}>{a.word}</span>
             {i === active && <span ref={bar} aria-hidden className="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0" style={{ background: a.ink }} />}
           </button>
         ))}

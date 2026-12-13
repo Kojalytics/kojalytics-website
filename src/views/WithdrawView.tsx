@@ -2,7 +2,7 @@ import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
-import WithdrawForm from "@/app/widerrufen/WithdrawForm";
+import WithdrawForm from "@/app/(de)/widerrufen/WithdrawForm";
 import { href, type Lang } from "@/lib/i18n";
 
 const link = "text-foreground underline underline-offset-4";

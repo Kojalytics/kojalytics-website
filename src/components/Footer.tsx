@@ -117,7 +117,7 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
                         rel="noopener me"
                         aria-label={`${t.follow} ${c.label}`}
                         title={`${t.follow} ${c.label}`}
-                        className="grid h-11 w-11 place-items-center border border-border-strong text-foreground transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
+                        className="grid h-11 w-11 place-items-center rounded-full border border-border-strong text-foreground transition-colors hover:border-foreground hover:bg-foreground hover:text-background"
                       >
                         {SOCIAL_ICON[c.id]}
                       </a>

@@ -82,7 +82,7 @@ export default function AppLauncher() {
         aria-label={open ? t.close : t.open}
         aria-expanded={open}
         aria-controls="koja-app-launcher"
-        className={`grid w-12 place-items-center border-l border-border transition-colors max-lg:text-white ${open ? "bg-surface text-foreground max-lg:bg-white/10" : "text-muted hover:text-foreground"}`}
+        className={`grid w-12 place-items-center border-l border-border transition-colors max-lg:text-white lg:my-auto lg:mr-4 lg:h-9 lg:w-9 lg:rounded-full lg:border-0 ${open ? "bg-surface text-foreground max-lg:bg-white/10 lg:bg-[#eef3fd] lg:text-[#2a66d8]" : "text-muted hover:text-foreground lg:hover:bg-[#f2f2f0]"}`}
       >
         <Dots />
       </button>
