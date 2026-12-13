@@ -5,7 +5,8 @@
   "metaTitle": "Figma-Alternative für Mac und Windows: Koja Interface",
   "metaDescription": "Koja Interface ist eine Figma-Alternative für Mac und Windows: Auto Layout, Komponenten, Prototypen, offline, ohne Konto. 3 Tage kostenlos testen, dann 19,99 € im Monat.",
   "h1": "Figma-Alternative für Mac und Windows: offline und ohne Konto",
-  "lead": "Koja Interface ist eine Figma-Alternative für Mac und Windows, mit der du App- und Web-Oberflächen direkt auf deinem Rechner gestaltest. Auto Layout, Komponenten, Variablen, Prototypen und Dev Mode sind dabei. Teste die App 3 Tage kostenlos mit deinen eigenen Entwürfen.",
+  "hook": "Gestalten wie in Figma. Deine Dateien bleiben bei dir.",
+  "lead": "Auto Layout, Komponenten, Variablen und Prototypen, offline auf deinem Rechner. Figma Professional kostet 16 US-$ im Monat pro Lizenz, Koja Office zahlst du einmal.",
   "highlights": [
     "Offline und ohne Konto",
     "Auto Layout und Komponenten",
@@ -114,7 +115,7 @@
     "du Klick-Prototypen baust und Code für React, SwiftUI oder CSS als Startpunkt für die Entwicklung brauchst."
   ],
   "notFor": [
-        "dein Team täglich live in denselben Dateien arbeitet oder du auf Figma-Plugins angewiesen bist.",
+    "dein Team täglich live in denselben Dateien arbeitet oder du auf Figma-Plugins angewiesen bist.",
     "du im Browser arbeiten musst: Koja Interface gibt es nur als Desktop-App für Mac und Windows."
   ],
   "formats": [

@@ -331,6 +331,9 @@ const en: typeof de = {
 
 const T = { de, en };
 
+/** The questions about installing on Windows, also gathered on /fragen. */
+export const windowsFaq = (lang: Lang): FaqItem[] => T[lang].faq;
+
 export default function WindowsInstallationView({ lang }: { lang: Lang }) {
   const t = T[lang];
   return (

@@ -8,6 +8,7 @@ import { regularIn } from "@/lib/price-settings";
 import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { useLang } from "@/lib/use-lang";
+import { YEAR_PRICES } from "@/lib/subscription-prices";
 import "./run-numbers.css";
 
 /*
@@ -18,12 +19,6 @@ import "./run-numbers.css";
  */
 
 const YEARS = 5;
-// One year of each subscription in cents: Germany incl. VAT, USA before sales tax (manufacturers' sites, November 2026).
-const YEAR_PRICES = {
-  EUR: { adobe: 93588, ms: 9900 }, // 12 × 77,99 € (Creative Cloud Pro, annual plan billed monthly); Microsoft 365 Single, paid yearly
-  USD: { adobe: 83988, ms: 9999 }, // 12 × $69.99; Microsoft 365 Personal, paid yearly
-};
-
 type Mark = "yes" | "no" | "part";
 
 const de = {

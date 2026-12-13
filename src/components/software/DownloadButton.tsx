@@ -77,8 +77,8 @@ export default function DownloadButton({
   /** Where on the site the click happened, for the ad reports. */
   source: string;
   className?: string;
-  /** "secondary": the outlined look, next to a buy button. */
-  variant?: "primary" | "secondary";
+  /** "secondary": the outlined look, next to a buy button; "try": the rounded white button of the Koja Office hero. */
+  variant?: "primary" | "secondary" | "try";
 }) {
   const lang = useLang();
   const t = lang === "de" ? de : en;
@@ -87,7 +87,7 @@ export default function DownloadButton({
   const shownToast = useSyncExternalStore(subscribeToast, () => toast, () => null);
   const [open, setOpen] = useState(false);
   const triggerRef = useRef<HTMLButtonElement>(null);
-  const cls = `${variant === "secondary" ? "btn-secondary" : "btn-primary"} sm:whitespace-nowrap ${className}`;
+  const cls = `${variant === "secondary" ? "btn-secondary" : variant === "try" ? "hh-try" : "btn-primary"} sm:whitespace-nowrap ${className}`;
 
   if (platform !== "other") {
     return (

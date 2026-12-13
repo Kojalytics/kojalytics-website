@@ -5,7 +5,8 @@
   "metaTitle": "Outlook Alternative for Mac and Windows: Koja Mail",
   "metaDescription": "Koja Mail is an Outlook alternative for Mac and Windows: email, calendar, contacts and .pst import. Try it free for 3 days, then pay €49 once.",
   "h1": "Outlook alternative for Mac and Windows, with a calendar and .pst import",
-  "lead": "Koja Mail is an Outlook alternative for Mac and Windows: email, calendar, contacts and tasks in one window, with the Ribbon, folder pane and reading pane you know from Outlook. You connect Microsoft 365, Outlook.com and IMAP mailboxes and bring in your old Outlook data file (.pst). Try Koja Mail free for 3 days, then pay €19.99 a month or €49 once.",
+  "hook": "Feels like Outlook. Minus the Office subscription.",
+  "lead": "Mail, calendar, contacts and tasks in one window, with .pst import for Microsoft 365, Outlook.com and IMAP. Pay for Koja Office once instead of every year.",
   "highlights": [
     "Mail, calendar, contacts, tasks",
     "Imports Outlook .pst files",

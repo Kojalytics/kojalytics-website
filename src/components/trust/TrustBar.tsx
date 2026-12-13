@@ -1,5 +1,5 @@
 import CountUp from "@/components/trust/CountUp";
-import type { Lang } from "@/lib/i18n";
+import { href, type Lang } from "@/lib/i18n";
 import type { ReviewSummary } from "@/lib/reviews";
 
 const L = {
@@ -38,7 +38,7 @@ export default function TrustBar({ lang, reviews, activations }: { lang: Lang; r
     activations
       ? { key: "activations", figure: <><CountUp value={activations} locale={locale} />+</>, text: t.activations }
       : { key: "apps", figure: <CountUp value={14} locale={locale} />, text: t.apps, href: "#apps" },
-    { key: "days", figure: <CountUp value={14} locale={locale} />, text: t.days, href: "#nach-dem-kauf" },
+    { key: "days", figure: <CountUp value={14} locale={locale} />, text: t.days, href: href(lang, "/nach-dem-kauf") },
     { key: "devices", figure: <CountUp value={3} locale={locale} />, text: t.devices },
   ];
   return (

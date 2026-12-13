@@ -33,10 +33,10 @@
         warn: "<b>1 minute left</b> in the browser test. Save your file now.",
         hud: "Browser test finished",
         title: "Your 20 minutes in the browser are up.",
-        intro: "Carry on on your computer: faster, offline and with all 13 apps.",
+        intro: "Carry on on your computer: faster, offline and with all 14 apps.",
         free: "Free",
         trialTitle: "Try it for 3 days",
-        trialText: "All 13 apps on your Mac or Windows PC. No account, no payment details.",
+        trialText: "All 14 apps on your Mac or Windows PC. No account, no payment details.",
         mac: "Download free for Mac",
         win: "Download free for Windows",
         otherMac: "Download for Mac instead",
@@ -50,12 +50,12 @@
         offerHud: "One-time offer",
         now: "Only now",
         offerText: function (time) {
-          return "All 13 apps, pay once, no subscription. You get this offer once: it ends in <b class=\"kjl-count\">" + time + "</b> or when you decline it.";
+          return "All 14 apps, pay once, no subscription. You get this offer once: it ends in <b class=\"kjl-count\">" + time + "</b> or when you decline it.";
         },
         buyOffer: function (p) { return "Buy now for " + p; },
         decline: "No thanks, decline the offer",
         buyHud: "One-time purchase",
-        buyText: "All 13 apps for Mac and Windows. Pay once, no subscription.",
+        buyText: "All 14 apps for Mac and Windows. Pay once, no subscription.",
         buy: function (p) { return "Buy now · " + p; },
         back: "← Back to all apps",
         backHref: "/en/web"
@@ -66,10 +66,10 @@
         warn: "<b>Noch 1 Minute</b> im Browser-Test. Speichere jetzt deine Datei.",
         hud: "Browser-Test beendet",
         title: "Deine 20 Minuten im Browser sind um.",
-        intro: "Weiter geht es auf deinem Computer: schneller, offline und mit allen 13 Apps.",
+        intro: "Weiter geht es auf deinem Computer: schneller, offline und mit allen 14 Apps.",
         free: "Kostenlos",
         trialTitle: "3 Tage testen",
-        trialText: "Alle 13 Apps auf deinem Mac oder Windows-PC. Ohne Konto, ohne Zahlungsdaten.",
+        trialText: "Alle 14 Apps auf deinem Mac oder Windows-PC. Ohne Konto, ohne Zahlungsdaten.",
         mac: "Kostenlos für Mac laden",
         win: "Kostenlos für Windows laden",
         otherMac: "Stattdessen für Mac laden",
@@ -83,12 +83,12 @@
         offerHud: "Einmal-Angebot",
         now: "Nur jetzt",
         offerText: function (time) {
-          return "Alle 13 Apps, einmal zahlen, kein Abo. Dieses Angebot bekommst du nur einmal: Es endet in <b class=\"kjl-count\">" + time + "</b> oder wenn du es ablehnst.";
+          return "Alle 14 Apps, einmal zahlen, kein Abo. Dieses Angebot bekommst du nur einmal: Es endet in <b class=\"kjl-count\">" + time + "</b> oder wenn du es ablehnst.";
         },
         buyOffer: function (p) { return "Jetzt für " + p + " kaufen"; },
         decline: "Nein danke, Angebot ablehnen",
         buyHud: "Einmalkauf",
-        buyText: "Alle 13 Apps für Mac und Windows. Einmal zahlen, kein Abo.",
+        buyText: "Alle 14 Apps für Mac und Windows. Einmal zahlen, kein Abo.",
         buy: function (p) { return "Jetzt kaufen · " + p; },
         back: "← Zurück zur Übersicht",
         backHref: "/web"

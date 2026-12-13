@@ -1,12 +1,10 @@
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Download } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import AppIcon from "@/components/ui/app-icon";
 import SectionBar from "@/components/instrument/SectionBar";
 import { appsFor } from "@/lib/apps";
-import { WEB_APPS } from "@/lib/web-apps";
-import { planText } from "@/lib/pricing";
+import { hasWebApp } from "@/lib/web-apps";
 import { href, type Lang } from "@/lib/i18n";
 import { currencyFor } from "@/lib/currency";
 import { getPrices } from "@/lib/price-store";
@@ -21,16 +19,9 @@ const de = {
       Koja-Apps im Browser <span className="text-highlight">testen</span>.
     </>
   ),
-  intro:
-    "Öffne eine App und leg los: kein Konto, keine Installation. Deine Dateien öffnest und speicherst du direkt auf deinem Gerät, nichts wird hochgeladen. Das klappt auch am Handy, am Computer hast du mehr Platz. Der Test im Browser dauert insgesamt 20 Minuten; danach geht es mit der kostenlosen 3-Tage-Testversion auf deinem Computer weiter.",
+  intro: "Öffne eine App und leg los: kostenlos, ohne Konto, ohne Installation. Deine Dateien bleiben auf deinem Gerät.",
   open: "Im Browser öffnen",
-  first: "Beim ersten Start",
-  firstText: "lädt die App einige Sekunden (rund 15–20 MB). Danach startet sie schneller.",
-  desktop: "Die Desktop-Version",
-  desktopText: "läuft schneller, offline und mit allen Funktionen. Dazu gehören auch Koja Video, Koja Motion und Koja RAW.",
-  all: "Alle 14 Apps",
-  allText: (price: string) => `für Mac und Windows bekommst du für einmal ${price}, kein Abo.`,
-  prices: "Zu den Preisen",
+  desktop: "Als Desktop-App testen",
 };
 
 const en: typeof de = {
@@ -41,28 +32,24 @@ const en: typeof de = {
       Try the Koja apps in your <span className="text-highlight">browser</span>.
     </>
   ),
-  intro:
-    "Open an app and get started: no account, no installation. You open and save your files directly on your device, nothing is uploaded. It works on your phone too; on a computer you have more room. The browser test lasts 20 minutes in total; after that you carry on with the free 3-day trial on your computer.",
+  intro: "Open an app and get started: free, no account, no installation. Your files stay on your device.",
   open: "Open in browser",
-  first: "The first time",
-  firstText: "the app takes a few seconds to load (about 15–20 MB). After that it starts faster.",
-  desktop: "The desktop version",
-  desktopText: "is faster, works offline and has every feature. It also includes Koja Video, Koja Motion and Koja RAW.",
-  all: "All 14 apps",
-  allText: (price: string) => `for Mac and Windows are yours for ${price} once, no subscription.`,
-  prices: "See pricing",
+  desktop: "Try the desktop app",
 };
 
 const T = { de, en };
 
 const pad = "px-5 md:px-10";
 
-/** The browser versions of the Koja apps (/web and /en/web). */
+/**
+ * The browser versions of the Koja apps (/web and /en/web). All 14 apps are listed: the ones with a browser version open
+ * it, Koja Video, Koja Motion and Koja RAW (desktop only, see src/lib/web-apps.ts) lead to their page with the trial.
+ */
 export default async function WebView({ lang }: { lang: Lang }) {
   const t = T[lang];
   const cur = currencyFor(lang);
   const prices = await getPrices();
-  const apps = appsFor(lang, cur, prices).filter((a) => WEB_APPS.includes(a.slug));
+  const apps = appsFor(lang, cur, prices);
   return (
     <CurrencyProvider currency={cur}>
       <Navigation />
@@ -70,46 +57,38 @@ export default async function WebView({ lang }: { lang: Lang }) {
         <section className="rail">
           <SectionBar index="01" label={t.label} meta={t.meta} />
           <div className={`py-14 md:py-20 ${pad}`}>
-            <h1 className="display max-w-3xl text-[clamp(2rem,4.6vw,4rem)]">
-              {t.title}
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
-              {t.intro}
-            </p>
+            <h1 className="display max-w-3xl text-[clamp(2rem,4.6vw,4rem)]">{t.title}</h1>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{t.intro}</p>
 
-            <ul className="cells mt-12 grid-cols-1 border border-border sm:grid-cols-2 lg:grid-cols-5">
-              {apps.map((app) => (
-                <li key={app.slug}>
-                  <a href={href(lang, `/web/${app.slug}`)} className="group flex h-full flex-col gap-4 p-6 transition-colors hover:bg-[#f6f6f4]">
-                    <AppIcon slug={app.slug} name={app.name} size={56} lang={lang} />
-                    <span>
-                      <span className="display block text-xl">
-                        <AppName word={app.word} />
+            <ul className="cells mt-12 grid-cols-2 border border-border lg:grid-cols-7">
+              {apps.map((app) => {
+                const web = hasWebApp(app.slug);
+                return (
+                  <li key={app.slug}>
+                    <a
+                      href={href(lang, web ? `/web/${app.slug}` : `/software/${app.slug}`)}
+                      className="group flex h-full flex-col gap-4 p-5 transition-colors hover:bg-[#f6f6f4] md:p-6"
+                    >
+                      <AppIcon slug={app.slug} name={app.name} size={56} lang={lang} />
+                      <span>
+                        <span className="display block text-xl">
+                          <AppName word={app.word} />
+                        </span>
+                        <span className="mt-1 block text-sm text-muted">{app.kind}</span>
                       </span>
-                      <span className="mt-1 block text-sm text-muted">{app.kind}</span>
-                    </span>
-                    <span className="hud mt-auto flex items-center gap-1 text-foreground">
-                      {t.open} <ArrowUpRight size={14} aria-hidden className="transition-transform group-hover:translate-x-0.5" />
-                    </span>
-                  </a>
-                </li>
-              ))}
+                      <span className={`hud mt-auto flex items-center gap-1 ${web ? "text-foreground" : ""}`}>
+                        {web ? t.open : t.desktop}
+                        {web ? (
+                          <ArrowUpRight size={14} aria-hidden className="shrink-0 transition-transform group-hover:translate-x-0.5" />
+                        ) : (
+                          <Download size={13} aria-hidden className="shrink-0" />
+                        )}
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
-
-            <div className="mt-12 grid gap-6 md:grid-cols-3">
-              <p className="text-[15px] leading-relaxed text-muted">
-                <span className="text-foreground">{t.first}</span> {t.firstText}
-              </p>
-              <p className="text-[15px] leading-relaxed text-muted">
-                <span className="text-foreground">{t.desktop}</span> {t.desktopText}
-              </p>
-              <p className="text-[15px] leading-relaxed text-muted">
-                <span className="text-foreground">{t.all}</span> {t.allText(planText("lifetime", lang, cur, prices).label)}{" "}
-                <Link href={href(lang, "/#preise")} className="text-foreground underline underline-offset-4">
-                  {t.prices}
-                </Link>
-              </p>
-            </div>
           </div>
         </section>
       </main>

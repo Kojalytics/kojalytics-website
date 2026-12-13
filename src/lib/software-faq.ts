@@ -31,7 +31,7 @@ const german: FaqItem = {
 };
 
 const APP_LIST =
-  "Bildbearbeitung, Fotobibliothek mit RAW-Entwicklung, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, PDF und CAD";
+  "Bildbearbeitung, Fotobibliothek mit RAW-Entwicklung, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, E-Mail, PDF und CAD";
 
 export const SOFTWARE_FAQ: FaqItem[] = [
   {
@@ -49,7 +49,7 @@ export const SOFTWARE_FAQ: FaqItem[] = [
   replaces,
   {
     q: "Auf welchen Computern laufen die Apps?",
-    a: "Auf dem Mac und unter Windows: Die Koja-Apps gibt es für macOS (Apple-Chip und Intel) und für Windows 10 und 11 (64-Bit), nicht für iPad, iPhone oder Android. Zum Ausprobieren laufen 10 der Apps auch im Browser, ohne Installation. Ein Abo oder eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
+    a: "Auf dem Mac und unter Windows: Die Koja-Apps gibt es für macOS (Apple-Chip und Intel) und für Windows 10 und 11 (64-Bit), nicht für iPad, iPhone oder Android. Zum Ausprobieren laufen 11 der Apps auch im Browser, ohne Installation. Ein Abo oder eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
   },
   updates,
   account,
@@ -78,7 +78,7 @@ export const PARTNER_FAQ: FaqItem[] = [
   replaces,
   {
     q: "Auf welchen Computern laufen die Apps?",
-    a: "Auf dem Mac und unter Windows: Die Koja-Apps gibt es für macOS (Apple-Chip und Intel) und für Windows 10 und 11 (64-Bit), nicht für iPad, iPhone oder Android. Zum Ausprobieren laufen 10 der Apps auch im Browser, ohne Installation. Eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
+    a: "Auf dem Mac und unter Windows: Die Koja-Apps gibt es für macOS (Apple-Chip und Intel) und für Windows 10 und 11 (64-Bit), nicht für iPad, iPhone oder Android. Zum Ausprobieren laufen 11 der Apps auch im Browser, ohne Installation. Eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
   },
   updates,
   account,
@@ -90,11 +90,11 @@ export const PARTNER_FAQ: FaqItem[] = [
 const SOFTWARE_FAQ_EN: FaqItem[] = [
   {
     q: "What do I get for €19.99 a month?",
-    a: "All 14 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, PDF and CAD. All updates are included, and you can use the apps on up to 3 devices, Mac and Windows PCs mixed.",
+    a: "All 14 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, email, PDF and CAD. All updates are included, and you can use the apps on up to 3 devices, Mac and Windows PCs mixed.",
   },
   {
     q: "How does the free trial work?",
-    a: `Download the Kojalytics Launcher, click “Try free for ${TRIAL_DAYS} days” under Settings › License and install the apps you need. For ${TRIAL_DAYS} days you use all apps for free, without payment details and without an account. Then you choose €19.99 a month or €49 once. If you do nothing, the trial simply ends and you pay nothing. You can also try 10 of the apps right in your browser first, without installing anything.`,
+    a: `Download the Kojalytics Launcher, click “Try free for ${TRIAL_DAYS} days” under Settings › License and install the apps you need. For ${TRIAL_DAYS} days you use all apps for free, without payment details and without an account. Then you choose €19.99 a month or €49 once. If you do nothing, the trial simply ends and you pay nothing. You can also try 11 of the apps right in your browser first, without installing anything.`,
   },
   {
     q: "How do I cancel?",
@@ -106,7 +106,7 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   },
   {
     q: "Which computers do the apps run on?",
-    a: "On Mac and Windows: the Koja apps are available for macOS (Apple silicon and Intel) and for Windows 10 and 11 (64-bit), not for iPad, iPhone or Android. To try them, 10 of the apps also run in your browser, without installing. A subscription or license covers up to 3 devices, Mac and Windows PCs mixed.",
+    a: "On Mac and Windows: the Koja apps are available for macOS (Apple silicon and Intel) and for Windows 10 and 11 (64-bit), not for iPad, iPhone or Android. To try them, 11 of the apps also run in your browser, without installing. A subscription or license covers up to 3 devices, Mac and Windows PCs mixed.",
   },
   {
     q: "Are updates and new features included?",
@@ -129,3 +129,35 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
 /** The FAQ of the Koja Office pages in a language, with the prices in the visitor's currency. */
 export const softwareFaq = (lang: Lang, cur: Currency, prices: PriceSettings): FaqItem[] =>
   localizeAll(lang === "de" ? SOFTWARE_FAQ : SOFTWARE_FAQ_EN, lang, cur, prices);
+
+/**
+ * The one-time purchase and the order on this site (Stripe), for /fragen: the partner page's first two answers, and the
+ * order as the thank-you page, the license email and /nach-dem-kauf describe it.
+ */
+const PURCHASE_FAQ: FaqItem[] = [
+  PARTNER_FAQ[0],
+  { ...PARTNER_FAQ[1], q: "Ist der Einmalkauf ein Abo?" },
+  {
+    q: "Wie läuft die Bestellung ab?",
+    a: "Du bezahlst sicher über Stripe, mit Karte, PayPal oder Klarna. Direkt danach zeigt dir die Danke-Seite deinen Lizenzschlüssel, zusätzlich kommt er per E-Mail. Im Kojalytics Launcher fügst du ihn unter Einstellungen › Lizenz ein und klickst auf „Aktivieren“. [Alle Schritte im Überblick](/nach-dem-kauf)",
+  },
+];
+
+const PURCHASE_FAQ_EN: FaqItem[] = [
+  {
+    q: "What do I get for €49 once?",
+    a: "All 14 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, email, PDF and CAD. Updates arrive through the Kojalytics Launcher, and you use the apps on up to 3 devices, any mix of Mac and Windows PC.",
+  },
+  {
+    q: "Is the one-time purchase a subscription?",
+    a: "No. You pay €49 once. Nothing renews and there's nothing to cancel.",
+  },
+  {
+    q: "How does ordering work?",
+    a: "You pay securely through Stripe, by card, PayPal or Klarna. Right after that, the thank-you page shows your license key, and it also arrives by email. In the Kojalytics Launcher, paste it under Settings › License and click “Activate”. [All steps at a glance](/en/after-purchase)",
+  },
+];
+
+/** The questions about the one-time purchase and the order, with the prices in the visitor's currency. */
+export const purchaseFaq = (lang: Lang, cur: Currency, prices: PriceSettings): FaqItem[] =>
+  localizeAll(lang === "de" ? PURCHASE_FAQ : PURCHASE_FAQ_EN, lang, cur, prices);

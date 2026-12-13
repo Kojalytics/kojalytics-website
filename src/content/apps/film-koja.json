@@ -5,7 +5,8 @@
   "metaTitle": "Premiere-Pro-Alternative für Mac und Windows: Koja Video",
   "metaDescription": "Premiere-Pro-Alternative für Mac und Windows: Koja Video mit Timeline, Trimmen, Farbe und Ton. 3 Tage kostenlos testen, dann 19,99 € im Monat. Jetzt laden.",
   "h1": "Premiere-Pro-Alternative für Mac und Windows: schneiden, graden, mischen",
-  "lead": "Koja Video ist eine Premiere-Pro-Alternative für Mac und Windows, mit Quell- und Programmmonitor, Mehrspur-Timeline, Farbkorrektur und Audiomischer. Sequenzen aus Premiere Pro holst du per XML oder AAF herüber. Teste die App 3 Tage kostenlos mit eigenem Material.",
+  "hook": "Schneiden wie in Premiere. Ohne Creative Cloud.",
+  "lead": "Mehrspur-Timeline, Farbkorrektur und Audiomischer, Projekte aus Premiere per XML oder AAF. Premiere Pro kostet 25,99 € im Monat, Koja Office zahlst du einmal.",
   "highlights": [
     "Alle Trimm-Modi inkl. J/K/L",
     "Import per FCP XML, AAF, OTIO",
@@ -114,7 +115,7 @@
     "du ohne Konto und offline arbeiten willst"
   ],
   "notFor": [
-        "du auf Plugins wie VST3, Audio Units oder OpenFX oder auf Kamera-RAW angewiesen bist",
+    "du auf Plugins wie VST3, Audio Units oder OpenFX oder auf Kamera-RAW angewiesen bist",
     "du bestehende .prproj-Projekte direkt öffnen musst"
   ],
   "formats": [
