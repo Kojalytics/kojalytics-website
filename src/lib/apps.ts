@@ -51,6 +51,8 @@ export type AppContent = {
   /** The big headline of the app page: what it does like the familiar program, then why it costs less ("… Ohne Abo."). */
   hook: string;
   lead: string;
+  /** Optional note under the hero buttons on where the app stands today (Koja Mail until it is in the launcher). */
+  status?: string;
   highlights: string[];
   features: { title: string; text: string; screenshot?: string }[];
   screenshots: { file: string; alt: string; caption: string }[];
