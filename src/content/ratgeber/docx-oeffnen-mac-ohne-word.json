@@ -1,0 +1,386 @@
+{
+  "slug": "docx-oeffnen-mac-ohne-word",
+  "navTitle": "DOCX öffnen am Mac ohne Word",
+  "h1": "DOCX öffnen am Mac ohne Word: 5 Wege, die meisten kostenlos",
+  "metaTitle": "DOCX öffnen am Mac ohne Word: 5 kostenlose Wege",
+  "metaDescription": "DOCX öffnen am Mac ohne Word: mit Pages, TextEdit, Übersicht, LibreOffice oder Word im Web. Schritt für Schritt, mit Preisen und typischen Problemen.",
+  "primaryKeyword": "docx öffnen mac ohne word",
+  "updated": "2026-12-13",
+  "readingMinutes": 10,
+  "intro": [
+    "Eine DOCX-Datei öffnest du am Mac ohne Word am einfachsten mit Pages: Die App ist auf jedem neuen Mac vorinstalliert und kostenlos. Zieh die .docx-Datei auf das Pages-Symbol im Dock oder klicke sie bei gedrückter Control-Taste an und wähle „Öffnen mit“ > „Pages“. Du kannst das Dokument dann lesen, bearbeiten und wieder als Word-Datei exportieren. Willst du nur kurz hineinschauen, markierst du die Datei im Finder und drückst die Leertaste.",
+    "Hier findest du alle Wege Schritt für Schritt: Pages, TextEdit, die Übersicht im Finder, LibreOffice und Word im Browser. Dazu kommt, wann sich ein eigenes Programm lohnt, warum Layout und Umbrüche abweichen können und wie du Word-Dateien dauerhaft mit der App deiner Wahl öffnest."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "DOCX öffnen am Mac ohne Word: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welcher Weg passt, hängt davon ab, ob du die Datei nur lesen oder auch bearbeiten und zurückschicken willst."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Programm",
+            "Kosten",
+            "Bearbeiten?",
+            "Als .docx speichern?",
+            "Gut für"
+          ],
+          "rows": [
+            [
+              "Übersicht (Leertaste im Finder)",
+              "kostenlos, in macOS enthalten",
+              "nein",
+              "nein",
+              "schnell hineinschauen"
+            ],
+            [
+              "TextEdit",
+              "kostenlos, in macOS enthalten",
+              "ja",
+              "ja",
+              "einfache Texte ohne aufwendiges Layout"
+            ],
+            [
+              "Pages",
+              "kostenlos, auf neuen Macs vorinstalliert",
+              "ja",
+              "ja, per Export",
+              "die meisten Briefe, Lebensläufe und Berichte"
+            ],
+            [
+              "LibreOffice Writer",
+              "kostenlos, quelloffen",
+              "ja",
+              "ja",
+              "viele Funktionen, ohne Konto"
+            ],
+            [
+              "Word für das Web",
+              "kostenlos mit Microsoft-Konto",
+              "ja",
+              "ja",
+              "Word im Browser, nur online"
+            ],
+            [
+              "Koja Write",
+              "19,99 € im Monat für alle 13 Koja-Apps oder 49 € einmalig",
+              "ja",
+              "ja, direkt",
+              "regelmäßige Arbeit mit .docx, offline und ohne Konto"
+            ],
+            [
+              "Microsoft 365 Single",
+              "99 € im Jahr oder 10 € im Monat",
+              "ja",
+              "ja",
+              "das Original im Abo"
+            ],
+            [
+              "Office Home 2024",
+              "149 € einmalig für 1 PC oder Mac",
+              "ja",
+              "ja",
+              "Word ohne Abo"
+            ]
+          ],
+          "caption": "Preise inkl. MwSt., reguläre Preise ohne Aktionsrabatte, Stand: 13. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Für die meisten Fälle reicht Pages. Kommt die Datei mit komplizierter Formatierung oder vielen Kommentaren, lohnt der Blick auf die weiteren Wege weiter unten."
+        }
+      ]
+    },
+    {
+      "id": "uebersicht",
+      "h2": "Nur lesen: DOCX in der Übersicht ansehen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Übersicht (Quick Look) zeigt laut Apple für nahezu jeden Dateityp eine Vorschau, ohne dass du die Datei öffnen musst. Für einen kurzen Blick auf einen Anhang oder ein Dokument im Downloads-Ordner ist das der schnellste Weg."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Markiere die .docx-Datei im Finder, auf dem Schreibtisch oder als Anhang in einer E-Mail.",
+            "Drück die Leertaste. Das Fenster „Übersicht“ öffnet sich.",
+            "Zieh an den Ecken, um das Fenster zu vergrößern, oder wechsle in den Vollbildmodus.",
+            "Drück erneut die Leertaste, um die Vorschau zu schließen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bearbeiten kannst du den Text in der Übersicht nicht. Dafür nimmst du eine der folgenden Apps."
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "h2": "Mit Pages: Word-Dateien öffnen, bearbeiten und zurück als .docx",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pages ist Apples Textverarbeitung. Laut Apple öffnet Pages Dokumente aus Microsoft Word mit dem Suffix .doc oder .docx und kann sie als Pages-Dokument, Word-Dokument, PDF oder EPUB sichern. Pages ist auf jedem neuen Mac bereits installiert. Das Abo Apple Creator Studio schaltet in Pages nur zusätzliche Premium-Inhalte und Intelligence-Funktionen frei. Zum Öffnen und Bearbeiten von Word-Dateien brauchst du es nicht."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Zieh die .docx-Datei auf das Pages-Symbol im Dock oder im Ordner „Programme“. Ein Doppelklick öffnet laut Apple Word, falls Word installiert ist. Sonst klappt auch: bei gedrückter Control-Taste auf die Datei klicken und „Öffnen mit“ > „Pages“ wählen.",
+            "Fehlen Schriften, zeigt Pages oben im Dokument kurz einen Hinweis. Klick darauf oder wähle „Format“ > „Schrift“ > „Schriften ersetzen“, um einen Ersatz festzulegen.",
+            "Bearbeite das Dokument wie gewohnt.",
+            "Soll die Datei zurück an jemanden mit Word, wähle „Ablage“ > „Exportieren“ > „Word“.",
+            "Gib einen Namen ein, wähle den Speicherort und klicke auf „Exportieren“."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Der Export erzeugt eine eigene Word-Datei. Gib ihr einen neuen Namen, etwa mit „_bearbeitet“ am Ende. So verwechselst du die Fassungen nicht und behältst das Original, falls etwas schiefgeht."
+        },
+        {
+          "type": "p",
+          "text": "Auf älteren Macs: Die aktuelle Pages-Version setzt laut Apple macOS 26 oder neuer voraus. Ist Pages nicht installiert, lädst du es aus dem Mac App Store. Ohne das Creator-Studio-Abo nutzt du Pages laut Apple weiter, nur ohne die Intelligence-Funktionen des Abos."
+        }
+      ]
+    },
+    {
+      "id": "textedit",
+      "h2": "Mit TextEdit: der schnelle Weg für einfache Texte",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TextEdit ist auf jedem Mac vorhanden. Laut Apple öffnet und sichert die App Dokumente unter anderem im Format Microsoft Word und exportiert sie auch als PDF. TextEdit ist allerdings ein einfaches Schreibprogramm. Bei Dokumenten mit aufwendigem Layout, Kopf- und Fußzeilen oder vielen Tabellen kann die Darstellung deutlich vom Original abweichen."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne TextEdit, zum Beispiel über Spotlight (⌘ + Leertaste, dann „TextEdit“ tippen).",
+            "Wähle „Ablage“ > „Öffnen“, markiere die .docx-Datei und klicke auf „Öffnen“.",
+            "Zum Speichern als Word-Datei wähle „Ablage“ > „Sichern“ und im Einblendmenü „Dateiformat“ das Word-Format.",
+            "Brauchst du ein PDF, wähle „Ablage“ > „Als PDF exportieren“."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "TextEdit sichert Dokumente laut Apple automatisch, während du sie bearbeitest. Arbeite deshalb bei wichtigen Dateien mit einer Kopie."
+        }
+      ]
+    },
+    {
+      "id": "libreoffice-word-web",
+      "h2": "Kostenlose Programme: LibreOffice und Word für das Web",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "LibreOffice Writer"
+        },
+        {
+          "type": "p",
+          "text": "LibreOffice ist ein freies, quelloffenes Office-Paket. Laut LibreOffice-Hilfe laden und speichern die aktuellen Versionen das Word-Format .docx. Auf dem Mac braucht LibreOffice mindestens macOS 11 und läuft auf Macs mit Intel- und Apple-Chip. Ein Konto brauchst du nicht."
+        },
+        {
+          "type": "p",
+          "text": "Die LibreOffice-Hilfe nennt selbst, wo es bei Word-Dateien hakt: AutoFormen, aufgezeichnete Änderungen, Inhaltsverzeichnisse, Tabellen, Rahmen und mehrspaltige Layouts, Hyperlinks und Lesezeichen sowie WordArt. Je komplexer das Dokument, desto mehr Nacharbeit. Visual-Basic-Makros lädt LibreOffice zum Ansehen, führt sie aber nicht aus."
+        },
+        {
+          "type": "h3",
+          "text": "Word für das Web"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft bietet Word, Excel und PowerPoint kostenlos im Browser an. Du brauchst dafür ein Microsoft-Konto und dazu gibt es 5 GB Speicher in OneDrive. Dafür lädst du die .docx-Datei in OneDrive hoch und öffnest sie im Browser. Das funktioniert nur online, und dein Dokument liegt danach in der Cloud."
+        },
+        {
+          "type": "h3",
+          "text": "Google Docs"
+        },
+        {
+          "type": "p",
+          "text": "Auch Google Docs kann Word-Dateien laut Google bearbeiten, herunterladen und konvertieren, wenn du sie in Google Drive hochlädst. Makros und einige eingebettete Inhalte werden dabei nicht unterstützt. Du brauchst ein Google-Konto."
+        },
+        {
+          "type": "tip",
+          "text": "Bei Verträgen, Arztbriefen oder Bewerbungen mit Zeugnissen sind Pages, TextEdit oder LibreOffice die bessere Wahl als Online-Dienste: Die Datei bleibt auf deinem Mac."
+        }
+      ]
+    },
+    {
+      "id": "koja-write",
+      "h2": "Für regelmäßige Arbeit mit .docx: Koja Write",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bekommst du ständig Word-Dateien und musst sie überarbeitet zurückschicken, nervt der Umweg über Export und Import. [Koja Write](/software/word-koja) liest und schreibt .docx direkt, ohne Umweg über ein anderes Format. Die App läuft nativ auf Macs mit Apple-Chip und mit Intel, offline und ohne Konto."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Vertraute Bedienung:** Menüband mit Registerkarten, Formatvorlagen-Galerie, Navigationsbereich und Kürzel wie ⌘B, F4 oder F7.",
+            "**Überarbeiten wie in Word:** „Änderungen nachverfolgen“ mit Annehmen und Ablehnen, Kommentare am Rand, Dokumentvergleich.",
+            "**Weitere Formate:** .odt, .rtf, HTML, Markdown und reiner Text. Alte .doc-Dateien öffnest du und speicherst sie als .docx.",
+            "**PDF-Export:** mit markierbarem Text, Links und Lesezeichen."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "word-koja",
+          "text": "Word-Dateien direkt öffnen, mit Änderungsverfolgung überarbeiten und wieder als .docx speichern, offline und ohne Konto. Dafür ist Koja Write gemacht."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Auch Koja Write ist nicht Word. Layout und Umbrüche können abweichen, etwa weil es für die Schrift Aptos keinen maßgleichen Ersatz gibt. Diagramme aus Word kannst du ansehen, aber nicht bearbeiten, Makros in .docm-Dateien werden mitgespeichert, aber nicht ausgeführt, und .doc-Dateien speicherst du nicht wieder als .doc. Eine deutsche Rechtschreib- und Grammatikprüfung fehlt, ebenso gemeinsames Bearbeiten in Echtzeit. Teste wichtige Dateien deshalb zuerst mit einer Kopie."
+        },
+        {
+          "type": "p",
+          "text": "Koja Write gehört zu den 13 Koja-Apps für macOS und Windows. Du lädst sie kostenlos über den Kojalytics Launcher und testest alle Apps 3 Tage kostenlos. Danach zahlst du 19,99 € im Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 13 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/software#preise). Öffnest du nur ab und zu eine Word-Datei, reicht Pages völlig."
+        }
+      ]
+    },
+    {
+      "id": "standard-app",
+      "h2": "Word-Dateien dauerhaft mit einer anderen App öffnen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Öffnet ein Doppelklick die falsche App oder passiert gar nichts, legst du fest, womit .docx-Dateien künftig starten. So beschreibt es Apple im Mac-Benutzerhandbuch:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Markiere eine .docx-Datei im Finder und wähle „Ablage“ > „Informationen“. Alternativ: bei gedrückter Control-Taste klicken und „Informationen“ wählen.",
+            "Klapp im Informationsfenster den Bereich „Öffnen mit“ auf.",
+            "Wähle im Einblendmenü die gewünschte App, zum Beispiel Pages.",
+            "Klicke auf „Alle ändern“. Ab jetzt öffnen sich alle .docx-Dateien mit dieser App."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Willst du nur diese eine Datei anders öffnen, klick nicht auf „Alle ändern“. Nimm stattdessen „Ablage“ > „Öffnen mit“."
+        }
+      ]
+    },
+    {
+      "id": "probleme",
+      "h2": "Häufige Probleme beim Öffnen von DOCX-Dateien",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Problem",
+            "Ursache",
+            "Lösung"
+          ],
+          "rows": [
+            [
+              "Doppelklick öffnet nichts oder die falsche App",
+              "Für .docx ist keine oder eine unpassende Standard-App festgelegt.",
+              "Datei auf das Pages-Symbol ziehen oder die Standard-App wie oben beschrieben ändern."
+            ],
+            [
+              "Schrift sieht anders aus",
+              "Die im Dokument verwendete Schrift ist auf deinem Mac nicht installiert.",
+              "In Pages „Format“ > „Schrift“ > „Schriften ersetzen“ wählen oder die Schrift mit „Schriftsammlung“ installieren."
+            ],
+            [
+              "Seiten- und Zeilenumbrüche verschoben",
+              "Jedes Programm berechnet Layout und Umbrüche etwas anders.",
+              "Wichtige Dokumente vor dem Versenden prüfen und bei Bedarf zusätzlich als PDF schicken."
+            ],
+            [
+              "Datei ist ausgegraut und lässt sich nicht auswählen",
+              "Die App erkennt das Format nicht oder die Datei ist beschädigt.",
+              "Mit einer anderen App versuchen oder den Absender um eine neue Kopie bitten."
+            ],
+            [
+              "Datei ist passwortgeschützt",
+              "Der Absender hat die Datei verschlüsselt.",
+              "Passwort beim Absender erfragen."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Für gelegentliche Word-Dateien brauchst du am Mac kein Word. Pages öffnet, bearbeitet und exportiert .docx kostenlos, TextEdit und die Übersicht helfen bei einfachen Fällen. LibreOffice und Word für das Web sind weitere kostenlose Wege. Wer regelmäßig mit .docx arbeitet, kann Koja Write ausprobieren oder Word kaufen. Welche Lösungen es dafür ohne Abo gibt, zeigt der Ratgeber [Word-Alternative für Mac ohne Abo](/ratgeber/word-alternative-mac-ohne-abo)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie öffne ich eine DOCX-Datei am Mac ohne Word?",
+      "a": "Am einfachsten mit Pages: Zieh die Datei auf das Pages-Symbol im Dock oder klicke sie bei gedrückter Control-Taste an und wähle „Öffnen mit“ > „Pages“. Pages ist auf neuen Macs vorinstalliert und kostenlos. Zum reinen Lesen reicht es, die Datei im Finder zu markieren und die Leertaste zu drücken."
+    },
+    {
+      "q": "Ist Pages wirklich kostenlos?",
+      "a": "Ja. Pages ist auf jedem neuen Mac bereits installiert. Das Abo Apple Creator Studio schaltet nur zusätzliche Premium-Inhalte und Intelligence-Funktionen frei. Zum Öffnen, Bearbeiten und Exportieren von Word-Dateien brauchst du es nicht."
+    },
+    {
+      "q": "Wie speichere ich ein Dokument aus Pages wieder als Word-Datei?",
+      "a": "Wähle in Pages „Ablage“ > „Exportieren“ > „Word“, gib einen Namen ein, wähle den Speicherort und klicke auf „Exportieren“. Pages legt dabei eine neue .docx-Datei an. Änderungen an der exportierten Datei wirken sich laut Apple nicht auf das Original aus."
+    },
+    {
+      "q": "Kann TextEdit DOCX-Dateien öffnen?",
+      "a": "Ja. Laut Apple öffnet und sichert TextEdit Dokumente im Format Microsoft Word. Für einfache Texte reicht das. Bei Dokumenten mit aufwendigem Layout kann die Darstellung abweichen, dann ist Pages oder LibreOffice die bessere Wahl."
+    },
+    {
+      "q": "Warum sieht mein Word-Dokument am Mac anders aus?",
+      "a": "Meist fehlen Schriften, oder das Programm berechnet Layout und Umbrüche anders als Word. Ersetze fehlende Schriften in Pages über „Format“ > „Schrift“ > „Schriften ersetzen“ und prüfe wichtige Dokumente vor dem Versenden. Ganz gleich aussehen wie in Word wird eine Datei in keinem anderen Programm garantiert."
+    },
+    {
+      "q": "Kann ich Word am Mac ohne Abo bekommen?",
+      "a": "Ja. Office Home 2024 kostet einmalig 149 € für einen PC oder Mac und enthält Word, Excel, PowerPoint, Outlook und OneNote. Microsoft 365 Single kostet regulär 99 € im Jahr oder 10 € im Monat. Kostenlos gibt es Word im Browser mit einem Microsoft-Konto."
+    }
+  ],
+  "apps": [
+    "word-koja"
+  ],
+  "sources": [
+    {
+      "label": "Apple Pages-Handbuch: Dokument öffnen oder schließen",
+      "url": "https://support.apple.com/de-de/guide/pages/tancdeedb11c/mac"
+    },
+    {
+      "label": "Apple Pages-Handbuch: Als Word-, PDF-Datei oder in ein anderes Format konvertieren",
+      "url": "https://support.apple.com/de-de/guide/pages/tance1161f26/mac"
+    },
+    {
+      "label": "Apple Support: Apple Creator Studio",
+      "url": "https://support.apple.com/de-de/125029"
+    },
+    {
+      "label": "Apple TextEdit-Handbuch: Dokumente erstellen, öffnen und konvertieren",
+      "url": "https://support.apple.com/de-de/guide/textedit/txtee6663a0e/mac"
+    },
+    {
+      "label": "Apple Mac-Benutzerhandbuch: Dateien mit der Übersicht anzeigen",
+      "url": "https://support.apple.com/de-de/guide/mac-help/mh14119/mac"
+    },
+    {
+      "label": "Apple Mac-Benutzerhandbuch: App zum Öffnen eines Dokuments auswählen",
+      "url": "https://support.apple.com/de-de/guide/mac-help/mh35597/mac"
+    },
+    {
+      "label": "LibreOffice-Hilfe: Konvertierung von Microsoft Office-Dokumenten",
+      "url": "https://help.libreoffice.org/latest/de/text/shared/guide/ms_import_export_limitations.html"
+    },
+    {
+      "label": "LibreOffice: Systemanforderungen",
+      "url": "https://de.libreoffice.org/get-help/system-requirements/"
+    },
+    {
+      "label": "Microsoft: Microsoft 365 kostenlos im Web",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web"
+    },
+    {
+      "label": "Microsoft: Alle Microsoft 365-Pläne und Preise vergleichen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+      "label": "Google Docs-Hilfe: Mit Office-Dateien arbeiten",
+      "url": "https://support.google.com/docs/answer/6055139?hl=de"
+    }
+  ]
+}
