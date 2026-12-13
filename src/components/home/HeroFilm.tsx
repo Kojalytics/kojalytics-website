@@ -15,6 +15,8 @@ import { useEffect, useRef } from "react";
  * The app pages use it for their films (public/app-films/<slug>*: the open laptop doing one task in the app, ~10 s):
  * `base` is the path of the files without ending, `loopAt` where the film continues after its end (the home film from
  * the launcher at frame 104, so the laptop opens only once; the app films from the start), `width`/`height` its size.
+ * Films that start over from the beginning (loopAt 0, the app films) use the browser's own endless loop (`loop`), which
+ * restarts without a gap in every browser, Safari and iPhones included; only the home film jumps back by script.
  */
 export default function HeroFilm({
   label,
@@ -53,7 +55,7 @@ export default function HeroFilm({
       v.play().catch(() => {});
     };
     v.addEventListener("playing", shown, { once: true });
-    v.addEventListener("ended", loop);
+    if (loopAt > 0) v.addEventListener("ended", loop);
     const idle = "requestIdleCallback" in window;
     let id = 0;
     const later = () => {
@@ -96,7 +98,7 @@ export default function HeroFilm({
         <source media="(max-width: 767px)" srcSet={`${base}-poster-sm.webp`} />
         <img ref={poster} src={`${base}-poster.webp`} alt="" width={width} height={height} fetchPriority={priority ? "high" : undefined} />
       </picture>
-      <video ref={video} width={width} height={height} muted playsInline preload="none" aria-hidden />
+      <video ref={video} width={width} height={height} muted playsInline loop={loopAt === 0} preload="none" aria-hidden />
     </div>
   );
 }
