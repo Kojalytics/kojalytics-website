@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Facebook, Instagram, Youtube } from "lucide-react";
 import { appsFor } from "@/lib/apps";
-import { ARTICLES } from "@/lib/ratgeber";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
 import LanguageSwitch from "@/components/LanguageSwitch";
 import SectionBar from "@/components/instrument/SectionBar";
@@ -33,6 +32,8 @@ const T = {
       { href: "/web", label: "Im Browser testen" },
       { href: "/preise", label: "Preise" },
       { href: "/warum-koja", label: "Warum Koja Office" },
+      // The guides are German only: one link to their overview page, not every article (the list keeps growing)
+      { href: "/ratgeber", label: "Ratgeber" },
       { href: "/fragen", label: "Häufige Fragen" },
       { href: "/kontakt", label: "Kontakt" },
     ],
@@ -47,7 +48,6 @@ const T = {
     by: "von Kojalytics aus Hamburg",
     tagline: "Koja Office: 14 Apps für Mac und Windows. Einmal zahlen, kein Abo, läuft offline.",
     apps: "Koja-Apps für Mac und Windows",
-    guides: "Ratgeber",
     helpTitle: "Hilfe & Recht",
     note: "Koja Office ist ein Angebot von Kojalytics. Genannte Produktnamen anderer Unternehmen sind Marken ihrer Inhaber.",
     language: "Sprache",
@@ -73,7 +73,6 @@ const T = {
     by: "by Kojalytics, Hamburg, Germany",
     tagline: "Koja Office: 14 apps for Mac and Windows. Pay once, no subscription, works offline.",
     apps: "Koja apps for Mac and Windows",
-    guides: "",
     helpTitle: "Help & legal",
     note: "Koja Office is offered by Kojalytics. Product names of other companies are trademarks of their owners.",
     language: "Language",
@@ -91,8 +90,6 @@ const linkCls = "text-sm text-muted transition-colors hover:text-foreground";
  */
 export default function Footer({ legalOnly = false, offer = true, lang = "de" }: { legalOnly?: boolean; offer?: boolean; lang?: Lang }) {
   const t = T[lang];
-  // The guides are German only, so English pages have no guides column and a wider apps column.
-  const guides = lang === "de";
   return (
     <>
       {offer && !legalOnly && <OfferBand lang={lang} />}
@@ -129,9 +126,9 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
 
             {!legalOnly && (
               <>
-                <div className={`col-span-2 p-6 md:p-8 ${guides ? "md:col-span-4" : "md:col-span-7"}`}>
+                <div className="col-span-2 p-6 md:col-span-7 md:p-8">
                   <p className="hud mb-5">{t.apps}</p>
-                  <ul className={`grid grid-cols-2 gap-x-8 gap-y-2.5 ${guides ? "" : "lg:grid-cols-3"}`}>
+                  <ul className="grid grid-cols-2 gap-x-8 gap-y-2.5 lg:grid-cols-3">
                     {appsFor(lang).map((app) => (
                       <li key={app.slug}>
                         <Link href={href(lang, `/software/${app.slug}`)} prefetch={false} className={linkCls}>
@@ -143,20 +140,6 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
                   </ul>
                 </div>
 
-                {guides && (
-                <div className="col-span-2 p-6 md:col-span-3 md:p-8">
-                  <p className="hud mb-5">{t.guides}</p>
-                  <ul className="space-y-2.5">
-                    {ARTICLES.map((a) => (
-                      <li key={a.slug}>
-                        <Link href={`/ratgeber/${a.slug}`} prefetch={false} className={linkCls}>
-                          {a.navTitle}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                )}
               </>
             )}
 
