@@ -1,4 +1,5 @@
 // Order of the Ratgeber articles. Each entry is one JSON file in this folder.
+import afterEffectsAlternativeMac from "./after-effects-alternative-mac.json";
 import docxOeffnenMac from "./docx-oeffnen-mac-ohne-word.json";
 import acrobatProAlternative from "./acrobat-pro-alternative-ohne-abo.json";
 import microsoft365Kuendigen from "./microsoft-365-kuendigen.json";
@@ -22,6 +23,7 @@ import pdfZusammenfuegen from "./pdf-zusammenfuegen-mac.json";
 import lightroomAlternative from "./lightroom-alternative-ohne-abo.json";
 
 export const ARTICLE_FILES: unknown[] = [
+  afterEffectsAlternativeMac,
   docxOeffnenMac,
   acrobatProAlternative,
   microsoft365Kuendigen,
