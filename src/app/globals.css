@@ -1314,6 +1314,8 @@ html:not([data-offer-over]) .offer-over {
   line-height: 1.04;
   letter-spacing: -0.03em;
   margin-top: 22px;
+  /* lines of about the same length, so no word is left alone on the last line ("No / catch.") */
+  text-wrap: balance;
 }
 .hh-two,
 .hh-two .text-highlight {

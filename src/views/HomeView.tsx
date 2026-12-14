@@ -51,9 +51,7 @@ const de = {
   heroTry: "Kostenlos im Browser testen",
   heroKey: ["Lizenzschlüssel sofort per E-Mail", "Schlüssel sofort per E-Mail, installieren später am Mac oder PC"],
   heroWithdraw: "14 Tage Widerrufsrecht",
-  heroPay: "Bezahlen mit",
-  heroPayWith: ["Karte", "PayPal", "Klarna"],
-  heroChecks: [["Updates inklusive", "Updates inklusive"], ["Ohne Konto, läuft offline", "Ohne Konto, offline"], ["Öffnet .docx, .xlsx, .pptx, .psd", "Öffnet .docx und .psd"], ["Bis zu 3 Geräte, Mac und PC", "3 Geräte, Mac und PC"]],
+  heroChecks: [["Updates inklusive", "Updates inklusive"], ["Ohne Konto, läuft offline", "Ohne Konto, offline"], ["Bis zu 3 Geräte, Mac und PC", "3 Geräte, Mac und PC"]],
   heroMaker: "Kojalytics, Firma in Hamburg",
   heroSupport: "Persönlicher Support per E-Mail und Telefon",
   heroFoot: "¹ Preise laut Hersteller-Websites, Stand November 2026, ohne Aktionsrabatte. Die Koja-Apps bieten nicht jede Funktion der genannten Programme.",
@@ -123,9 +121,7 @@ const en: typeof de = {
   heroTry: "Try it free in your browser",
   heroKey: ["License key by email right away", "Key by email right away, install later on your Mac or PC"],
   heroWithdraw: "14-day right of withdrawal",
-  heroPay: "Pay with",
-  heroPayWith: ["Card", "PayPal", "Klarna"],
-  heroChecks: [["Updates included", "Updates included"], ["No account, works offline", "No account, offline"], ["Opens .docx, .xlsx, .pptx, .psd", "Opens .docx and .psd"], ["Up to 3 devices, Mac and PC", "3 devices, Mac and PC"]],
+  heroChecks: [["Updates included", "Updates included"], ["No account, works offline", "No account, offline"], ["Up to 3 devices, Mac and PC", "3 devices, Mac and PC"]],
   heroMaker: "Kojalytics, a company in Hamburg",
   heroSupport: "Personal support by email and phone",
   heroFoot: "¹ Prices from the manufacturers' websites, November 2026, without promotional discounts. The Koja apps don't offer every feature of the programs named.",
@@ -312,12 +308,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     <ShieldCheck size={15} strokeWidth={2.2} aria-hidden />
                     {t.heroWithdraw}
                   </span>
-                </p>
-                <p className="hh-pay">
-                  {t.heroPay}
-                  {t.heroPayWith.map((m) => (
-                    <i key={m}>{m}</i>
-                  ))}
                 </p>
                 <ul className="hh-checks">
                   {t.heroChecks.map(([long, short]) => (

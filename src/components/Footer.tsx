@@ -144,7 +144,7 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
                 </div>
 
                 {guides && (
-                <div className="p-6 md:col-span-3 md:p-8">
+                <div className="col-span-2 p-6 md:col-span-3 md:p-8">
                   <p className="hud mb-5">{t.guides}</p>
                   <ul className="space-y-2.5">
                     {ARTICLES.map((a) => (
@@ -160,11 +160,14 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
               </>
             )}
 
-            <div className={`p-6 md:p-8 ${legalOnly ? "md:col-span-9" : "md:col-span-2"}`}>
+            {/* On phones the full width, the two lists side by side; from md on one narrow column, one list under the other */}
+            <div
+              className={`col-span-2 grid grid-cols-2 gap-x-6 p-6 md:block md:p-8 ${legalOnly ? "md:col-span-9" : "md:col-span-2"}`}
+            >
               {!legalOnly && (
-                <>
+                <div>
                   <p className="hud mb-5">Koja Office</p>
-                  <ul className="mb-9 space-y-2.5">
+                  <ul className="space-y-2.5 md:mb-9">
                     {t.office.map((l) => (
                       <li key={l.href}>
                         <Link href={href(lang, l.href)} className={linkCls}>
@@ -173,8 +176,9 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
                       </li>
                     ))}
                   </ul>
-                </>
+                </div>
               )}
+              <div>
               <p className="hud mb-5">{t.helpTitle}</p>
               <ul className="space-y-2.5">
                 {t.help.map((l) => (
@@ -188,6 +192,7 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
                   <CookieSettingsButton />
                 </li>
               </ul>
+              </div>
             </div>
           </div>
 
