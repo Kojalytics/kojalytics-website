@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-const PROVIDER = "Farzad Khojazada, Kojalytics, Am Diggen 40i, 21077 Hamburg, Deutschland, E-Mail: support@kojalytics.com";
+const PROVIDER = "Kojalytics, Am Diggen 40i, 21077 Hamburg, Deutschland, E-Mail: support@kojalytics.com";
 
 const pad = "px-5 md:px-10";
 
@@ -51,7 +51,7 @@ export default async function TermsPage() {
                 kojalytics.com abschließt. Dein Vertragspartner ist:
               </P>
               <P>
-                Farzad Khojazada, Kojalytics (Einzelunternehmen)
+                Kojalytics (Einzelunternehmen)
                 <br />
                 Am Diggen 40i, 21077 Hamburg, Deutschland
                 <br />

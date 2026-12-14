@@ -29,7 +29,7 @@ const de: PrivacyContent = {
   sections: [
     {
       title: '1. Verantwortlicher',
-      content: `<p>Kojalytics<br/>Farzad Khojazada, Einzelunternehmen<br/>Am Diggen 40i, 21077 Hamburg, Deutschland<br/>E-Mail: <a href="mailto:${commonContact}">${commonContact}</a><br/>Website: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
+      content: `<p>Kojalytics (Einzelunternehmen)<br/>Am Diggen 40i, 21077 Hamburg, Deutschland<br/>E-Mail: <a href="mailto:${commonContact}">${commonContact}</a><br/>Website: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
     },
     {
       title: '2. Welche Daten werden verarbeitet?',
@@ -139,7 +139,7 @@ const en: PrivacyContent = {
   sections: [
     {
       title: '1. Data Controller',
-      content: `<p>Kojalytics<br/>Farzad Khojazada, sole proprietorship<br/>Am Diggen 40i, 21077 Hamburg, Germany<br/>Email: <a href="mailto:${commonContact}">${commonContact}</a><br/>Website: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
+      content: `<p>Kojalytics (sole proprietorship)<br/>Am Diggen 40i, 21077 Hamburg, Germany<br/>Email: <a href="mailto:${commonContact}">${commonContact}</a><br/>Website: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
     },
     {
       title: '2. What Data Is Processed?',
@@ -249,7 +249,7 @@ const fr: PrivacyContent = {
   sections: [
     {
       title: '1. Responsable du traitement',
-      content: `<p>Kojalytics<br/>Farzad Khojazada, entreprise individuelle<br/>Am Diggen 40i, 21077 Hambourg, Allemagne<br/>E-mail : <a href="mailto:${commonContact}">${commonContact}</a><br/>Site web : <a href="https://kojalytics.com">kojalytics.com</a></p>`,
+      content: `<p>Kojalytics (entreprise individuelle)<br/>Am Diggen 40i, 21077 Hambourg, Allemagne<br/>E-mail : <a href="mailto:${commonContact}">${commonContact}</a><br/>Site web : <a href="https://kojalytics.com">kojalytics.com</a></p>`,
     },
     {
       title: '2. Quelles données sont traitées ?',
@@ -359,7 +359,7 @@ const es: PrivacyContent = {
   sections: [
     {
       title: '1. Responsable del tratamiento',
-      content: `<p>Kojalytics<br/>Farzad Khojazada, empresa individual<br/>Am Diggen 40i, 21077 Hamburgo, Alemania<br/>Correo electrónico: <a href="mailto:${commonContact}">${commonContact}</a><br/>Sitio web: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
+      content: `<p>Kojalytics (empresa individual)<br/>Am Diggen 40i, 21077 Hamburgo, Alemania<br/>Correo electrónico: <a href="mailto:${commonContact}">${commonContact}</a><br/>Sitio web: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
     },
     {
       title: '2. ¿Qué datos se procesan?',
@@ -469,7 +469,7 @@ const it: PrivacyContent = {
   sections: [
     {
       title: '1. Titolare del trattamento',
-      content: `<p>Kojalytics<br/>Farzad Khojazada, impresa individuale<br/>Am Diggen 40i, 21077 Amburgo, Germania<br/>E-mail: <a href="mailto:${commonContact}">${commonContact}</a><br/>Sito web: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
+      content: `<p>Kojalytics (impresa individuale)<br/>Am Diggen 40i, 21077 Amburgo, Germania<br/>E-mail: <a href="mailto:${commonContact}">${commonContact}</a><br/>Sito web: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
     },
     {
       title: '2. Quali dati vengono trattati?',
@@ -579,7 +579,7 @@ const nl: PrivacyContent = {
   sections: [
     {
       title: '1. Verwerkingsverantwoordelijke',
-      content: `<p>Kojalytics<br/>Farzad Khojazada, eenmanszaak<br/>Am Diggen 40i, 21077 Hamburg, Duitsland<br/>E-mail: <a href="mailto:${commonContact}">${commonContact}</a><br/>Website: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
+      content: `<p>Kojalytics (eenmanszaak)<br/>Am Diggen 40i, 21077 Hamburg, Duitsland<br/>E-mail: <a href="mailto:${commonContact}">${commonContact}</a><br/>Website: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
     },
     {
       title: '2. Welke gegevens worden verwerkt?',
@@ -689,7 +689,7 @@ const sv: PrivacyContent = {
   sections: [
     {
       title: '1. Personuppgiftsansvarig',
-      content: `<p>Kojalytics<br/>Farzad Khojazada, enskild firma<br/>Am Diggen 40i, 21077 Hamburg, Tyskland<br/>E-post: <a href="mailto:${commonContact}">${commonContact}</a><br/>Webbplats: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
+      content: `<p>Kojalytics (enskild firma)<br/>Am Diggen 40i, 21077 Hamburg, Tyskland<br/>E-post: <a href="mailto:${commonContact}">${commonContact}</a><br/>Webbplats: <a href="https://kojalytics.com">kojalytics.com</a></p>`,
     },
     {
       title: '2. Vilka data behandlas?',

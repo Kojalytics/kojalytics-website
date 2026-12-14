@@ -60,7 +60,7 @@ const day = (d: Date, lang: Lang = 'de') =>
     ? d.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric' })
     : d.toLocaleDateString('en-GB', { timeZone: 'Europe/Berlin', day: 'numeric', month: 'long', year: 'numeric' });
 
-/** "FARZAD KHOJAZADA" (as typed on a card) → "Farzad". */
+/** "MAX MUSTERMANN" (as typed on a card) → "Max". */
 function firstName(name?: string | null) {
   const first = name?.trim().split(/\s+/)[0];
   if (!first) return null;
@@ -150,7 +150,7 @@ const de = {
   questions: `${B('Fragen?')} Antworte einfach auf diese E-Mail oder schreib an ${link('mailto:support@kojalytics.com', 'support@kojalytics.com')}. Wir helfen dir persönlich weiter.`,
   legal: (sub: boolean) =>
     `Es gelten unsere ${link(`${SITE}/agb`, 'AGB mit Widerrufsbelehrung')}. ${link(`${SITE}/widerrufen`, 'Widerruf erklären')}${sub ? ` &middot; ${link(`${SITE}/kuendigen`, 'Abo kündigen')}` : ''}. Bitte bewahre diese E-Mail gut auf.`,
-  address: 'Kojalytics &middot; Farzad Khojazada &middot; Am Diggen 40i &middot; 21077 Hamburg',
+  address: 'Kojalytics &middot; Am Diggen 40i &middot; 21077 Hamburg',
   text: {
     key: (key: string) => `Dein Kojalytics-Lizenzschlüssel: ${key}`,
     start: 'So startest du:',
@@ -171,7 +171,7 @@ const de = {
     terms: `Es gelten unsere AGB mit Widerrufsbelehrung: ${SITE}/agb`,
     withdraw: `Widerruf erklären: ${SITE}/widerrufen`,
     cancel: `Abo kündigen: ${SITE}/kuendigen`,
-    provider: 'Anbieter: Kojalytics, Farzad Khojazada, Am Diggen 40i, 21077 Hamburg, support@kojalytics.com',
+    provider: 'Anbieter: Kojalytics, Am Diggen 40i, 21077 Hamburg, support@kojalytics.com',
     keep: 'Bitte bewahre diese E-Mail gut auf.',
     questions: 'Fragen? Antworte einfach auf diese E-Mail.',
   },
@@ -227,7 +227,7 @@ const en: typeof de = {
   questions: `${B('Questions?')} Just reply to this email or write to ${link('mailto:support@kojalytics.com', 'support@kojalytics.com')}. We'll help you personally.`,
   legal: (sub: boolean) =>
     `Our ${link(`${SITE}${href('en', '/agb')}`, 'terms and conditions with the withdrawal policy')} apply. ${link(`${SITE}${href('en', '/widerrufen')}`, 'Withdraw from your purchase')}${sub ? ` &middot; ${link(`${SITE}${href('en', '/kuendigen')}`, 'Cancel your subscription')}` : ''}. Please keep this email.`,
-  address: 'Kojalytics &middot; Farzad Khojazada &middot; Am Diggen 40i &middot; 21077 Hamburg &middot; Germany',
+  address: 'Kojalytics &middot; Am Diggen 40i &middot; 21077 Hamburg &middot; Germany',
   text: {
     key: (key: string) => `Your Kojalytics license key: ${key}`,
     start: 'How to get started:',
@@ -248,7 +248,7 @@ const en: typeof de = {
     terms: `Our terms and conditions with the withdrawal policy apply: ${SITE}${href('en', '/agb')}`,
     withdraw: `Withdraw from your purchase: ${SITE}${href('en', '/widerrufen')}`,
     cancel: `Cancel your subscription: ${SITE}${href('en', '/kuendigen')}`,
-    provider: 'Provider: Kojalytics, Farzad Khojazada, Am Diggen 40i, 21077 Hamburg, Germany, support@kojalytics.com',
+    provider: 'Provider: Kojalytics, Am Diggen 40i, 21077 Hamburg, Germany, support@kojalytics.com',
     keep: 'Please keep this email.',
     questions: 'Questions? Just reply to this email.',
   },
