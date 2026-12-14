@@ -1,0 +1,247 @@
+{
+  "slug": "after-effects-alternative-mac",
+  "navTitle": "After-Effects-Alternative für Mac",
+  "h1": "After-Effects-Alternative für Mac: 4 Programme ohne Adobe-Abo im Vergleich",
+  "metaTitle": "After-Effects-Alternative für Mac: 4 Optionen ohne Abo",
+  "metaDescription": "After-Effects-Alternative für Mac: Apple Motion, DaVinci Resolve mit Fusion, Blender und Koja Motion im Vergleich, mit Preisen, Stärken und ehrlichen Grenzen.",
+  "primaryKeyword": "after effects alternative mac",
+  "updated": "2026-12-14",
+  "readingMinutes": 9,
+  "intro": [
+    "Eine After-Effects-Alternative für den Mac gibt es kostenlos und zum Kaufen: DaVinci Resolve mit dem Fusion-Modul und Blender kosten nichts, Apple Motion kaufst du im Mac App Store für 59,99 € einmalig, und Koja Motion bekommst du mit allen 14 Koja-Apps für 49 € einmalig oder 19,99 € im Monat. After Effects selbst gibt es laut Adobe nur im Abo, als Einzel-App für 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Eine unbefristete Lizenz kannst du nicht kaufen.",
+    "In diesem Ratgeber vergleichen wir die vier Programme nach Preis, Arbeitsweise und Grenzen, Stand 14. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du den Umstieg prüfst, bevor du dein Adobe-Abo kündigst."
+  ],
+  "sections": [
+    {
+      "id": "kurze-antwort",
+      "h2": "After-Effects-Alternative für den Mac: die kurze Antwort",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welche Alternative passt, hängt vor allem davon ab, wie du arbeiten willst. After Effects arbeitet mit Ebenen in einer Zeitleiste, die du mit Keyframes animierst. Nicht jedes Programm folgt diesem Prinzip."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Du schneidest in Final Cut Pro:** Apple Motion ist eng mit Final Cut Pro verbunden und kostet einmalig 59,99 €.",
+            "**Du willst nichts bezahlen:** DaVinci Resolve enthält mit Fusion ein Modul für visuelle Effekte und Motion Graphics, Blender ist ein freies 3D-Programm mit Animation.",
+            "**Du willst die Bedienung von After Effects:** Koja Motion arbeitet mit Kompositionen, Ebenen, Keyframes, Graph Editor und Expressions nach demselben Prinzip, für Mac und Windows.",
+            "**Du musst laufende .aep-Projekte weiterbearbeiten:** Dann bleibst du bei After Effects. Koja Motion öffnet keine .aep-Dateien, und auch Apple, Blackmagic Design und Blender nennen auf ihren Produktseiten keinen Import von After-Effects-Projekten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vergleich",
+      "h2": "Alle Alternativen im Vergleich",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Tabelle zeigt die Programme, die du am Mac ohne Adobe-Abo nutzen kannst, mit After Effects als Vergleich."
+        },
+        {
+          "type": "table",
+          "head": ["Programm", "Preis", "Plattformen", "Arbeitsweise", "Haken"],
+          "rows": [
+            ["Adobe After Effects", "25,99 € im Monat (Jahres-Abo, monatliche Zahlung)", "macOS, Windows", "Ebenen und Zeitleiste mit Keyframes", "nur im Abo erhältlich"],
+            ["Apple Motion", "59,99 € einmalig", "nur macOS (ab 26.6)", "Ebenen, Verhalten und Keyframes", "kein Windows, eng auf Final Cut Pro abgestimmt"],
+            ["DaVinci Resolve (Fusion)", "kostenlos, Studio 305 € einmalig", "macOS, Windows, Linux", "Nodes statt Ebenenstapel", "andere Denkweise, Einarbeitung nötig"],
+            ["Blender", "kostenlos, quelloffen", "macOS (Apple-Chip, ab macOS 13), Windows, Linux", "3D-Programm mit Animation", "kein klassisches Motion-Graphics-Programm"],
+            ["Koja Motion", "49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps", "macOS, Windows", "Kompositionen, Ebenen, Keyframes, Graph Editor", "keine .aep-Projekte, keine After-Effects-Plug-ins"]
+          ],
+          "caption": "Preise laut Hersteller inkl. MwSt., reguläre Preise ohne Aktionsrabatte, Stand: 14. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Rechne mit einem neuen Aufbau deiner Projekte, egal welches Programm du wählst. Videos und Bilder importierst du dagegen in allen vier Programmen."
+        }
+      ]
+    },
+    {
+      "id": "after-effects-kosten",
+      "h2": "Was After Effects im Abo kostet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Adobe bietet After Effects als Einzelprodukt-Abo oder als Teil von Creative Cloud Pro an. Die Einzel-App kostet 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung, dazu gehören Adobe Express Premium und 100 GB Cloud-Speicher. Creative Cloud Pro mit mehr als 20 Programmen kostet regulär 77,99 € im Monat."
+        },
+        {
+          "type": "p",
+          "text": "Über ein Jahr gerechnet zahlst du für die Einzel-App 311,88 €, über drei Jahre 935,64 €. Die Testversion läuft laut Adobe 7 Tage und wird danach automatisch in ein kostenpflichtiges Abo umgewandelt, wenn du nicht vorher kündigst. Auch das Jahres-Abo verlängert sich laut Adobes Abo-Bedingungen automatisch. Worauf du beim Kündigen achten solltest, erklärt der Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+        }
+      ]
+    },
+    {
+      "id": "apple-motion",
+      "h2": "Apple Motion: die naheliegende Wahl für Final Cut Pro",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Motion ist Apples Programm für animierte Grafiken. Laut Mac App Store erstellst du damit 2D- und 3D-Titel, Übergänge und Effekte in Echtzeit. Es kostet 59,99 € einmalig und setzt macOS 26.6 oder neuer voraus."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Verhalten statt nur Keyframes:** Apple nennt mehr als 230 Verhalten für Animationen ohne Keyframes, etwa für Bewegung oder Text.",
+            "**3D:** Kameras, Lichter mit Schatten und 3D-Titel mit über 90 Materialien wie Metall, Holz und Stein.",
+            "**Partikel und Masken:** eigene Partikelemitter oder 200 Voreinstellungen, dazu eine KI-gestützte magnetische Maske und Tracking.",
+            "**Final Cut Pro:** Titel, Effekte, Übergänge und Generatoren sicherst du in Motion und nutzt sie direkt in Final Cut Pro, mit eigenen Reglern als Vorlage."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Motion gibt es nur für den Mac. Arbeitest du auch an einem Windows-PC oder gibst Projekte an Leute mit Windows weiter, passt eines der anderen Programme besser."
+        }
+      ]
+    },
+    {
+      "id": "kostenlos",
+      "h2": "Kostenlos: DaVinci Resolve mit Fusion und Blender",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "DaVinci Resolve: Fusion für Effekte und Motion Graphics"
+        },
+        {
+          "type": "p",
+          "text": "DaVinci Resolve von Blackmagic Design vereint laut Hersteller Schnitt, Farbkorrektur, visuelle Effekte, Motion Graphics und Audio in einer Anwendung, für Mac, Windows und Linux. Effekte und Animationen entstehen im Fusion-Modul. Fusion arbeitet mit Nodes: Statt Ebenen übereinander zu stapeln, verbindest du Bausteine wie Bild, Maske, Filter und Zusammenführung zu einem Ablauf. Blackmagic nennt mehr als 200 Werkzeuge für 2D- und 3D-Grafiken, dazu Tracking, Masken und eine 3D-Umgebung in Echtzeit."
+        },
+        {
+          "type": "p",
+          "text": "Die kostenlose Version verarbeitet laut Hersteller 8-Bit-Video mit bis zu 60 fps in Auflösungen bis Ultra HD. Die Kaufversion DaVinci Resolve Studio kostet 305 € einmalig und bringt unter anderem die DaVinci Neural Engine für KI-Funktionen, mehr Resolve-FX-Filter und erweiterte HDR-Farbkorrektur mit. Wer von After Effects kommt, muss sich an die Node-Arbeitsweise erst gewöhnen."
+        },
+        {
+          "type": "h3",
+          "text": "Blender: freies 3D-Programm mit Animation"
+        },
+        {
+          "type": "p",
+          "text": "Blender ist frei und quelloffen, die aktuelle Version 5.3.1 ist am 8. Dezember 2026 erschienen. Am Mac läuft sie auf Macs mit Apple-Chip ab macOS 13 (Ventura), dazu gibt es Versionen für Windows und Linux. Blender ist in erster Linie ein 3D-Programm für Modellierung und Animation, mit Grease Pencil zeichnest und animierst du auch in 2D."
+        },
+        {
+          "type": "p",
+          "text": "Für 3D-Logos, Produktanimationen oder animierte Szenen ist Blender stark. Für schnelle Bauchbinden, Titel und Grafiken über einem Video ist der Weg dagegen länger als in einem Programm mit Ebenen und Zeitleiste."
+        }
+      ]
+    },
+    {
+      "id": "koja-motion",
+      "h2": "Koja Motion: aufgebaut wie After Effects, für Mac und Windows",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Koja Motion](/software/effect-koja) folgt dem Aufbau, den du aus After Effects kennst: Projekt, Komposition, Zeitleiste, Effekteinstellungen, Graph Editor und Renderliste. Die App läuft auf macOS und Windows, offline und ohne Konto."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Keyframes und Timing:** linear, Bezier, Auto-Bezier oder Hold, Easy Ease per F9, Graph Editor mit Wert- und Geschwindigkeitskurven, Zeitverzerrung und Marker.",
+            "**Mehr als 250 Effekte:** von Unschärfe, Farbkorrektur und Keying bis zu Partikeln und Übergängen, dazu 9 Ebenenstile.",
+            "**Ebenen wie gewohnt:** Formen, Text mit Textanimatoren, verschachtelte Kompositionen, Null-Objekte, Einstellungsebenen, Parenting, Track Mattes und 38 Mischmodi.",
+            "**3D:** 3D-Ebenen, Kameras mit Tiefenschärfe und Lichter mit weichen Schatten.",
+            "**Expressions in JavaScript:** etwa mit wiggle, loopOut oder thisComp.layer(), dazu der Pick-Whip.",
+            "**Export:** H.264, ProRes bis 4444 XQ mit Alpha, HEVC, AV1, WebM, Bildsequenzen bis 32-Bit-EXR, animiertes GIF und Lottie (.json und .lottie)."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "effect-koja",
+          "text": "Titel, Bauchbinden und Logo-Animationen mit Kompositionen, Keyframes und Graph Editor am Mac oder PC gestalten, ohne Adobe-Abo. Dafür ist Koja Motion gemacht."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Koja Motion ist nicht After Effects. After-Effects-Projekte (.aep und .aepx) öffnet die App nicht, laufende Projekte baust du also neu auf. Plug-ins, .mogrt-Vorlagen und .ffx-Vorgaben aus After Effects lassen sich nicht nutzen. Videos werden ohne Hardware-Beschleunigung kodiert, die Wiedergabe kann ruckeln, und Effektparameter sind größtenteils englisch beschriftet. Dein Material übernimmst du aber: PSD-, Illustrator-, SVG- und PDF-Dateien importierst du als Footage oder als Komposition, dazu Videos, Bildsequenzen, Lottie-JSON und 3D-Modelle."
+        },
+        {
+          "type": "p",
+          "text": "Koja Motion gehört zu den 14 Koja-Apps für macOS und Windows. Du zahlst 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, beides inkl. MwSt. und mit 14 Tagen Widerrufsrecht. Das gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Koja Motion selbst gibt es nicht im Browser, 11 der 14 Koja-Apps testest du aber vorher kostenlos [im Browser](/web). Alle Optionen stehen in der [Preisübersicht](/preise)."
+        }
+      ]
+    },
+    {
+      "id": "umstieg",
+      "h2": "So wechselst du von After Effects, ohne etwas zu riskieren",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kündige dein Adobe-Abo erst, wenn die neue Lösung im Alltag funktioniert. So gehst du vor:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Schreib auf, wofür du After Effects wirklich nutzt: Titel und Bauchbinden, Logo-Animationen, Keying, Tracking, 3D oder Lottie für Websites.",
+            "Exportiere aus laufenden Projekten, was du behalten willst: fertige Clips als ProRes oder H.264 und deine Grafiken als PSD, AI oder SVG.",
+            "Wähle eine Alternative aus der Tabelle oben und bau ein kleines, typisches Projekt nach, etwa eine Bauchbinde mit Textanimation.",
+            "Exportiere das Ergebnis und prüf es in deinem Schnittprogramm, mit Alpha-Kanal, wenn du Grafiken über Video legst.",
+            "Klappt alles, sieh in deinem Adobe-Konto nach, wann sich dein Abo verlängert, und kündige rechtzeitig vorher."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Bewahre fertige Animationen aus After Effects zusätzlich als ProRes 4444 mit Alpha-Kanal auf. Diese Clips kannst du in jedem der genannten Programme weiterverwenden, auch wenn die .aep-Projekte nicht mehr aufgehen."
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Wer in Final Cut Pro schneidet, ist mit Apple Motion für 59,99 € gut bedient. Kostenlos kommst du mit DaVinci Resolve und Fusion oder mit Blender für 3D weit, musst dich aber an eine andere Arbeitsweise gewöhnen. Willst du weiter mit Ebenen, Keyframes und Graph Editor arbeiten, auch unter Windows, ist Koja Motion eine Option ohne Adobe-Abo. Einen Überblick über Ersatz für weitere Adobe-Programme gibt der Ratgeber [Adobe-Alternative für Mac](/ratgeber/adobe-alternative-mac), für den Videoschnitt der Ratgeber [Premiere-Pro-Alternative ohne Abo](/ratgeber/premiere-pro-alternative-ohne-abo)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es After Effects ohne Abo?",
+      "a": "Nein. Laut Adobe ist After Effects nur als Teil eines Creative-Cloud-Abos erhältlich, entweder als Einzel-App für 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung oder in Creative Cloud Pro. Eine unbefristete Lizenz kannst du nicht kaufen."
+    },
+    {
+      "q": "Welche kostenlose After-Effects-Alternative gibt es für den Mac?",
+      "a": "Das hängt von deiner Arbeit ab. DaVinci Resolve ist kostenlos und enthält mit Fusion ein Modul für visuelle Effekte und Motion Graphics, arbeitet aber mit Nodes statt mit Ebenen. Blender ist frei und quelloffen und vor allem für 3D-Animation stark. Beide brauchen etwas Einarbeitung."
+    },
+    {
+      "q": "Kann ich After-Effects-Projekte (.aep) in einer Alternative öffnen?",
+      "a": "In Koja Motion nicht, und auch Apple, Blackmagic Design und Blender nennen auf ihren Produktseiten keinen Import von After-Effects-Projekten. Dein Material wie Videos, Bilder, PSD- und Illustrator-Dateien übernimmst du dagegen. Fertige Animationen exportierst du am besten vorher als ProRes mit Alpha-Kanal."
+    },
+    {
+      "q": "Was kostet Apple Motion?",
+      "a": "Motion kostet im Mac App Store 59,99 € einmalig, ohne Abo. Die App läuft nur auf dem Mac und setzt macOS 26.6 oder neuer voraus. Titel, Effekte und Übergänge aus Motion nutzt du direkt in Final Cut Pro."
+    },
+    {
+      "q": "Gibt es eine After-Effects-Alternative für Mac und Windows?",
+      "a": "Ja. DaVinci Resolve und Blender laufen auf Mac, Windows und Linux. Koja Motion läuft auf macOS und Windows und gilt mit einer Lizenz auf bis zu 3 Geräten, für 49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps. Apple Motion gibt es nur für den Mac."
+    },
+    {
+      "q": "Kann ich mit Koja Motion Lottie-Animationen erstellen?",
+      "a": "Ja. Du animierst mit Ebenen und Keyframes und exportierst als Lottie-Datei im Format .json oder .lottie, etwa für Websites und Apps. Was sich in Lottie nicht abbilden lässt, listet Koja Motion dir auf. Vorhandene Lottie-JSON-Dateien kannst du auch importieren."
+    }
+  ],
+  "apps": ["effect-koja"],
+  "sources": [
+    {
+      "label": "Adobe: Abo-Optionen für After Effects",
+      "url": "https://www.adobe.com/de/products/aftereffects/plans.html"
+    },
+    {
+      "label": "Adobe: Vertrags- und Kündigungsbedingungen für Adobe-Abos",
+      "url": "https://www.adobe.com/de/legal/subscription-terms.html"
+    },
+    {
+      "label": "Mac App Store: Motion",
+      "url": "https://apps.apple.com/de/app/motion/id434290957?mt=12"
+    },
+    {
+      "label": "Blackmagic Design: DaVinci Resolve",
+      "url": "https://www.blackmagicdesign.com/de/products/davinciresolve"
+    },
+    {
+      "label": "Blackmagic Design: DaVinci Resolve – Fusion",
+      "url": "https://www.blackmagicdesign.com/de/products/davinciresolve/fusion"
+    },
+    {
+      "label": "Blackmagic Design Shop: DaVinci Resolve Studio",
+      "url": "https://www.blackmagicdesign.com/de/store/davinci-resolve-and-fusion/davinci-resolve"
+    },
+    {
+      "label": "Blender: Download",
+      "url": "https://www.blender.org/download/"
+    }
+  ]
+}
