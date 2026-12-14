@@ -44,16 +44,14 @@ const de = {
   ),
   replaceText: "Für jedes Programm ein eigenes Abo? Mach Schluss damit: Hier steckt alles in einem Paket, einmal bezahlt.",
   replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft, Figma, Autodesk und die Programmnamen sind Marken ihrer Inhaber.",
-  heroTitle: "Kein Abo. Kein Haken.",
+  heroTitle: <><span className="whitespace-nowrap">14 Profi-Apps.</span> <span className="whitespace-nowrap">Ein Preis.</span> <span className="whitespace-nowrap">Kein Abo.</span></>,
   heroOnce: (price: ReactNode) => <>Einmal {price}. <span className="whitespace-nowrap">Für immer.</span></>,
   heroRatingLine: (avg: string, n: number) => <><b>{avg} von 5</b> · {n} Kundenbewertungen</>,
   heroSub: "14 echte Programme für Mac und Windows: Texte, Tabellen, Präsentationen, E-Mail, PDF, Fotos und Video.",
   heroTry: "Kostenlos im Browser testen",
   heroKey: ["Lizenzschlüssel sofort per E-Mail", "Schlüssel sofort per E-Mail, installieren später am Mac oder PC"],
   heroWithdraw: "14 Tage Widerrufsrecht",
-  heroPay: "Bezahlen mit",
-  heroPayWith: ["Karte", "PayPal", "Klarna"],
-  heroChecks: [["Updates inklusive", "Updates inklusive"], ["Ohne Konto, läuft offline", "Ohne Konto, offline"], ["Öffnet .docx, .xlsx, .pptx, .psd", "Öffnet .docx und .psd"], ["Bis zu 3 Geräte, Mac und PC", "3 Geräte, Mac und PC"]],
+  heroChecks: [["Updates inklusive", "Updates inklusive"], ["Ohne Konto, läuft offline", "Ohne Konto, offline"], ["Bis zu 3 Geräte, Mac und PC", "3 Geräte, Mac und PC"]],
   heroMaker: "Kojalytics, Firma in Hamburg",
   heroSupport: "Persönlicher Support per E-Mail und Telefon",
   heroFoot: "¹ Preise laut Hersteller-Websites, Stand November 2026, ohne Aktionsrabatte. Die Koja-Apps bieten nicht jede Funktion der genannten Programme.",
@@ -116,16 +114,14 @@ const en: typeof de = {
   ),
   replaceText: "A separate subscription for every program? Put an end to it: here everything comes in one bundle, paid once.",
   replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft, Figma, Autodesk and the program names are trademarks of their owners.",
-  heroTitle: "No subscription. No catch.",
+  heroTitle: <><span className="whitespace-nowrap">14 pro apps.</span> <span className="whitespace-nowrap">One price.</span> <span className="whitespace-nowrap">No subscription.</span></>,
   heroOnce: (price: ReactNode) => <>{price} once. <span className="whitespace-nowrap">Yours for good.</span></>,
   heroRatingLine: (avg: string, n: number) => <><b>{avg} out of 5</b> · {n} customer reviews</>,
   heroSub: "14 real programs for Mac and Windows: documents, spreadsheets, presentations, email, PDF, photos and video.",
   heroTry: "Try it free in your browser",
   heroKey: ["License key by email right away", "Key by email right away, install later on your Mac or PC"],
   heroWithdraw: "14-day right of withdrawal",
-  heroPay: "Pay with",
-  heroPayWith: ["Card", "PayPal", "Klarna"],
-  heroChecks: [["Updates included", "Updates included"], ["No account, works offline", "No account, offline"], ["Opens .docx, .xlsx, .pptx, .psd", "Opens .docx and .psd"], ["Up to 3 devices, Mac and PC", "3 devices, Mac and PC"]],
+  heroChecks: [["Updates included", "Updates included"], ["No account, works offline", "No account, offline"], ["Up to 3 devices, Mac and PC", "3 devices, Mac and PC"]],
   heroMaker: "Kojalytics, a company in Hamburg",
   heroSupport: "Personal support by email and phone",
   heroFoot: "¹ Prices from the manufacturers' websites, November 2026, without promotional discounts. The Koja apps don't offer every feature of the programs named.",
@@ -312,12 +308,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     <ShieldCheck size={15} strokeWidth={2.2} aria-hidden />
                     {t.heroWithdraw}
                   </span>
-                </p>
-                <p className="hh-pay">
-                  {t.heroPay}
-                  {t.heroPayWith.map((m) => (
-                    <i key={m}>{m}</i>
-                  ))}
                 </p>
                 <ul className="hh-checks">
                   {t.heroChecks.map(([long, short]) => (
