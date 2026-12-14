@@ -72,9 +72,7 @@ export default function DatenschutzPage() {
                 Datenschutz-Grundverordnung (DSGVO) ist:
               </P>
               <P>
-                Kojalytics
-                <br />
-                Farzad Khojazada, Einzelunternehmen
+                Kojalytics (Einzelunternehmen)
                 <br />
                 Am Diggen 40i
                 <br />
@@ -665,9 +663,7 @@ export default function DatenschutzPage() {
           <div className="divide-y divide-border border-t border-border">
             <Section title="B1. Verantwortlicher">
               <P>
-                Kojalytics
-                <br />
-                Farzad Khojazada, Einzelunternehmen
+                Kojalytics (Einzelunternehmen)
                 <br />
                 Am Diggen 40i, 21077 Hamburg, Deutschland
                 <br />

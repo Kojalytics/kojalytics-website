@@ -82,9 +82,7 @@ export default async function PrivacyPage() {
                 (GDPR, in German DSGVO) is:
               </P>
               <P>
-                Kojalytics
-                <br />
-                Farzad Khojazada, sole proprietorship (Einzelunternehmen)
+                Kojalytics (sole proprietorship, Einzelunternehmen)
                 <br />
                 Am Diggen 40i
                 <br />
@@ -575,9 +573,7 @@ export default async function PrivacyPage() {
           <div className="divide-y divide-border border-t border-border">
             <Section title="B1. Controller">
               <P>
-                Kojalytics
-                <br />
-                Farzad Khojazada, sole proprietorship (Einzelunternehmen)
+                Kojalytics (sole proprietorship, Einzelunternehmen)
                 <br />
                 Am Diggen 40i, 21077 Hamburg, Germany
                 <br />

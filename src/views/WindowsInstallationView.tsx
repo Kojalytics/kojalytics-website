@@ -9,7 +9,6 @@ import { href, type Lang } from "@/lib/i18n";
 
 // Must match the subject of the code-signing certificate on Kojalytics-Launcher.msi,
 // because buyers are told to compare it with what Windows shows.
-const PUBLISHER = "Farzad Khojazada";
 
 const pad = "px-5 md:px-10";
 
@@ -66,10 +65,9 @@ const de = {
   check: (
     <>
       Lade sie nur über kojalytics.com. Die Datei heißt{" "}
-      <strong className="text-foreground">Kojalytics-Launcher.msi</strong>, und Windows zeigt als
-      verifizierten Herausgeber <strong className="text-foreground">„{PUBLISHER}“</strong> an, den Inhaber
-      von Kojalytics (siehe <Link href="/impressum" className="text-accent underline">Impressum</Link>).
-      Steht dort etwas anderes oder „Unbekannt“, installiere die Datei nicht und schreib uns.
+      <strong className="text-foreground">Kojalytics-Launcher.msi</strong> und ist digital signiert: Windows zeigt
+      dir einen <strong className="text-foreground">verifizierten Herausgeber</strong> an. Steht dort
+      „Unbekannter Herausgeber“, installiere die Datei nicht und schreib uns.
     </>
   ),
   stepsLabel: "Schritt für Schritt",
@@ -108,15 +106,15 @@ const de = {
   blue: (
     <>
       Windows zeigt dann „Der Computer wurde durch Windows geschützt“. Klicke auf{" "}
-      <Key>Weitere Informationen</Key>. Prüfe, dass als Herausgeber <strong className="text-foreground">{PUBLISHER}</strong>{" "}
-      steht, und klicke dann auf <Key>Trotzdem ausführen</Key>.
+      <Key>Weitere Informationen</Key>. Prüfe, dass ein Herausgeber genannt ist und nicht{" "}
+      <strong className="text-foreground">„Unbekannter Herausgeber“</strong>, und klicke dann auf <Key>Trotzdem ausführen</Key>.
     </>
   ),
   smartscreen: {
     label: "Vereinfachter Nachbau des blauen SmartScreen-Fensters von Windows",
     title: "Der Computer wurde durch Windows geschützt",
     text: "Von Microsoft Defender SmartScreen wurde der Start einer unbekannten App verhindert …",
-    publisher: (name: string) => <>Herausgeber: {name}</>,
+    publisher: "Herausgeber: verifiziert",
     run: "Trotzdem ausführen",
     dont: "Nicht ausführen",
   },
@@ -125,16 +123,15 @@ const de = {
   step3Text: (
     <>
       Windows fragt: „Möchten Sie zulassen, dass durch diese App Änderungen an Ihrem Gerät vorgenommen
-      werden?“ Das ist bei jeder Installation üblich. Steht dort{" "}
-      <strong className="text-foreground">Verifizierter Herausgeber: {PUBLISHER}</strong>, klicke auf{" "}
-      <Key>Ja</Key>.
+      werden?“ Das ist bei jeder Installation üblich. Steht dort ein{" "}
+      <strong className="text-foreground">verifizierter Herausgeber</strong>, klicke auf <Key>Ja</Key>.
     </>
   ),
   uac: {
     label: "Vereinfachter Nachbau der Windows-Benutzerkontensteuerung",
     title: "Benutzerkontensteuerung",
     question: "Möchten Sie zulassen, dass durch diese App Änderungen an Ihrem Gerät vorgenommen werden?",
-    publisher: (name: string) => <>Verifizierter Herausgeber: {name}</>,
+    publisher: "Verifizierter Herausgeber ✓",
     yes: "Ja",
     no: "Nein",
   },
@@ -168,11 +165,7 @@ const de = {
   faq: [
     {
       q: "Ist die Datei sicher?",
-      a: `Ja, wenn du sie über diese Seite oder kojalytics.com geladen hast. Die Datei ist digital signiert, Windows zeigt dir den verifizierten Herausgeber „${PUBLISHER}“ an. Der Hinweis entsteht nur, weil Windows neue Programme erst nach vielen Downloads als „bekannt“ einstuft.`,
-    },
-    {
-      q: "Wer ist Farzad Khojazada?",
-      a: "Der Inhaber von Kojalytics. Unter diesem Namen ist unser Code-Signing-Zertifikat ausgestellt, du findest ihn auch im [Impressum](/impressum).",
+      a: `Ja, wenn du sie über diese Seite oder kojalytics.com geladen hast. Die Datei ist digital signiert, Windows zeigt dir einen verifizierten Herausgeber an. Der Hinweis entsteht nur, weil Windows neue Programme erst nach vielen Downloads als „bekannt“ einstuft.`,
     },
     {
       q: "Mein Virenschutz hat die Datei in Quarantäne verschoben. Was nun?",
@@ -211,12 +204,9 @@ const en: typeof de = {
   check: (
     <>
       Only download it from kojalytics.com. The file is called{" "}
-      <strong className="text-foreground">Kojalytics-Launcher.msi</strong>, and Windows shows{" "}
-      <strong className="text-foreground">“{PUBLISHER}”</strong> as the verified publisher, the owner of Kojalytics (see{" "}
-      <Link href={href("en", "/impressum")} className="text-accent underline">
-        Imprint
-      </Link>
-      ). If it shows anything else or “Unknown”, don&apos;t install the file and write to us.
+      <strong className="text-foreground">Kojalytics-Launcher.msi</strong> and is digitally signed: Windows shows you a{" "}
+      <strong className="text-foreground">verified publisher</strong>. If it says “Unknown publisher”, don&apos;t install the
+      file and write to us.
     </>
   ),
   stepsLabel: "Step by step",
@@ -251,15 +241,15 @@ const en: typeof de = {
   ifBlue: "If a blue window appears",
   blue: (
     <>
-      Windows then shows “Windows protected your PC”. Click <Key>More info</Key>. Check that the publisher is{" "}
-      <strong className="text-foreground">{PUBLISHER}</strong>, then click <Key>Run anyway</Key>.
+      Windows then shows “Windows protected your PC”. Click <Key>More info</Key>. Check that a publisher is named and not{" "}
+      <strong className="text-foreground">“Unknown publisher”</strong>, then click <Key>Run anyway</Key>.
     </>
   ),
   smartscreen: {
     label: "Simplified replica of the blue Windows SmartScreen window",
     title: "Windows protected your PC",
     text: "Microsoft Defender SmartScreen prevented an unrecognized app from starting …",
-    publisher: (name: string) => <>Publisher: {name}</>,
+    publisher: "Publisher: verified",
     run: "Run anyway",
     dont: "Don't run",
   },
@@ -267,15 +257,15 @@ const en: typeof de = {
   step3: "Allow changes",
   step3Text: (
     <>
-      Windows asks: “Do you want to allow this app to make changes to your device?” This is usual for any installation. If it says{" "}
-      <strong className="text-foreground">Verified publisher: {PUBLISHER}</strong>, click <Key>Yes</Key>.
+      Windows asks: “Do you want to allow this app to make changes to your device?” This is usual for any installation. If it shows a{" "}
+      <strong className="text-foreground">verified publisher</strong>, click <Key>Yes</Key>.
     </>
   ),
   uac: {
     label: "Simplified replica of Windows User Account Control",
     title: "User Account Control",
     question: "Do you want to allow this app to make changes to your device?",
-    publisher: (name: string) => <>Verified publisher: {name}</>,
+    publisher: "Verified publisher ✓",
     yes: "Yes",
     no: "No",
   },
@@ -308,11 +298,7 @@ const en: typeof de = {
   faq: [
     {
       q: "Is the file safe?",
-      a: `Yes, if you downloaded it from this page or kojalytics.com. The file is digitally signed, and Windows shows you the verified publisher “${PUBLISHER}”. The warning only appears because Windows rates new programs as “known” only after many downloads.`,
-    },
-    {
-      q: "Who is Farzad Khojazada?",
-      a: `The owner of Kojalytics. Our code signing certificate is issued in this name, and you'll also find it in the [imprint](${href("en", "/impressum")}).`,
+      a: `Yes, if you downloaded it from this page or kojalytics.com. The file is digitally signed, and Windows shows you a verified publisher. The warning only appears because Windows rates new programs as “known” only after many downloads.`,
     },
     {
       q: "My antivirus moved the file to quarantine. What now?",
@@ -407,7 +393,7 @@ export default function WindowsInstallationView({ lang }: { lang: Lang }) {
                 <p className="mt-3 text-sm">
                   App: Kojalytics-Launcher.msi
                   <br />
-                  {t.smartscreen.publisher(PUBLISHER)}
+                  {t.smartscreen.publisher}
                 </p>
                 <div className="mt-4 flex justify-end gap-2 text-sm">
                   <span className="bg-white px-4 py-1.5 font-semibold text-[#1a5fb4] outline outline-[3px] outline-offset-2 outline-[#ffc63a]">
@@ -429,7 +415,7 @@ export default function WindowsInstallationView({ lang }: { lang: Lang }) {
                 <p className="bg-[#2b5797] px-4 py-2 text-sm text-white">{t.uac.title}</p>
                 <div className="space-y-2 p-4 text-sm">
                   <p>{t.uac.question}</p>
-                  <p className="text-[#555]">{t.uac.publisher(PUBLISHER)}</p>
+                  <p className="text-[#555]">{t.uac.publisher}</p>
                 </div>
                 <div className="flex justify-end gap-2 px-4 pb-4 text-sm">
                   <span className="bg-[#0067c0] px-6 py-1.5 font-semibold text-white outline outline-[3px] outline-offset-2 outline-[#ffc63a]">
