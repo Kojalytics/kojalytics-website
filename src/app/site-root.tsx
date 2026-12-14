@@ -61,7 +61,15 @@ export default async function SiteRoot({ lang, children }: { lang: Lang; childre
             __html:
               "(function(){var d=document.documentElement;d.classList.add('js');" +
               `if(Date.now()>=${offerEndsMs(prices)})d.setAttribute('data-offer-over','');` +
-              "try{if(localStorage.getItem('kj-consent-v1'))d.setAttribute('data-kj-consent','')}catch(e){}})()",
+              "try{if(localStorage.getItem('kj-consent-v1'))d.setAttribute('data-kj-consent','')}catch(e){}" +
+              // A tap on the cookie banner before React has loaded (seconds on a slow phone, e.g. in the Instagram or
+              // Facebook app) would be lost. "Accept all" is stored and closes the banner at once (the Meta pixel etc.
+              // load once React is there), "Reject" opens its second layer then (Consent.tsx). Once React runs, it
+              // sets data-kj-ready and handles every tap itself.
+              "document.addEventListener('click',function(e){if(d.hasAttribute('data-kj-ready'))return;" +
+              "var b=e.target&&e.target.closest&&e.target.closest('[data-kj-early]');if(!b)return;" +
+              "if(b.getAttribute('data-kj-early')==='accept'){try{localStorage.setItem('kj-consent-v1','granted')}catch(e){}" +
+              "d.setAttribute('data-kj-consent','')}else window.__kjEarly='reject'},true)})()",
           }}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ORGANIZATION_JSON_LD)} />

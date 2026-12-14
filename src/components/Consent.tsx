@@ -130,6 +130,15 @@ export default function Consent() {
   const [draft, setDraft] = useState<Groups>({ stats: false, ads: false });
 
   useEffect(() => {
+    // From here on React handles the banner's buttons; before, the inline script in site-root.tsx catches taps.
+    document.documentElement.setAttribute("data-kj-ready", "");
+    // "Ablehnen" tapped before React was there: show its second layer now.
+    const early = window as Window & { __kjEarly?: string };
+    if (early.__kjEarly === "reject" && !REJECT_ON_FIRST_LAYER) queueMicrotask(() => setStep("reject"));
+    delete early.__kjEarly;
+  }, []);
+
+  useEffect(() => {
     // From the footer: straight to the settings, showing what is allowed now.
     const onOpen = () => {
       setDraft(toGroups(readChoice()));
@@ -208,7 +217,7 @@ export default function Consent() {
               {step === "main" && (
                 <p id="kj-consent-text" className="mt-3 text-[14.5px] leading-relaxed text-foreground/80">
                   {t.text}
-                  <Link href={href(lang, "/datenschutz")} className="font-medium text-foreground underline underline-offset-2">
+                  <Link href={href(lang, "/datenschutz")} prefetch={false} className="font-medium text-foreground underline underline-offset-2">
                     {t.privacy}
                   </Link>
                 </p>
@@ -244,10 +253,14 @@ export default function Consent() {
             <div className="grid shrink-0 grid-cols-2 gap-3 border-t border-border px-4 py-3.5 sm:px-5">
               {step === "main" && (
                 <>
-                  <button onClick={() => (REJECT_ON_FIRST_LAYER ? none() : setStep("reject"))} className={plain}>
+                  <button
+                    onClick={() => (REJECT_ON_FIRST_LAYER ? none() : setStep("reject"))}
+                    data-kj-early={REJECT_ON_FIRST_LAYER ? undefined : "reject"}
+                    className={plain}
+                  >
                     {t.deny}
                   </button>
-                  <button onClick={all} className={primary}>
+                  <button onClick={all} data-kj-early="accept" className={primary}>
                     {t.allow}
                   </button>
                 </>
