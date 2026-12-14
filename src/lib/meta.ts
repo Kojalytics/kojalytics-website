@@ -63,6 +63,8 @@ export async function sendMetaEvent(e: MetaServerEvent): Promise<void> {
         event_source_url: e.sourceUrl,
         user_data: {
           ...(e.email && { em: [sha256(e.email)] }),
+          // A fixed customer id: the same buyer gets the same id on every purchase, so Meta can link repeat buyers.
+          ...(e.email && { external_id: [sha256(e.email)] }),
           ...(e.ip && { client_ip_address: e.ip }),
           client_user_agent: e.userAgent,
           ...(e.fbp && { fbp: e.fbp }),
