@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 import { createClient } from '@supabase/supabase-js';
 import { LICENSE_PRODUCT, issueLicenseForSession, revokeLicenseForSubscription } from '@/lib/license-sales';
-import { sendMetaEvent } from '@/lib/meta';
+import { buyerFromSession, sendMetaEvent } from '@/lib/meta';
 import { SITE_URL } from '@/lib/site';
 
 /**
@@ -24,10 +24,11 @@ async function reportPurchase(session: Stripe.Checkout.Session) {
       value: session.amount_total / 100,
       currency: (session.currency ?? 'eur').toUpperCase(),
       email: session.customer_details?.email ?? session.customer_email ?? null,
-      ip: '',
+      ip: m.koja_ip ?? '',
       userAgent: m.koja_ua ?? '',
       fbp: m.koja_fbp,
       fbc: m.koja_fbc,
+      buyer: buyerFromSession(session),
       sourceUrl: `${SITE_URL}${m.koja_lang === 'en' ? '/en' : '/'}`,
     });
   } catch (err) {
