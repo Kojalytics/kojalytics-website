@@ -21,6 +21,7 @@ async function reportPurchase(session: Stripe.Checkout.Session) {
     await sendMetaEvent({
       eventName: session.mode === 'subscription' ? 'Subscribe' : 'Purchase',
       eventId: orderId,
+      order: true,
       value: session.amount_total / 100,
       currency: (session.currency ?? 'eur').toUpperCase(),
       email: session.customer_details?.email ?? session.customer_email ?? null,
