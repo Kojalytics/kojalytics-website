@@ -11,6 +11,7 @@ import { MONTHLY, currencyFor } from '@/lib/currency';
 import { chargedIn, isSaleOn, regularIn } from '@/lib/price-settings';
 import { isSaleCode } from '@/lib/offer';
 import { getFreshPrices } from '@/lib/price-store';
+import { clientIp } from '@/lib/form-guard';
 import { WEB_OFFER_CENTS, WEB_OFFER_COOKIE, webOfferApplies } from '@/lib/web-limit';
 
 const ALLOWED_ORIGINS = new Set(['https://www.kojalytics.com', 'https://kojalytics.com']);
@@ -126,6 +127,8 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
           ...(request.cookies.get('_fbp')?.value && { koja_fbp: request.cookies.get('_fbp')!.value.slice(0, 200) }),
           ...(request.cookies.get('_fbc')?.value && { koja_fbc: request.cookies.get('_fbc')!.value.slice(0, 400) }),
           koja_ua: (request.headers.get('user-agent') ?? '').slice(0, 450),
+          // The buyer's IP, which the pixel sends too: without it Meta can match only half of the webhook's purchases.
+          ...(clientIp(request.headers) && { koja_ip: clientIp(request.headers).slice(0, 100) }),
         }
       : {};
     // koja_sale: bought at the sale price from /admin/preise (for the reports; the webhook doesn't need it).

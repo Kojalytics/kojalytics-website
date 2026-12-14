@@ -16,8 +16,35 @@ export type MetaServerEvent = {
   userAgent: string;
   fbp?: string;
   fbc?: string;
+  /** Name and billing address from Stripe Checkout: sent hashed, they help Meta recognise the buyer. */
+  buyer?: MetaBuyer;
   sourceUrl: string;
 };
+
+export type MetaBuyer = { name?: string | null; country?: string | null; postalCode?: string | null };
+
+/** The buyer's name and billing address from a Checkout session, for MetaServerEvent.buyer. */
+export function buyerFromSession(session: {
+  customer_details?: { name?: string | null; address?: { country?: string | null; postal_code?: string | null } | null } | null;
+}): MetaBuyer {
+  const d = session.customer_details;
+  return { name: d?.name, country: d?.address?.country, postalCode: d?.address?.postal_code };
+}
+
+/** Meta's normalisation before hashing: lowercase; names without punctuation; postal codes without spaces or dashes. */
+function buyerData(b: MetaBuyer | undefined) {
+  const out: Record<string, string[]> = {};
+  if (!b) return out;
+  const parts = (b.name ?? '').toLowerCase().replace(/[^\p{L}\s'-]/gu, '').trim().split(/\s+/).filter(Boolean);
+  if (parts.length) out.fn = [sha256(parts[0])];
+  if (parts.length > 1) out.ln = [sha256(parts[parts.length - 1])];
+  const country = (b.country ?? '').trim().toLowerCase();
+  if (/^[a-z]{2}$/.test(country)) out.country = [sha256(country)];
+  let zip = (b.postalCode ?? '').toLowerCase().replace(/[\s-]/g, '');
+  if (country === 'us') zip = zip.slice(0, 5);
+  if (zip) out.zp = [sha256(zip)];
+  return out;
+}
 
 /**
  * Reports an event through the Conversions API. Does nothing without META_CAPI_TOKEN.
@@ -36,10 +63,13 @@ export async function sendMetaEvent(e: MetaServerEvent): Promise<void> {
         event_source_url: e.sourceUrl,
         user_data: {
           ...(e.email && { em: [sha256(e.email)] }),
+          // A fixed customer id: the same buyer gets the same id on every purchase, so Meta can link repeat buyers.
+          ...(e.email && { external_id: [sha256(e.email)] }),
           ...(e.ip && { client_ip_address: e.ip }),
           client_user_agent: e.userAgent,
           ...(e.fbp && { fbp: e.fbp }),
           ...(e.fbc && { fbc: e.fbc }),
+          ...buyerData(e.buyer),
         },
         custom_data: { value: e.value, currency: e.currency, order_id: e.eventId },
       },

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 import { clientIp, limiter } from '@/lib/form-guard';
 import { LICENSE_PRODUCT } from '@/lib/license-sales';
-import { sendMetaEvent } from '@/lib/meta';
+import { buyerFromSession, sendMetaEvent } from '@/lib/meta';
 
 // The thank-you page calls this after a purchase, and only when the visitor accepted tracking (see TrackPurchase).
 // The order id is the payment intent (one-time) or subscription id (monthly); the session id is never sent.
@@ -35,6 +35,7 @@ export async function POST(request: NextRequest) {
       userAgent: request.headers.get('user-agent') ?? '',
       fbp: request.cookies.get('_fbp')?.value,
       fbc: request.cookies.get('_fbc')?.value,
+      buyer: buyerFromSession(session),
       sourceUrl: request.headers.get('referer') ?? 'https://www.kojalytics.com/software/danke',
     });
     return NextResponse.json({ sent: true });
