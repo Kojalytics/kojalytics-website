@@ -41,13 +41,35 @@ export function hasTrackingConsent(): boolean {
   }
 }
 
+const SERVER_EVENTS = new Set<Event>(["ViewContent", "Lead", "InitiateCheckout"]);
+
+function newEventId(): string {
+  try {
+    return crypto.randomUUID();
+  } catch {
+    return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+  }
+}
+
 export function track(
   event: Event,
   params: { value?: number; currency?: string; content_name?: string; transaction_id?: string } = {},
   options: { eventID?: string } = {},
 ) {
   if (typeof window === "undefined") return;
+  // These also go to Meta from our server (Conversions API), with the same event id so Meta counts them once.
+  const server = SERVER_EVENTS.has(event) && !!window.fbq && hasTrackingConsent();
+  if (server && !options.eventID) options = { ...options, eventID: newEventId() };
   window.fbq?.(event === "SendToMac" ? "trackCustom" : "track", event, params, options);
+  if (server) {
+    // keepalive: a Lead click often leaves the page right away.
+    fetch("/api/meta/event", {
+      method: "POST",
+      keepalive: true,
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ event, eventId: options.eventID, value: params.value, currency: params.currency, contentName: params.content_name, url: location.href }),
+    }).catch(() => {});
+  }
   window.gtag?.("event", GOOGLE_NAMES[event], params);
   const tiktok = TIKTOK_NAMES[event];
   if (tiktok) {

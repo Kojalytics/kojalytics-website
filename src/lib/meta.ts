@@ -6,11 +6,16 @@ const GRAPH_VERSION = 'v25.0';
 const sha256 = (value: string) => createHash('sha256').update(value.trim().toLowerCase()).digest('hex');
 
 export type MetaServerEvent = {
-  eventName: 'Purchase' | 'Subscribe';
+  eventName: 'Purchase' | 'Subscribe' | 'InitiateCheckout' | 'ViewContent' | 'Lead';
   /** The same id the pixel sends as eventID, so Meta counts a purchase reported by both only once. */
   eventId: string;
-  value: number;
-  currency: string;
+  /** Purchase, Subscribe and InitiateCheckout carry a value; ViewContent and Lead may not. */
+  value?: number;
+  currency?: string;
+  /** The pixel's content_name (which app page, which button). */
+  contentName?: string;
+  /** True for a completed order: then the event id is the order id and goes along as order_id. */
+  order?: boolean;
   email: string | null;
   ip: string;
   userAgent: string;
@@ -71,7 +76,12 @@ export async function sendMetaEvent(e: MetaServerEvent): Promise<void> {
           ...(e.fbc && { fbc: e.fbc }),
           ...buyerData(e.buyer),
         },
-        custom_data: { value: e.value, currency: e.currency, order_id: e.eventId },
+        custom_data: {
+          ...(e.value !== undefined && { value: e.value }),
+          ...(e.currency && { currency: e.currency }),
+          ...(e.contentName && { content_name: e.contentName }),
+          ...(e.order && { order_id: e.eventId }),
+        },
       },
     ],
     ...(process.env.META_CAPI_TEST_CODE && { test_event_code: process.env.META_CAPI_TEST_CODE }),

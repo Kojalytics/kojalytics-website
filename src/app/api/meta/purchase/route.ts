@@ -28,6 +28,7 @@ export async function POST(request: NextRequest) {
     await sendMetaEvent({
       eventName: subscription ? 'Subscribe' : 'Purchase',
       eventId: orderId,
+      order: true,
       value: (session.amount_total ?? 0) / 100,
       currency: (session.currency ?? 'eur').toUpperCase(),
       email: session.customer_details?.email ?? session.customer_email ?? null,
