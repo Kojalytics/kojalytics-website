@@ -61,27 +61,23 @@ const de = {
       So sieht <span className="text-highlight">{name}</span> aus
     </>
   ),
-  swLabel: "Umstieg",
-  swMeta: (from: string, to: string) => `Von ${from} zu ${to}`,
-  cmpTitle: (name: string, other: string) => `${name} und ${other} im Vergleich`,
   fitLabel: "Für wen",
   fitMeta: "Ehrlich vorab",
   fitYes: "Passt zu dir, wenn …",
   fitNo: "Eher nicht, wenn …",
-  formats: "Dateiformate",
   pkgLabel: "Im Paket",
   pkgMeta: "14 Apps · 1 Preis",
-  pkgTitle: (
+  pkgTitle: (more: number): ReactNode => (
     <>
-      Plus 12 weitere Apps <span className="text-highlight">ohne</span> Aufpreis
+      Plus {more} weitere Apps <span className="text-highlight">ohne</span> Aufpreis
     </>
   ),
   allApps: "Alle Apps ansehen",
   priceLabel: "Preise",
   priceMeta: "Einmal oder monatlich · Mac und Windows",
-  priceTitle: (name: string): ReactNode => (
+  priceTitle: (name: string, more: number): ReactNode => (
     <>
-      {name} und 12 weitere Apps. Ein <span className="text-highlight">Preis</span>.
+      {name} und {more} weitere Apps. Ein <span className="text-highlight">Preis</span>.
     </>
   ),
   priceText: (once: string, monthly: string, web: boolean): ReactNode => (
@@ -122,8 +118,8 @@ const de = {
     ),
   otherApps: "Weitere Koja-Apps im Browser testen",
   bundleTitle: "Alle 14 Apps in einem Kauf",
-  bundleText: (name: string, named: string[], more: number) =>
-    `Der Preis gilt für das ganze Paket: ${name} plus ${named.join(", ")} und ${more} weitere Apps, für Mac und Windows.`,
+  bundleText: (name: string, named: string[]) =>
+    `Der Preis gilt für das ganze Paket: ${name} plus ${named.slice(0, -1).join(", ")} und ${named[named.length - 1]}, für Mac und Windows.`,
   trademark: (product: string, owner: string, name: string) =>
     `${product} ist eine Marke von ${owner}${owner.endsWith(".") ? "" : "."} ${name} steht in keiner Verbindung zu ${owner} und wird von ${owner} weder unterstützt noch empfohlen.`,
 };
@@ -159,27 +155,23 @@ const en: typeof de = {
       What <span className="text-highlight">{name}</span> looks like
     </>
   ),
-  swLabel: "Switching",
-  swMeta: (from: string, to: string) => `From ${from} to ${to}`,
-  cmpTitle: (name: string, other: string) => `${name} and ${other} compared`,
   fitLabel: "Who it's for",
   fitMeta: "Honest upfront",
   fitYes: "A good fit if …",
   fitNo: "Probably not if …",
-  formats: "File formats",
   pkgLabel: "In the bundle",
   pkgMeta: "14 apps · 1 price",
-  pkgTitle: (
+  pkgTitle: (more: number): ReactNode => (
     <>
-      Plus 12 more apps at <span className="text-highlight">no</span> extra cost
+      Plus {more} more apps at <span className="text-highlight">no</span> extra cost
     </>
   ),
   allApps: "See all apps",
   priceLabel: "Pricing",
   priceMeta: "Once or monthly · Mac and Windows",
-  priceTitle: (name: string): ReactNode => (
+  priceTitle: (name: string, more: number): ReactNode => (
     <>
-      {name} and 12 more apps. One <span className="text-highlight">price</span>.
+      {name} and {more} more apps. One <span className="text-highlight">price</span>.
     </>
   ),
   priceText: (once: string, monthly: string, web: boolean): ReactNode => (
@@ -220,8 +212,8 @@ const en: typeof de = {
     ),
   otherApps: "Try other Koja apps in your browser",
   bundleTitle: "All 14 apps in one purchase",
-  bundleText: (name: string, named: string[], more: number) =>
-    `The price covers the whole bundle: ${name} plus ${named.join(", ")} and ${more} more apps, for Mac and Windows.`,
+  bundleText: (name: string, named: string[]) =>
+    `The price covers the whole bundle: ${name} plus ${named.slice(0, -1).join(", ")} and ${named[named.length - 1]}, for Mac and Windows.`,
   trademark: (product: string, owner: string, name: string) =>
     `${product} is a trademark of ${owner}${owner.endsWith(".") ? "" : "."} ${name} is not affiliated with ${owner} and is not endorsed or sponsored by ${owner}${owner.endsWith(".") ? "" : "."}`,
 };
@@ -255,7 +247,7 @@ function BundleNote({
       </span>
       <p>
         <strong>{t.bundleTitle}</strong>
-        <span>{t.bundleText(app.name, shown.map((a) => a.word), others.length - shown.length)}</span>
+        <span>{t.bundleText(app.name, others.map((a) => a.word))}</span>
       </p>
     </div>
   );
@@ -274,19 +266,6 @@ function keepShortCompounds(text: string) {
     ) : (
       part
     ),
-  );
-}
-
-/** Headlines from the content files: the first occurrence of `word` becomes the one highlighted word, the text stays as written. */
-function Highlight({ text, word }: { text: string; word: string }) {
-  const i = text.indexOf(word);
-  if (i < 0) return <>{keepShortCompounds(text)}</>;
-  return (
-    <>
-      {keepShortCompounds(text.slice(0, i))}
-      <span className="text-highlight">{word}</span>
-      {keepShortCompounds(text.slice(i + word.length))}
-    </>
   );
 }
 
@@ -332,7 +311,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
 
   // Section numbers run 01, 02, … down the page; the gallery only exists with two or more extra screenshots.
   const showGallery = gallery.length >= 2;
-  const sections = ["hero", ...(app.demo ? ["demo"] : []), "features", ...(showGallery ? ["gallery"] : []), "switching", "fit", "apps", "pricing", "faq"];
+  const sections = ["hero", ...(app.demo ? ["demo"] : []), "features", ...(showGallery ? ["gallery"] : []), "fit", "apps", "pricing", "faq"];
   const demoSeconds = app.demo ? Math.round(app.demo.duration) : 0;
   const num = (id: string) => two(sections.indexOf(id) + 1);
   // The last feature card fills the rest of its row, so the hairline grid never shows an empty cell.
@@ -547,77 +526,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
             </section>
           )}
 
-          {/* 04 Switching + comparison */}
-          <section className="rail crosshairs">
-            <SectionBar index={num("switching")} label={t.swLabel} meta={t.swMeta(app.familiar.product, app.name)} />
-            <div className={`grid gap-14 py-14 md:py-20 lg:grid-cols-2 ${pad}`}>
-              <div className="min-w-0 max-w-2xl" data-reveal>
-                <h2 className="display text-[clamp(1.8rem,3.4vw,2.8rem)]">
-                  <Highlight text={app.switching.title} word={app.name} />
-                </h2>
-                <div className="prose-de mt-6">
-                  {app.switching.paragraphs.map((p) => (
-                    <p key={p}>
-                      <RichText text={p} />
-                    </p>
-                  ))}
-                </div>
-              </div>
-              <div className="min-w-0" data-reveal>
-                <h2 className="display text-[clamp(1.5rem,2.4vw,2rem)]">
-                  {t.cmpTitle(app.name, app.familiar.product)}
-                </h2>
-                <div className="mt-6 grid gap-3 sm:hidden">
-                  {app.comparison.rows.map((r) => (
-                    <div key={r.label} className="border border-border p-4">
-                      <p className="hud">{r.label}</p>
-                      <dl className="mt-3 grid gap-2 text-[15px]">
-                        <div>
-                          <dt className="font-semibold text-accent">
-                            <AppName word={app.word} />
-                          </dt>
-                          <dd className="font-semibold">{r.koja}</dd>
-                        </div>
-                        <div>
-                          <dt className="font-semibold">{app.familiar.product}</dt>
-                          <dd>{r.other}</dd>
-                        </div>
-                      </dl>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-6 hidden overflow-x-auto border border-border sm:block">
-                  <table className="w-full text-left text-[15px]">
-                    <thead>
-                      <tr className="border-b border-border">
-                        <th scope="col" className="p-4"></th>
-                        <th scope="col" className="hud border-l border-border p-4 !text-accent">
-                          {app.name}
-                        </th>
-                        <th scope="col" className="hud border-l border-border p-4 !text-foreground">
-                          {app.familiar.product}
-                        </th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {app.comparison.rows.map((r) => (
-                        <tr key={r.label} className="border-t border-border align-top first:border-t-0">
-                          <th scope="row" className="p-4 font-medium text-muted">
-                            {r.label}
-                          </th>
-                          <td className="border-l border-border bg-[#f4f7fd] p-4 font-semibold">{r.koja}</td>
-                          <td className="border-l border-border p-4">{r.other}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-                <p className="mt-3 text-xs leading-relaxed text-muted">{app.comparison.note}</p>
-              </div>
-            </div>
-          </section>
-
-          {/* 05 Fit */}
+          {/* Fit */}
           <section className="rail crosshairs">
             <SectionBar index={num("fit")} label={t.fitLabel} meta={t.fitMeta} />
             <div className="cells border-b border-border md:grid-cols-2">
@@ -649,30 +558,15 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                   ))}
                 </ul>
               </div>
-              {app.formats.length > 0 && (
-                <div className="p-6 md:col-span-2 md:p-8" data-reveal>
-                  <p className="hud">
-                    <span className="text-faint">03</span>
-                  </p>
-                  <h2 className="display mt-5 text-[1.35rem]">{t.formats}</h2>
-                  <ul className="mt-6 flex flex-wrap gap-2">
-                    {app.formats.map((f) => (
-                      <li key={f} className="tag whitespace-normal text-[12.5px] normal-case tracking-[0.02em] text-foreground">
-                        {f}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
             </div>
           </section>
 
-          {/* 06 The other 12 apps */}
+          {/* The other 13 apps */}
           <section className="rail crosshairs">
             <SectionBar index={num("apps")} label={t.pkgLabel} meta={t.pkgMeta} />
             <div className={`flex flex-col justify-between gap-6 py-14 md:flex-row md:items-end md:py-20 ${pad}`}>
               <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
-                {t.pkgTitle}
+                {t.pkgTitle(others.length)}
               </h2>
               <Link href={href(lang, "/#apps")} className="link-hud -my-3.5 min-h-11 shrink-0">
                 {t.allApps} <ArrowUpRight size={14} aria-hidden />
@@ -706,7 +600,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
             <SectionBar index={num("pricing")} label={t.priceLabel} meta={t.priceMeta} />
             <div className={`py-14 md:py-20 ${pad}`}>
               <h2 className="display max-w-4xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
-                {t.priceTitle(app.name)}
+                {t.priceTitle(app.name, others.length)}
               </h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted" data-reveal>
                 {t.priceText(once, monthly, hasWebApp(app.slug))}
