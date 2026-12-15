@@ -1,4 +1,5 @@
 import CountUp from "@/components/trust/CountUp";
+import { Marked } from "@/components/home/BrandMark";
 import { href, type Lang } from "@/lib/i18n";
 import type { ReviewSummary } from "@/lib/reviews";
 
@@ -48,7 +49,7 @@ export default function TrustBar({ lang, reviews, activations }: { lang: Lang; r
           const body = (
             <>
               <span className="display block text-[clamp(2rem,4.4vw,3.2rem)] leading-none">{c.figure}</span>
-              <span className="mt-3 block text-[14px] leading-snug text-muted">{c.text}</span>
+              <span className="mt-3 block text-[14px] leading-snug text-muted"><Marked>{c.text}</Marked></span>
             </>
           );
           return (
