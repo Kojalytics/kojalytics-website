@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { Check, MonitorPlay, ShoppingBag, Tag, X } from "lucide-react";
 import { planText, type Plan } from "@/lib/pricing";
 import { applyDiscount, clearDiscount, useDiscount } from "@/lib/discount-store";
@@ -45,11 +44,6 @@ const de = {
   codeFailed: "Der Code konnte nicht geprüft werden.",
   codeRetry: "Der Code konnte nicht geprüft werden. Bitte versuche es gleich noch einmal.",
   checkoutFailed: "Der Bezahlvorgang konnte nicht gestartet werden. Bitte versuche es gleich noch einmal.",
-  legal: [
-    "Die Koja-Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du automatisch und kostenlos. Sichere Zahlung über Stripe per Kredit- oder Debitkarte oder einer anderen dort angezeigten Zahlungsart. Es gelten unsere",
-    "AGB mit Widerrufsbelehrung",
-    ".",
-  ],
   trialTitle: "Erst testen?",
   trial: "11 der 14 Apps laufen kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.",
   trialApp: (name: string) => `Teste ${name} kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.`,
@@ -86,11 +80,6 @@ const en: typeof de = {
   codeFailed: "We couldn't check the code.",
   codeRetry: "We couldn't check the code. Please try again in a moment.",
   checkoutFailed: "We couldn't start the checkout. Please try again in a moment.",
-  legal: [
-    "The Koja apps are under continuous development: you get updates and new features automatically and free of charge. Secure payment through Stripe by credit or debit card or any other payment method shown there. Our",
-    "terms and conditions, including the withdrawal policy,",
-    " apply.",
-  ],
   trialTitle: "Try first?",
   trial: "11 of the 14 apps run free in your browser, with no installation and no payment details.",
   trialApp: (name: string) => `Try ${name} free in your browser, with no installation and no payment details.`,
@@ -337,13 +326,6 @@ export default function PricingCards({ source, app }: { source: string; app?: { 
         </div>
       </div>
 
-      <p className="-mt-2 text-xs leading-relaxed text-muted">
-        {t.legal[0]}{" "}
-        <Link href={href(lang, "/agb")} className="text-foreground underline underline-offset-2">
-          {t.legal[1]}
-        </Link>
-        {t.legal[2]}
-      </p>
 
       <div className="flex flex-col items-start gap-4 border border-border p-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[15px]">
