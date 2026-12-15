@@ -1543,8 +1543,10 @@ html:not([data-offer-over]) .offer-over {
 }
 
 /*
- * the stage: the film, the cards on the laptop's lower edge, the app dock below. Everything fits in 700px (the stage's
- * width at 1400px): the lid spans 8–92 % of the film, so with 740px it ends at 671px, the bill at 692px.
+ * the stage: the film, the cards on the laptop's lower edge, the app dock below. The laptop is the page's visual hook
+ * (user, 2026-12-15), so the film is 840px wide and reaches into the gap on the left and over the column's right edge:
+ * its sides are transparent (while the apps run the lid spans 8–92 % of the film, so it ends at 712px; the hero clips
+ * the rest). The cards sit below the screen, over the keyboard, which fades out there.
  */
 .hh-stage {
   position: relative;
@@ -1553,9 +1555,9 @@ html:not([data-offer-over]) .offer-over {
 }
 .hh-film {
   position: absolute;
-  left: -10px;
-  top: -12px;
-  width: 740px;
+  left: -60px;
+  top: -20px;
+  width: 840px;
   aspect-ratio: 1440 / 900;
 }
 /* poster and video lie on top of each other; the video hides the poster as soon as it plays */
@@ -1567,6 +1569,32 @@ html:not([data-offer-over]) .offer-over {
   height: 100%;
   max-width: none;
 }
+/* the poster as strips of one file (HeroFilm `strips`), on phones only: see HeroFilm.tsx */
+.film-strip {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--i) * 100% / var(--n));
+  width: calc(100% / var(--n));
+  overflow: hidden;
+}
+.film-strip > div {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--i) * -100%);
+  width: calc(var(--n) * 100%);
+}
+@media (min-width: 768px) {
+  .film-strip,
+  .film-strip > div {
+    left: 0;
+    width: 100%;
+  }
+  .film-strip:not(:first-child) {
+    display: none;
+  }
+}
 .hh-card {
   position: absolute;
   background: rgba(255, 255, 255, 0.96);
@@ -1577,7 +1605,7 @@ html:not([data-offer-over]) .offer-over {
 .hh-review {
   width: 292px;
   left: -44px;
-  top: 392px;
+  top: 418px;
   padding: 15px 17px;
 }
 .hh-review-head {
@@ -1621,8 +1649,8 @@ html:not([data-offer-over]) .offer-over {
 }
 .hh-bill {
   width: 272px;
-  left: 420px;
-  top: 364px;
+  left: 440px;
+  top: 404px;
   padding: 15px 16px 14px;
   font-family: var(--font-mono);
   font-size: 12.5px;
@@ -1730,7 +1758,8 @@ html:not([data-offer-over]) .offer-over {
   color: #8a8a92;
 }
 
-/* laptops and small desktops: the draft's tighter column, the stage at 80 % */
+/* laptops and small desktops: the draft's tighter column, the stage at 88 % (the film's keyboard then ends at the
+   viewport's edge minus 40px at 1280px) */
 @media (min-width: 1100px) and (max-width: 1399px) {
   .hh-inner {
     grid-template-columns: 520px 1fr;
@@ -1763,7 +1792,7 @@ html:not([data-offer-over]) .offer-over {
     margin-top: 14px;
   }
   .hh-stage {
-    transform: scale(0.8);
+    transform: scale(0.88);
     transform-origin: 0 0;
   }
 }
@@ -1774,12 +1803,33 @@ html:not([data-offer-over]) .offer-over {
   }
 }
 
-/* tablets and phones: one column, the film under the copy, without the cards */
+/*
+ * tablets and phones: one column without the cards. The film comes right after the buttons (and the discount note that
+ * belongs to them), so the laptop is in the first screen while the buy button keeps its place: the copy's children
+ * join the column (display: contents) and the stage moves up with `order`. The film is wider than the column (its
+ * transparent sides are cut off by the hero), so the open laptop spans most of the screen width.
+ */
 @media (max-width: 1099px) {
   .hh-inner {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
     min-height: 0;
     padding: 24px 40px 32px;
+  }
+  .hh-copy {
+    display: contents;
+  }
+  .hh-rating {
+    align-self: flex-start;
+  }
+  .hh-stage,
+  .hh-stage ~ * {
+    order: 1;
+  }
+  .hh-assure,
+  .hh-assure ~ * {
+    order: 2;
   }
   .home-hero::before {
     inset: auto -40px 0 -40px;
@@ -1787,7 +1837,8 @@ html:not([data-offer-over]) .offer-over {
   }
   .hh-stage {
     min-height: 0;
-    margin: 28px auto 0;
+    width: 100%;
+    margin: 20px auto 0;
     max-width: 760px;
   }
   .hh-film {
@@ -1795,7 +1846,8 @@ html:not([data-offer-over]) .offer-over {
     left: auto;
     top: auto;
     display: block;
-    width: 100%;
+    width: 118%;
+    margin-left: -9%;
   }
   .hh-review,
   .hh-bill,
@@ -1886,7 +1938,8 @@ html:not([data-offer-over]) .offer-over {
     display: none;
   }
   .hh-stage {
-    margin: 20px -20px 0;
+    width: auto;
+    margin: 14px -20px 0;
   }
   .hh-dock {
     gap: 4px;
