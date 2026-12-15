@@ -59,7 +59,7 @@ const de = {
   heroBillSum: "Zusammen",
   heroOnceWord: "einmal",
   heroDock: "Alle 14 Apps im Paket, für Mac und Windows",
-  heroFilm: "Film: Ein Laptop klappt auf, Koja Office zeigt die 14 Apps, dann Koja Write, Tables, Present, Mail und Photo.",
+  heroFilm: "Film: Ein Laptop klappt auf, Koja Office zeigt die 14 Apps, dann erledigen Koja Write, Tables, Present, Mail und Photo je eine echte Aufgabe.",
   heroQuote: ["„", "“"],
   heroA: "14 Apps für Mac und Windows.",
   heroB: (price: ReactNode) => <>Einmal {price},</>,
@@ -129,7 +129,7 @@ const en: typeof de = {
   heroBillSum: "Together",
   heroOnceWord: "once",
   heroDock: "All 14 apps in the bundle, for Mac and Windows",
-  heroFilm: "Film: a laptop opens, Koja Office shows its 14 apps, then Koja Write, Tables, Present, Mail and Photo.",
+  heroFilm: "Film: a laptop opens, Koja Office shows its 14 apps, then Koja Write, Tables, Present, Mail and Photo each do a real task.",
   heroQuote: ["“", "”"],
   heroA: "14 apps for Mac and Windows.",
   heroB: (price: ReactNode) => <>{price} once,</>,
@@ -328,7 +328,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <p className="hh-foot">{t.heroFoot}</p>
               </div>
               <div className="hh-stage">
-                <HeroFilm label={t.heroFilm} className="hh-film" />
+                <HeroFilm label={t.heroFilm} className="hh-film" strips={6} />
                 {quote && (
                   <figure className="hh-card hh-review">
                     <div className="hh-review-head">
