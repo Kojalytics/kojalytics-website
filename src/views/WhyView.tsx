@@ -52,7 +52,6 @@ const de = {
   billAboSum: "935,88 € im Jahr",
   billKoja: "Koja Office",
   billKojaSum: (once: string) => `${once} einmal`,
-  billNote: "Listenpreis Adobe Creative Cloud Pro: 77,99 € im Monat (Stand November 2026).",
   fixes: [
     { pain: "Abo-Kosten, die nie enden", fix: "Einmal zahlen und behalten" },
     { pain: "Konto und Cloud vor der ersten Datei", fix: "Startet offline, ohne Konto" },
@@ -74,7 +73,6 @@ const de = {
     { icon: Lock, title: "Geprüft und signiert", text: "Mit Launcher, Aktivierung und Updates." },
     { icon: ShieldCheck, title: "Ein echtes Unternehmen", text: "Mit Impressum und Support von Menschen." },
   ],
-  formats: "Layout und Umbrüche können abweichen. Teste mit Kopien deiner Dateien.",
   s3Label: "Wer dahinter steht",
   s3Meta: "Kojalytics · Hamburg",
   s3Title: (
@@ -119,7 +117,6 @@ const en: typeof de = {
   billAboSum: "$839.88 a year",
   billKoja: "Koja Office",
   billKojaSum: (once: string) => `${once} once`,
-  billNote: "List price of Adobe Creative Cloud Pro: $69.99 a month (as of November 2026).",
   fixes: [
     { pain: "Subscription fees that never end", fix: "Pay once and keep it" },
     { pain: "An account and the cloud before your first file", fix: "Starts offline, no account" },
@@ -141,7 +138,6 @@ const en: typeof de = {
     { icon: Lock, title: "Tested and signed", text: "With launcher, activation and updates." },
     { icon: ShieldCheck, title: "A real company", text: "With an imprint and support from people." },
   ],
-  formats: "Layout and line breaks may differ. Test with copies of your files.",
   s3Label: "Who's behind it",
   s3Meta: "Kojalytics · Hamburg",
   s3Title: (
@@ -227,7 +223,6 @@ export default async function WhyView({ lang }: { lang: Lang }) {
                   <span className="sum font-semibold text-success">{t.billKojaSum(once)}</span>
                 </div>
               </div>
-              <p className="mt-5 text-xs text-muted">{t.billNote}</p>
             </div>
           </div>
           <div className="cells border-y border-border md:grid-cols-3">
@@ -272,7 +267,6 @@ export default async function WhyView({ lang }: { lang: Lang }) {
                   ))}
                 </div>
               </div>
-              <p className="mt-3 text-xs text-muted">{t.formats}</p>
             </div>
           </div>
           <div className="cells border-y border-border grid-cols-2 lg:grid-cols-3">

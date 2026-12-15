@@ -145,7 +145,6 @@ export default async function CompareView({ lang }: { lang: Lang }) {
                 }
               />
             </div>
-            <p className="mt-3 text-xs leading-relaxed text-muted">{compare.note}</p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
               <BuyButton source="compare" base="hh-buy" />
               <Link href={href(lang, "/nach-dem-kauf")} className="link-hud sm:ml-4">

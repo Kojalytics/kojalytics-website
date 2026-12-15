@@ -44,7 +44,6 @@ const de = {
     </>
   ),
   replaceText: "Für jedes Programm ein eigenes Abo? Mach Schluss damit: Hier steckt alles in einem Paket, einmal bezahlt.",
-  replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft, Figma, Autodesk und die Programmnamen sind Marken ihrer Inhaber.",
   heroAlt: "Die Alternative zu",
   heroPay: ["Einmal zahlen.", "Für immer nutzen."],
   heroRatingLine: (avg: string, n: number) => <><b>{avg} von 5</b> · {n} Kundenbewertungen</>,
@@ -55,7 +54,6 @@ const de = {
   heroChecks: [["Updates inklusive", "Updates inklusive"], ["Ohne Konto, läuft offline", "Ohne Konto, offline"], ["Bis zu 3 Geräte, Mac und PC", "3 Geräte, Mac und PC"]],
   heroMaker: "Kojalytics, Firma in Hamburg",
   heroSupport: "Persönlicher Support per E-Mail und Telefon",
-  heroFoot: "¹ Preise laut Hersteller-Websites, Stand November 2026, ohne Aktionsrabatte. Die Koja-Apps bieten nicht jede Funktion der genannten Programme.",
   heroBill: "Im Abo, erstes Jahr",
   heroBillSum: "Zusammen",
   heroOnceWord: "einmal",
@@ -114,7 +112,6 @@ const en: typeof de = {
     </>
   ),
   replaceText: "A separate subscription for every program? Put an end to it: here everything comes in one bundle, paid once.",
-  replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft, Figma, Autodesk and the program names are trademarks of their owners.",
   heroAlt: "The alternative to",
   heroPay: ["Pay once.", "Use it forever."],
   heroRatingLine: (avg: string, n: number) => <><b>{avg} out of 5</b> · {n} customer reviews</>,
@@ -125,7 +122,6 @@ const en: typeof de = {
   heroChecks: [["Updates included", "Updates included"], ["No account, works offline", "No account, offline"], ["Up to 3 devices, Mac and PC", "3 devices, Mac and PC"]],
   heroMaker: "Kojalytics, a company in Hamburg",
   heroSupport: "Personal support by email and phone",
-  heroFoot: "¹ Prices from the manufacturers' websites, November 2026, without promotional discounts. The Koja apps don't offer every feature of the programs named.",
   heroBill: "Subscription, first year",
   heroBillSum: "Together",
   heroOnceWord: "once",
@@ -340,7 +336,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     {t.heroSupport}
                   </div>
                 </div>
-                <p className="hh-foot">{t.heroFoot}</p>
               </div>
               <div className="hh-stage">
                 <HeroFilm label={t.heroFilm} className="hh-film" width={1440} height={1152} strips={6} />
@@ -371,7 +366,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <div className="hh-card hh-bill">
                   <div className="hh-bill-h">
                     {t.heroBill}
-                    <sup>1</sup>
                   </div>
                   <div className="hh-bill-l">
                     <span>Adobe CC Pro</span>
@@ -429,7 +423,6 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <BuyButton source="software-replace" base="hh-buy" />
                 <WebTestButton label={t.webApps} />
               </div>
-              <p className="mt-6 text-xs leading-relaxed text-muted">{t.replaceNote}</p>
             </div>
           </section>
 

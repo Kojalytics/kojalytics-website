@@ -36,7 +36,6 @@ const de = {
   thenMonthly: (price: string, vat: boolean) => `Danach ${price} pro Monat, monatlich kündbar.${vat ? " Inkl. MwSt." : ""}`,
   recommended: "Empfohlen",
   compare: "Zum Vergleich: Adobe Creative Cloud Pro kostet 77,99 € im Monat, Microsoft 365 Single 99 € im Jahr.",
-  compareAsOf: "(Stand November 2026)",
   applied: ["Rabattcode ", " angewendet:"],
   remove: " Entfernen",
   redeemLabel: " Rabattcode einlösen",
@@ -78,7 +77,6 @@ const en: typeof de = {
   thenMonthly: (price: string, vat: boolean) => `Then ${price} a month, cancel any month.${vat ? " Incl. VAT." : ""}`,
   recommended: "Recommended",
   compare: "For comparison: Adobe Creative Cloud Pro costs €77.99 a month, Microsoft 365 Single €99 a year.",
-  compareAsOf: "(German prices, November 2026)",
   applied: ["Discount code ", " applied:"],
   remove: " Remove",
   redeemLabel: " Redeem a discount code",
@@ -249,7 +247,7 @@ export default function PricingCards({ source, app }: { source: string; app?: { 
           {/* German list prices of Adobe and Microsoft: only next to euro prices */}
           {recommended && cur === "EUR" && (
             <p className="mt-3 border-l-2 border-buy pl-3 text-sm leading-relaxed text-foreground">
-              {t.compare} <span className="text-muted">{t.compareAsOf}</span>
+              {t.compare}
             </p>
           )}
           <p className="hud mt-6">{t.included_title}</p>

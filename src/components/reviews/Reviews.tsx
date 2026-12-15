@@ -25,7 +25,6 @@ const T = {
     verifiedTip: "Die E-Mail-Adresse gehört zu einer Lizenz, die auf kojalytics.com gekauft wurde.",
     source: "Quelle",
     stars: (n: number) => `${n} von 5 Sternen`,
-    how: "So prüfen wir Bewertungen: Wir lesen jede Bewertung vor der Veröffentlichung und veröffentlichen sie unabhängig davon, ob sie positiv oder negativ ist. „Verifizierter Kauf“ heißt: Die angegebene E-Mail-Adresse gehört zu einer Lizenz, die auf kojalytics.com gekauft wurde. Für Bewertungen gibt es keine Gegenleistung.",
     dialogTitle: "Deine Erfahrung mit Koja Office",
     dialogText: "Deine Bewertung erscheint nach einer kurzen Prüfung auf dieser Seite.",
     rating: "Deine Bewertung",
@@ -60,7 +59,6 @@ const T = {
     verifiedTip: "The email address belongs to a licence bought on kojalytics.com.",
     source: "Source",
     stars: (n: number) => `${n} out of 5 stars`,
-    how: "How we check reviews: we read every review before it is published and publish it whether it is positive or negative. “Verified purchase” means the email address given belongs to a licence bought on kojalytics.com. We give nothing in return for reviews.",
     dialogTitle: "Your experience with Koja Office",
     dialogText: "Your review will appear on this page after a short check.",
     rating: "Your rating",
@@ -216,7 +214,6 @@ export default function Reviews({ lang, initial = null }: { lang: Lang; initial?
           <PenLine size={15} aria-hidden />
           {t.write}
         </button>
-        <p className="mt-8 border-t border-border pt-5 text-xs leading-relaxed text-muted">{t.how}</p>
       </div>
 
       {/* The reviews */}

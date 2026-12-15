@@ -215,8 +215,7 @@ export default function SoftwarePartnerPage() {
                 </p>
                 <p className="mt-2 text-sm text-muted">Einmal zahlen, keine Verlängerung. Inkl. MwSt.</p>
                 <p className="mt-3 border-l-2 border-buy pl-3 text-sm leading-relaxed text-foreground">
-                  Zum Vergleich: Adobe Creative Cloud Pro kostet 77,99 € im Monat, Microsoft 365 Single 99 € im Jahr.{" "}
-                  <span className="text-muted">(Stand November 2026)</span>
+                  Zum Vergleich: Adobe Creative Cloud Pro kostet 77,99 € im Monat, Microsoft 365 Single 99 € im Jahr.
                 </p>
                 <ul className="mb-8 mt-6 grid gap-3">
                   {included.map((item) => (

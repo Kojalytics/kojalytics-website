@@ -120,8 +120,6 @@ const de = {
   bundleTitle: "Alle 14 Apps in einem Kauf",
   bundleText: (name: string, named: string[]) =>
     `Der Preis gilt für das ganze Paket: ${name} plus ${named.slice(0, -1).join(", ")} und ${named[named.length - 1]}, für Mac und Windows.`,
-  trademark: (product: string, owner: string, name: string) =>
-    `${product} ist eine Marke von ${owner}${owner.endsWith(".") ? "" : "."} ${name} steht in keiner Verbindung zu ${owner} und wird von ${owner} weder unterstützt noch empfohlen.`,
 };
 
 const en: typeof de = {
@@ -214,8 +212,6 @@ const en: typeof de = {
   bundleTitle: "All 14 apps in one purchase",
   bundleText: (name: string, named: string[]) =>
     `The price covers the whole bundle: ${name} plus ${named.slice(0, -1).join(", ")} and ${named[named.length - 1]}, for Mac and Windows.`,
-  trademark: (product: string, owner: string, name: string) =>
-    `${product} is a trademark of ${owner}${owner.endsWith(".") ? "" : "."} ${name} is not affiliated with ${owner} and is not endorsed or sponsored by ${owner}${owner.endsWith(".") ? "" : "."}`,
 };
 
 const T = { de, en };
@@ -659,11 +655,6 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 {hasWebApp(app.slug) ? <WebTestButton app={app.slug} label={t.tryApp(app.name)} /> : <WebTestButton label={t.otherApps} />}
               </div>
               <BundleNote app={app} others={others} lang={lang} center />
-            </div>
-            <div className={`border-t border-border py-8 ${pad}`}>
-              <p className="max-w-4xl text-xs leading-relaxed text-muted">
-                {t.trademark(app.familiar.product, app.familiar.owner, app.name)}
-              </p>
             </div>
           </section>
         </main>
