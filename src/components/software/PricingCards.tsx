@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { Check, MonitorPlay, ShoppingBag, Tag, X } from "lucide-react";
 import { planText, type Plan } from "@/lib/pricing";
 import { applyDiscount, clearDiscount, useDiscount } from "@/lib/discount-store";
@@ -36,7 +35,6 @@ const de = {
   thenMonthly: (price: string, vat: boolean) => `Danach ${price} pro Monat, monatlich kündbar.${vat ? " Inkl. MwSt." : ""}`,
   recommended: "Empfohlen",
   compare: "Zum Vergleich: Adobe Creative Cloud Pro kostet 77,99 € im Monat, Microsoft 365 Single 99 € im Jahr.",
-  compareAsOf: "(Stand November 2026)",
   applied: ["Rabattcode ", " angewendet:"],
   remove: " Entfernen",
   redeemLabel: " Rabattcode einlösen",
@@ -46,11 +44,6 @@ const de = {
   codeFailed: "Der Code konnte nicht geprüft werden.",
   codeRetry: "Der Code konnte nicht geprüft werden. Bitte versuche es gleich noch einmal.",
   checkoutFailed: "Der Bezahlvorgang konnte nicht gestartet werden. Bitte versuche es gleich noch einmal.",
-  legal: [
-    "Die Koja-Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du automatisch und kostenlos. Sichere Zahlung über Stripe per Kredit- oder Debitkarte oder einer anderen dort angezeigten Zahlungsart. Es gelten unsere",
-    "AGB mit Widerrufsbelehrung",
-    ".",
-  ],
   trialTitle: "Erst testen?",
   trial: "11 der 14 Apps laufen kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.",
   trialApp: (name: string) => `Teste ${name} kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.`,
@@ -78,7 +71,6 @@ const en: typeof de = {
   thenMonthly: (price: string, vat: boolean) => `Then ${price} a month, cancel any month.${vat ? " Incl. VAT." : ""}`,
   recommended: "Recommended",
   compare: "For comparison: Adobe Creative Cloud Pro costs €77.99 a month, Microsoft 365 Single €99 a year.",
-  compareAsOf: "(German prices, November 2026)",
   applied: ["Discount code ", " applied:"],
   remove: " Remove",
   redeemLabel: " Redeem a discount code",
@@ -88,11 +80,6 @@ const en: typeof de = {
   codeFailed: "We couldn't check the code.",
   codeRetry: "We couldn't check the code. Please try again in a moment.",
   checkoutFailed: "We couldn't start the checkout. Please try again in a moment.",
-  legal: [
-    "The Koja apps are under continuous development: you get updates and new features automatically and free of charge. Secure payment through Stripe by credit or debit card or any other payment method shown there. Our",
-    "terms and conditions, including the withdrawal policy,",
-    " apply.",
-  ],
   trialTitle: "Try first?",
   trial: "11 of the 14 apps run free in your browser, with no installation and no payment details.",
   trialApp: (name: string) => `Try ${name} free in your browser, with no installation and no payment details.`,
@@ -249,7 +236,7 @@ export default function PricingCards({ source, app }: { source: string; app?: { 
           {/* German list prices of Adobe and Microsoft: only next to euro prices */}
           {recommended && cur === "EUR" && (
             <p className="mt-3 border-l-2 border-buy pl-3 text-sm leading-relaxed text-foreground">
-              {t.compare} <span className="text-muted">{t.compareAsOf}</span>
+              {t.compare}
             </p>
           )}
           <p className="hud mt-6">{t.included_title}</p>
@@ -339,13 +326,6 @@ export default function PricingCards({ source, app }: { source: string; app?: { 
         </div>
       </div>
 
-      <p className="-mt-2 text-xs leading-relaxed text-muted">
-        {t.legal[0]}{" "}
-        <Link href={href(lang, "/agb")} className="text-foreground underline underline-offset-2">
-          {t.legal[1]}
-        </Link>
-        {t.legal[2]}
-      </p>
 
       <div className="flex flex-col items-start gap-4 border border-border p-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[15px]">

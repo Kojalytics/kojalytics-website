@@ -56,7 +56,6 @@ const de = {
   stamp: "Du sparst",
   chart: "Kosten über 5 Jahre",
   year: (n: number) => `Jahr ${n}`,
-  foot: "¹ Preise laut Hersteller-Websites, Stand November 2026, ohne Aktionsrabatte: Adobe Creative Cloud Pro im Jahres-Abo, Microsoft 365 Single. Die Koja-Apps bieten nicht jede Funktion der genannten Programme.",
   whyLabel: "Vorteile",
   whyMeta: "Was Koja Office ausmacht",
   whyTitle: (
@@ -125,7 +124,6 @@ const en: typeof de = {
   stamp: "You save",
   chart: "Cost over 5 years",
   year: (n: number) => `Year ${n}`,
-  foot: "¹ Prices from the manufacturers' websites, November 2026, without promotional discounts: Adobe Creative Cloud Pro on the annual plan, Microsoft 365 Personal. The Koja apps don't offer every feature of the programs named.",
   whyLabel: "Benefits",
   whyMeta: "What makes Koja Office",
   whyTitle: (
@@ -317,7 +315,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
               <div className="pr-bill" data-reveal>
                 <div className="pr-bill-h">
                   {t.bill}
-                  <sup>1</sup>
                 </div>
                 <div className="pr-bill-l">
                   <span>
@@ -391,7 +388,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
                 ))}
               </ol>
             </figure>
-            <p className="mt-4 max-w-4xl text-xs leading-relaxed text-muted">{t.foot}</p>
           </div>
         </section>
 
