@@ -281,9 +281,13 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     <span>{t.heroRatingLine(reviews.average.toLocaleString(locale), reviews.count)}</span>
                   </a>
                 )}
-                <h1 className="hh-title">
-                  {t.heroTitle} <span className="hh-two">{t.heroOnce(<LifetimePrice />)}</span>
-                </h1>
+                {lang === "de" ? (
+                  <HeroHeadline />
+                ) : (
+                  <h1 className="hh-title">
+                    {t.heroTitle} <span className="hh-two">{t.heroOnce(<LifetimePrice />)}</span>
+                  </h1>
+                )}
                 <p className="hh-sub">
                   {t.heroSub}
                 </p>
@@ -443,5 +447,44 @@ export default async function HomeView({ lang }: { lang: Lang }) {
         <Footer offer={false} lang={lang} />
       </OfferDiscount>
     </>
+  );
+}
+
+// PREVIEW: three headline drafts, picked by HERO_VARIANT.
+const HERO_VARIANT = "C" as "A" | "B" | "C";
+function HeroHeadline() {
+  if (HERO_VARIANT === "A")
+    return (
+      <h1 className="hh-title hv hv-a">
+        <span className="hv-l hv-mark">Koja Office</span>{" "}
+        <span className="hv-l hv-alt">
+          Die Alternative zu <span className="whitespace-nowrap">Microsoft Office</span> <span className="whitespace-nowrap">&amp; Adobe</span>
+        </span>{" "}
+        <span className="hv-l hv-blue">
+          <span className="whitespace-nowrap">Einmal zahlen.</span> <span className="whitespace-nowrap">Für immer nutzen.</span>
+        </span>
+      </h1>
+    );
+  if (HERO_VARIANT === "B")
+    return (
+      <h1 className="hh-title hv hv-b">
+        <span className="hv-l">Die Alternative zu</span>{" "}
+        <span className="hv-l">
+          <span className="whitespace-nowrap">Microsoft Office</span> <span className="whitespace-nowrap">&amp; Adobe.</span>
+        </span>{" "}
+        <span className="hv-l hv-blue">
+          <span className="whitespace-nowrap">Einmal <LifetimePrice /> zahlen.</span> <span className="whitespace-nowrap">Für immer nutzen.</span>
+        </span>
+      </h1>
+    );
+  return (
+    <h1 className="hh-title hv hv-c">
+      <span className="hv-l">
+        <span className="whitespace-nowrap">Einmal zahlen.</span> <span className="whitespace-nowrap hv-blue">Für immer nutzen.</span>
+      </span>{" "}
+      <span className="hv-l hv-alt">
+        Koja Office ist die Alternative zu <span className="whitespace-nowrap">Microsoft Office</span> <span className="whitespace-nowrap">&amp; Adobe</span>
+      </span>
+    </h1>
   );
 }

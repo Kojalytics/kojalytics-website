@@ -2077,3 +2077,26 @@ html:not([data-offer-over]) .offer-over {
 .nav-buy:hover {
   background: linear-gradient(#15843f, #0f6a31);
 }
+
+/* Hero headline drafts (preview) */
+.hv .hv-l { display: block; }
+.hv .hv-blue { color: #2a66d8; }
+.hv { text-wrap: balance; }
+.hv-a .hv-mark { font-size: 1.5em; line-height: 0.98; letter-spacing: -0.035em; }
+.hv-a .hv-alt { font-size: 0.74em; line-height: 1.12; margin-top: 12px; font-weight: 680; }
+.hv-a .hv-blue { font-size: 0.74em; line-height: 1.12; margin-top: 6px; }
+.hv-b .hv-blue { margin-top: 6px; font-size: 0.82em; }
+.hv-b .hv-blue s { color: #8a8a92; }
+.hv-c { font-size: 58px; line-height: 1.0; }
+.hv-c .hv-alt { font-size: 0.46em; line-height: 1.22; margin-top: 16px; color: #0e0e10; font-weight: 640; letter-spacing: -0.015em; max-width: 30ch; }
+@media (min-width: 1100px) and (max-width: 1399px) { .hv-c { font-size: 50px; } }
+@media (max-width: 767px) {
+  .hv-a .hv-mark { font-size: 1.62em; }
+  .hv-a .hv-alt, .hv-a .hv-blue { font-size: 0.8em; }
+  .hv-b { font-size: 34px; line-height: 1.04; }
+  .hv-b .hv-blue { font-size: 0.74em; }
+  .hv-c { font-size: min(40px, calc((100vw - 40px) / 9.5)); line-height: 1.02; }
+  .hv-c .hv-alt { font-size: min(20.5px, calc((100vw - 40px) / 17)); }
+  .hv-c .hv-l:first-child > span { display: block; }
+  .hv-c .hv-alt { margin-top: 12px; }
+}
