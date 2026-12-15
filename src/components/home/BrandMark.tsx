@@ -1,4 +1,4 @@
-// A competitor's mark in the hero headline, crossed out with a pencil stroke (drawn in on load).
+// A competitor's mark in front of its name in the hero headline.
 // Decorative only: the brand name stays in the headline as text.
 const MARKS = {
   microsoft: (
@@ -16,15 +16,10 @@ const MARKS = {
   ),
 };
 
-export default function StruckLogo({ brand }: { brand: keyof typeof MARKS }) {
+export default function BrandMark({ brand }: { brand: keyof typeof MARKS }) {
   return (
     <span className="sl" aria-hidden>
       {MARKS[brand]}
-      <svg viewBox="0 0 40 40" className="sl-pencil" preserveAspectRatio="none">
-        {/* two passes of a slightly wobbly graphite line, like a quick pencil strike */}
-        <path className="sl-p1" d="M3 33.5 C 11 26, 17 21.5, 22 17.5 S 32 9.5, 37.5 5" />
-        <path className="sl-p2" d="M4.5 35 C 12 28.5, 18.5 22.5, 23.5 19 S 33 11, 36.5 7.5" />
-      </svg>
     </span>
   );
 }

@@ -2081,7 +2081,7 @@ html:not([data-offer-over]) .offer-over {
 /* Hero headline: "Die Alternative zu Microsoft Office & Adobe. Einmal zahlen. Für immer nutzen." */
 .hv .hv-l { display: block; }
 .hv .hv-blue { color: #2a66d8; margin-top: 6px; font-size: 0.82em; }
-/* the crossed-out brand marks in front of the names (StruckLogo.tsx) */
+/* the brand marks in front of the names (BrandMark.tsx) */
 .sl {
   position: relative;
   display: inline-block;
@@ -2091,27 +2091,6 @@ html:not([data-offer-over]) .offer-over {
   vertical-align: -0.04em;
 }
 .sl-mark { width: 100%; height: 100%; display: block; }
-.sl-pencil {
-  position: absolute;
-  inset: -22%;
-  width: 144%;
-  height: 144%;
-  overflow: visible;
-  fill: none;
-  stroke-linecap: round;
-}
-.sl-p1, .sl-p2 {
-  stroke: #2b2b30;
-  stroke-dasharray: 60;
-  stroke-dashoffset: 60;
-  animation: sl-draw 0.45s cubic-bezier(0.6, 0, 0.3, 1) forwards;
-}
-.sl-p1 { stroke-width: 3.8; opacity: 0.9; animation-delay: 0.55s; }
-.sl-p2 { stroke-width: 1.6; opacity: 0.55; animation-delay: 0.7s; }
-@keyframes sl-draw { to { stroke-dashoffset: 0; } }
-@media (prefers-reduced-motion: reduce) {
-  .sl-p1, .sl-p2 { animation: none; stroke-dashoffset: 0; }
-}
 @media (max-width: 767px) {
   .hv { font-size: min(34px, calc((100vw - 40px) / 9.6)); line-height: 1.06; }
   .hv .hv-blue { font-size: 0.86em; }

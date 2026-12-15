@@ -8,7 +8,7 @@ import MobileBuyHint from "@/components/software/MobileBuyHint";
 import SectionStack from "@/components/instrument/SectionStack";
 import ReplaceGrid, { SWAP } from "@/components/home/ReplaceGrid";
 import HeroFilm from "@/components/home/HeroFilm";
-import StruckLogo from "@/components/home/StruckLogo";
+import BrandMark from "@/components/home/BrandMark";
 import TrustBar from "@/components/trust/TrustBar";
 import SaleCountdown from "@/components/offer/SaleCountdown";
 import { Mail, MonitorPlay, ShieldCheck } from "lucide-react";
@@ -282,16 +282,16 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     <span>{t.heroRatingLine(reviews.average.toLocaleString(locale), reviews.count)}</span>
                   </a>
                 )}
-                {/* The hook (December 2026): what people search for, the two crossed-out brands, then the promise */}
+                {/* The hook (December 2026): what people search for, the two brands with their marks, then the promise */}
                 <h1 className="hh-title hv">
                   <span className="hv-l">{t.heroAlt}</span>{" "}
                   <span className="hv-l">
                     <span className="whitespace-nowrap">
-                      <StruckLogo brand="microsoft" />
+                      <BrandMark brand="microsoft" />
                       Microsoft Office
                     </span>{" "}
                     <span className="whitespace-nowrap">
-                      &amp; <StruckLogo brand="adobe" />
+                      &amp; <BrandMark brand="adobe" />
                       Adobe.
                     </span>
                   </span>{" "}
