@@ -1,4 +1,5 @@
 // Order of the Ratgeber articles. Each entry is one JSON file in this folder.
+import rawFotosOhneLightroom from "./raw-fotos-bearbeiten-ohne-lightroom.json";
 import afterEffectsAlternativeMac from "./after-effects-alternative-mac.json";
 import docxOeffnenMac from "./docx-oeffnen-mac-ohne-word.json";
 import acrobatProAlternative from "./acrobat-pro-alternative-ohne-abo.json";
@@ -23,6 +24,7 @@ import pdfZusammenfuegen from "./pdf-zusammenfuegen-mac.json";
 import lightroomAlternative from "./lightroom-alternative-ohne-abo.json";
 
 export const ARTICLE_FILES: unknown[] = [
+  rawFotosOhneLightroom,
   afterEffectsAlternativeMac,
   docxOeffnenMac,
   acrobatProAlternative,

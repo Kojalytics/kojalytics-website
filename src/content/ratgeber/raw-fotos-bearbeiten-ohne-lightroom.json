@@ -1,0 +1,331 @@
+{
+  "slug": "raw-fotos-bearbeiten-ohne-lightroom",
+  "navTitle": "RAW-Fotos bearbeiten ohne Lightroom",
+  "h1": "RAW-Fotos bearbeiten ohne Lightroom: so geht es am Mac und unter Windows",
+  "metaTitle": "RAW-Fotos bearbeiten ohne Lightroom (Mac & Windows)",
+  "metaDescription": "RAW-Fotos bearbeiten ohne Lightroom: mit Apple Fotos, darktable, RawTherapee oder Koja RAW. Schritt für Schritt erklärt, mit Vergleichstabelle und Preisen.",
+  "primaryKeyword": "raw fotos bearbeiten ohne lightroom",
+  "updated": "2026-12-15",
+  "readingMinutes": 10,
+  "intro": [
+    "RAW-Fotos bearbeiten ohne Lightroom geht kostenlos: Am Mac kannst du RAW-Bilder direkt in der vorinstallierten App **Fotos** bearbeiten, auf Mac und Windows entwickeln die freien Programme **darktable** und **RawTherapee** deine RAW-Dateien mit allen Reglern, die du brauchst. Wenn du Fotoverwaltung und RAW-Entwicklung in einer App willst, ist **Koja RAW** eine Option für 49 € einmalig oder 19,99 € im Monat, zusammen mit 13 weiteren Koja-Apps. Lightroom selbst gibt es nur im Abo, ab 14,49 € im Monat.",
+    "In diesem Ratgeber erfährst du, warum RAW-Dateien überhaupt bearbeitet werden müssen, und wie du sie Schritt für Schritt in Apple Fotos und darktable entwickelst und als JPEG exportierst. Dazu gibt es eine Vergleichstabelle mit Preisen und Plattformen, Stand 15. Dezember 2026, und eine ehrliche Einordnung, wo die Grenzen der einzelnen Wege liegen."
+  ],
+  "sections": [
+    {
+      "id": "kurze-antwort",
+      "h2": "RAW-Fotos bearbeiten ohne Lightroom: die kurze Antwort",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welcher Weg zu dir passt, hängt von deinem Rechner und deinen Ansprüchen ab:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Du hast einen Mac und willst schnell ein paar Fotos verbessern:** Nimm Apple Fotos. Die App ist schon installiert und bearbeitet RAW-Bilder aus deiner Mediathek.",
+            "**Du willst volle Kontrolle und nichts bezahlen:** darktable für Mac mit Apple-Chip, Windows und Linux, oder RawTherapee für macOS, Windows und Linux. Plane etwas Einarbeitung ein.",
+            "**Du hast einen Windows-PC und willst RAW-Dateien erst einmal nur ansehen:** Installiere die Raw-Bilderweiterung von Microsoft. Danach zeigen Datei-Explorer und die Fotos-App deine RAW-Bilder an.",
+            "**Du willst Bibliothek, Masken und Presets in einer App, auf Mac und Windows:** [Koja RAW](/software/light-koja) kostet 49 € einmalig oder 19,99 € im Monat, jeweils für alle 14 Koja-Apps."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "was-ist-raw",
+      "h2": "Was RAW bedeutet und warum du es entwickeln musst",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Eine RAW-Datei enthält die weitgehend unbearbeiteten Daten des Kamerasensors. Erst ein RAW-Entwickler macht daraus ein fertiges Bild. Das ist der Grund, warum RAW-Fotos am Rechner oft flacher und blasser aussehen als auf dem Kameradisplay."
+        },
+        {
+          "type": "p",
+          "text": "Das darktable-Handbuch erklärt das gut: Die Vorschau in der Bibliothek ist zunächst das eingebettete JPEG, das die Kamera erzeugt hat. Öffnest du das Bild zur Bearbeitung, siehst du die weitgehend unbearbeiteten RAW-Daten. Die Standardeinstellungen von darktable sind bewusst nur ein neutraler Ausgangspunkt. Andere Programme versuchen dagegen, den Look der Kamera-JPEGs nachzubilden. Beides ist kein Fehler, sondern eine Frage des Ansatzes."
+        },
+        {
+          "type": "p",
+          "text": "Der große Vorteil von RAW: Du hast mehr Spielraum bei Belichtung, Weißabgleich und Farben, und gute RAW-Programme arbeiten nicht-destruktiv. Deine Originaldatei bleibt unverändert, deine Änderungen werden separat gespeichert. Damit du das Ergebnis weitergeben kannst, exportierst du am Ende eine neue Datei, meistens ein JPEG."
+        },
+        {
+          "type": "tip",
+          "text": "Gute RAW-Bearbeitung beginnt in der Kamera. Laut darktable-Handbuch kann keine Software Informationen zurückholen, die in der RAW-Datei fehlen, etwa ausgefressene Lichter. Belichte bei starken Kontrasten deshalb lieber etwas knapper, Schatten kannst du später leichter aufhellen."
+        }
+      ]
+    },
+    {
+      "id": "vergleich",
+      "h2": "Alle Wege im Vergleich",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Programm",
+            "Preis",
+            "Plattformen",
+            "Gut für",
+            "Grenzen"
+          ],
+          "rows": [
+            [
+              "Apple Fotos",
+              "in macOS enthalten",
+              "macOS",
+              "schnelle Korrekturen und Fotos ordnen",
+              "nur Mac, Kamera muss von macOS unterstützt werden"
+            ],
+            [
+              "Windows Fotos mit Raw-Bilderweiterung",
+              "im Microsoft Store",
+              "Windows 10 ab Version 1903 oder neuer",
+              "RAW-Dateien ansehen, Vorschaubilder im Explorer",
+              "Erweiterung ist zum Anzeigen gedacht, nicht zum Entwickeln"
+            ],
+            [
+              "darktable 5.6.2",
+              "kostenlos (Open Source)",
+              "macOS (nur Apple-Chip), Windows, Linux",
+              "Bibliothek und RAW-Entwicklung mit vielen Modulen",
+              "eigene Bedienlogik, keine offiziellen Versionen für Intel-Macs"
+            ],
+            [
+              "RawTherapee 5.13",
+              "kostenlos (GPLv3)",
+              "macOS, Windows, Linux",
+              "detaillierte RAW-Entwicklung",
+              "lohnt sich vor allem, wenn du dich einarbeitest"
+            ],
+            [
+              "Koja RAW",
+              "49 € einmalig oder 19,99 € im Monat, für alle 14 Koja-Apps",
+              "macOS (Apple-Chip und Intel), Windows",
+              "Bibliothek, Masken, Presets, XMP",
+              "Kamerafarben teils geschätzt, keine Objektivprofile"
+            ],
+            [
+              "Adobe Lightroom (zum Vergleich)",
+              "14,49 € im Monat (Jahres-Abo, monatliche Zahlung) oder 141,94 € im Jahr",
+              "macOS, Windows, Mobilgeräte, Web",
+              "Bibliothek, Entwicklung, Cloud-Synchronisation",
+              "nur im Abo erhältlich"
+            ]
+          ],
+          "caption": "Preise laut Hersteller inkl. MwSt., Stand: 15. Dezember 2026."
+        }
+      ]
+    },
+    {
+      "id": "apple-fotos",
+      "h2": "Am Mac: RAW-Fotos in Apple Fotos bearbeiten",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die App Fotos gehört zu macOS. Enthält deine Mediathek RAW-Bilder, kannst du sie laut Apple auf dem Mac anzeigen und bearbeiten. Welche Kameras unterstützt werden, zeigt Apple in einer eigenen Liste, die Modelle von Canon, Nikon, Sony, Fujifilm und vielen weiteren Herstellern umfasst. Zusätzlich gibt es eine grundlegende Unterstützung für RAW-Dateien im DNG-Format, auch von Kameras, die nicht in der Liste stehen."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "**Fotos in die Mediathek holen:** Füge deine RAW-Dateien deiner Fotos-Mediathek hinzu.",
+            "**Bearbeitung öffnen:** Doppelklicke auf ein Foto und klicke in der Symbolleiste auf „Bearbeiten“. Alternativ wählst du die Miniatur aus und drückst den Zeilenschalter.",
+            "**Anpassen:** In der Bearbeitungsleiste findest du die Werkzeuge für Licht, Belichtung und Farbe, Weißabgleich, Tonwerte, Kurven, Schärfe und Vignette. Dazu kommen Zuschneiden, Begradigen, Filter und das Entfernen von Ablenkungen und Unvollkommenheiten.",
+            "**Vorher und nachher vergleichen:** Halte die Taste „M“ gedrückt, dann siehst du kurz das Original.",
+            "**Fertig klicken:** Mit „Fertig“ oder dem Zeilenschalter beendest du die Bearbeitung. Fotos behält das Original, du kannst jederzeit „Bild“ > „Zurück zum Original“ wählen.",
+            "**Bearbeitung übertragen:** Über „Bild“ > „Änderungen kopieren“ und „Änderungen einsetzen“ überträgst du Anpassungen auf weitere Fotos. Retusche, rote Augen und Zuschnitt lassen sich laut Apple so nicht kopieren."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ein Detail, wenn du iCloud-Fotos nutzt: Ist „Mac-Speicher optimieren“ aktiviert, liegen die RAW-Dateien in iCloud, und dein Mac zeigt optimierte JPEG-Versionen an. Sobald du ein solches Bild bearbeitest, lädt Fotos laut Apple die RAW-Datei. Willst du die RAW-Originale immer auf dem Mac haben, aktiviere unter „Fotos“ > „Einstellungen“ > „iCloud“ die Option „Originale auf diesen Mac laden“."
+        },
+        {
+          "type": "p",
+          "text": "Für Urlaubs- und Familienfotos reicht das oft. Masken für lokale Korrekturen einzelner Bildbereiche nennt Apple in seiner Übersicht der Bearbeitungswerkzeuge allerdings nicht."
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "h2": "Unter Windows: RAW-Dateien mit der Raw-Bilderweiterung öffnen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Windows zeigt viele RAW-Formate erst an, wenn du die Raw-Bilderweiterung von Microsoft installiert hast. Sie ist keine eigene App, sondern ein Codec für das Betriebssystem. Danach siehst du laut Microsoft Miniaturansichten und Metadaten von RAW-Dateien im Datei-Explorer und kannst die Bilder in der Fotos-App anzeigen. Die Erweiterung braucht mindestens Windows 10 in Version 1903 und unterstützt eine lange Liste von Kameras, aktuell auch Canon CR3. Einige Formate wie GPR werden nicht unterstützt."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne den Microsoft Store und such nach „Raw-Bilderweiterung“ von Microsoft Windows.",
+            "Installiere die Erweiterung.",
+            "Öffne einen Ordner mit RAW-Dateien im Datei-Explorer. Die Vorschaubilder sollten jetzt erscheinen.",
+            "Öffne ein Bild per Doppelklick in der Fotos-App."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Microsoft beschreibt die Erweiterung als Anzeigeunterstützung. Für eine echte RAW-Entwicklung mit Belichtung, Weißabgleich und Export brauchst du unter Windows ein eigenes Programm, etwa darktable, RawTherapee oder Koja RAW."
+        }
+      ]
+    },
+    {
+      "id": "darktable",
+      "h2": "Kostenlos und ausführlich: RAW-Fotos mit darktable entwickeln",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "darktable ist ein kostenloses Open-Source-Programm mit zwei Hauptansichten: dem Leuchttisch, in dem du Bilder sichtest und ordnest, und der Dunkelkammer zum Entwickeln. Laut Handbuch arbeitet es nicht-destruktiv: Änderungen landen in einer Datenbank und als Sicherung in einer XMP-Datei, die RAW-Datei bleibt unverändert. Aktuell ist Version 5.6.2 für Windows, Linux und macOS. Beim Mac gibt es einen Haken: Offizielle Versionen gibt es derzeit nur für Macs mit Apple-Chip, nicht für Intel-Macs."
+        },
+        {
+          "type": "p",
+          "text": "Das Handbuch empfiehlt einen einfachen Einstieg. So entwickelst du dein erstes Foto:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "**Importieren:** Öffne in der Leuchttisch-Ansicht das Modul „Import“ und klicke auf „importieren“. Deine Dateien bleiben dabei, wo sie sind, und werden nicht verändert. Vorhandene XMP-Dateien liest darktable mit ein.",
+            "**Aussortieren:** Neu importierte Bilder bekommen standardmäßig einen Stern. Gib unscharfen Bildern 0 Sterne oder verwirf sie mit „R“, gute Bilder stufst du mit „2“ hoch. So arbeitest du dich Runde für Runde zu deinen stärksten Fotos vor.",
+            "**Dunkelkammer öffnen:** Doppelklicke auf ein Foto. Rechts siehst du die Module, links den Verlauf, mit dem du jeden Schritt zurücknehmen kannst.",
+            "**Helligkeit setzen:** Stelle im Modul „Belichtung“ die Gesamthelligkeit ein. Keine Sorge, wenn helle Bereiche dabei Zeichnung verlieren, das holst du im nächsten Schritt zurück.",
+            "**Weiß- und Schwarzpunkt festlegen:** Lege im Modul „filmic rgb“ fest, wie die Tonwerte auf deinen Bildschirm verteilt werden, und passe dort den Kontrast an.",
+            "**Exportieren:** Öffne das Modul „Export“, stelle das Speicherziel auf „Datei auf Festplatte“ und das Dateiformat auf JPEG und klicke auf „Exportieren“. Standardmäßig landen die Bilder in einem Unterordner des Ordners mit deinen RAW-Dateien."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Willst du das Bild danach noch in einem Bildbearbeitungsprogramm weiterbearbeiten, exportiere laut Handbuch lieber als TIFF statt als JPEG. Ehrlich gesagt: darktable ist mächtig, folgt aber einer eigenen Logik. Wer von Lightroom kommt, muss einige Werkzeuge neu lernen. Laut Handbuch sind zum Beispiel klassische Gradationskurven im szenenbezogenen Arbeitsablauf von darktable nicht mehr das Mittel der Wahl."
+        },
+        {
+          "type": "h3",
+          "text": "RawTherapee: die zweite kostenlose Option"
+        },
+        {
+          "type": "p",
+          "text": "RawTherapee ist ein freies RAW-Programm unter der GPLv3 für Linux, macOS und Windows, aktuell in Version 5.13 vom 26. Juli 2026. Es arbeitet nicht-destruktiv mit einer 32-Bit-Gleitkomma-Verarbeitung und richtet sich laut Projektseite an alle von interessierten Einsteigern bis zu Profis. Die Projektseite sagt aber auch offen, dass RawTherapee vor allem denen etwas bringt, die sich Zeit zum Lernen nehmen. Hilfe gibt es im Forum und im Online-Handbuch RawPedia."
+        }
+      ]
+    },
+    {
+      "id": "koja-raw",
+      "h2": "Koja RAW: Bibliothek und RAW-Entwicklung in einer App",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Koja RAW](/software/light-koja) ist unsere App, um Fotos zu verwalten und RAW-Dateien zu entwickeln, auf dem Mac (Apple-Chip und Intel) und unter Windows. Alles läuft lokal, ohne Konto und ohne Cloud, und deine Originale bleiben unverändert."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Bibliothek mit Alben, intelligenten Alben, Stapeln, 0 bis 5 Sternen, Markierungen und Farbetiketten, dazu eine Suche wie „rating:>3 iso:>800“",
+            "Belichtung, Kontrast, Lichter, Tiefen, Weiß und Schwarz, Gradationskurven, Weißabgleich per Pipette, HSL-Farbmischer und drei Color-Grading-Räder",
+            "Masken mit Pinsel, linearen und radialen Verläufen sowie für Himmel, Motiv und Hintergrund (per klassischer Bildanalyse, nicht per KI)",
+            "Presets mit Stärkeregler, Einstellungen auf viele Fotos übertragen, Retusche, HDR und Panorama",
+            "Liest und schreibt XMP-Dateien und liest die darin gespeicherten Camera-Raw-Einstellungen",
+            "Export als JPEG, PNG, TIFF, flache PSD, WebP, AVIF, JPEG XL und DNG"
+          ]
+        },
+        {
+          "type": "app",
+          "app": "light-koja",
+          "text": "Wenn du Fotoverwaltung und RAW-Entwicklung in einer App suchst, auf Mac und Windows und ohne Abo-Zwang, schau dir Koja RAW an."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Für Sony, Nikon, Panasonic, Fujifilm und Canon CR3 werden die Kamerafarben aus Kamera-JPEGs geschätzt statt gemessen, Profile für die automatische Objektivkorrektur gibt es nicht. Einige CR3-Varianten, komprimierte ORF-Dateien und Nikon HE NEF entwickelt Koja RAW nicht. Generatives Füllen, Super-Auflösung und Videobearbeitung sind nicht enthalten. Prüf nach dem Kauf deshalb zuerst die Kopie eines Shootings mit deiner eigenen Kamera, du hast 14 Tage Widerrufsrecht."
+        },
+        {
+          "type": "p",
+          "text": "Koja RAW gehört zu den 14 Koja-Apps für macOS und Windows. Du zahlst 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, beides inkl. MwSt. Das gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Koja RAW selbst läuft nur auf dem Desktop, 11 der 14 Koja-Apps kannst du aber vorher kostenlos [im Browser testen](/web), ohne Installation und ohne Konto. Alle Optionen stehen auf der Seite [Preise](/preise)."
+        }
+      ]
+    },
+    {
+      "id": "fazit",
+      "h2": "Welcher Weg passt zu dir?",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Gelegentlich RAW, Mac vorhanden:** Apple Fotos. Kostet nichts und ist schon installiert.",
+            "**Maximale Kontrolle ohne Kosten:** darktable oder RawTherapee. Plane Zeit für die Einarbeitung ein.",
+            "**Windows-PC und nur ansehen:** die Raw-Bilderweiterung von Microsoft.",
+            "**Bibliothek und Entwicklung in einer App, ohne Abo:** Koja RAW, zusammen mit 13 weiteren Koja-Apps."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Wenn du gerade aus Lightroom aussteigst, findest du im Ratgeber [Lightroom-Alternative ohne Abo](/ratgeber/lightroom-alternative-ohne-abo) weitere Programme zum Festpreis und eine Anleitung, wie du deinen Katalog ohne Datenverlust umziehst. Wie du das Adobe-Abo beendest, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kann ich RAW-Fotos kostenlos bearbeiten?",
+      "a": "Ja. Am Mac bearbeitest du RAW-Bilder in der vorinstallierten App Fotos. Auf Mac, Windows und Linux gibt es die freien Programme darktable und RawTherapee, die RAW-Dateien mit vielen Werkzeugen entwickeln. darktable bietet offizielle Mac-Versionen allerdings nur für Macs mit Apple-Chip."
+    },
+    {
+      "q": "Warum sieht mein RAW-Foto am Rechner blasser aus als auf der Kamera?",
+      "a": "Das Kameradisplay zeigt ein JPEG, das die Kamera aus den RAW-Daten berechnet hat. Ein RAW-Programm zeigt dir dagegen die weitgehend unbearbeiteten Sensordaten oder einen eigenen, neutralen Ausgangspunkt. Erst mit deiner Bearbeitung von Belichtung, Kontrast und Farben wird daraus das fertige Bild."
+    },
+    {
+      "q": "Wie öffne ich RAW-Dateien unter Windows?",
+      "a": "Installiere die Raw-Bilderweiterung von Microsoft aus dem Microsoft Store. Danach zeigen Datei-Explorer und die Fotos-App deine RAW-Bilder an. Die Erweiterung braucht mindestens Windows 10 in Version 1903. Zum Entwickeln mit Reglern brauchst du zusätzlich ein Programm wie darktable, RawTherapee oder Koja RAW."
+    },
+    {
+      "q": "Verändert die Bearbeitung meine RAW-Originale?",
+      "a": "Bei den Programmen in diesem Ratgeber nicht. Apple Fotos behält das Original und kann jederzeit zum Original zurückkehren. darktable speichert Änderungen in seiner Datenbank und in XMP-Dateien, das RAW bleibt unangetastet. Auch Koja RAW verändert deine Originale nie. Damit andere das Ergebnis sehen, exportierst du am Ende eine neue Datei, zum Beispiel ein JPEG."
+    },
+    {
+      "q": "Was kostet Lightroom, wenn ich doch dabei bleiben will?",
+      "a": "Lightroom gibt es nur im Abo. In Deutschland kostet es 14,49 € im Monat im Jahres-Abo mit monatlicher Zahlung oder 141,94 € im Jahr bei Vorauszahlung, jeweils inkl. MwSt. Das Fotografie-Abo mit Lightroom, Lightroom Classic und Photoshop kostet 23,79 € im Monat im Jahres-Abo."
+    },
+    {
+      "q": "Kann ich Koja RAW vor dem Kauf testen?",
+      "a": "Koja RAW selbst läuft nur auf Mac und Windows und nicht im Browser. 11 der 14 Koja-Apps kannst du aber kostenlos im Browser ausprobieren. Für Koja RAW hast du nach dem Kauf 14 Tage Widerrufsrecht, prüf es also gleich mit RAW-Dateien deiner eigenen Kamera."
+    }
+  ],
+  "apps": [
+    "light-koja"
+  ],
+  "sources": [
+    {
+      "label": "Apple Support: RAW-Bilder in der Fotos-App und in iCloud-Fotos",
+      "url": "https://support.apple.com/de-de/104964"
+    },
+    {
+      "label": "Apple Support: RAW-Formate, die von macOS 26 unterstützt werden",
+      "url": "https://support.apple.com/de-de/122870"
+    },
+    {
+      "label": "Apple Support: Grundlagen der Bearbeitung in der App „Fotos“ auf dem Mac",
+      "url": "https://support.apple.com/de-de/guide/photos/pht304c2ace6/mac"
+    },
+    {
+      "label": "Microsoft Store: Raw-Bilderweiterung",
+      "url": "https://apps.microsoft.com/detail/9nctdw2w1bh8?hl=de-DE&gl=DE"
+    },
+    {
+      "label": "darktable: Installation",
+      "url": "https://www.darktable.org/install/"
+    },
+    {
+      "label": "darktable-Handbuch: Import & Überprüfung",
+      "url": "https://docs.darktable.org/usermanual/development/de/overview/workflow/import-review/"
+    },
+    {
+      "label": "darktable-Handbuch: Bearbeitung (process)",
+      "url": "https://docs.darktable.org/usermanual/development/en/overview/workflow/process/"
+    },
+    {
+      "label": "darktable-Handbuch: Exportieren",
+      "url": "https://docs.darktable.org/usermanual/development/de/overview/workflow/export/"
+    },
+    {
+      "label": "RawTherapee: Projektseite",
+      "url": "https://www.rawtherapee.com/"
+    },
+    {
+      "label": "Adobe: Abo-Optionen für Lightroom",
+      "url": "https://www.adobe.com/de/products/photoshop-lightroom/plans.html"
+    }
+  ]
+}
