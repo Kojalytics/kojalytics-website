@@ -8,6 +8,7 @@ import MobileBuyHint from "@/components/software/MobileBuyHint";
 import SectionStack from "@/components/instrument/SectionStack";
 import ReplaceGrid, { SWAP } from "@/components/home/ReplaceGrid";
 import HeroFilm from "@/components/home/HeroFilm";
+import StruckLogo from "@/components/home/StruckLogo";
 import TrustBar from "@/components/trust/TrustBar";
 import SaleCountdown from "@/components/offer/SaleCountdown";
 import { Mail, MonitorPlay, ShieldCheck } from "lucide-react";
@@ -44,8 +45,8 @@ const de = {
   ),
   replaceText: "Für jedes Programm ein eigenes Abo? Mach Schluss damit: Hier steckt alles in einem Paket, einmal bezahlt.",
   replaceNote: "Die Koja-Apps bieten nicht jede Funktion der genannten Programme. Adobe, Microsoft, Figma, Autodesk und die Programmnamen sind Marken ihrer Inhaber.",
-  heroTitle: <><span className="whitespace-nowrap">14 Profi-Apps.</span> <span className="whitespace-nowrap">Ein Preis.</span> <span className="whitespace-nowrap">Kein Abo.</span></>,
-  heroOnce: (price: ReactNode) => <>Einmal {price}. <span className="whitespace-nowrap">Für immer.</span></>,
+  heroAlt: "Die Alternative zu",
+  heroPay: ["Einmal zahlen.", "Für immer nutzen."],
   heroRatingLine: (avg: string, n: number) => <><b>{avg} von 5</b> · {n} Kundenbewertungen</>,
   heroSub: "14 echte Programme für Mac und Windows: Texte, Tabellen, Präsentationen, E-Mail, PDF, Fotos und Video.",
   heroTry: "Kostenlos im Browser testen",
@@ -114,8 +115,8 @@ const en: typeof de = {
   ),
   replaceText: "A separate subscription for every program? Put an end to it: here everything comes in one bundle, paid once.",
   replaceNote: "The Koja apps don't offer every feature of the programs named. Adobe, Microsoft, Figma, Autodesk and the program names are trademarks of their owners.",
-  heroTitle: <><span className="whitespace-nowrap">14 pro apps.</span> <span className="whitespace-nowrap">One price.</span> <span className="whitespace-nowrap">No subscription.</span></>,
-  heroOnce: (price: ReactNode) => <>{price} once. <span className="whitespace-nowrap">Yours for good.</span></>,
+  heroAlt: "The alternative to",
+  heroPay: ["Pay once.", "Use it forever."],
   heroRatingLine: (avg: string, n: number) => <><b>{avg} out of 5</b> · {n} customer reviews</>,
   heroSub: "14 real programs for Mac and Windows: documents, spreadsheets, presentations, email, PDF, photos and video.",
   heroTry: "Try it free in your browser",
@@ -281,13 +282,23 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     <span>{t.heroRatingLine(reviews.average.toLocaleString(locale), reviews.count)}</span>
                   </a>
                 )}
-                {lang === "de" ? (
-                  <HeroHeadline />
-                ) : (
-                  <h1 className="hh-title">
-                    {t.heroTitle} <span className="hh-two">{t.heroOnce(<LifetimePrice />)}</span>
-                  </h1>
-                )}
+                {/* The hook (December 2026): what people search for, the two crossed-out brands, then the promise */}
+                <h1 className="hh-title hv">
+                  <span className="hv-l">{t.heroAlt}</span>{" "}
+                  <span className="hv-l">
+                    <span className="whitespace-nowrap">
+                      <StruckLogo brand="microsoft" />
+                      Microsoft Office
+                    </span>{" "}
+                    <span className="whitespace-nowrap">
+                      &amp; <StruckLogo brand="adobe" />
+                      Adobe.
+                    </span>
+                  </span>{" "}
+                  <span className="hv-l hv-blue">
+                    <span className="whitespace-nowrap">{t.heroPay[0]}</span> <span className="whitespace-nowrap">{t.heroPay[1]}</span>
+                  </span>
+                </h1>
                 <p className="hh-sub">
                   {t.heroSub}
                 </p>
@@ -450,41 +461,3 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   );
 }
 
-// PREVIEW: three headline drafts, picked by HERO_VARIANT.
-const HERO_VARIANT = "C" as "A" | "B" | "C";
-function HeroHeadline() {
-  if (HERO_VARIANT === "A")
-    return (
-      <h1 className="hh-title hv hv-a">
-        <span className="hv-l hv-mark">Koja Office</span>{" "}
-        <span className="hv-l hv-alt">
-          Die Alternative zu <span className="whitespace-nowrap">Microsoft Office</span> <span className="whitespace-nowrap">&amp; Adobe</span>
-        </span>{" "}
-        <span className="hv-l hv-blue">
-          <span className="whitespace-nowrap">Einmal zahlen.</span> <span className="whitespace-nowrap">Für immer nutzen.</span>
-        </span>
-      </h1>
-    );
-  if (HERO_VARIANT === "B")
-    return (
-      <h1 className="hh-title hv hv-b">
-        <span className="hv-l">Die Alternative zu</span>{" "}
-        <span className="hv-l">
-          <span className="whitespace-nowrap">Microsoft Office</span> <span className="whitespace-nowrap">&amp; Adobe.</span>
-        </span>{" "}
-        <span className="hv-l hv-blue">
-          <span className="whitespace-nowrap">Einmal <LifetimePrice /> zahlen.</span> <span className="whitespace-nowrap">Für immer nutzen.</span>
-        </span>
-      </h1>
-    );
-  return (
-    <h1 className="hh-title hv hv-c">
-      <span className="hv-l">
-        <span className="whitespace-nowrap">Einmal zahlen.</span> <span className="whitespace-nowrap hv-blue">Für immer nutzen.</span>
-      </span>{" "}
-      <span className="hv-l hv-alt">
-        Koja Office ist die Alternative zu <span className="whitespace-nowrap">Microsoft Office</span> <span className="whitespace-nowrap">&amp; Adobe</span>
-      </span>
-    </h1>
-  );
-}
