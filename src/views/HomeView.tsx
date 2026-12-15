@@ -8,7 +8,7 @@ import MobileBuyHint from "@/components/software/MobileBuyHint";
 import SectionStack from "@/components/instrument/SectionStack";
 import ReplaceGrid, { SWAP } from "@/components/home/ReplaceGrid";
 import HeroFilm from "@/components/home/HeroFilm";
-import BrandMark from "@/components/home/BrandMark";
+import BrandMark, { Marked } from "@/components/home/BrandMark";
 import TrustBar from "@/components/trust/TrustBar";
 import SaleCountdown from "@/components/offer/SaleCountdown";
 import { Mail, MonitorPlay, ShieldCheck } from "lucide-react";
@@ -47,7 +47,7 @@ const de = {
   heroAlt: "Die Alternative zu",
   heroPay: ["Einmal zahlen.", "Für immer nutzen."],
   heroRatingLine: (avg: string, n: number) => <><b>{avg} von 5</b> · {n} Kundenbewertungen</>,
-  heroSub: "14 echte Programme für Mac und Windows: Texte, Tabellen, Präsentationen, E-Mail, PDF, Fotos und Video.",
+  heroSub: <><b className="hh-14">14 Profi-Apps</b> für <Marked>Mac und Windows</Marked>: Texte, Tabellen, Präsentationen, E-Mail, PDF, Fotos und Video.</>,
   heroTry: "Kostenlos im Browser testen",
   heroKey: ["Lizenzschlüssel sofort per E-Mail", "Schlüssel sofort per E-Mail, installieren später am Mac oder PC"],
   heroWithdraw: "14 Tage Widerrufsrecht",
@@ -115,7 +115,7 @@ const en: typeof de = {
   heroAlt: "The alternative to",
   heroPay: ["Pay once.", "Use it forever."],
   heroRatingLine: (avg: string, n: number) => <><b>{avg} out of 5</b> · {n} customer reviews</>,
-  heroSub: "14 real programs for Mac and Windows: documents, spreadsheets, presentations, email, PDF, photos and video.",
+  heroSub: <><b className="hh-14">14 pro apps</b> for <Marked>Mac and Windows</Marked>: documents, spreadsheets, presentations, email, PDF, photos and video.</>,
   heroTry: "Try it free in your browser",
   heroKey: ["License key by email right away", "Key by email right away, install later on your Mac or PC"],
   heroWithdraw: "14-day right of withdrawal",
@@ -281,15 +281,14 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 {/* The hook (December 2026): what people search for, the two brands with their marks, then the promise */}
                 <h1 className="hh-title hv">
                   <span className="hv-l">{t.heroAlt}</span>{" "}
-                  <span className="hv-l">
-                    <span className="whitespace-nowrap">
-                      <BrandMark brand="microsoft" />
-                      Microsoft Office
-                    </span>{" "}
-                    <span className="whitespace-nowrap">
-                      &amp; <BrandMark brand="adobe" />
-                      Adobe.
-                    </span>
+                  {/* the two brands one below the other, their marks in one column (phone and desktop) */}
+                  <span className="hv-l whitespace-nowrap">
+                    <BrandMark brand="microsoft" />
+                    Microsoft Office &amp;
+                  </span>{" "}
+                  <span className="hv-l whitespace-nowrap">
+                    <BrandMark brand="adobe" />
+                    Adobe.
                   </span>{" "}
                   <span className="hv-l hv-blue">
                     <span className="whitespace-nowrap">{t.heroPay[0]}</span> <span className="whitespace-nowrap">{t.heroPay[1]}</span>
@@ -312,8 +311,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <p className="hh-assure">
                   <span>
                     <Mail size={15} strokeWidth={2.2} aria-hidden />
-                    <em className="hh-long">{t.heroKey[0]}</em>
-                    <em className="hh-short">{t.heroKey[1]}</em>
+                    <em className="hh-long"><Marked>{t.heroKey[0]}</Marked></em>
+                    <em className="hh-short"><Marked>{t.heroKey[1]}</Marked></em>
                   </span>
                   <span>
                     <ShieldCheck size={15} strokeWidth={2.2} aria-hidden />
@@ -323,8 +322,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <ul className="hh-checks">
                   {t.heroChecks.map(([long, short]) => (
                     <li key={long}>
-                      <span className="hh-long">{long}</span>
-                      <span className="hh-short">{short}</span>
+                      <span className="hh-long"><Marked>{long}</Marked></span>
+                      <span className="hh-short"><Marked>{short}</Marked></span>
                     </li>
                   ))}
                 </ul>
@@ -368,11 +367,11 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     {t.heroBill}
                   </div>
                   <div className="hh-bill-l">
-                    <span>Adobe CC Pro</span>
+                    <span><BrandMark brand="adobe" />Adobe CC Pro</span>
                     <span>{money(YEAR_PRICES[listCur].adobe, listCur, lang, true)}</span>
                   </div>
                   <div className="hh-bill-l">
-                    <span>Microsoft 365</span>
+                    <span><BrandMark brand="microsoft" />Microsoft 365</span>
                     <span>{money(YEAR_PRICES[listCur].ms, listCur, lang, true)}</span>
                   </div>
                   <div className="hh-bill-t">
@@ -400,7 +399,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                     </a>
                   ))}
                 </div>
-                <p className="hh-docklab">{t.heroDock}</p>
+                <p className="hh-docklab"><Marked>{t.heroDock}</Marked></p>
               </div>
               {/* phones only (renders nothing elsewhere): after the film, so the film follows the buttons directly */}
               <MobileBuyHint source="software-hero-phone" />

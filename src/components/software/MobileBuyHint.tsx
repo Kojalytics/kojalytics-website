@@ -4,6 +4,7 @@ import { useRef, useState, useSyncExternalStore } from "react";
 import dynamic from "next/dynamic";
 import { Send, Smartphone } from "lucide-react";
 import { useLang } from "@/lib/use-lang";
+import { Marked } from "@/components/home/BrandMark";
 
 const SendLinkDialog = dynamic(() => import("./SendLinkDialog"), { ssr: false });
 
@@ -43,7 +44,7 @@ export default function MobileBuyHint({ source, dark = false }: { source: string
         </span>
         <div className="min-w-0">
           <p className={`text-[15px] font-semibold leading-snug ${dark ? "text-white" : "text-foreground"}`}>{t.title}</p>
-          <p className={`mt-1 text-[14px] leading-snug ${dark ? "text-white/70" : "text-muted"}`}>{t.hint}</p>
+          <p className={`mt-1 text-[14px] leading-snug ${dark ? "text-white/70" : "text-muted"}`}><Marked>{t.hint}</Marked></p>
         </div>
       </div>
       <button

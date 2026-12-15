@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Marked } from "@/components/home/BrandMark";
 import { ArrowRight } from "lucide-react";
 import AppIcon from "@/components/ui/app-icon";
 import { href, type Lang } from "@/lib/i18n";
@@ -52,7 +53,7 @@ export default function ReplaceGrid({ apps, lang }: { apps: SwapApp[]; lang: Lan
                 <img src={`/brands/${logo}.svg`} alt="" width={40} height={40} loading="lazy" className="h-10 w-10 shrink-0 object-contain" />
                 <span className="min-w-0">
                   <span className="block text-[15px] font-semibold leading-tight text-[#3a3a40]">{product}</span>
-                  {product !== maker && <span className="block text-[12.5px] leading-tight text-muted">{maker}</span>}
+                  {product !== maker && <span className="block text-[12.5px] leading-tight text-muted"><Marked>{maker}</Marked></span>}
                 </span>
               </span>
               <ArrowRight size={18} className="shrink-0 text-accent transition-transform duration-150 group-hover:translate-x-1" aria-hidden />
