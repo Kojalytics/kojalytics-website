@@ -343,7 +343,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <p className="hh-foot">{t.heroFoot}</p>
               </div>
               <div className="hh-stage">
-                <HeroFilm label={t.heroFilm} className="hh-film" strips={6} />
+                <HeroFilm label={t.heroFilm} className="hh-film" width={1440} height={1152} strips={6} />
                 {quote && (
                   <figure className="hh-card hh-review">
                     <div className="hh-review-head">
