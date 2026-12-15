@@ -24,8 +24,8 @@ export default function LifetimePrice() {
   if (reduced === undefined) return <span className="text-highlight">{full}</span>;
   return (
     <>
-      <s className="text-[0.7em] text-faint decoration-2">{full}</s>{" "}
-      <span className="text-highlight">{money(reduced, cur, lang)}</span>
+      <s className="text-[0.7em] text-faint decoration-2 whitespace-nowrap">{full}</s>{" "}
+      <span className="text-highlight whitespace-nowrap">{money(reduced, cur, lang)}</span>
     </>
   );
 }

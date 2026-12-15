@@ -2130,3 +2130,21 @@ html:not([data-offer-over]) .offer-over {
 .nav-buy:hover {
   background: linear-gradient(#15843f, #0f6a31);
 }
+
+/* Hero headline: "Die Alternative zu Microsoft Office & Adobe. Einmal zahlen. Für immer nutzen." */
+.hv .hv-l { display: block; }
+.hv .hv-blue { color: #2a66d8; margin-top: 6px; font-size: 0.82em; }
+/* the brand marks in front of the names (BrandMark.tsx) */
+.sl {
+  position: relative;
+  display: inline-block;
+  width: 0.72em;
+  height: 0.72em;
+  margin-right: 0.2em;
+  vertical-align: -0.04em;
+}
+.sl-mark { width: 100%; height: 100%; display: block; }
+@media (max-width: 767px) {
+  .hv { font-size: min(34px, calc((100vw - 40px) / 9.6)); line-height: 1.06; }
+  .hv .hv-blue { font-size: 0.86em; }
+}
