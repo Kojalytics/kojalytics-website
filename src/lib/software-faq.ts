@@ -25,11 +25,6 @@ const data: FaqItem = {
   a: "Deine Dateien bleiben auf deinem Computer. Die Apps laden deine Arbeit nirgendwo hoch, und unsere Website setzt Tracking-Cookies nur mit deiner Einwilligung.",
 };
 
-const german: FaqItem = {
-  q: "Sind die Apps auf Deutsch?",
-  a: "Teilweise. Koja Write, Koja PDF, Koja Vector und Koja RAW gibt es mit deutscher Oberfläche. Bei Koja Tables, Koja CAD und Koja Interface ist sie teilweise übersetzt, bei Koja Motion sind die Effektparameter größtenteils englisch. Koja Photo, Koja Present und Koja Audio sind englisch beschriftet. Prüf kostenlos im Browser, ob dich das stört.",
-};
-
 const APP_LIST =
   "Bildbearbeitung, Fotobibliothek mit RAW-Entwicklung, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, E-Mail, PDF und CAD";
 
@@ -54,7 +49,6 @@ export const SOFTWARE_FAQ: FaqItem[] = [
   updates,
   account,
   data,
-  german,
 ];
 
 /** The Digistore24 partner page (/software/partner) sells only the one-time license: no subscription in any answer. */
@@ -83,7 +77,6 @@ export const PARTNER_FAQ: FaqItem[] = [
   updates,
   account,
   data,
-  german,
 ];
 
 /** The English answers of the Koja Office pages (SOFTWARE_FAQ in English). */
@@ -119,10 +112,6 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   {
     q: "Is my data safe?",
     a: "Your files stay on your computer. The apps don't upload your work anywhere, and our website only sets tracking cookies with your consent.",
-  },
-  {
-    q: "Which language are the apps in?",
-    a: "The apps are built in English, so their interface is English. Some also have translations, for example Koja Write, Koja PDF, Koja Vector and Koja RAW in German. Check for free in your browser whether everything is clear to you.",
   },
 ];
 
