@@ -286,7 +286,8 @@
   color: #2b2b31;
   margin-right: 4px;
 }
-.pr-try .hh-try {
+.pr-try .hh-try,
+.pr-try .trial-btn {
   height: 50px;
   font-size: 15.5px;
   padding: 0 20px;
@@ -768,7 +769,8 @@ html.js .pr-chart[data-reveal].is-in .pr-koja-bar {
   .pr-try {
     flex-direction: column;
   }
-  .pr-try .hh-try {
+  .pr-try .hh-try,
+  .pr-try .trial-btn {
     width: 100%;
   }
   .pr-stats {

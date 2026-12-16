@@ -12,7 +12,7 @@ import MacWindow from "@/components/ui/mac-window";
 import AppIcon from "@/components/ui/app-icon";
 import BuyButton from "@/components/software/BuyButton";
 import WebTestButton from "@/components/software/WebTestButton";
-import TrialLink from "@/components/software/TrialLink";
+import TrialButton from "@/components/software/TrialButton";
 import AppDemo from "@/components/software/AppDemo";
 import HeroFilm from "@/components/home/HeroFilm";
 import PricingCards from "@/components/software/PricingCards";
@@ -385,7 +385,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                     <WebTestButton label={t.otherApps} />
                   )}
                 </div>
-                <TrialLink source={`app-${app.slug}`} className="rise-in [--i:4]" />
+                <TrialButton source={`app-${app.slug}`} className="rise-in mt-3 [--i:4]" />
                 <div className="rise-in [--i:5]">
                   <BundleNote app={app} others={others} lang={lang} />
                 </div>
@@ -651,7 +651,6 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 {hasWebApp(app.slug) ? <WebTestButton app={app.slug} label={t.tryApp(app.name)} /> : <WebTestButton label={t.otherApps} />}
               </div>
               <BundleNote app={app} others={others} lang={lang} center />
-              <TrialLink source={`app-${app.slug}-final`} />
             </div>
           </section>
         </main>

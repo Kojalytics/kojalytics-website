@@ -82,9 +82,9 @@ export default function DownloadButton({
   className?: string;
   /**
    * "secondary": the outlined look, next to a buy button; "try": the rounded white button of the Koja Office hero;
-   * "link": an underlined text link without an icon, for the 3-day trial under the buy and browser buttons (TrialLink).
+   * "trial": the quiet grey button of the 3-day trial (TrialButton).
    */
-  variant?: "primary" | "secondary" | "try" | "link";
+  variant?: "primary" | "secondary" | "try" | "trial";
 }) {
   const lang = useLang();
   const t = lang === "de" ? de : en;
@@ -93,10 +93,7 @@ export default function DownloadButton({
   const shownToast = useSyncExternalStore(subscribeToast, () => toast, () => null);
   const [open, setOpen] = useState(false);
   const triggerRef = useRef<HTMLButtonElement>(null);
-  const link = variant === "link";
-  const cls = link
-    ? `trial-link ${className}`
-    : `${variant === "secondary" ? "btn-secondary" : variant === "try" ? "hh-try" : "btn-primary"} sm:whitespace-nowrap ${className}`;
+  const cls = `${variant === "secondary" ? "btn-secondary" : variant === "try" ? "hh-try" : variant === "trial" ? "trial-btn" : "btn-primary"} sm:whitespace-nowrap ${className}`;
 
   if (platform !== "other") {
     return (
@@ -109,7 +106,7 @@ export default function DownloadButton({
           }}
           className={cls}
         >
-          {!link && <Download size={15} strokeWidth={2.2} aria-hidden />}
+          <Download size={15} strokeWidth={2.2} aria-hidden />
           {label ?? t.label}
         </a>
         {shownToast?.owner === id && <DownloadToast key={shownToast.n} windows={platform === "windows"} onClose={hideToast} />}
@@ -132,7 +129,7 @@ export default function DownloadButton({
   return (
     <>
       <button ref={triggerRef} type="button" onClick={() => setOpen(true)} aria-haspopup="dialog" className={cls}>
-        {!link && <Send size={15} strokeWidth={2.2} aria-hidden />}
+        <Send size={15} strokeWidth={2.2} aria-hidden />
         {sendLabel ?? t.send}
       </button>
       {open && (
