@@ -8,7 +8,7 @@
   "updated": "2026-12-14",
   "readingMinutes": 9,
   "intro": [
-    "Eine After-Effects-Alternative für den Mac gibt es kostenlos und zum Kaufen: DaVinci Resolve mit dem Fusion-Modul und Blender kosten nichts, Apple Motion kaufst du im Mac App Store für 59,99 € einmalig, und Koja Motion bekommst du mit allen 14 Koja-Apps für 49 € einmalig oder 19,99 € im Monat. After Effects selbst gibt es laut Adobe nur im Abo, als Einzel-App für 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Eine unbefristete Lizenz kannst du nicht kaufen.",
+    "Eine After-Effects-Alternative für den Mac gibt es kostenlos und zum Kaufen: DaVinci Resolve mit dem Fusion-Modul und Blender kosten nichts, Apple Motion kaufst du im Mac App Store für 59,99 € einmalig, und Koja Motion bekommst du mit allen 14 Koja-Apps für 49 € einmalig. After Effects selbst gibt es laut Adobe nur im Abo, als Einzel-App für 25,99 € im Monat im Jahres-Abo mit monatlicher Zahlung. Eine unbefristete Lizenz kannst du nicht kaufen.",
     "In diesem Ratgeber vergleichen wir die vier Programme nach Preis, Arbeitsweise und Grenzen, Stand 14. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du den Umstieg prüfst, bevor du dein Adobe-Abo kündigst."
   ],
   "sections": [
@@ -47,7 +47,7 @@
             ["Apple Motion", "59,99 € einmalig", "nur macOS (ab 26.6)", "Ebenen, Verhalten und Keyframes", "kein Windows, eng auf Final Cut Pro abgestimmt"],
             ["DaVinci Resolve (Fusion)", "kostenlos, Studio 305 € einmalig", "macOS, Windows, Linux", "Nodes statt Ebenenstapel", "andere Denkweise, Einarbeitung nötig"],
             ["Blender", "kostenlos, quelloffen", "macOS (Apple-Chip, ab macOS 13), Windows, Linux", "3D-Programm mit Animation", "kein klassisches Motion-Graphics-Programm"],
-            ["Koja Motion", "49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps", "macOS, Windows", "Kompositionen, Ebenen, Keyframes, Graph Editor", "keine .aep-Projekte, keine After-Effects-Plug-ins"]
+            ["Koja Motion", "49 € einmalig für alle 14 Koja-Apps", "macOS, Windows", "Kompositionen, Ebenen, Keyframes, Graph Editor", "keine .aep-Projekte, keine After-Effects-Plug-ins"]
           ],
           "caption": "Preise laut Hersteller inkl. MwSt., reguläre Preise ohne Aktionsrabatte, Stand: 14. Dezember 2026."
         },
@@ -154,7 +154,7 @@
         },
         {
           "type": "p",
-          "text": "Koja Motion gehört zu den 14 Koja-Apps für macOS und Windows. Du zahlst 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, beides inkl. MwSt. und mit 14 Tagen Widerrufsrecht. Das gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Koja Motion selbst gibt es nicht im Browser, 11 der 14 Koja-Apps testest du aber vorher kostenlos [im Browser](/web). Alle Optionen stehen in der [Preisübersicht](/preise)."
+          "text": "Koja Motion gehört zu den 14 Koja-Apps für macOS und Windows. Du zahlst 49 € einmalig für eine dauerhafte Lizenz, inkl. MwSt., ohne Abo und mit 14 Tagen Widerrufsrecht. Das gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Koja Motion selbst gibt es nicht im Browser, 11 der 14 Koja-Apps testest du aber vorher kostenlos [im Browser](/web). Alle Optionen stehen in der [Preisübersicht](/preise)."
         }
       ]
     },
@@ -206,7 +206,7 @@
     },
     {
       "q": "Gibt es eine After-Effects-Alternative für Mac und Windows?",
-      "a": "Ja. DaVinci Resolve und Blender laufen auf Mac, Windows und Linux. Koja Motion läuft auf macOS und Windows und gilt mit einer Lizenz auf bis zu 3 Geräten, für 49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps. Apple Motion gibt es nur für den Mac."
+      "a": "Ja. DaVinci Resolve und Blender laufen auf Mac, Windows und Linux. Koja Motion läuft auf macOS und Windows und gilt mit einer Lizenz auf bis zu 3 Geräten, für 49 € einmalig für alle 14 Koja-Apps. Apple Motion gibt es nur für den Mac."
     },
     {
       "q": "Kann ich mit Koja Motion Lottie-Animationen erstellen?",

@@ -33,7 +33,7 @@
           "items": [
             "Kostenlos: Affinity (von Canva) für Mac, Windows und iPad, oder Inkscape, ein freies Vektorprogramm für macOS, Windows und Linux.",
             "Einmal kaufen: Amadine im Mac App Store mit einer Lifetime-Freischaltung für 34,99 €.",
-            "Einmal kaufen oder günstig im Abo: die 14 Koja-Apps mit Koja Vector für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+            "Einmal kaufen, kein Abo: die 14 Koja-Apps mit Koja Vector für Mac und Windows-PC, 49 € einmalig."
           ]
         }
       ]
@@ -88,7 +88,7 @@
             ["Affinity (Canva)", "0 €", "macOS, Windows, iPad", "Import", "Canva-Konto nötig, KI nur mit Canva Premium"],
             ["Inkscape", "0 €", "macOS, Windows, Linux", "Export als AI", "Eigene Bedienung, Einarbeitung nötig"],
             ["Amadine", "34,99 € (Lifetime-Kauf)", "macOS, iPad, iPhone", "Laut App Store unterstützt", "Oberfläche nicht auf Deutsch"],
-            ["Koja-Apps mit Koja Vector", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "PDF-kompatible .ai mit Einschränkungen", "Keine Skripte, 3D nur Kreiseln"]
+            ["Koja-Apps mit Koja Vector", "49 € einmalig, kein Abo", "macOS, Windows", "PDF-kompatible .ai mit Einschränkungen", "Keine Skripte, 3D nur Kreiseln"]
           ],
           "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 3. Dezember 2026"
         },
@@ -148,7 +148,7 @@
     },
     {
       "id": "vectorkoja",
-      "h2": "Koja Vector: Illustrator-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "h2": "Koja Vector: Illustrator-Arbeitsweise für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
@@ -188,7 +188,7 @@
         },
         {
           "type": "p",
-          "text": "Koja Vector gehört zu den 14 Koja-Apps für macOS und Windows. Koja Vector testest du kostenlos [im Browser](/web/vector-koja), ohne Installation und ohne Konto. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Photo](/software/photo-koja) für Bildbearbeitung und [Koja Layout](/software/design-koja) für Layout. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
+          "text": "Koja Vector gehört zu den 14 Koja-Apps für macOS und Windows. Koja Vector testest du kostenlos [im Browser](/web/vector-koja), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz (inkl. MwSt.), ohne Abo. Sie gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Photo](/software/photo-koja) für Bildbearbeitung und [Koja Layout](/software/design-koja) für Layout. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
         }
       ]
     },

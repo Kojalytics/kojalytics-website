@@ -8,7 +8,7 @@
   "updated": "2026-12-04",
   "readingMinutes": 10,
   "intro": [
-    "Eine InDesign-Alternative für Mac gibt es kostenlos und zum Kaufen: Affinity und Scribus kosten nichts, Pages ist bei Apple gratis, und die Koja-Apps mit Koja Layout bekommst du für 49 € einmalig oder 19,99 € im Monat. Adobe selbst bietet InDesign nur im Abo an, als Einzel-App ab 25,99 € im Monat im Jahres-Abo. Eine Kaufversion gibt es nicht.",
+    "Eine InDesign-Alternative für Mac gibt es kostenlos und zum Kaufen: Affinity und Scribus kosten nichts, Pages ist bei Apple gratis, und die Koja-Apps mit Koja Layout bekommst du für 49 € einmalig. Adobe selbst bietet InDesign nur im Abo an, als Einzel-App ab 25,99 € im Monat im Jahres-Abo. Eine Kaufversion gibt es nicht.",
     "In diesem Ratgeber vergleichen wir die Layoutprogramme nach Preis, Dateiformaten und Druckausgabe, Stand 4. Dezember 2026. Alle Preise stammen von den offiziellen Seiten der Anbieter und enthalten die Mehrwertsteuer. Am Ende zeigen wir dir, wie du deine InDesign-Dokumente vor dem Umstieg testest, damit du dein Abo erst kündigst, wenn alles passt."
   ],
   "sections": [
@@ -30,7 +30,7 @@
             "Kostenlos mit Profi-Werkzeugen: Affinity (von Canva) für Mac, Windows und iPad. Layout, Vektor und Bildbearbeitung stecken in einer App, IDML-Dateien lassen sich importieren.",
             "Kostenlos und quelloffen: Scribus für macOS, Windows und Linux, mit CMYK, Volltonfarben und PDF/X-Export.",
             "Kostenlos für einfache Layouts: Pages von Apple, mit Seitenlayout-Dokumenten für Poster und Rundschreiben.",
-            "Einmal kaufen oder günstig im Abo: die 14 Koja-Apps mit Koja Layout für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+            "Einmal kaufen, kein Abo: die 14 Koja-Apps mit Koja Layout für Mac und Windows-PC, 49 € einmalig."
           ]
         }
       ]
@@ -84,7 +84,7 @@
             ["Affinity (Canva)", "0 €", "macOS, Windows, iPad", "IDML-Import", "Canva-Konto nötig, KI nur mit Canva Premium"],
             ["Scribus", "0 €", "macOS, Windows, Linux", "Keine Angabe des Herstellers", "Eigene Bedienung, Einarbeitung nötig"],
             ["Pages (Apple)", "0 €", "macOS, iPadOS, iOS", "Keine Angabe des Herstellers", "Für einfache Layouts gedacht"],
-            ["Koja-Apps mit Koja Layout", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "IDML öffnen und exportieren, INDD experimentell", "Keine deutsche Silbentrennung, kein PDF/X-1a"]
+            ["Koja-Apps mit Koja Layout", "49 € einmalig, kein Abo", "macOS, Windows", "IDML öffnen und exportieren, INDD experimentell", "Keine deutsche Silbentrennung, kein PDF/X-1a"]
           ],
           "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 4. Dezember 2026"
         },
@@ -142,7 +142,7 @@
     },
     {
       "id": "designkoja",
-      "h2": "Koja Layout: InDesign-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "h2": "Koja Layout: InDesign-Arbeitsweise für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
@@ -182,7 +182,7 @@
         },
         {
           "type": "p",
-          "text": "Koja Layout gehört zu den 14 Koja-Apps für macOS und Windows. Koja Layout testest du kostenlos [im Browser](/web/design-koja), ohne Installation und ohne Konto. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Photo](/software/photo-koja) für Bildbearbeitung und [Koja Vector](/software/vector-koja) für Logos und Grafiken. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
+          "text": "Koja Layout gehört zu den 14 Koja-Apps für macOS und Windows. Koja Layout testest du kostenlos [im Browser](/web/design-koja), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz (inkl. MwSt.), ohne Abo. Sie gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Photo](/software/photo-koja) für Bildbearbeitung und [Koja Vector](/software/vector-koja) für Logos und Grafiken. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
         }
       ]
     },

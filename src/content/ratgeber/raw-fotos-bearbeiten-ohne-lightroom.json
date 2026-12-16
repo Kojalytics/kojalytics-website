@@ -8,7 +8,7 @@
   "updated": "2026-12-15",
   "readingMinutes": 10,
   "intro": [
-    "RAW-Fotos bearbeiten ohne Lightroom geht kostenlos: Am Mac kannst du RAW-Bilder direkt in der vorinstallierten App **Fotos** bearbeiten, auf Mac und Windows entwickeln die freien Programme **darktable** und **RawTherapee** deine RAW-Dateien mit allen Reglern, die du brauchst. Wenn du Fotoverwaltung und RAW-Entwicklung in einer App willst, ist **Koja RAW** eine Option für 49 € einmalig oder 19,99 € im Monat, zusammen mit 13 weiteren Koja-Apps. Lightroom selbst gibt es nur im Abo, ab 14,49 € im Monat.",
+    "RAW-Fotos bearbeiten ohne Lightroom geht kostenlos: Am Mac kannst du RAW-Bilder direkt in der vorinstallierten App **Fotos** bearbeiten, auf Mac und Windows entwickeln die freien Programme **darktable** und **RawTherapee** deine RAW-Dateien mit allen Reglern, die du brauchst. Wenn du Fotoverwaltung und RAW-Entwicklung in einer App willst, ist **Koja RAW** eine Option für 49 € einmalig, zusammen mit 13 weiteren Koja-Apps. Lightroom selbst gibt es nur im Abo, ab 14,49 € im Monat.",
     "In diesem Ratgeber erfährst du, warum RAW-Dateien überhaupt bearbeitet werden müssen, und wie du sie Schritt für Schritt in Apple Fotos und darktable entwickelst und als JPEG exportierst. Dazu gibt es eine Vergleichstabelle mit Preisen und Plattformen, Stand 15. Dezember 2026, und eine ehrliche Einordnung, wo die Grenzen der einzelnen Wege liegen."
   ],
   "sections": [
@@ -26,7 +26,7 @@
             "**Du hast einen Mac und willst schnell ein paar Fotos verbessern:** Nimm Apple Fotos. Die App ist schon installiert und bearbeitet RAW-Bilder aus deiner Mediathek.",
             "**Du willst volle Kontrolle und nichts bezahlen:** darktable für Mac mit Apple-Chip, Windows und Linux, oder RawTherapee für macOS, Windows und Linux. Plane etwas Einarbeitung ein.",
             "**Du hast einen Windows-PC und willst RAW-Dateien erst einmal nur ansehen:** Installiere die Raw-Bilderweiterung von Microsoft. Danach zeigen Datei-Explorer und die Fotos-App deine RAW-Bilder an.",
-            "**Du willst Bibliothek, Masken und Presets in einer App, auf Mac und Windows:** [Koja RAW](/software/light-koja) kostet 49 € einmalig oder 19,99 € im Monat, jeweils für alle 14 Koja-Apps."
+            "**Du willst Bibliothek, Masken und Presets in einer App, auf Mac und Windows:** [Koja RAW](/software/light-koja) kostet 49 € einmalig für alle 14 Koja-Apps."
           ]
         }
       ]
@@ -97,7 +97,7 @@
             ],
             [
               "Koja RAW",
-              "49 € einmalig oder 19,99 € im Monat, für alle 14 Koja-Apps",
+              "49 € einmalig, für alle 14 Koja-Apps",
               "macOS (Apple-Chip und Intel), Windows",
               "Bibliothek, Masken, Presets, XMP",
               "Kamerafarben teils geschätzt, keine Objektivprofile"
@@ -233,7 +233,7 @@
         },
         {
           "type": "p",
-          "text": "Koja RAW gehört zu den 14 Koja-Apps für macOS und Windows. Du zahlst 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, beides inkl. MwSt. Das gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Koja RAW selbst läuft nur auf dem Desktop, 11 der 14 Koja-Apps kannst du aber vorher kostenlos [im Browser testen](/web), ohne Installation und ohne Konto. Alle Optionen stehen auf der Seite [Preise](/preise)."
+          "text": "Koja RAW gehört zu den 14 Koja-Apps für macOS und Windows. Du zahlst 49 € einmalig für eine dauerhafte Lizenz inkl. MwSt., ohne Abo. Das gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Koja RAW selbst läuft nur auf dem Desktop, 11 der 14 Koja-Apps kannst du aber vorher kostenlos [im Browser testen](/web), ohne Installation und ohne Konto. Alle Optionen stehen auf der Seite [Preise](/preise)."
         }
       ]
     },

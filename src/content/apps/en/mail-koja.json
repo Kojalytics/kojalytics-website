@@ -79,12 +79,12 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
+        "koja": "€49 once for all 14 apps, no subscription",
         "other": "Microsoft 365 Personal: $99.99 a year or $9.99 a month (with Word, Excel, PowerPoint and Outlook). Office Home & Business 2024 with Outlook: one-time purchase for 1 PC or Mac. Outlook on the web: free"
       },
       {
         "label": "Billing and cancellation",
-        "koja": "Monthly, cancel online any time, no fee. Or pay once and keep using it.",
+        "koja": "Pay once and keep using it. No subscription, nothing to cancel",
         "other": "Microsoft 365 subscriptions renew automatically at the regular price unless you cancel. Office Home & Business 2024 is a one-time purchase."
       },
       {
@@ -167,7 +167,7 @@
     },
     {
       "q": "Can I buy Koja Mail without a subscription?",
-      "a": "Yes. You pay €49 once and keep using all 14 Koja apps on up to 3 devices, including [Koja Write](/software/word-koja) for documents and [Koja Tables](/software/grid-koja) for spreadsheets. If you’d rather pay monthly, it’s €19.99 a month, and you can cancel online any time. For comparison: Microsoft 365 Personal, which includes Outlook, costs $99.99 a year, and Office Home & Business 2024 with Outlook is a one-time purchase."
+      "a": "Yes. You pay €49 once and keep using all 14 Koja apps on up to 3 devices, including [Koja Write](/software/word-koja) for documents and [Koja Tables](/software/grid-koja) for spreadsheets. There is no subscription and nothing to cancel. For comparison: Microsoft 365 Personal, which includes Outlook, costs $99.99 a year, and Office Home & Business 2024 with Outlook is a one-time purchase."
     },
     {
       "q": "Outlook is free in the browser. Why Koja Mail?",

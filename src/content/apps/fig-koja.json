@@ -3,7 +3,7 @@
   "benefit": "Gestalte App- und Web-Oberflächen mit Auto Layout, Komponenten und Prototypen, offline auf deinem Mac oder PC.",
   "keyword": "figma alternative mac",
   "metaTitle": "Figma-Alternative für Mac und Windows: Koja Interface",
-  "metaDescription": "Koja Interface ist eine Figma-Alternative für Mac und Windows: Auto Layout, Komponenten, Prototypen, offline. Gratis im Browser testen, dann 19,99 € im Monat.",
+  "metaDescription": "Koja Interface ist eine Figma-Alternative für Mac und Windows: Auto Layout, Komponenten, Prototypen, offline. Gratis im Browser testen, dann einmalig 49 € ohne Abo.",
   "h1": "Figma-Alternative für Mac und Windows: offline und ohne Konto",
   "hook": "Gestalten wie in Figma. Deine Dateien bleiben bei dir.",
   "lead": "Auto Layout, Komponenten, Variablen und Prototypen, offline auf deinem Rechner. Figma Professional kostet 16 US-$ im Monat pro Lizenz, Koja Office zahlst du einmal.",
@@ -65,19 +65,19 @@
       "**Was gleich bleibt:** Werkzeugleiste, Ebenen-Panel, Design-Panel und Menüs liegen dort, wo du sie aus Figma erwartest, und auch die Tastenkürzel sind so angelegt. Die Begriffe kennst du ebenfalls: Frames, Auto Layout mit Hug, Fill und Fixed, Komponenten mit Varianten, Variablen mit Modi, Prototyp-Verbindungen und Dev Mode. Du lernst also keine neue Denkweise, sondern nur ein paar neue Handgriffe.",
       "**Deine Dateien:** Figma-Dateien im .fig-Format öffnet Koja Interface eingeschränkt, rechne also mit Abweichungen. Alternativ importierst du Designs als JSON aus der öffentlichen REST-API von Figma, inklusive Prototypen und Variablen. SVG, PDF, PNG, JPG und WebP holst du direkt herein. Koja Interface speichert lokal auf deinem Mac oder PC und exportiert jede Ebene als PNG, JPG, WebP, SVG oder PDF.",
       "**Gut zu wissen:** Live-Zusammenarbeit gibt es als Vorschau, ohne Konten, Teams und Cloud. Figma-Plugins laufen nicht, denn Koja Interface hat ein eigenes Plugin-System auf WebAssembly-Basis. Die deutsche Oberfläche ist teilweise übersetzt. Koja Interface wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
-      "**So testest du in rund 20 Minuten:** Du startest [Koja Interface im Browser](/web/fig-koja), ohne Installation und ohne Konto, und öffnest eine der acht Startvorlagen, etwa für eine Mobile App, ein Dashboard oder ein Wireframe-Kit. Danach holst du ein echtes Projekt herein und baust eine deiner wichtigsten Komponenten nach. Zum Schluss klickst du dich durch einen Prototyp und prüfst den Code im Dev Mode. Passt es, entscheidest du dich für [19,99 € im Monat oder 49 € einmalig](/preise), beides für alle 14 Apps; das Monatsabo kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
+      "**So testest du in rund 20 Minuten:** Du startest [Koja Interface im Browser](/web/fig-koja), ohne Installation und ohne Konto, und öffnest eine der acht Startvorlagen, etwa für eine Mobile App, ein Dashboard oder ein Wireframe-Kit. Danach holst du ein echtes Projekt herein und baust eine deiner wichtigsten Komponenten nach. Zum Schluss klickst du dich durch einen Prototyp und prüfst den Code im Dev Mode. Passt es, bekommst du [alle 14 Apps für 49 € einmalig](/preise), ohne Abo."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Preis",
-        "koja": "19,99 € im Monat für alle 14 Apps oder 49 € einmalig",
+        "koja": "49 € einmalig für alle 14 Apps, kein Abo",
         "other": "Starter kostenlos (im Team nur 3 Dateien). Professional: Full-Lizenz 16 US-$ pro Monat bei jährlicher Abrechnung"
       },
       {
         "label": "Abrechnung und Kündigung",
-        "koja": "Monatlich, jederzeit online kündbar, ohne Gebühr. Oder einmal zahlen und dauerhaft nutzen",
+        "koja": "Einmal zahlen, dauerhaft nutzen. Kein Abo, nichts zu kündigen",
         "other": "Pro Lizenz, jährlich oder (teurer) monatlich abgerechnet"
       },
       {
@@ -151,7 +151,7 @@
     },
     {
       "q": "Was kostet Koja Interface im Vergleich zu Figma?",
-      "a": "Der Test im Browser ist kostenlos, danach kostet Koja Interface 19,99 € im Monat inkl. MwSt., und darin sind alle 14 Koja-Apps enthalten. Alternativ zahlst du 49 € einmalig für eine dauerhafte Lizenz, beides gilt auf bis zu 3 Geräten. Bei Figma ist der Tarif Starter kostenlos, erlaubt im Team aber nur 3 Dateien; im Tarif Professional kostet eine Full-Lizenz 16 US-$ pro Monat bei jährlicher Abrechnung. Das Monatsabo von Koja Interface kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
+      "a": "Der Test im Browser ist kostenlos, danach kostet Koja Interface einmalig 49 € inkl. MwSt., und darin sind alle 14 Koja-Apps enthalten, als dauerhafte Lizenz auf bis zu 3 Geräten. Bei Figma ist der Tarif Starter kostenlos, erlaubt im Team aber nur 3 Dateien; im Tarif Professional kostet eine Full-Lizenz 16 US-$ pro Monat bei jährlicher Abrechnung. Ein Abo gibt es nicht, du musst also nichts kündigen."
     },
     {
       "q": "Was bekomme ich für mein Geld?",

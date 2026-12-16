@@ -3,7 +3,7 @@
   "benefit": "Lay out flyers, brochures and magazines on your Mac or PC, with master pages, paragraph styles and PDF/X-4 export.",
   "keyword": "InDesign alternative Mac",
   "metaTitle": "InDesign Alternative for Mac and Windows: Koja Layout",
-  "metaDescription": "Koja Layout is an InDesign alternative for Mac and Windows: master pages, threaded text frames, IDML, PDF/X-4. Try it free in your browser, then €19.99 a month.",
+  "metaDescription": "Koja Layout is an InDesign alternative for Mac and Windows: master pages, threaded text frames, IDML, PDF/X-4. Try it free in your browser, then €49 once, no subscription.",
   "h1": "InDesign alternative for Mac and Windows: master pages, IDML and PDF/X-4",
   "hook": "Layouts like in InDesign. No subscription.",
   "lead": "Master pages, threaded text frames, IDML and PDF/X-4 for flyers, brochures and magazines. InDesign is subscription-only at $22.99 a month; Koja Office is a one-time payment.",
@@ -62,7 +62,7 @@
   "switching": {
     "title": "Switching from InDesign to Koja Layout: the alternative for Mac and Windows",
     "paragraphs": [
-      "The basic concepts stay the same: spreads, master pages, text frames that you thread, paragraph and character styles, swatches and a Properties panel for columns, gutter and text wrap. If you’ve worked with InDesign, you already know the principle. You edit images in [Koja Photo](/software/photo-koja) and logos and graphics in [Koja Vector](/software/vector-koja); both are included in the price, whether you pay monthly or make the one-time purchase.",
+      "The basic concepts stay the same: spreads, master pages, text frames that you thread, paragraph and character styles, swatches and a Properties panel for columns, gutter and text wrap. If you’ve worked with InDesign, you already know the principle. You edit images in [Koja Photo](/software/photo-koja) and logos and graphics in [Koja Vector](/software/vector-koja); both are included in the price, with the one-time purchase.",
       "The best way to bring your layouts over is as IDML: export them from InDesign as IDML and open them in Koja Layout. Koja Layout can also open INDD files directly, but IDML is the more reliable route. IDML import also has known bugs, such as frames that aren’t displayed or fonts reported as missing. So export your important documents as IDML and PDF while your Adobe subscription is still running. The guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen) explains how to end it.",
       "What you should know before switching: hyphenation is available for five languages, not including German, and the spell check only covers English. PDF/X-1a, PDF/X-3 and Adobe PDF presets (.joboptions) aren’t included, and neither are PostScript output, print presets and separations when printing. InDesign scripts and plug-ins don’t run. Automatic text flow via the primary text frame adds pages that can’t be deleted; manual threading works. There are known bugs when saving changes to paragraph styles, and installed fonts aren’t always found, for example from user font folders or font managers. Koja Layout is in active development: you get updates and new features automatically and free of charge.",
       "How to test in about 20 minutes: start [Koja Layout in your browser](/web/design-koja), with no installation and no account, and first open the included four-page sample document. Then take an IDML file from a real project, check fonts, breaks and colors, and export a PDF/X-4 for your print shop. On some Intel Macs the desktop app crashes right at launch because of a known graphics bug; if you have an Intel Mac, check this right after buying, within the 14-day withdrawal period. The browser test costs nothing, and if it suits you, you buy directly under [Pricing](/preise)."
@@ -72,12 +72,12 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
+        "koja": "€49 once for all 14 apps, no subscription",
         "other": "$22.99 a month as a single app (annual plan, billed monthly), only available as a subscription"
       },
       {
         "label": "Billing and cancellation",
-        "koja": "monthly, cancel online any time, no fee",
+        "koja": "Pay once and keep using it. No subscription, nothing to cancel",
         "other": "annual plan renews automatically; canceling after 14 days costs 50% of the remaining contract value"
       },
       {
@@ -112,7 +112,7 @@
     "you want to design flyers, brochures, magazines or a club newsletter on a Mac or PC without paying for an Adobe subscription",
     "you want to work with master pages, threaded text frames and paragraph styles",
     "you want to open IDML files on a Mac or PC without installing InDesign",
-    "you need image editing, vector graphics and PDF tools as well as layout: all 14 Koja apps together cost €19.99 a month or €49 once"
+    "you need image editing, vector graphics and PDF tools as well as layout: all 14 Koja apps together cost €49 once"
   ],
   "notFor": [
     "you want to typeset long German texts with automatic hyphenation and German spell checking",
@@ -148,7 +148,7 @@
     },
     {
       "q": "How much does Koja Layout cost compared to InDesign?",
-      "a": "Koja Layout costs €19.99 a month for all 14 Koja apps, or €49 as a one-time purchase, each for up to 3 devices. InDesign costs $22.99 a month as a single app on an annual plan billed monthly, which comes to $275.88 a year. If you cancel this Adobe plan after the first 14 days, you pay 50% of the remaining contract value as a fee. You can cancel the Koja Layout monthly subscription online any time at [kojalytics.com/kuendigen](/kuendigen), with no fee."
+      "a": "Koja Layout costs €49 once for all 14 Koja apps on up to 3 devices, with no subscription. InDesign costs $22.99 a month as a single app on an annual plan billed monthly, which comes to $275.88 a year. If you cancel this Adobe plan after the first 14 days, you pay 50% of the remaining contract value as a fee. There is no subscription, so there's nothing to cancel."
     },
     {
       "q": "Is Koja Layout free?",

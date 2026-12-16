@@ -72,6 +72,83 @@
   text-align: left;
   align-items: stretch;
 }
+/* The offer (December 2026): the Koja Office 2027 box next to the one-time card; stacked on phones. */
+.pr-offer {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 48px;
+  max-width: 980px;
+  margin: 46px auto 0;
+  text-align: left;
+}
+.pr-box {
+  display: flex;
+  justify-content: center;
+}
+.pr-promise {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 14px;
+  font-size: 14px;
+  color: #5a5a62;
+}
+.pr-promise svg {
+  color: #15803d;
+}
+.pr-rating {
+  gap: 8px;
+  text-decoration: none;
+}
+.pr-rating b {
+  color: var(--color-foreground);
+}
+
+/* How buying works: three numbered steps */
+.pr-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+  counter-reset: none;
+}
+.pr-steps li {
+  position: relative;
+  padding: 24px 24px 26px;
+  border-radius: 18px;
+  border: 1px solid #e6e6e3;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+.pr-step-n {
+  position: absolute;
+  top: 22px;
+  right: 24px;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #9a9aa3;
+}
+.pr-steps h3 {
+  margin-top: 18px;
+  font-size: 18px;
+  font-weight: 650;
+}
+.pr-steps p {
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #5a5a62;
+}
+
+/* One plan since December 2026 (the subscription is gone): the card alone, centred. */
+.pr-plans-one {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 500px;
+}
+
 .pr-card {
   position: relative;
   display: flex;
@@ -646,6 +723,16 @@ html.js .pr-chart[data-reveal].is-in .pr-koja-bar {
   }
   .pr-apps {
     grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (max-width: 899px) {
+  .pr-offer {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    margin-top: 30px;
+  }
+  .pr-steps {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 @media (max-width: 767px) {

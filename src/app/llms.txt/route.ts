@@ -18,7 +18,6 @@ export async function GET() {
   const apps = appsFor("en");
   const today = textPrices(prices);
   const once = (cur: "EUR" | "USD") => planText("lifetime", "en", cur, today).label;
-  const monthly = (cur: "EUR" | "USD") => planText("monthly", "en", cur, prices).label;
   const sale = isSaleOn(prices) ? ` (${saleLabel(prices, "en")} price; regular price ${planText("lifetime", "en", "EUR", prices).label})` : "";
   const url = (path: string) => `${SITE_URL}${path}`;
   const webApps = apps.filter((a) => WEB_APPS.includes(a.slug));
@@ -26,12 +25,11 @@ export async function GET() {
   const lines = [
     "# Koja Office",
     "",
-    `> ${apps.length} desktop apps for Mac and Windows in one bundle, from office and PDF to photo, video, audio and CAD: pay once (${once("EUR")}) or monthly (${monthly("EUR")}), no account needed, works offline. Made by Kojalytics in Hamburg, Germany.`,
+    `> ${apps.length} desktop apps for Mac and Windows in one bundle, from office and PDF to photo, video, audio and CAD: pay once (${once("EUR")}), no subscription, no account needed, works offline. Made by Kojalytics in Hamburg, Germany.`,
     "",
     `- Apps: ${apps.map((a) => a.kind).join(", ")}.`,
     `- One-time purchase: ${once("EUR")} including VAT${sale}, all ${apps.length} apps with no expiry date, updates through the Kojalytics Launcher.`,
-    `- Monthly: ${monthly("EUR")} a month, all ${apps.length} apps, cancel online at any time.`,
-    `- The English pages (${url("/en")}) show and charge US dollars: ${once("USD")} one-time, ${monthly("USD")} a month.`,
+    `- The English pages (${url("/en")}) show and charge US dollars: ${once("USD")} one-time.`,
     "- Up to 3 devices per license, Mac and Windows. Opens .docx, .xlsx, .pptx and .psd files.",
     "- The license key arrives by email right away; the Kojalytics Launcher installs the apps and keeps them up to date.",
     "- Payment through Stripe (card, PayPal, Klarna); 14-day right of withdrawal.",
@@ -44,14 +42,14 @@ export async function GET() {
     "",
     "## Prices and test",
     "",
-    `- [Prices](${url("/preise")}): one-time purchase or monthly, in euros (German)`,
+    `- [Prices](${url("/preise")}): one-time purchase only (no subscription), in euros (German)`,
     `- [Pricing](${url("/en/pricing")}): the same in US dollars (English)`,
     `- [Try in the browser](${url("/web")}): free test of ${webApps.map((a) => a.name).join(", ")}; no installation, no account, files stay on the device (English: ${url("/en/web")})`,
     "",
     "## Help",
     "",
     `- [FAQ](${url("/fragen")}): price, license, installation and every app (English: ${url("/en/faq")})`,
-    `- [Support](${url("/support")}): activating the license, cancelling a subscription, installing on Windows (English: ${url("/en/support")})`,
+    `- [Support](${url("/support")}): activating the license, cancelling a subscription from before December 2026, installing on Windows (English: ${url("/en/support")})`,
     `- [Guides](${url("/ratgeber")}): German articles on alternatives to Adobe and Microsoft software and how-tos`,
     "",
     "## Guides (German)",

@@ -84,12 +84,12 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
+        "koja": "€49 once for all 14 apps, no subscription",
         "other": "Microsoft 365 Personal: $99.99 a year or $9.99 a month. Office Home 2024: $179.99 one-time purchase for 1 Mac. Word for the web: free"
       },
       {
         "label": "Billing and cancellation",
-        "koja": "Monthly, cancel online any time, no fee. Or pay once and keep using it.",
+        "koja": "Pay once and keep using it. No subscription, nothing to cancel",
         "other": "Microsoft 365 subscriptions renew automatically at the regular price unless you cancel. Office Home 2024 is a one-time purchase."
       },
       {
@@ -160,7 +160,7 @@
     },
     {
       "q": "Can I buy Koja Write without a subscription?",
-      "a": "Yes. You pay €49 once and keep using all 14 Koja apps on up to 3 devices, including [Koja Tables](/software/grid-koja) for spreadsheets and [Koja Present](/software/deck-koja) for presentations. If you’d rather pay monthly, it’s €19.99 a month, and you can cancel online any time. For comparison: Microsoft charges $179.99 one-time for Office Home 2024 for one Mac, and $99.99 a year for Microsoft 365 Personal."
+      "a": "Yes. You pay €49 once and keep using all 14 Koja apps on up to 3 devices, including [Koja Tables](/software/grid-koja) for spreadsheets and [Koja Present](/software/deck-koja) for presentations. There is no subscription and nothing to cancel. For comparison: Microsoft charges $179.99 one-time for Office Home 2024 for one Mac, and $99.99 a year for Microsoft 365 Personal."
     },
     {
       "q": "Word is free in the browser. Why Koja Write?",

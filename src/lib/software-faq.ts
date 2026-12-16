@@ -4,7 +4,7 @@ import type { Lang } from "@/lib/i18n";
 import { localizeAll, type Currency } from "@/lib/currency";
 import type { PriceSettings } from "@/lib/price-settings";
 
-// Answers that hold for both offers: the /software page (monthly or one-time) and the Digistore24 partner page (one-time only).
+// Answers that hold for both offers: the Koja Office pages and the Digistore24 partner page (both one-time only since December 2026).
 const replaces: FaqItem = {
   q: "Ersetzen die Koja-Apps Adobe Creative Cloud oder Microsoft Office?",
   a: "Für viele alltägliche Aufgaben ja. Die Koja-Apps folgen den Arbeitsweisen, die du kennst, und öffnen gängige Dateien wie .docx, .xlsx, .pptx und .psd. Nicht jede Profi-Funktion der großen Programme ist enthalten. Die Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du kostenlos. Teste sie kostenlos mit deinen eigenen Dateien, bevor du zahlst.",
@@ -25,36 +25,30 @@ const data: FaqItem = {
   a: "Deine Dateien bleiben auf deinem Computer. Die Apps laden deine Arbeit nirgendwo hoch, und unsere Website setzt Tracking-Cookies nur mit deiner Einwilligung.",
 };
 
-const german: FaqItem = {
-  q: "Sind die Apps auf Deutsch?",
-  a: "Teilweise. Koja Write, Koja PDF, Koja Vector und Koja RAW gibt es mit deutscher Oberfläche. Bei Koja Tables, Koja CAD und Koja Interface ist sie teilweise übersetzt, bei Koja Motion sind die Effektparameter größtenteils englisch. Koja Photo, Koja Present und Koja Audio sind englisch beschriftet. Prüf kostenlos im Browser, ob dich das stört.",
-};
-
 const APP_LIST =
   "Bildbearbeitung, Fotobibliothek mit RAW-Entwicklung, Vektorgrafik, Layout, Interface-Design, Videoschnitt, Motion Graphics, Audio, Textverarbeitung, Tabellen, Präsentationen, E-Mail, PDF und CAD";
 
 export const SOFTWARE_FAQ: FaqItem[] = [
   {
-    q: "Was bekomme ich für 19,99 € im Monat?",
-    a: `Alle 14 Koja-Apps für Mac und Windows: ${APP_LIST}. Alle Updates sind inklusive, und du nutzt die Apps auf bis zu 3 Geräten, Mac und Windows-PC gemischt.`,
+    q: "Was bekomme ich für 49 € einmalig?",
+    a: `Alle 14 Koja-Apps für Mac und Windows: ${APP_LIST}. Du zahlst einmal und nutzt die Apps ohne Ablaufdatum auf bis zu 3 Geräten, Mac und Windows-PC gemischt. Updates bekommst du kostenlos über den Kojalytics Launcher.`,
   },
   {
     q: "Kann ich die Apps vor dem Kauf testen?",
-    a: "Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Passt alles, kaufst du direkt: 49 € einmalig oder 19,99 € im Monat. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer. Für jeden Kauf gilt das 14-tägige Widerrufsrecht.",
+    a: "Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Passt alles, kaufst du direkt für 49 € einmalig, ohne Abo. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer. Für jeden Kauf gilt das 14-tägige Widerrufsrecht.",
   },
   {
-    q: "Wie kündige ich?",
-    a: "Jederzeit online unter [Verträge hier kündigen](/kuendigen), den Link findest du unten auf jeder Seite: Name und E-Mail-Adresse eingeben und auf „Jetzt kündigen“ klicken. Eine Gebühr fällt nicht an. Dein Abo läuft bis zum Ende des bereits bezahlten Monats, die Bestätigung bekommst du per E-Mail.",
+    q: "Ist das ein Abo? Muss ich etwas kündigen?",
+    a: "Nein. Koja Office ist ein Einmalkauf: Du zahlst einmal 49 €, es verlängert sich nichts und du musst nichts kündigen. Hast du noch ein Monatsabo aus der Zeit vor Dezember 2026, kündigst du es jederzeit online unter [Verträge hier kündigen](/kuendigen), ohne Gebühr. Es läuft bis zum Ende des bereits bezahlten Monats.",
   },
   replaces,
   {
     q: "Auf welchen Computern laufen die Apps?",
-    a: "Auf dem Mac und unter Windows: Die Koja-Apps gibt es für macOS (Apple-Chip und Intel) und für Windows 10 und 11 (64-Bit), nicht für iPad, iPhone oder Android. Zum Ausprobieren laufen 11 der Apps auch im Browser, ohne Installation. Ein Abo oder eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
+    a: "Auf dem Mac und unter Windows: Die Koja-Apps gibt es für macOS (Apple-Chip und Intel) und für Windows 10 und 11 (64-Bit), nicht für iPad, iPhone oder Android. Zum Ausprobieren laufen 11 der Apps auch im Browser, ohne Installation. Eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
   },
   updates,
   account,
   data,
-  german,
 ];
 
 /** The Digistore24 partner page (/software/partner) sells only the one-time license: no subscription in any answer. */
@@ -83,22 +77,21 @@ export const PARTNER_FAQ: FaqItem[] = [
   updates,
   account,
   data,
-  german,
 ];
 
 /** The English answers of the Koja Office pages (SOFTWARE_FAQ in English). */
 const SOFTWARE_FAQ_EN: FaqItem[] = [
   {
-    q: "What do I get for €19.99 a month?",
-    a: "All 14 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, email, PDF and CAD. All updates are included, and you can use the apps on up to 3 devices, Mac and Windows PCs mixed.",
+    q: "What do I get for €49 once?",
+    a: "All 14 Koja apps for Mac and Windows: photo editing, a photo library with RAW development, vector graphics, layout, interface design, video editing, motion graphics, audio, word processing, spreadsheets, presentations, email, PDF and CAD. You pay once and use the apps with no expiry date on up to 3 devices, Mac and Windows PCs mixed. Updates are free through the Kojalytics Launcher.",
   },
   {
     q: "Can I try the apps before I buy?",
-    a: "Yes, free in your browser: at [Try in your browser](/en/web) you open 11 of the 14 apps right on our website, with no installation, no account and no payment details, also with your own files. If everything fits, buy directly: €49 once or €19.99 a month. Koja Video, Koja Motion and Koja RAW run only on the computer. Every purchase comes with a 14-day right of withdrawal.",
+    a: "Yes, free in your browser: at [Try in your browser](/en/web) you open 11 of the 14 apps right on our website, with no installation, no account and no payment details, also with your own files. If everything fits, buy directly for €49 once, no subscription. Koja Video, Koja Motion and Koja RAW run only on the computer. Every purchase comes with a 14-day right of withdrawal.",
   },
   {
-    q: "How do I cancel?",
-    a: "Online, any time, at [Cancel contracts here](/en/cancel); the link is at the bottom of every page. Enter your name and email address and click “Cancel now”. There is no fee. Your subscription runs until the end of the month you have already paid for, and you get a confirmation by email.",
+    q: "Is it a subscription? Do I have to cancel anything?",
+    a: "No. Koja Office is a one-time purchase: you pay €49 once, nothing renews and there's nothing to cancel. If you still have a monthly subscription from before December 2026, cancel it online any time at [Cancel contracts here](/en/cancel), with no fee. It runs until the end of the month you have already paid for.",
   },
   {
     q: "Do the Koja apps replace Adobe Creative Cloud or Microsoft Office?",
@@ -106,7 +99,7 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   },
   {
     q: "Which computers do the apps run on?",
-    a: "On Mac and Windows: the Koja apps are available for macOS (Apple silicon and Intel) and for Windows 10 and 11 (64-bit), not for iPad, iPhone or Android. To try them, 11 of the apps also run in your browser, without installing. A subscription or license covers up to 3 devices, Mac and Windows PCs mixed.",
+    a: "On Mac and Windows: the Koja apps are available for macOS (Apple silicon and Intel) and for Windows 10 and 11 (64-bit), not for iPad, iPhone or Android. To try them, 11 of the apps also run in your browser, without installing. A license covers up to 3 devices, Mac and Windows PCs mixed.",
   },
   {
     q: "Are updates and new features included?",
@@ -119,10 +112,6 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   {
     q: "Is my data safe?",
     a: "Your files stay on your computer. The apps don't upload your work anywhere, and our website only sets tracking cookies with your consent.",
-  },
-  {
-    q: "Which language are the apps in?",
-    a: "The apps are built in English, so their interface is English. Some also have translations, for example Koja Write, Koja PDF, Koja Vector and Koja RAW in German. Check for free in your browser whether everything is clear to you.",
   },
 ];
 

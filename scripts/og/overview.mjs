@@ -35,6 +35,6 @@ async function og(out, title, sub, shots, bar) {
     .toFile(P(out));
 }
 
-await og("og/software.jpg", ["14 Apps für Mac", "und Windows,", "19,99 € im Monat"], "Office, Mail, PDF, Foto, Video.", ["apps/photo-koja/hero.webp", "apps/grid-koja/hero.webp"], { index: "01", label: "Koja-Apps für Mac und Windows", meta: "14 Apps · macOS · Windows" });
+await og("og/software.jpg", ["14 Apps für Mac", "und Windows,", "49 € einmalig"], "Kein Abo, läuft offline.", ["apps/photo-koja/hero.webp", "apps/grid-koja/hero.webp"], { index: "01", label: "Koja-Apps für Mac und Windows", meta: "Koja Office 2027 · macOS · Windows" });
 await og("og/kojalytics.jpg", ["Software-Studio", "aus Hamburg"], "Apps für Kunden, Mac und Windows.", ["apps/design-koja/hero.webp", "apps/word-koja/hero.webp"], { index: "01", label: "Kojalytics", meta: "iOS · Web · KI · macOS · Windows" });
 console.log("ok");

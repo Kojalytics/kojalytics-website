@@ -84,12 +84,12 @@
     "rows": [
       {
         "label": "Preis",
-        "koja": "19,99 € im Monat für alle 14 Apps oder 49 € einmalig",
+        "koja": "49 € einmalig für alle 14 Apps, kein Abo",
         "other": "Microsoft 365 Single: 99 € pro Jahr oder 10 € im Monat. Office Home 2024: 149 € einmalig für 1 Mac. Word für das Web: kostenlos"
       },
       {
         "label": "Abrechnung und Kündigung",
-        "koja": "Monatlich, jederzeit online kündbar, ohne Gebühr. Oder einmal zahlen und dauerhaft nutzen.",
+        "koja": "Einmal zahlen, dauerhaft nutzen. Kein Abo, nichts zu kündigen",
         "other": "Microsoft-365-Abos verlängern sich automatisch zum normalen Preis, wenn du nicht kündigst. Office Home 2024 ist ein Einmalkauf."
       },
       {
@@ -160,7 +160,7 @@
     },
     {
       "q": "Kann ich Koja Write ohne Abo kaufen?",
-      "a": "Ja. Du zahlst einmalig 49 € und nutzt alle 14 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Wenn du lieber monatlich zahlst, kostet es 19,99 € im Monat, jederzeit online kündbar. Zum Vergleich: Office Home 2024 kostet bei Microsoft 149 € einmalig für einen Mac, Microsoft 365 Single 99 € pro Jahr."
+      "a": "Ja. Du zahlst einmalig 49 € und nutzt alle 14 Koja-Apps dauerhaft auf bis zu 3 Geräten, darunter auch [Koja Tables](/software/grid-koja) für Tabellen und [Koja Present](/software/deck-koja) für Präsentationen. Ein Abo gibt es nicht, du musst also nichts kündigen. Zum Vergleich: Office Home 2024 kostet bei Microsoft 149 € einmalig für einen Mac, Microsoft 365 Single 99 € pro Jahr."
     },
     {
       "q": "Word gibt es im Browser kostenlos. Warum Koja Write?",

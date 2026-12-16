@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
     ...OG_BASE,
     locale: "en_US",
     title: `Koja Office: the alternative to Adobe and Microsoft Office. ${once} once, no subscription.`,
-    description: "Photo, video, design, audio, office, PDF and CAD. Works offline, no account, cancel online any time. Try it free in your browser.",
+    description: "Photo, video, design, audio, office, PDF and CAD. Works offline, no account, no subscription. Try it free in your browser.",
     url: "/en",
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "The Koja apps on a Mac" }],
   },

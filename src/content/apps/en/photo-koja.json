@@ -78,12 +78,12 @@
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
+        "koja": "€49 once for all 14 apps, no subscription",
         "other": "$22.99 a month (annual plan, paid monthly) or $263.88 a year paid upfront"
       },
       {
         "label": "Billing and cancellation",
-        "koja": "Monthly, cancel online any time, no fee. Or pay once and keep using it.",
+        "koja": "Pay once and keep using it. No subscription, nothing to cancel",
         "other": "Annual plan, renews automatically. If you pay monthly and cancel after 14 days, you pay 50% of the remaining contract value. Flexible monthly plan: $34.49 a month."
       },
       {
@@ -150,7 +150,7 @@
     },
     {
       "q": "Can I get Koja Photo without a subscription?",
-      "a": "Yes. You pay €49 once and use all 14 Koja apps on up to 3 devices for good, including [Koja RAW](/software/light-koja) for your photo library and RAW files. If you’d rather pay monthly, it’s €19.99 a month, and you can cancel online any time. The guide [Photoshop without a subscription: all options](/ratgeber/photoshop-ohne-abo) has more background."
+      "a": "Yes. You pay €49 once and use all 14 Koja apps on up to 3 devices for good, including [Koja RAW](/software/light-koja) for your photo library and RAW files. There is no subscription and nothing to cancel. The guide [Photoshop without a subscription: all options](/ratgeber/photoshop-ohne-abo) has more background."
     },
     {
       "q": "Do my Photoshop keyboard shortcuts work?",

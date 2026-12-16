@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { FileText, Headset, Infinity as Forever, Laptop, LayoutGrid, Mail, RefreshCw, Repeat, ShieldCheck, ShoppingBag, WifiOff } from "lucide-react";
+import { Download, FileText, Headset, Infinity as Forever, KeyRound, Laptop, LayoutGrid, Mail, RefreshCw, ShieldCheck, ShoppingBag, WifiOff } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
@@ -11,13 +11,16 @@ import TrackView from "@/components/software/TrackView";
 import Faq, { faqJsonLd } from "@/components/software/Faq";
 import PlanPrice, { LifetimeNow, PlanCta, Saved } from "@/components/pricing/PlanPrice";
 import AppIcon from "@/components/ui/app-icon";
+import OfficeBoxStatic from "@/components/office/OfficeBoxStatic";
+import { Stars } from "@/components/reviews/Reviews";
+import { configured, publishedSummary } from "@/lib/reviews";
 import { AppName } from "@/components/ui/app-name";
 import { appsFor } from "@/lib/apps";
 import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
-import { MONTHLY, currencyFor, money } from "@/lib/currency";
+import { currencyFor, money } from "@/lib/currency";
 import { YEAR_PRICES } from "@/lib/subscription-prices";
 import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
@@ -30,13 +33,25 @@ const de = {
   title: "Ein Kauf.",
   titleHl: "Kein Abo.",
   sub: "Alle 14 Koja-Apps für Mac und Windows, auf bis zu 3 Geräten.",
-  recommended: "Empfohlen",
   plans: {
-    lifetime: { name: "Einmalkauf", items: ["Alle 14 Koja-Apps, ohne Ablaufdatum", "Updates über den Kojalytics Launcher", "Bis zu 3 Geräte, Mac und Windows", "Keine Verlängerung, nichts zu kündigen"] },
-    monthly: { name: "Monatlich", items: ["Alle 14 Koja-Apps", "Alle Updates inklusive", "Bis zu 3 Geräte, Mac und Windows", "Jederzeit online kündbar"] },
+    lifetime: { name: "Koja Office 2027 · Einmalkauf", items: ["Alle 14 Apps: Office, PDF, Foto, Video, Audio und CAD", "Für immer deins, ohne Ablaufdatum", "Updates kostenlos über den Kojalytics Launcher", "Bis zu 3 Geräte, Mac und Windows gemischt", "Kein Abo: nichts verlängert sich, nichts zu kündigen"] },
   },
   key: "Lizenzschlüssel sofort per E-Mail",
   withdraw: "14 Tage Widerrufsrecht",
+  rating: (avg: string, n: number): ReactNode => <><b>{avg} von 5</b> · {n} Kundenbewertungen</>,
+  stepsLabel: "So einfach geht's",
+  stepsMeta: "In 3 Minuten startklar",
+  stepsTitle: (
+    <>
+      Kaufen, Schlüssel bekommen, <span className="text-highlight">loslegen</span>.
+    </>
+  ),
+  steps: [
+    { icon: "buy", title: "Einmal bezahlen", text: "Sicher über Stripe mit Karte, PayPal oder Klarna. Kein Konto nötig." },
+    { icon: "key", title: "Schlüssel sofort da", text: "Dein Lizenzschlüssel steht direkt auf der Danke-Seite und kommt per E-Mail." },
+    { icon: "download", title: "Installieren und loslegen", text: "Kojalytics Launcher laden, Schlüssel einfügen, die Apps installieren, die du brauchst." },
+  ],
+  promise: "Nicht zufrieden? Du hast 14 Tage Widerrufsrecht.",
   pay: "Bezahlen mit",
   payWith: ["Karte", "PayPal", "Klarna"],
   tryFirst: "Erst testen?",
@@ -90,7 +105,6 @@ const de = {
   finalTitle: (price: ReactNode): ReactNode => <>Alle 14 Apps. Einmal {price}.</>,
   finalText: "Kein Abo, keine Verlängerung. Mac und Windows.",
   offerOnce: "Dauerhaft, alle 14 Koja-Apps",
-  offerMonthly: "Monatlich, alle 14 Koja-Apps",
 };
 
 const en: typeof de = {
@@ -98,13 +112,25 @@ const en: typeof de = {
   title: "One purchase.",
   titleHl: "No subscription.",
   sub: "All 14 Koja apps for Mac and Windows, on up to 3 devices.",
-  recommended: "Recommended",
   plans: {
-    lifetime: { name: "One-time purchase", items: ["All 14 Koja apps, no expiry date", "Updates through the Kojalytics Launcher", "Up to 3 devices, Mac and Windows", "No renewal, nothing to cancel"] },
-    monthly: { name: "Monthly", items: ["All 14 Koja apps", "All updates included", "Up to 3 devices, Mac and Windows", "Cancel online any time"] },
+    lifetime: { name: "Koja Office 2027 · One-time purchase", items: ["All 14 apps: office, PDF, photo, video, audio and CAD", "Yours for good, no expiry date", "Free updates through the Kojalytics Launcher", "Up to 3 devices, any mix of Mac and Windows", "No subscription: nothing renews, nothing to cancel"] },
   },
   key: "License key by email right away",
   withdraw: "14-day right of withdrawal",
+  rating: (avg: string, n: number): ReactNode => <><b>{avg} out of 5</b> · {n} customer reviews</>,
+  stepsLabel: "How it works",
+  stepsMeta: "Ready in 3 minutes",
+  stepsTitle: (
+    <>
+      Buy, get your key, <span className="text-highlight">get going</span>.
+    </>
+  ),
+  steps: [
+    { icon: "buy", title: "Pay once", text: "Securely through Stripe with card, PayPal or Klarna. No account needed." },
+    { icon: "key", title: "Your key right away", text: "Your license key appears on the thank-you page and arrives by email." },
+    { icon: "download", title: "Install and start", text: "Get the Kojalytics Launcher, paste your key, install the apps you need." },
+  ],
+  promise: "Not happy? You have a 14-day right of withdrawal.",
   pay: "Pay with",
   payWith: ["Card", "PayPal", "Klarna"],
   tryFirst: "Try first?",
@@ -158,7 +184,6 @@ const en: typeof de = {
   finalTitle: (price: ReactNode): ReactNode => <>All 14 apps. {price} once.</>,
   finalText: "No subscription, no renewal. Mac and Windows.",
   offerOnce: "One-time purchase, all 14 Koja apps",
-  offerMonthly: "Monthly, all 14 Koja apps",
 };
 
 const T = { de, en };
@@ -172,12 +197,15 @@ const ICONS: Record<string, ReactNode> = {
   updates: <RefreshCw size={20} strokeWidth={2} aria-hidden />,
   mail: <Mail size={20} strokeWidth={2} aria-hidden />,
   support: <Headset size={20} strokeWidth={2} aria-hidden />,
+  buy: <ShoppingBag size={20} strokeWidth={2} aria-hidden />,
+  key: <KeyRound size={20} strokeWidth={2} aria-hidden />,
+  download: <Download size={20} strokeWidth={2} aria-hidden />,
 };
 
 const pad = "px-5 md:px-10";
 
 /**
- * The pricing page (/preise, /en/pricing) in the look of the Koja Office hero: both plans as cards, what Adobe and
+ * The pricing page (/preise, /en/pricing) in the look of the Koja Office hero: the one-time purchase as a card (since December 2026 the only plan), what Adobe and
  * Microsoft cost together against the one-time price (the bill of the hero, bigger, and five years as bars), the
  * benefits, the 14 apps, the pricing questions. Prices follow /admin/preise and an active discount code or sale.
  */
@@ -185,6 +213,7 @@ export default async function PricingView({ lang }: { lang: Lang }) {
   const t = T[lang];
   const cur = currencyFor(lang);
   const prices = await getPrices();
+  const reviews = configured() ? await publishedSummary().catch(() => null) : null;
   const apps = appsFor(lang, cur, prices);
   // Competitors' list prices: euros on German pages, dollars on English ones (src/lib/subscription-prices.ts).
   const list = YEAR_PRICES[cur === "USD" ? "USD" : "EUR"];
@@ -208,7 +237,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
     publisher: ORGANIZATION_REF,
     offers: [
       { "@type": "Offer", name: t.offerOnce, price: (chargedIn(prices, cur) / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },
-      { "@type": "Offer", name: t.offerMonthly, price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },
     ],
   };
 
@@ -219,18 +247,29 @@ export default async function PricingView({ lang }: { lang: Lang }) {
       <TrackView name={lang === "de" ? "preise" : "pricing-en"} />
       <Navigation cta="buy" />
       <main className="koja-office pt-12">
-        {/* Hero: the promise, both plans side by side, what comes with every purchase */}
+        {/* Hero: the promise, the one-time purchase, what comes with every purchase */}
         <section className="pr-hero">
           <div className="pr-wrap">
-            <p className="pr-pill rise-in">{t.pill}</p>
+            {reviews && reviews.count > 0 ? (
+              <a href={href(lang, "/") + "#bewertungen"} className="pr-pill pr-rating rise-in">
+                <span className="text-[#f5a524]">
+                  <Stars value={reviews.average} size={15} />
+                </span>
+                <span>{t.rating(reviews.average.toLocaleString(lang === "de" ? "de-DE" : "en-US"), reviews.count)}</span>
+              </a>
+            ) : (
+              <p className="pr-pill rise-in">{t.pill}</p>
+            )}
             <h1 className="pr-title rise-in [--i:1]">
               {t.title} <span>{t.titleHl}</span>
             </h1>
             <p className="pr-sub rise-in [--i:2]">{t.sub}</p>
 
-            <div className="pr-plans rise-in [--i:3]">
+            <div className="pr-offer rise-in [--i:3]">
+              <div className="pr-box">
+                <OfficeBoxStatic width="clamp(200px, 24vw, 300px)" sizes="(min-width: 1024px) 300px, 220px" tone="light" lang={lang} />
+              </div>
               <article className="pr-card pr-best">
-                <span className="pr-badge">{t.recommended}</span>
                 <h2 className="pr-plan">{t.plans.lifetime.name}</h2>
                 <PlanPrice plan="lifetime" />
                 <ul className="pr-list">
@@ -242,19 +281,10 @@ export default async function PricingView({ lang }: { lang: Lang }) {
                   <ShoppingBag size={18} strokeWidth={2.2} aria-hidden />
                   <PlanCta plan="lifetime" />
                 </BuyButton>
-              </article>
-              <article className="pr-card">
-                <h2 className="pr-plan">{t.plans.monthly.name}</h2>
-                <PlanPrice plan="monthly" />
-                <ul className="pr-list">
-                  {t.plans.monthly.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-                <BuyButton plan="monthly" source="pricing-monthly" base="hh-try" className="w-full">
-                  <Repeat size={17} strokeWidth={2.2} aria-hidden />
-                  <PlanCta plan="monthly" />
-                </BuyButton>
+                <p className="pr-promise">
+                  <ShieldCheck size={15} strokeWidth={2.2} aria-hidden />
+                  {t.promise}
+                </p>
               </article>
             </div>
 
@@ -284,9 +314,29 @@ export default async function PricingView({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* 01 What Adobe and Microsoft cost together against the one-time price */}
+        {/* 01 How buying works: three steps */}
         <section className="rail crosshairs">
-          <SectionBar index="01" label={t.saveLabel} meta={t.saveMeta} />
+          <SectionBar index="01" label={t.stepsLabel} meta={t.stepsMeta} />
+          <div className={`py-14 md:py-20 ${pad}`}>
+            <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
+              {t.stepsTitle}
+            </h2>
+            <ol className="pr-steps">
+              {t.steps.map((st, i) => (
+                <li key={st.title} data-reveal style={{ ["--i" as string]: i }}>
+                  <span className="pr-step-n">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="pr-why-icon">{ICONS[st.icon]}</span>
+                  <h3>{st.title}</h3>
+                  <p>{st.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* 02 What Adobe and Microsoft cost together against the one-time price */}
+        <section className="rail crosshairs">
+          <SectionBar index="02" label={t.saveLabel} meta={t.saveMeta} />
           <div className={`py-14 md:py-20 ${pad}`}>
             <div className="pr-save">
               <div>
@@ -391,9 +441,9 @@ export default async function PricingView({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* 02 Benefits */}
+        {/* 03 Benefits */}
         <section className="rail crosshairs">
-          <SectionBar index="02" label={t.whyLabel} meta={t.whyMeta} />
+          <SectionBar index="03" label={t.whyLabel} meta={t.whyMeta} />
           <div className={`py-14 md:py-20 ${pad}`}>
             <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
               {t.whyTitle}
@@ -410,9 +460,9 @@ export default async function PricingView({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* 03 The 14 apps */}
+        {/* 04 The 14 apps */}
         <section className="rail crosshairs">
-          <SectionBar index="03" label={t.appsLabel} meta={t.appsMeta} />
+          <SectionBar index="04" label={t.appsLabel} meta={t.appsMeta} />
           <div className={`py-14 md:py-20 ${pad}`}>
             <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
               {t.appsTitle}
@@ -432,9 +482,9 @@ export default async function PricingView({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        {/* 04 Questions about pricing and testing */}
+        {/* 05 Questions about pricing and testing */}
         <section className="rail crosshairs">
-          <SectionBar index="04" label={t.faqLabel} meta={t.faqMeta} />
+          <SectionBar index="05" label={t.faqLabel} meta={t.faqMeta} />
           <div className={`py-14 md:py-20 ${pad}`}>
             <h2 className="display max-w-3xl text-[clamp(2rem,4.2vw,3.6rem)]" data-reveal>
               {t.faqTitle}

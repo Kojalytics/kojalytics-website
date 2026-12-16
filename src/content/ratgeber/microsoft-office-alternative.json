@@ -30,7 +30,7 @@
             ["Pages, Numbers, Keynote", "kostenlos", "Mac, iPhone, iPad, am PC über iCloud.com", "öffnet .docx, .xlsx, .pptx und exportiert dorthin", "Schriften können fehlen, Layout kann abweichen"],
             ["Microsoft 365 für das Web", "kostenlos mit Microsoft-Konto, 5 GB OneDrive", "Browser", "Originalformate von Microsoft", "nur online, zum Teilen müssen Dateien auf OneDrive liegen"],
             ["Office Home 2024", "149 € einmalig", "1 PC oder Mac", "Originalformate von Microsoft", "keine neuen Funktionen, Support bis 10. Oktober 2029"],
-            ["Koja Write, Koja Tables, Koja Present", "49 € einmalig oder 19,99 € im Monat, alle 14 Koja-Apps", "macOS und Windows, bis zu 3 Geräte", "öffnet und speichert .docx, .xlsx, .pptx", "nicht jede Office-Funktion, teils englische Oberfläche"]
+            ["Koja Write, Koja Tables, Koja Present", "49 € einmalig, alle 14 Koja-Apps", "macOS und Windows, bis zu 3 Geräte", "öffnet und speichert .docx, .xlsx, .pptx", "nicht jede Office-Funktion, teils englische Oberfläche"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller. Stand: 10. Dezember 2026."
         }
@@ -184,7 +184,7 @@
         },
         {
           "type": "p",
-          "text": "Die Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du kostenlos. Koja Write, Koja Tables, Koja Present und Koja Mail testest du kostenlos [im Browser](/web), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Alle Details stehen auf der [Preisseite](/preise)."
+          "text": "Die Apps werden laufend weiterentwickelt, Updates und neue Funktionen bekommst du kostenlos. Koja Write, Koja Tables, Koja Present und Koja Mail testest du kostenlos [im Browser](/web), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz, ohne Abo. Sie gilt für alle 14 Koja-Apps auf bis zu 3 Geräten, Mac oder Windows-PC. Alle Details stehen auf der [Preisseite](/preise)."
         }
       ]
     },
@@ -205,7 +205,6 @@
             ["Microsoft 365 Family (jährlich)", "129 € pro Jahr", "387 €", "645 €", "bis zu 6 Personen"],
             ["Office Home 2024", "149 € einmalig", "149 €", "149 € plus Nachfolger*", "1 PC oder Mac"],
             ["Office Home & Business 2024", "299 € einmalig", "299 €", "299 € plus Nachfolger*", "1 PC oder Mac"],
-            ["Koja-Apps (monatlich)", "19,99 € pro Monat", "719,64 €", "1.199,40 €", "bis zu 3 Geräte"],
             ["Koja-Apps (dauerhafte Lizenz)", "49 € einmalig", "49 €", "49 €", "bis zu 3 Geräte"],
             ["LibreOffice, ONLYOFFICE, Google Docs, iWork, Microsoft 365 für das Web", "kostenlos", "0 €", "0 €", "je nach Angebot"]
           ],
@@ -213,7 +212,7 @@
         },
         {
           "type": "p",
-          "text": "Über mehrere Jahre sind Einmalkäufe deutlich günstiger als ein Abo. Microsoft 365 lohnt sich vor allem, wenn du den Cloud-Speicher nutzt, auf vielen Geräten arbeitest oder das Abo mit der Familie teilst. Das Koja-Monatsabo passt, wenn du nur ein paar Monate eine Lösung brauchst. Wer länger plant, fährt mit einer Einmalzahlung günstiger."
+          "text": "Über mehrere Jahre sind Einmalkäufe deutlich günstiger als ein Abo. Microsoft 365 lohnt sich vor allem, wenn du den Cloud-Speicher nutzt, auf vielen Geräten arbeitest oder das Abo mit der Familie teilst. Mit der Dauerlizenz für 49 € sind die Koja-Apps die günstigste kostenpflichtige Variante."
         }
       ]
     },
@@ -282,7 +281,7 @@
     },
     {
       "q": "Was kosten Koja Write, Koja Tables und Koja Present?",
-      "a": "Alle drei sind im Koja-Paket mit 14 Apps enthalten. Du testest sie kostenlos [im Browser](/web) und zahlst danach 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online kündbar. Beides gilt auf bis zu 3 Geräten, Mac oder Windows-PC, Updates sind kostenlos."
+      "a": "Alle drei sind im Koja-Paket mit 14 Apps enthalten. Du testest sie kostenlos [im Browser](/web) und zahlst danach 49 € einmalig für eine dauerhafte Lizenz, ohne Abo. Sie gilt auf bis zu 3 Geräten, Mac oder Windows-PC, Updates sind kostenlos."
     },
     {
       "q": "Sehen meine Dateien in einer Alternative genauso aus wie in Office?",

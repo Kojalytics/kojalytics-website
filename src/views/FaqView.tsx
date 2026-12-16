@@ -33,7 +33,7 @@ const T = {
     apps: "Fragen zu den einzelnen Apps",
     appsMeta: "14 Apps",
     groups: {
-      buy: "Kauf, Preis und Abo",
+      buy: "Kauf und Preis",
       apps: "Die Apps",
       trial: "Test, Konto und Daten",
       install: "Installation und Lizenz",
@@ -58,7 +58,7 @@ const T = {
     apps: "Questions about each app",
     appsMeta: "14 apps",
     groups: {
-      buy: "Buying, price and subscription",
+      buy: "Buying and price",
       apps: "The apps",
       trial: "Testing, account and data",
       install: "Installation and license",
@@ -78,12 +78,12 @@ export default async function FaqView({ lang }: { lang: Lang }) {
   const t = T[lang];
   const cur = currencyFor(lang);
   const prices = await getPrices();
-  // softwareFaq: 0 monthly, 1 trial, 2 cancel, 3 replaces, 4 computers, 5 updates, 6 account, 7 data, 8 language (both languages).
+  // softwareFaq: 0 what you get, 1 trial, 2 subscription and cancelling, 3 replaces, 4 computers, 5 updates, 6 account, 7 data (both languages).
   const general = softwareFaq(lang, cur, prices);
   const [activate, windowsWarning, , lostKey] = supportFaq(lang); // the third ("cancel my subscription") is general[2]
   const groups: Group[] = [
-    { id: "kauf", label: t.groups.buy, items: [...purchaseFaq(lang, cur, prices), general[0], general[2]] },
-    { id: "apps", label: t.groups.apps, items: [general[3], general[4], general[5], general[8]] },
+    { id: "kauf", label: t.groups.buy, items: (([what, , order]) => [what, general[2], order])(purchaseFaq(lang, cur, prices)) },
+    { id: "apps", label: t.groups.apps, items: [general[3], general[4], general[5]] },
     { id: "test-und-daten", label: t.groups.trial, items: [general[1], general[6], general[7]] },
     { id: "installation", label: t.groups.install, items: [activate, lostKey, windowsWarning] },
     { id: "windows", label: t.groups.windows, items: windowsFaq(lang) },

@@ -7,7 +7,7 @@ import "../globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Koja Office 2026: 14 Apps für Mac & Windows ohne Abo",
+    default: "Koja Office 2027: 14 Apps für Mac & Windows ohne Abo",
     template: "%s | Koja Office",
   },
   description:

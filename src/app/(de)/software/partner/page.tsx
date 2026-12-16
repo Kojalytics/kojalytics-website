@@ -26,13 +26,13 @@ import { AppName } from "@/components/ui/app-name";
 const PRICE = PLANS.lifetime.label;
 
 export const metadata: Metadata = {
-  title: { absolute: "Koja Office 2026 – Office-Paket ohne Abo für Windows und Mac, einmal zahlen | Kojalytics" },
+  title: { absolute: "Koja Office 2027 – Office-Paket ohne Abo für Windows und Mac, einmal zahlen | Kojalytics" },
   description: `14 Apps für Mac und Windows: Textverarbeitung, Tabellen, Präsentationen, PDF, Bildbearbeitung, Video, Audio und CAD. Einmal ${PRICE} statt Abo, offline und ohne Konto. Kostenlos im Browser testen.`,
   alternates: { canonical: `${SITE_URL}/software` },
   robots: { index: false, follow: true },
   openGraph: {
     ...OG_BASE,
-    title: `Koja Office 2026: 14 Apps für Mac und Windows, einmal ${PRICE}, kein Abo.`,
+    title: `Koja Office 2027: 14 Apps für Mac und Windows, einmal ${PRICE}, kein Abo.`,
     description: `Office, PDF, Foto, Video, Audio und CAD. Offline, ohne Konto, einmal ${PRICE}. Kostenlos im Browser testen.`,
     url: "/software/partner",
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "Die Koja-Apps auf dem Mac" }],
@@ -139,7 +139,7 @@ export default function SoftwarePartnerPage() {
               Office, PDF, Bildbearbeitung, Video, Audio und CAD: echte Desktop-Apps, die offline laufen und kein Konto brauchen. Einmal
               zahlen, kein Abo.
             </p>
-            <p className="hud rise-in mt-5 [--i:4]">Koja Office 2026 · für macOS und Windows · Kojalytics Launcher</p>
+            <p className="hud rise-in mt-5 [--i:4]">Koja Office 2027 · für macOS und Windows · Kojalytics Launcher</p>
           </div>
         </section>
 
