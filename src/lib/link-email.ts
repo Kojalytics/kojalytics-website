@@ -29,7 +29,7 @@ const de = {
   warningLink: 'So geht es weiter',
   newTitle: 'Noch nicht gekauft?',
   newText: (once: string) =>
-    `Teste die Apps am Computer zuerst kostenlos im Browser auf kojalytics.com/web, ohne Installation und ohne Konto. Passt alles, kaufst du alle 14 Apps einmalig für ${once}, ohne Abo.`,
+    `Teste die Apps am Computer zuerst kostenlos im Browser auf kojalytics.com/web, ohne Installation und ohne Konto, oder nach der Installation 3 Tage lang alle 14 Apps kostenlos. Passt alles, kaufst du alle 14 Apps einmalig für ${once}, ohne Abo.`,
   boughtTitle: 'Schon gekauft?',
   boughtText: 'Trag im Launcher den Lizenzschlüssel aus deiner Kauf-E-Mail ein. Damit ist alles bezahlt, es kommt nichts dazu.',
   overview: 'Alle Apps im Überblick',
@@ -57,7 +57,7 @@ const en: typeof de = {
   warningLink: "Here's what to do",
   newTitle: "Haven't bought yet?",
   newText: (once: string) =>
-    `Try the apps free in your browser on your computer first at kojalytics.com/web, with no installation and no account. If everything fits, buy all 14 apps for ${once} once, no subscription.`,
+    `Try the apps free in your browser on your computer first at kojalytics.com/web, with no installation and no account, or use all 14 apps free for 3 days after installing. If everything fits, buy all 14 apps for ${once} once, no subscription.`,
   boughtTitle: 'Already bought?',
   boughtText: 'Enter the license key from your purchase email in the launcher. Everything is paid with that; nothing is added.',
   overview: 'All apps at a glance',

@@ -62,6 +62,7 @@ const subscribeToast = (listener: () => void) => {
 export default function DownloadButton({
   label,
   webLabel,
+  sendLabel,
   app,
   mobile = "web",
   source,
@@ -71,14 +72,19 @@ export default function DownloadButton({
   label?: string;
   /** Label of the browser test on phones and tablets. */
   webLabel?: string;
+  /** Label of the send-the-link button on phones and tablets (`mobile="send"`). */
+  sendLabel?: string;
   /** The app whose browser version phones open (falls back to the /web overview). */
   app?: string;
   mobile?: "web" | "send" | "none";
   /** Where on the site the click happened, for the ad reports. */
   source: string;
   className?: string;
-  /** "secondary": the outlined look, next to a buy button; "try": the rounded white button of the Koja Office hero. */
-  variant?: "primary" | "secondary" | "try";
+  /**
+   * "secondary": the outlined look, next to a buy button; "try": the rounded white button of the Koja Office hero;
+   * "link": an underlined text link without an icon, for the 3-day trial under the buy and browser buttons (TrialLink).
+   */
+  variant?: "primary" | "secondary" | "try" | "link";
 }) {
   const lang = useLang();
   const t = lang === "de" ? de : en;
@@ -87,7 +93,10 @@ export default function DownloadButton({
   const shownToast = useSyncExternalStore(subscribeToast, () => toast, () => null);
   const [open, setOpen] = useState(false);
   const triggerRef = useRef<HTMLButtonElement>(null);
-  const cls = `${variant === "secondary" ? "btn-secondary" : variant === "try" ? "hh-try" : "btn-primary"} sm:whitespace-nowrap ${className}`;
+  const link = variant === "link";
+  const cls = link
+    ? `trial-link ${className}`
+    : `${variant === "secondary" ? "btn-secondary" : variant === "try" ? "hh-try" : "btn-primary"} sm:whitespace-nowrap ${className}`;
 
   if (platform !== "other") {
     return (
@@ -100,7 +109,7 @@ export default function DownloadButton({
           }}
           className={cls}
         >
-          <Download size={15} strokeWidth={2.2} aria-hidden />
+          {!link && <Download size={15} strokeWidth={2.2} aria-hidden />}
           {label ?? t.label}
         </a>
         {shownToast?.owner === id && <DownloadToast key={shownToast.n} windows={platform === "windows"} onClose={hideToast} />}
@@ -123,8 +132,8 @@ export default function DownloadButton({
   return (
     <>
       <button ref={triggerRef} type="button" onClick={() => setOpen(true)} aria-haspopup="dialog" className={cls}>
-        <Send size={15} strokeWidth={2.2} aria-hidden />
-        {t.send}
+        {!link && <Send size={15} strokeWidth={2.2} aria-hidden />}
+        {sendLabel ?? t.send}
       </button>
       {open && (
         <SendLinkDialog
