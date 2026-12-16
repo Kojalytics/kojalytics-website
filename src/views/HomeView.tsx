@@ -3,6 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import OfferDiscount from "@/components/software/OfferDiscount";
 import WebTestButton from "@/components/software/WebTestButton";
+import TrialLink from "@/components/software/TrialLink";
 import BuyButton from "@/components/software/BuyButton";
 import MobileBuyHint from "@/components/software/MobileBuyHint";
 import SectionStack from "@/components/instrument/SectionStack";
@@ -399,6 +400,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
                 <BuyButton source="software-replace" base="hh-buy" />
                 <WebTestButton label={t.webApps} />
               </div>
+              <TrialLink source="software-replace" />
             </div>
           </section>
 

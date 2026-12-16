@@ -5,8 +5,9 @@
  *   - counts the seconds an app is really in use (loaded and its tab visible), for all apps together, in this
  *     browser's localStorage, and shows the time left in the bar from the first second;
  *   - says so a minute before the end, so nobody loses a file;
- *   - locks the page when the time is used up and shows a window with the purchase (no download trial any more,
- *     owner decision 13 Dec 2026: test in the browser, then buy). The window asks /api/web/offer for the one-time offer (once per browser, signed
+ *   - locks the page when the time is used up and shows a window with the purchase first and, below it and smaller,
+ *     the free 3-day trial on the computer for people who aren't ready to buy yet (owner decision 16 Dec 2026: buy or
+ *     test in the browser first, the trial only as the fallback). The window asks /api/web/offer for the one-time offer (once per browser, signed
  *     cookie, 15 minutes); what it shows about the offer is what the server enforces;
  *   - reports start, leave, limit and the clicks to /api/web/event (no identifier is stored for that).
  * Plain script, no build step: keep it ES5.
@@ -34,6 +35,19 @@
         hud: "Browser test finished",
         title: "Your 20 minutes in the browser are up.",
         intro: "Like it? Buy all 14 apps once and carry on on your computer: faster, offline, no subscription.",
+        trialHud: "Not sure yet?",
+        trialTitle: "Try it free on your computer for 3 days",
+        trialText: "All 14 apps on your Mac or Windows PC. No account, no payment details.",
+        mac: "Download free for Mac",
+        win: "Download free for Windows",
+        otherMac: "Download for Mac instead",
+        otherWin: "Download for Windows instead",
+        started: "The download has started. Open the file and install the Kojalytics Launcher.",
+        mailLabel: "Your email address",
+        mailText: "Apps can't be installed on a phone. Send the download link to yourself and open it on your computer.",
+        mailButton: "Send the link to my computer",
+        mailSent: "Sent. Open the email on your computer.",
+        mailFail: "That didn't work. Please try again.",
         offerHud: "One-time offer",
         now: "Only now",
         offerText: function (time) {
@@ -54,6 +68,19 @@
         hud: "Browser-Test beendet",
         title: "Deine 20 Minuten im Browser sind um.",
         intro: "Gefällt es dir? Kauf alle 14 Apps einmal und arbeite auf deinem Computer weiter: schneller, offline, ohne Abo.",
+        trialHud: "Noch nicht sicher?",
+        trialTitle: "3 Tage kostenlos auf deinem Computer testen",
+        trialText: "Alle 14 Apps auf deinem Mac oder Windows-PC. Ohne Konto, ohne Zahlungsdaten.",
+        mac: "Kostenlos für Mac laden",
+        win: "Kostenlos für Windows laden",
+        otherMac: "Stattdessen für Mac laden",
+        otherWin: "Stattdessen für Windows laden",
+        started: "Der Download läuft. Öffne die Datei und installiere den Kojalytics Launcher.",
+        mailLabel: "Deine E-Mail-Adresse",
+        mailText: "Am Handy lassen sich die Apps nicht installieren. Schick dir den Download-Link und öffne ihn am Computer.",
+        mailButton: "Link an meinen Computer senden",
+        mailSent: "Gesendet. Öffne die E-Mail an deinem Computer.",
+        mailFail: "Das hat nicht geklappt. Bitte versuche es erneut.",
         offerHud: "Einmal-Angebot",
         now: "Nur jetzt",
         offerText: function (time) {
@@ -141,6 +168,10 @@
     ".kjl-btn[disabled]{opacity:.6;cursor:default}" +
     ".kjl-link{margin:10px 0 0;padding:6px 0;background:none;border:0;font:14px/1.3 system-ui,-apple-system,sans-serif;color:#5a5a60;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:center;display:block;width:100%}" +
     ".kjl-link:hover{color:#0e0e10}" +
+    ".kjl-trial{margin-top:14px;padding:16px 18px;background:#f6f6f5;border:1px solid #e3e3e1}" +
+    ".kjl-trial h3{margin:6px 0 0;font-size:17px;line-height:1.25;font-weight:700}" +
+    ".kjl-trial p.kjl-t{margin:6px 0 12px;font-size:14px;line-height:1.45;color:#3a3a40}" +
+    ".kjl-ghost{min-height:42px;background:#fff;color:#0e0e10;border:1px solid #9a9aa0;font-weight:600;font-size:14.5px}.kjl-ghost:hover{border-color:#0e0e10}" +
     ".kjl-note{margin:10px 0 0;font-size:13.5px;line-height:1.4;color:#15803d}" +
     ".kjl-note.kjl-err{color:#b91c1c}" +
     ".kjl-in{width:100%;min-height:46px;padding:8px 12px;margin:0 0 8px;border:1px solid #9a9aa0;border-radius:0;background:#fff;font:16px/1.3 system-ui,-apple-system,sans-serif;color:#0e0e10}" +
@@ -191,6 +222,88 @@
     e.stopImmediatePropagation();
   }
   var EVENTS = ["keydown", "keyup", "keypress", "wheel", "pointerdown", "pointerup", "pointermove", "mousedown", "mouseup", "mousemove", "click", "dblclick", "contextmenu", "touchstart", "touchmove", "touchend", "paste", "copy", "cut", "drop", "dragover"];
+
+  function platform() {
+    var ua = navigator.userAgent;
+    if (/Windows NT/.test(ua)) return "windows";
+    if (/Macintosh/.test(ua) && navigator.maxTouchPoints < 2) return "mac";
+    return "other";
+  }
+
+  // The fallback under the purchase: smaller and calmer, so buying stays the first step.
+  function trialOption() {
+    var o = el("div", "kjl-trial");
+    o.appendChild(el("p", "kjl-hud", T.trialHud));
+    o.appendChild(el("h3", "", T.trialTitle));
+    var os = platform();
+    if (os === "other") {
+      o.appendChild(el("p", "kjl-t", T.mailText));
+      var form = el("form", "");
+      form.noValidate = true;
+      var input = el("input", "kjl-in");
+      input.type = "email";
+      input.required = true;
+      input.autocomplete = "email";
+      input.placeholder = T.mailLabel;
+      input.setAttribute("aria-label", T.mailLabel);
+      // The hidden field of the site's forms: people leave it empty (src/lib/form-guard.ts).
+      var trap = el("input", "kjl-hp");
+      trap.type = "text";
+      trap.name = "website";
+      trap.tabIndex = -1;
+      trap.autocomplete = "off";
+      trap.setAttribute("aria-hidden", "true");
+      var button = el("button", "kjl-btn kjl-ghost", T.mailButton);
+      button.type = "submit";
+      var note = el("p", "kjl-note");
+      note.setAttribute("role", "status");
+      form.appendChild(input);
+      form.appendChild(trap);
+      form.appendChild(button);
+      form.appendChild(note);
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (button.disabled) return;
+        button.disabled = true;
+        note.className = "kjl-note";
+        note.textContent = "";
+        send("trial");
+        fetch("/api/send-link", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: input.value, lang: lang, website: trap.value, fillMs: Date.now() - shownAt })
+        })
+          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+          .then(function (res) {
+            if (res.ok) { note.textContent = T.mailSent; return; }
+            note.className = "kjl-note kjl-err";
+            note.textContent = (res.d && res.d.error) || T.mailFail;
+            button.disabled = false;
+          })
+          .catch(function () {
+            note.className = "kjl-note kjl-err";
+            note.textContent = T.mailFail;
+            button.disabled = false;
+          });
+      });
+      o.appendChild(form);
+      return o;
+    }
+    o.appendChild(el("p", "kjl-t", T.trialText));
+    var mac = os === "mac";
+    var a = el("a", "kjl-btn kjl-ghost", mac ? T.mac : T.win);
+    a.href = mac ? "/download/mac" : "/download/windows";
+    var note2 = el("p", "kjl-note");
+    note2.setAttribute("role", "status");
+    a.addEventListener("click", function () { send("trial"); note2.textContent = T.started; });
+    var other = el("a", "kjl-link", mac ? T.otherWin : T.otherMac);
+    other.href = mac ? "/download/windows" : "/download/mac";
+    other.addEventListener("click", function () { send("trial"); note2.textContent = T.started; });
+    o.appendChild(a);
+    o.appendChild(note2);
+    o.appendChild(other);
+    return o;
+  }
 
   function buyOption(data) {
     var o = el("div", "kjl-opt");
@@ -273,6 +386,7 @@
     var buySlot = buyOption(null);
     opts.appendChild(buySlot);
     card.appendChild(opts);
+    card.appendChild(trialOption());
     var back = el("a", "kjl-back", T.back);
     back.href = T.backHref;
     card.appendChild(back);

@@ -35,7 +35,7 @@ export const SOFTWARE_FAQ: FaqItem[] = [
   },
   {
     q: "Kann ich die Apps vor dem Kauf testen?",
-    a: "Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Passt alles, kaufst du direkt für 49 € einmalig, ohne Abo. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer. Für jeden Kauf gilt das 14-tägige Widerrufsrecht.",
+    a: "Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Passt alles, kaufst du direkt für 49 € einmalig, ohne Abo. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer. Willst du lieber auf deinem Mac oder Windows-PC testen, lädst du den Kojalytics Launcher und nutzt alle 14 Apps 3 Tage kostenlos, ohne Konto und ohne Zahlungsdaten. Für jeden Kauf gilt das 14-tägige Widerrufsrecht.",
   },
   {
     q: "Ist das ein Abo? Muss ich etwas kündigen?",
@@ -67,7 +67,7 @@ export const PARTNER_FAQ: FaqItem[] = [
   },
   {
     q: "Kann ich die Apps vor dem Kauf testen?",
-    a: `Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Überzeugen sie dich, kaufst du die Lizenz für ${PLANS.lifetime.label} einmalig. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer.`,
+    a: `Ja, kostenlos im Browser: Unter [Im Browser testen](/web) öffnest du 11 der 14 Apps direkt auf unserer Website, ohne Installation, ohne Konto und ohne Zahlungsdaten, gern mit deinen eigenen Dateien. Überzeugen sie dich, kaufst du die Lizenz für ${PLANS.lifetime.label} einmalig. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Computer. Auf deinem Mac oder Windows-PC kannst du alle 14 Apps nach dem Download außerdem 3 Tage kostenlos testen.`,
   },
   replaces,
   {
@@ -87,7 +87,7 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   },
   {
     q: "Can I try the apps before I buy?",
-    a: "Yes, free in your browser: at [Try in your browser](/en/web) you open 11 of the 14 apps right on our website, with no installation, no account and no payment details, also with your own files. If everything fits, buy directly for €49 once, no subscription. Koja Video, Koja Motion and Koja RAW run only on the computer. Every purchase comes with a 14-day right of withdrawal.",
+    a: "Yes, free in your browser: at [Try in your browser](/en/web) you open 11 of the 14 apps right on our website, with no installation, no account and no payment details, also with your own files. If everything fits, buy directly for €49 once, no subscription. Koja Video, Koja Motion and Koja RAW run only on the computer. If you'd rather try on your Mac or Windows PC, download the Kojalytics Launcher and use all 14 apps free for 3 days, with no account and no payment details. Every purchase comes with a 14-day right of withdrawal.",
   },
   {
     q: "Is it a subscription? Do I have to cancel anything?",
