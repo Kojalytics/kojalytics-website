@@ -1,6 +1,6 @@
 "use client";
 
-import { MONTHLY, money, vatIncluded } from "@/lib/currency";
+import { money, vatIncluded } from "@/lib/currency";
 import { planText, type Plan } from "@/lib/pricing";
 import { useDiscount } from "@/lib/discount-store";
 import { usePrices } from "@/lib/use-prices";
@@ -10,12 +10,10 @@ import { useLang } from "@/lib/use-lang";
 const de = {
   first: "im ersten Monat",
   vat: " · inkl. MwSt.",
-  pays: (n: number) => `Lohnt sich ab dem ${n}. Monat`,
 };
 const en: typeof de = {
   first: "for the first month",
   vat: " · incl. VAT",
-  pays: (n: number) => `Pays for itself from month ${n}`,
 };
 
 /** What the one-time license costs today: the price of an active discount code or sale, otherwise the regular one. */
@@ -47,7 +45,6 @@ export default function PlanPrice({ plan }: { plan: Plan }) {
         {firstMonth ? t.first : p.per}
         {vatIncluded(cur) ? t.vat : ""}
       </p>
-      {plan === "lifetime" && <p className="pr-pays">{t.pays(Math.ceil((reduced ?? p.cents) / MONTHLY[cur]))}</p>}
     </>
   );
 }

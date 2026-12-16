@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   openGraph: {
     ...OG_BASE,
     title: `Koja Office: die Alternative zu Adobe und Microsoft Office. Einmal ${once}, kein Abo.`,
-    description: "Foto, Video, Design, Audio, Office, PDF und CAD. Offline, ohne Konto, jederzeit online kündbar. Kostenlos im Browser testen.",
+    description: "Foto, Video, Design, Audio, Office, PDF und CAD. Offline, ohne Konto, ohne Abo. Kostenlos im Browser testen.",
     url: "/",
     images: [{ url: "/og/software.jpg", width: 1200, height: 630, alt: "Die Koja-Apps auf dem Mac" }],
   },

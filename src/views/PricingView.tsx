@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { FileText, Headset, Infinity as Forever, Laptop, LayoutGrid, Mail, RefreshCw, Repeat, ShieldCheck, ShoppingBag, WifiOff } from "lucide-react";
+import { FileText, Headset, Infinity as Forever, Laptop, LayoutGrid, Mail, RefreshCw, ShieldCheck, ShoppingBag, WifiOff } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
@@ -17,7 +17,7 @@ import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
-import { MONTHLY, currencyFor, money } from "@/lib/currency";
+import { currencyFor, money } from "@/lib/currency";
 import { YEAR_PRICES } from "@/lib/subscription-prices";
 import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
@@ -30,10 +30,8 @@ const de = {
   title: "Ein Kauf.",
   titleHl: "Kein Abo.",
   sub: "Alle 14 Koja-Apps für Mac und Windows, auf bis zu 3 Geräten.",
-  recommended: "Empfohlen",
   plans: {
     lifetime: { name: "Einmalkauf", items: ["Alle 14 Koja-Apps, ohne Ablaufdatum", "Updates über den Kojalytics Launcher", "Bis zu 3 Geräte, Mac und Windows", "Keine Verlängerung, nichts zu kündigen"] },
-    monthly: { name: "Monatlich", items: ["Alle 14 Koja-Apps", "Alle Updates inklusive", "Bis zu 3 Geräte, Mac und Windows", "Jederzeit online kündbar"] },
   },
   key: "Lizenzschlüssel sofort per E-Mail",
   withdraw: "14 Tage Widerrufsrecht",
@@ -90,7 +88,6 @@ const de = {
   finalTitle: (price: ReactNode): ReactNode => <>Alle 14 Apps. Einmal {price}.</>,
   finalText: "Kein Abo, keine Verlängerung. Mac und Windows.",
   offerOnce: "Dauerhaft, alle 14 Koja-Apps",
-  offerMonthly: "Monatlich, alle 14 Koja-Apps",
 };
 
 const en: typeof de = {
@@ -98,10 +95,8 @@ const en: typeof de = {
   title: "One purchase.",
   titleHl: "No subscription.",
   sub: "All 14 Koja apps for Mac and Windows, on up to 3 devices.",
-  recommended: "Recommended",
   plans: {
     lifetime: { name: "One-time purchase", items: ["All 14 Koja apps, no expiry date", "Updates through the Kojalytics Launcher", "Up to 3 devices, Mac and Windows", "No renewal, nothing to cancel"] },
-    monthly: { name: "Monthly", items: ["All 14 Koja apps", "All updates included", "Up to 3 devices, Mac and Windows", "Cancel online any time"] },
   },
   key: "License key by email right away",
   withdraw: "14-day right of withdrawal",
@@ -158,7 +153,6 @@ const en: typeof de = {
   finalTitle: (price: ReactNode): ReactNode => <>All 14 apps. {price} once.</>,
   finalText: "No subscription, no renewal. Mac and Windows.",
   offerOnce: "One-time purchase, all 14 Koja apps",
-  offerMonthly: "Monthly, all 14 Koja apps",
 };
 
 const T = { de, en };
@@ -177,7 +171,7 @@ const ICONS: Record<string, ReactNode> = {
 const pad = "px-5 md:px-10";
 
 /**
- * The pricing page (/preise, /en/pricing) in the look of the Koja Office hero: both plans as cards, what Adobe and
+ * The pricing page (/preise, /en/pricing) in the look of the Koja Office hero: the one-time purchase as a card (since December 2026 the only plan), what Adobe and
  * Microsoft cost together against the one-time price (the bill of the hero, bigger, and five years as bars), the
  * benefits, the 14 apps, the pricing questions. Prices follow /admin/preise and an active discount code or sale.
  */
@@ -208,7 +202,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
     publisher: ORGANIZATION_REF,
     offers: [
       { "@type": "Offer", name: t.offerOnce, price: (chargedIn(prices, cur) / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },
-      { "@type": "Offer", name: t.offerMonthly, price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, url, availability: "https://schema.org/InStock" },
     ],
   };
 
@@ -219,7 +212,7 @@ export default async function PricingView({ lang }: { lang: Lang }) {
       <TrackView name={lang === "de" ? "preise" : "pricing-en"} />
       <Navigation cta="buy" />
       <main className="koja-office pt-12">
-        {/* Hero: the promise, both plans side by side, what comes with every purchase */}
+        {/* Hero: the promise, the one-time purchase, what comes with every purchase */}
         <section className="pr-hero">
           <div className="pr-wrap">
             <p className="pr-pill rise-in">{t.pill}</p>
@@ -228,9 +221,8 @@ export default async function PricingView({ lang }: { lang: Lang }) {
             </h1>
             <p className="pr-sub rise-in [--i:2]">{t.sub}</p>
 
-            <div className="pr-plans rise-in [--i:3]">
+            <div className="pr-plans pr-plans-one rise-in [--i:3]">
               <article className="pr-card pr-best">
-                <span className="pr-badge">{t.recommended}</span>
                 <h2 className="pr-plan">{t.plans.lifetime.name}</h2>
                 <PlanPrice plan="lifetime" />
                 <ul className="pr-list">
@@ -241,19 +233,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
                 <BuyButton plan="lifetime" source="pricing-lifetime" base="hh-buy" className="w-full">
                   <ShoppingBag size={18} strokeWidth={2.2} aria-hidden />
                   <PlanCta plan="lifetime" />
-                </BuyButton>
-              </article>
-              <article className="pr-card">
-                <h2 className="pr-plan">{t.plans.monthly.name}</h2>
-                <PlanPrice plan="monthly" />
-                <ul className="pr-list">
-                  {t.plans.monthly.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-                <BuyButton plan="monthly" source="pricing-monthly" base="hh-try" className="w-full">
-                  <Repeat size={17} strokeWidth={2.2} aria-hidden />
-                  <PlanCta plan="monthly" />
                 </BuyButton>
               </article>
             </div>

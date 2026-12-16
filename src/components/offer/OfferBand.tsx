@@ -12,7 +12,7 @@ import { href, type Lang } from "@/lib/i18n";
 const T = {
   de: {
     meta: "Software ohne Abo",
-    fig: "Abb. · Koja Office 2026",
+    fig: "Abb. · Koja Office 2027",
     license: "14 Apps · 1 Lizenz",
     intro: (end: string | null, pct: string) => (end ? `${pct} bis ${end}` : `${pct} auf den Einmalkauf`),
     title: (
@@ -34,7 +34,7 @@ const T = {
   },
   en: {
     meta: "Software without a subscription",
-    fig: "Fig. · Koja Office 2026",
+    fig: "Fig. · Koja Office 2027",
     license: "14 apps · 1 license",
     intro: (end: string | null, pct: string) => (end ? `${pct} until ${end}` : `${pct} on the one-time purchase`),
     title: (

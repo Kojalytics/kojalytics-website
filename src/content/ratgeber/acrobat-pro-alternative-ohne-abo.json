@@ -145,7 +145,7 @@
             ],
             [
               "Koja PDF (Koja-Apps)",
-              "49 € einmalig oder 19,99 € im Monat für 14 Apps",
+              "49 € einmalig für 14 Apps",
               "Mac, Windows",
               "Ordnen, Zusammenfügen, Formulare, Kommentare, Passwortschutz bis AES-256",
               "keine Umwandlung von Office-Dateien, Text bearbeiten nur eingeschränkt"
@@ -240,7 +240,7 @@
     },
     {
       "id": "koja-pdf",
-      "h2": "Koja PDF: PDFs ordnen und schützen für 49 € einmalig oder 19,99 € im Monat",
+      "h2": "Koja PDF: PDFs ordnen und schützen für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
@@ -280,7 +280,7 @@
         },
         {
           "type": "p",
-          "text": "Koja PDF gehört zu den 14 Koja-Apps für macOS und Windows. Koja PDF testest du kostenlos [im Browser](/web/pdf-koja), ohne Installation und ohne Konto. Danach zahlst du 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Write](/software/word-koja), das .docx-Dateien öffnet und PDFs mit markierbarem Text, Links und Lesezeichen exportiert. Layout und Umbrüche können dabei von Word abweichen. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
+          "text": "Koja PDF gehört zu den 14 Koja-Apps für macOS und Windows. Koja PDF testest du kostenlos [im Browser](/web/pdf-koja), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig für eine dauerhafte Lizenz (inkl. MwSt.), ohne Abo. Sie gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Write](/software/word-koja), das .docx-Dateien öffnet und PDFs mit markierbarem Text, Links und Lesezeichen exportiert. Layout und Umbrüche können dabei von Word abweichen. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
         }
       ]
     },
@@ -333,7 +333,7 @@
     },
     {
       "q": "Gibt es Koja PDF ohne Abo?",
-      "a": "Ja. Für 49 € einmalig bekommst du eine dauerhafte Lizenz für Koja PDF und die 12 anderen Koja-Apps, gültig auf bis zu 3 Geräten (Mac oder Windows-PC). Alternativ zahlst du 19,99 € im Monat und kündigst jederzeit online ohne Gebühr. Testen kannst du Koja PDF vorher kostenlos [im Browser](/web/pdf-koja)."
+      "a": "Ja. Für 49 € einmalig bekommst du eine dauerhafte Lizenz für Koja PDF und die 12 anderen Koja-Apps, gültig auf bis zu 3 Geräten (Mac oder Windows-PC). Ein Abo gibt es nicht, du musst also nichts kündigen. Testen kannst du Koja PDF vorher kostenlos [im Browser](/web/pdf-koja)."
     }
   ],
   "apps": [

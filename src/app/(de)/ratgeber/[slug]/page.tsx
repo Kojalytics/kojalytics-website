@@ -321,7 +321,7 @@ export default async function ArticlePage({ params }: Props) {
                     Die <span className="whitespace-nowrap">Koja-Apps</span> <span className="text-highlight">kostenlos</span> im Browser testen
                   </p>
                   <p className="mt-4 leading-relaxed text-muted">
-                    Ohne Installation und ohne Konto. Passt es, kaufst du alle 14 Apps einmalig für {planText("lifetime", "de", "EUR", prices).label} oder nimmst sie für {planText("monthly", "de", "EUR", prices).label} im Monat, jederzeit online kündbar. Für macOS und Windows.
+                    Ohne Installation und ohne Konto. Passt es, kaufst du alle 14 Apps einmalig für {planText("lifetime", "de", "EUR", prices).label}, ohne Abo. Für macOS und Windows.
                   </p>
                   <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                     <Link href="/web" className="btn-primary">

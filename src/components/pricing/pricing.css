@@ -72,6 +72,12 @@
   text-align: left;
   align-items: stretch;
 }
+/* One plan since December 2026 (the subscription is gone): the card alone, centred. */
+.pr-plans-one {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 500px;
+}
+
 .pr-card {
   position: relative;
   display: flex;

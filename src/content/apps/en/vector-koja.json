@@ -3,7 +3,7 @@
   "benefit": "Draw logos, icons and illustrations on your Mac or PC, with the Pen tool, Pathfinder and Shape Builder.",
   "keyword": "Illustrator alternative Mac",
   "metaTitle": "Illustrator Alternative for Mac and Windows: Koja Vector",
-  "metaDescription": "Koja Vector is an Illustrator alternative for Mac and Windows: Pen tool, Pathfinder, SVG, PDF and .ai. Try it free in your browser, then €19.99 a month.",
+  "metaDescription": "Koja Vector is an Illustrator alternative for Mac and Windows: Pen tool, Pathfinder, SVG, PDF and .ai. Try it free in your browser, then €49 once, no subscription.",
   "h1": "Illustrator alternative for Mac and Windows: vector graphics with SVG, PDF and .ai",
   "hook": "Draw like in Illustrator. No subscription.",
   "lead": "Pen tool, Pathfinder and layers, with SVG, PDF and .ai. Illustrator costs $22.99 a month; Koja Office is a one-time payment.",
@@ -70,19 +70,19 @@
       "A lot stays the way you know it: the Pen tool, Direct Selection, Pathfinder, Shape Builder, Smart Guides, Appearance, Swatches and Layers, plus familiar menus, panels and keyboard shortcuts. Artboards, text styles and threaded text frames are included too, and the interface is in English.",
       "About your files: you import and export SVG and PDF, PDF also as PDF/X. Koja Vector opens Illustrator files if they were saved PDF-compatible, and the old .ai format from Illustrator 7 is supported with layers, groups and text. EPS, DXF and EMF/WMF are supported too. You can open and place Affinity files, but not save in Affinity format.",
       "Good to know: when exchanging .ai files, the layer structure of real-world files doesn’t fully come across, and Illustrator’s own editing data isn’t written. For 3D there’s Revolve; Extrude and materials aren’t included. Scripts and most variables aren’t available either, nor is generative AI, and some tools behave differently in detail from what you’re used to. Koja Vector is in active development: you get updates and new features automatically and free of charge.",
-      "How to test in about 20 minutes: start [Koja Vector in your browser](/web/vector-koja), with no installation and no account, and open two or three real files from your everyday work, such as a logo as SVG and an .ai file. Rebuild a shape with the Pen tool and Pathfinder and export it. If it suits you, use Koja Vector for €19.99 a month, [cancel any time](/kuendigen), or make the one-time purchase for €79. Only cancel your Adobe subscription once you’re sure, and check the costs first: on the annual plan billed monthly, canceling after the first 14 days costs 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
+      "How to test in about 20 minutes: start [Koja Vector in your browser](/web/vector-koja), with no installation and no account, and open two or three real files from your everyday work, such as a logo as SVG and an .ai file. Rebuild a shape with the Pen tool and Pathfinder and export it. If it suits you, buy Koja Vector as a one-time purchase for €49, no subscription. Only cancel your Adobe subscription once you’re sure, and check the costs first: on the annual plan billed monthly, canceling after the first 14 days costs 50% of the remaining contract value. More in the guide [Canceling your Adobe subscription](/ratgeber/adobe-abo-kuendigen)."
     ]
   },
   "comparison": {
     "rows": [
       {
         "label": "Price",
-        "koja": "€19.99 a month for all 14 apps, or €49 as a one-time purchase",
+        "koja": "€49 once for all 14 apps, no subscription",
         "other": "$22.99 a month on an annual plan paid monthly, $34.49 on a monthly plan"
       },
       {
         "label": "Billing and cancellation",
-        "koja": "Monthly, cancel online any time, no fee (or €49 once)",
+        "koja": "Pay once and keep using it. No subscription, nothing to cancel",
         "other": "Annual plan renews automatically. If billed monthly, canceling after 14 days costs 50% of the remaining contract value"
       },
       {
@@ -152,7 +152,7 @@
     },
     {
       "q": "Can I buy Koja Vector without a subscription?",
-      "a": "Yes, besides the subscription for €19.99 a month, there’s a one-time purchase for €79. Both cover all 14 Koja apps on up to 3 devices. For comparison: Illustrator alone costs $22.99 a month at Adobe on an annual plan paid monthly. You’ll find all options under [Pricing](/preise)."
+      "a": "Yes, Koja Office is a one-time purchase for €49, with no subscription. It covers all 14 Koja apps on up to 3 devices. For comparison: Illustrator alone costs $22.99 a month at Adobe on an annual plan paid monthly. You’ll find all options under [Pricing](/preise)."
     },
     {
       "q": "Does Koja Vector open Affinity files too?",

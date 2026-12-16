@@ -8,7 +8,7 @@ import "./no-more-bills.css";
  */
 
 const de = {
-  head: ["Folgekosten", "Koja Office 2026"],
+  head: ["Folgekosten", "Koja Office 2027"],
   rows: [
     { label: "Abo-Gebühr pro Jahr", note: "Einmalkauf: einmal zahlen, kein Abo." },
     { label: "Updates", note: "Kostenlos über den Kojalytics Launcher." },
@@ -20,7 +20,7 @@ const de = {
 };
 
 const en: typeof de = {
-  head: ["Ongoing costs", "Koja Office 2026"],
+  head: ["Ongoing costs", "Koja Office 2027"],
   rows: [
     { label: "Subscription fee per year", note: "One-time purchase: pay once, no subscription." },
     { label: "Updates", note: "Free via the Kojalytics Launcher." },

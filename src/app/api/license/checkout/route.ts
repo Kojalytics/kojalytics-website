@@ -39,7 +39,7 @@ const PRODUCT_IMAGE = `${SITE_URL}/checkout/koja-office-box.jpg`;
 function productText(plan: Plan, fromOffice: boolean, lang: Lang) {
   if (lang === 'en') {
     return {
-      name: plan === 'monthly' ? 'Koja Office · Monthly' : `Koja Office${fromOffice ? ' 2026' : ''} · All 14 apps · Lifetime license`,
+      name: plan === 'monthly' ? 'Koja Office · Monthly' : `Koja Office${fromOffice ? ' 2027' : ''} · All 14 apps · Lifetime license`,
       description:
         plan === 'monthly'
           ? `All 14 Koja apps for Mac and Windows with free updates, on up to ${LICENSE_DEVICES} devices. Billed monthly and renews for one month at a time until you cancel. Cancel online at any time, effective at the end of the billing month.`
@@ -47,7 +47,7 @@ function productText(plan: Plan, fromOffice: boolean, lang: Lang) {
     };
   }
   return {
-    name: plan === 'monthly' ? 'Koja Office · Monatlich' : `Koja Office${fromOffice ? ' 2026' : ''} · Alle 14 Apps · Dauerlizenz`,
+    name: plan === 'monthly' ? 'Koja Office · Monatlich' : `Koja Office${fromOffice ? ' 2027' : ''} · Alle 14 Apps · Dauerlizenz`,
     description:
       plan === 'monthly'
         ? `Alle 14 Koja-Apps für Mac und Windows mit kostenlosen Updates, auf bis zu ${LICENSE_DEVICES} Geräten. Läuft monatlich und verlängert sich jeweils um einen Monat, bis du kündigst. Jederzeit zum Ende des Abrechnungsmonats online kündbar.`
@@ -78,7 +78,10 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
   if (!process.env.STRIPE_SECRET_KEY || process.env.STRIPE_SECRET_KEY.includes('REPLACE')) {
     return NextResponse.json({ error: 'Stripe is not configured yet' }, { status: 503 });
   }
-  const plan: Plan = body?.plan === 'monthly' ? 'monthly' : 'lifetime';
+  // Since December 2026 Koja Office is sold only as a one-time purchase: no new subscriptions. An old link or cached
+  // page that still asks for "monthly" gets the one-time checkout. Running subscriptions are not touched (Stripe keeps
+  // billing them; the webhook, /kuendigen and the license check still handle them).
+  const plan = 'lifetime' as Plan;
   // From the English pages (/en …): Checkout, its texts, the return pages and the license email in English.
   const lang: Lang = body?.lang === 'en' ? 'en' : 'de';
   // The currency of the page the visitor bought on: euros on the German pages, US dollars on the English ones.

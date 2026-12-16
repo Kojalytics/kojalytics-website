@@ -27,11 +27,10 @@ import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
 import { ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
-import { MONTHLY, currencyFor } from "@/lib/currency";
+import { currencyFor } from "@/lib/currency";
 import { AppName } from "@/components/ui/app-name";
 
 const de = {
-  offerMonthly: "Monatlich, alle 14 Koja-Apps",
   offerOnce: "Dauerhaft, alle 14 Koja-Apps",
   crumbs: "Brotkrumen",
   film: (name: string) => `Film: ${name} auf einem Laptop, bei einer echten Aufgabe`,
@@ -74,16 +73,15 @@ const de = {
   ),
   allApps: "Alle Apps ansehen",
   priceLabel: "Preise",
-  priceMeta: "Einmal oder monatlich · Mac und Windows",
+  priceMeta: "Einmalkauf · Mac und Windows",
   priceTitle: (name: string, more: number): ReactNode => (
     <>
       {name} und {more} weitere Apps. Ein <span className="text-highlight">Preis</span>.
     </>
   ),
-  priceText: (once: string, monthly: string, web: boolean): ReactNode => (
+  priceText: (once: string, web: boolean): ReactNode => (
     <>
-      Einmalig <span className="whitespace-nowrap">{once}</span> für alle 14 Apps, ohne Abo. Oder{" "}
-      <span className="whitespace-nowrap">{monthly}</span> im Monat, jederzeit online kündbar.{" "}
+      Einmalig <span className="whitespace-nowrap">{once}</span> für alle 14 Apps. Kein Abo, keine Verlängerung, nichts zu kündigen.{" "}
       {web ? "Vorher kostenlos im Browser testen." : "14 Tage Widerrufsrecht."}
     </>
   ),
@@ -104,16 +102,16 @@ const de = {
         {name} einmal kaufen. <span className="text-highlight">Für immer.</span>
       </>
     ),
-  finalText: (monthly: string, once: string, web: boolean): ReactNode =>
+  finalText: (once: string, web: boolean): ReactNode =>
     web ? (
       <>
         Ohne Installation und ohne Konto, mit deinen eigenen Dateien. Passt es, kaufst du alle 14 Apps einmalig für{" "}
-        <span className="whitespace-nowrap">{once}</span> oder nimmst sie für <span className="whitespace-nowrap">{monthly}</span> im Monat.
+        <span className="whitespace-nowrap">{once}</span>, ohne Abo.
       </>
     ) : (
       <>
-        Für Mac und Windows, offline und ohne Konto. Alle 14 Apps einmalig für <span className="whitespace-nowrap">{once}</span> oder für{" "}
-        <span className="whitespace-nowrap">{monthly}</span> im Monat, mit 14 Tagen Widerrufsrecht.
+        Für Mac und Windows, offline und ohne Konto. Alle 14 Apps einmalig für <span className="whitespace-nowrap">{once}</span>, ohne Abo,
+        mit 14 Tagen Widerrufsrecht.
       </>
     ),
   otherApps: "Weitere Koja-Apps im Browser testen",
@@ -123,7 +121,6 @@ const de = {
 };
 
 const en: typeof de = {
-  offerMonthly: "Monthly, all 14 Koja apps",
   offerOnce: "One-time purchase, all 14 Koja apps",
   crumbs: "Breadcrumb",
   film: (name: string) => `Film: ${name} on a laptop, doing a real task`,
@@ -166,16 +163,15 @@ const en: typeof de = {
   ),
   allApps: "See all apps",
   priceLabel: "Pricing",
-  priceMeta: "Once or monthly · Mac and Windows",
+  priceMeta: "One-time purchase · Mac and Windows",
   priceTitle: (name: string, more: number): ReactNode => (
     <>
       {name} and {more} more apps. One <span className="text-highlight">price</span>.
     </>
   ),
-  priceText: (once: string, monthly: string, web: boolean): ReactNode => (
+  priceText: (once: string, web: boolean): ReactNode => (
     <>
-      <span className="whitespace-nowrap">{once}</span> once for all 14 apps, no subscription. Or{" "}
-      <span className="whitespace-nowrap">{monthly}</span> a month, cancel online any time.{" "}
+      <span className="whitespace-nowrap">{once}</span> once for all 14 apps. No subscription, no renewal, nothing to cancel.{" "}
       {web ? "Try it free in your browser first." : "14-day right of withdrawal."}
     </>
   ),
@@ -196,16 +192,16 @@ const en: typeof de = {
         Buy {name} once. <span className="text-highlight">Keep it for good.</span>
       </>
     ),
-  finalText: (monthly: string, once: string, web: boolean): ReactNode =>
+  finalText: (once: string, web: boolean): ReactNode =>
     web ? (
       <>
         No installation and no account, with your own files. If it fits, buy all 14 apps for{" "}
-        <span className="whitespace-nowrap">{once}</span> once or take them for <span className="whitespace-nowrap">{monthly}</span> a month.
+        <span className="whitespace-nowrap">{once}</span> once, no subscription.
       </>
     ) : (
       <>
-        For Mac and Windows, offline and without an account. All 14 apps for <span className="whitespace-nowrap">{once}</span> once or{" "}
-        <span className="whitespace-nowrap">{monthly}</span> a month, with a 14-day right of withdrawal.
+        For Mac and Windows, offline and without an account. All 14 apps for <span className="whitespace-nowrap">{once}</span> once, no
+        subscription, with a 14-day right of withdrawal.
       </>
     ),
   otherApps: "Try other Koja apps in your browser",
@@ -285,7 +281,6 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
   const APPS = appsFor(lang, cur, prices);
   const app = APPS.find((a) => a.slug === slug);
   if (!app) notFound();
-  const monthly = planText("monthly", lang, cur, prices).label;
   // Running text names the regular price, like the FAQ and the app copy: it stays right when a sale ends before the page
   // is built again. The sale price shows only where the page can hide it at the sale's end (data-offer-over).
   const once = planText("lifetime", lang, cur, prices).label;
@@ -327,7 +322,6 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
     description: app.metaDescription,
     publisher: ORGANIZATION_REF,
     offers: [
-      { "@type": "Offer", name: t.offerMonthly, price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },
       { "@type": "Offer", name: t.offerOnce, price: (chargedIn(prices, cur) / 100).toFixed(2), priceCurrency: cur, url: `${SITE_URL}${href(lang, `/software/${app.slug}`)}#preise`, availability: "https://schema.org/InStock" },
     ],
   };
@@ -599,7 +593,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 {t.priceTitle(app.name, others.length)}
               </h2>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted" data-reveal>
-                {t.priceText(once, monthly, hasWebApp(app.slug))}
+                {t.priceText(once, hasWebApp(app.slug))}
               </p>
               <div className="mt-12">
                 <PricingCards source={`app-${app.slug}-pricing`} app={{ slug: app.slug, name: app.name }} />
@@ -648,7 +642,7 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 {t.finalTitle(app.name, hasWebApp(app.slug))}
               </h2>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
-                {t.finalText(monthly, once, hasWebApp(app.slug))}
+                {t.finalText(once, hasWebApp(app.slug))}
               </p>
               <div className="hh-ctas flex-wrap justify-center">
                 <BuyButton source={`app-${app.slug}-final`} base="hh-buy" />

@@ -4,7 +4,7 @@
     {
       "label": "Preis pro Monat",
       "values": [
-        "19,99 € für alle 14 Apps, auf bis zu 3 Geräten",
+        "Kein Monatspreis: einmalig 49 € für alle 14 Apps, auf bis zu 3 Geräten",
         "77,99 € im Jahres-Abo mit monatlicher Abrechnung, 116,99 € im flexiblen Monats-Abo",
         "10 € für 1 Person, auf bis zu 5 Geräten gleichzeitig"
       ]
@@ -12,7 +12,7 @@
     {
       "label": "Kosten im ersten Jahr",
       "values": [
-        "239,88 € (12 × 19,99 €) oder einmalig 49 € für eine dauerhafte Lizenz",
+        "Einmalig 49 € für eine dauerhafte Lizenz",
         "935,88 € (12 × 77,99 €) oder 905,92 € bei Zahlung im Voraus",
         "99 € bei jährlicher Zahlung oder 120 € (12 × 10 €)"
       ]
@@ -28,7 +28,7 @@
     {
       "label": "Kündigung",
       "values": [
-        "Jederzeit online kündbar auf kojalytics.com/kuendigen, ohne Gebühr. Die Lizenz für 49 € ist kein Abo.",
+        "Nichts zu kündigen: Die Lizenz für 49 € ist kein Abo und verlängert sich nicht.",
         "Kündigst du das Jahres-Abo mit monatlicher Abrechnung nach den ersten 14 Tagen, zahlst du einmalig 50 % des restlichen Vertragswerts. Das Monats-Abo ist ohne Gebühr kündbar. Jahres-Abos verlängern sich automatisch, für Verbraucher in Deutschland nach dem ersten Jahr aber nur mit höchstens einem Monat Kündigungsfrist (§ 309 Nr. 9 BGB).",
         "Das Abo verlängert sich automatisch zum normalen Preis, wenn du nicht kündigst."
       ]

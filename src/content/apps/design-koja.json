@@ -3,7 +3,7 @@
   "benefit": "Flyer, Broschüren und Magazine auf dem Mac oder PC layouten, mit Musterseiten, Absatzformaten und PDF/X-4-Export.",
   "keyword": "indesign alternative mac",
   "metaTitle": "InDesign-Alternative für Mac und Windows: Koja Layout",
-  "metaDescription": "Koja Layout ist eine InDesign-Alternative für Mac und Windows: Musterseiten, verkettete Textrahmen, IDML, PDF/X-4. Gratis im Browser testen, dann 19,99 € im Monat.",
+  "metaDescription": "Koja Layout ist eine InDesign-Alternative für Mac und Windows: Musterseiten, verkettete Textrahmen, IDML, PDF/X-4. Gratis im Browser testen, dann einmalig 49 € ohne Abo.",
   "h1": "InDesign-Alternative für Mac und Windows: Musterseiten, IDML und PDF/X-4",
   "hook": "Layouts wie in InDesign. Ohne Abo.",
   "lead": "Musterseiten, verkettete Textrahmen, IDML und PDF/X-4 für Flyer, Broschüren und Magazine. InDesign gibt es nur im Abo für 25,99 € im Monat, Koja Office zahlst du einmal.",
@@ -62,7 +62,7 @@
   "switching": {
     "title": "Von InDesign zu Koja Layout wechseln: die Alternative für Mac und Windows",
     "paragraphs": [
-      "Die Grundbegriffe bleiben gleich: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss. Wenn du mit InDesign gearbeitet hast, kennst du das Prinzip also schon. Bilder bearbeitest du in [Koja Photo](/software/photo-koja), Logos und Grafiken in [Koja Vector](/software/vector-koja), beide sind im Preis enthalten, ob im Monatsabo oder mit der Einmal-Lizenz.",
+      "Die Grundbegriffe bleiben gleich: Doppelseiten, Musterseiten, Textrahmen, die du verkettest, Absatz- und Zeichenformate, Farbfelder und ein Eigenschaften-Panel für Spalten, Steg und Textumfluss. Wenn du mit InDesign gearbeitet hast, kennst du das Prinzip also schon. Bilder bearbeitest du in [Koja Photo](/software/photo-koja), Logos und Grafiken in [Koja Vector](/software/vector-koja), beide sind im Preis enthalten, mit der Einmal-Lizenz.",
       "Deine Layouts nimmst du am besten als IDML mit: Exportiere sie in InDesign als IDML und öffne sie in Koja Layout. INDD-Dateien kann Koja Layout auch direkt öffnen, IDML ist aber der zuverlässigere Weg. Auch beim IDML-Import gibt es bekannte Fehler, etwa Rahmen, die nicht angezeigt werden, oder Schriften, die als fehlend gemeldet werden. Exportiere deine wichtigen Dokumente deshalb als IDML und PDF, solange dein Adobe-Abo noch läuft. Wie du das Abo beendest, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen).",
       "Das solltest du vor dem Wechsel kennen: Silbentrennung gibt es für fünf Sprachen, Deutsch ist nicht dabei, und die Rechtschreibprüfung kann nur Englisch. PDF/X-1a, PDF/X-3 und Adobe-PDF-Vorgaben (.joboptions) sind nicht enthalten, ebenso PostScript-Ausgabe, Druckvorgaben und Separationen beim Drucken. InDesign-Skripte und Plug-ins laufen nicht. Der automatische Textfluss über den Primärtextrahmen fügt Seiten ein, die sich nicht löschen lassen; manuelles Verketten funktioniert. Beim Speichern von Änderungen an Absatzformaten gibt es bekannte Fehler, und installierte Schriften werden nicht immer gefunden, etwa aus Benutzer-Schriftordnern oder Schriftverwaltungen. Koja Layout wird laufend weiterentwickelt: Updates und neue Funktionen bekommst du automatisch und kostenlos.",
       "So testest du in rund 20 Minuten: Starte [Koja Layout im Browser](/web/design-koja), ohne Installation und ohne Konto, und öffne zuerst das mitgelieferte vierseitige Beispieldokument. Danach nimmst du eine IDML-Datei aus einem echten Projekt, prüfst Schriften, Umbrüche und Farben und exportierst ein PDF/X-4 für deine Druckerei. Auf manchen Intel-Macs stürzt die Desktop-App wegen eines bekannten Grafikfehlers schon beim Start ab; mit einem Intel-Mac prüfst du das gleich nach dem Kauf, du hast 14 Tage Widerrufsrecht. Der Test im Browser kostet nichts, und passt es, kaufst du direkt unter [Preise](/preise)."
@@ -72,12 +72,12 @@
     "rows": [
       {
         "label": "Preis",
-        "koja": "19,99 € im Monat für alle 14 Apps oder 49 € einmalig",
+        "koja": "49 € einmalig für alle 14 Apps, kein Abo",
         "other": "25,99 € im Monat als Einzel-App (Jahres-Abo, monatlich abgerechnet), nur im Abo erhältlich"
       },
       {
         "label": "Abrechnung und Kündigung",
-        "koja": "monatlich, jederzeit online kündbar, ohne Gebühr",
+        "koja": "Einmal zahlen, dauerhaft nutzen. Kein Abo, nichts zu kündigen",
         "other": "Jahres-Abo verlängert sich automatisch; Kündigung nach 14 Tagen kostet 50 % des restlichen Vertragswerts"
       },
       {
@@ -112,7 +112,7 @@
     "du Flyer, Broschüren, Magazine oder eine Vereinszeitung auf dem Mac oder PC gestalten willst, ohne ein Adobe-Abo zu bezahlen",
     "du mit Musterseiten, verketteten Textrahmen und Absatzformaten arbeiten willst",
     "du IDML-Dateien auf dem Mac oder PC öffnen willst, ohne InDesign zu installieren",
-    "du neben dem Layout auch Bildbearbeitung, Vektorgrafik und PDF-Werkzeuge brauchst: Alle 14 Koja-Apps kosten zusammen 19,99 € im Monat oder 49 € einmalig"
+    "du neben dem Layout auch Bildbearbeitung, Vektorgrafik und PDF-Werkzeuge brauchst: Alle 14 Koja-Apps kosten zusammen 49 € einmalig"
   ],
   "notFor": [
     "du lange deutsche Texte mit automatischer Silbentrennung und deutscher Rechtschreibprüfung setzen willst",
@@ -148,7 +148,7 @@
     },
     {
       "q": "Was kostet Koja Layout im Vergleich zu InDesign?",
-      "a": "Koja Layout kostet 19,99 € im Monat für alle 14 Koja-Apps oder 49 € einmalig für eine dauerhafte Lizenz, jeweils für bis zu 3 Geräte. InDesign kostet als Einzel-App 25,99 € im Monat im Jahres-Abo mit monatlicher Abrechnung, aufs Jahr gerechnet 311,88 €. Kündigst du dieses Adobe-Abo nach den ersten 14 Tagen, zahlst du 50 % des restlichen Vertragswerts als Gebühr. Das Monatsabo für Koja Layout kündigst du jederzeit online unter [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr."
+      "a": "Koja Layout kostet 49 € einmalig als dauerhafte Lizenz für alle 14 Koja-Apps, ohne Abo, für bis zu 3 Geräte. InDesign kostet als Einzel-App 25,99 € im Monat im Jahres-Abo mit monatlicher Abrechnung, aufs Jahr gerechnet 311,88 €. Kündigst du dieses Adobe-Abo nach den ersten 14 Tagen, zahlst du 50 % des restlichen Vertragswerts als Gebühr. Ein Abo gibt es nicht, du musst also nichts kündigen."
     },
     {
       "q": "Gibt es Koja Layout kostenlos?",

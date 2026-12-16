@@ -28,8 +28,8 @@ const de = {
   warning: 'Windows warnt beim Installieren?',
   warningLink: 'So geht es weiter',
   newTitle: 'Noch nicht gekauft?',
-  newText: (once: string, monthly: string) =>
-    `Teste die Apps am Computer zuerst kostenlos im Browser auf kojalytics.com/web, ohne Installation und ohne Konto. Passt alles, kaufst du alle 14 Apps einmalig für ${once} oder nimmst sie für ${monthly} im Monat.`,
+  newText: (once: string) =>
+    `Teste die Apps am Computer zuerst kostenlos im Browser auf kojalytics.com/web, ohne Installation und ohne Konto. Passt alles, kaufst du alle 14 Apps einmalig für ${once}, ohne Abo.`,
   boughtTitle: 'Schon gekauft?',
   boughtText: 'Trag im Launcher den Lizenzschlüssel aus deiner Kauf-E-Mail ein. Damit ist alles bezahlt, es kommt nichts dazu.',
   overview: 'Alle Apps im Überblick',
@@ -56,8 +56,8 @@ const en: typeof de = {
   warning: 'Windows shows a warning when you install?',
   warningLink: "Here's what to do",
   newTitle: "Haven't bought yet?",
-  newText: (once: string, monthly: string) =>
-    `Try the apps free in your browser on your computer first at kojalytics.com/web, with no installation and no account. If everything fits, buy all 14 apps for ${once} once or take them for ${monthly} a month.`,
+  newText: (once: string) =>
+    `Try the apps free in your browser on your computer first at kojalytics.com/web, with no installation and no account. If everything fits, buy all 14 apps for ${once} once, no subscription.`,
   boughtTitle: 'Already bought?',
   boughtText: 'Enter the license key from your purchase email in the launcher. Everything is paid with that; nothing is added.',
   overview: 'All apps at a glance',
@@ -73,7 +73,6 @@ export function linkEmail(o: { lang: Lang; prices: PriceSettings; reminder?: boo
   const cur = currencyFor(o.lang);
   const prices = textPrices(o.prices, o.now);
   const once = planText('lifetime', o.lang, cur, prices).label;
-  const monthly = planText('monthly', o.lang, cur, prices).label;
   const subject = o.reminder ? t.reminderSubject : t.subject;
   const intro = o.reminder ? t.again : t.first;
   const guide = `${SITE}${href(o.lang, '/support/windows-installation')}`;
@@ -138,7 +137,7 @@ ${t.wizard ? `<p style="margin:14px 0 0 0;font-size:14px;line-height:1.6;color:$
 <tr><td class="px" style="padding:28px 32px 0 32px;">
 <table ${TABLE} width="100%" style="border:1px solid ${LINE};border-bottom:0;">
 ${block(t.boughtTitle, t.boughtText)}
-${block(t.newTitle, t.newText(once, monthly))}
+${block(t.newTitle, t.newText(once))}
 </table>
 </td></tr>
 
@@ -174,7 +173,7 @@ ${block(t.newTitle, t.newText(once, monthly))}
     '',
     `${t.boughtTitle} ${t.boughtText}`,
     '',
-    `${t.newTitle} ${t.newText(once, monthly)}`,
+    `${t.newTitle} ${t.newText(once)}`,
     '',
     `${t.overview}: ${overview}`,
     '',

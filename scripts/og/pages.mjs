@@ -42,7 +42,7 @@ async function render(out, { eyebrow, title, sub, icon, shot, bar }) {
 
 const appsDir = path.join(repo, "src/content/apps");
 const names = Object.fromEntries(
-  [...fs.readFileSync(path.join(repo, "src/lib/apps.ts"), "utf8").matchAll(/slug: "([a-z-]+)", name: "([^"]+)"/g)].map((m) => [m[1], m[2]])
+  [...fs.readFileSync(path.join(repo, "src/lib/app-base.ts"), "utf8").matchAll(/slug: "([a-z-]+)", name: "([^"]+)"/g)].map((m) => [m[1], m[2]])
 );
 fs.mkdirSync(P("og/apps"), { recursive: true });
 fs.mkdirSync(P("og/ratgeber"), { recursive: true });
@@ -51,9 +51,9 @@ for (const f of fs.readdirSync(appsDir).filter((f) => f.endsWith(".json"))) {
   const app = JSON.parse(fs.readFileSync(path.join(appsDir, f), "utf8"));
   await render(`og/apps/${slug}.jpg`, {
     eyebrow: names[slug],
-    bar: { index: "01", label: names[slug], meta: "macOS · Windows · 3 Tage kostenlos" },
+    bar: { index: "01", label: names[slug], meta: "macOS · Windows · Koja Office 2027" },
     title: [...wrap(app.kind, 17), "für Mac und Windows"],
-    sub: "3 Tage kostenlos testen · 19,99 € im Monat",
+    sub: "Alle 14 Apps · 49 € einmalig · kein Abo",
     icon: `apps/${slug}/icon.webp`,
     shot: `apps/${slug}/${app.screenshots[0].file}`,
   });

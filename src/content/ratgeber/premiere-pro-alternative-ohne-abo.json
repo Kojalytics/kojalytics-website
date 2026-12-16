@@ -33,7 +33,7 @@
           "items": [
             "Kostenlos: DaVinci Resolve für Mac, Windows und Linux, Shotcut und Kdenlive als freie Open-Source-Programme, iMovie am Mac.",
             "Einmal kaufen: Final Cut Pro im Mac App Store für 349,99 € oder DaVinci Resolve Studio für 305 €.",
-            "Einmal kaufen oder günstig im Abo: die 14 Koja-Apps mit Koja Video für Mac und Windows-PC, 49 € einmalig oder 19,99 € im Monat."
+            "Einmal kaufen, kein Abo: die 14 Koja-Apps mit Koja Video für Mac und Windows-PC, 49 € einmalig."
           ]
         }
       ]
@@ -87,7 +87,7 @@
             ["Final Cut Pro", "349,99 € (einmalig)", "nur macOS (ab 26.6)", "Magnetische Timeline statt klassischer Spuren"],
             ["Shotcut", "0 €", "macOS, Windows, Linux", "Eigene Bedienung, Einarbeitung nötig"],
             ["Kdenlive", "0 €", "macOS (ab 13), Windows (ab 10), Linux", "Eigene Bedienung, Einarbeitung nötig"],
-            ["Koja-Apps mit Koja Video", "49 € einmalig oder 719,64 € im Abo", "macOS, Windows", "Keine Plugins, kein Kamera-RAW, kein .prproj"]
+            ["Koja-Apps mit Koja Video", "49 € einmalig, kein Abo", "macOS, Windows", "Keine Plugins, kein Kamera-RAW, kein .prproj"]
           ],
           "caption": "Monatspreis mal 36 bzw. Einmalpreis, Preise laut Hersteller inkl. MwSt., Stand: 6. Dezember 2026"
         },
@@ -155,7 +155,7 @@
     },
     {
       "id": "filmkoja",
-      "h2": "Koja Video: Premiere-Arbeitsweise für 49 € einmalig oder 19,99 € im Monat",
+      "h2": "Koja Video: Premiere-Arbeitsweise für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
@@ -195,7 +195,7 @@
         },
         {
           "type": "p",
-          "text": "Koja Video gehört zu den 14 Koja-Apps für macOS und Windows. Koja Video gibt es nicht im Browser, nach dem Kauf hast du aber 14 Tage Widerrufsrecht. Du zahlst 19,99 € pro Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Motion](/software/effect-koja) für Titel und Animationen und [Koja Audio](/software/sound-koja) für Musik und Podcasts. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
+          "text": "Koja Video gehört zu den 14 Koja-Apps für macOS und Windows. Koja Video gibt es nicht im Browser, nach dem Kauf hast du aber 14 Tage Widerrufsrecht. Du zahlst 49 € einmalig für eine dauerhafte Lizenz (inkl. MwSt.), ohne Abo. Sie gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), darunter [Koja Motion](/software/effect-koja) für Titel und Animationen und [Koja Audio](/software/sound-koja) für Musik und Podcasts. Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise)."
         }
       ]
     },

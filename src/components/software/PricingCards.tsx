@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Check, MonitorPlay, ShoppingBag, Tag, X } from "lucide-react";
 import { planText, type Plan } from "@/lib/pricing";
 import { applyDiscount, clearDiscount, useDiscount } from "@/lib/discount-store";
-import { MONTHLY, money, vatIncluded } from "@/lib/currency";
+import { money, vatIncluded } from "@/lib/currency";
 import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { discountLabel } from "@/lib/discount-text";
@@ -15,25 +15,13 @@ import { track, hasTrackingConsent } from "@/lib/track";
 import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/offer";
 import SaleCoupon from "@/components/offer/SaleCoupon";
 
-// The one-time price pays off after this many months of the subscription.
-const breakEven = (lifetimeCents: number, monthlyCents: number) => Math.ceil(lifetimeCents / monthlyCents);
-
 const de = {
   included: {
-    monthly: ["Alle 14 Koja-Apps", "Alle Updates inklusive", "Auf bis zu 3 Geräten (Mac oder Windows-PC)", "Jederzeit online kündbar"],
-    lifetime: ["Alle 14 Koja-Apps, ohne Ablaufdatum", "Updates über den Kojalytics Launcher", "Auf bis zu 3 Geräten (Mac oder Windows-PC)", "Einmal zahlen, keine Verlängerung"],
-  } as Record<Plan, string[]>,
-  note: (plan: Plan, months: number, vat: boolean) =>
-    plan === "monthly"
-      ? `Abrechnung ab Kauf, monatlich kündbar.${vat ? " Inkl. MwSt." : ""}`
-      : `Einmal zahlen, dauerhaft nutzen.${vat ? " Inkl. MwSt." : ""} Lohnt sich ab dem ${months}. Monat.`,
-  cta: (plan: Plan, price: string) => (plan === "monthly" ? `Für ${price} im Monat abonnieren` : `Für ${price} dauerhaft kaufen`),
-  ctaReduced: (plan: Plan, price: string) => `Für ${price} ${plan === "lifetime" ? "dauerhaft kaufen" : "abonnieren"}`,
+    lifetime: ["Alle 14 Koja-Apps, ohne Ablaufdatum", "Updates über den Kojalytics Launcher", "Auf bis zu 3 Geräten (Mac oder Windows-PC)", "Kein Abo: einmal zahlen, keine Verlängerung"],
+  } as Record<"lifetime", string[]>,
+  note: (vat: boolean) => `Einmal zahlen, dauerhaft nutzen. Nichts zu kündigen.${vat ? " Inkl. MwSt." : ""}`,
+  cta: (price: string) => `Für ${price} dauerhaft kaufen`,
   busy: "Sicherer Checkout öffnet sich …",
-  firstMonths: (months: number) => `die ersten ${months} Monate`,
-  firstMonth: "im ersten Monat",
-  thenMonthly: (price: string, vat: boolean) => `Danach ${price} pro Monat, monatlich kündbar.${vat ? " Inkl. MwSt." : ""}`,
-  recommended: "Empfohlen",
   compare: "Zum Vergleich: Adobe Creative Cloud Pro kostet 77,99 € im Monat, Microsoft 365 Single 99 € im Jahr.",
   applied: ["Rabattcode ", " angewendet:"],
   remove: " Entfernen",
@@ -49,27 +37,17 @@ const de = {
   trialApp: (name: string) => `Teste ${name} kostenlos im Browser, ohne Installation und ohne Zahlungsdaten.`,
   download: "Im Browser testen",
   tryApp: (name: string) => `${name} im Browser testen`,
-  choose: "Wähle deine Option",
   haveCode: "Rabattcode einlösen",
   included_title: "Das ist dabei",
 };
 
 const en: typeof de = {
   included: {
-    monthly: ["All 14 Koja apps", "All updates included", "On up to 3 devices (Mac or Windows PC)", "Cancel online at any time"],
-    lifetime: ["All 14 Koja apps, no expiry date", "Updates through the Kojalytics Launcher", "On up to 3 devices (Mac or Windows PC)", "Pay once, no renewal"],
+    lifetime: ["All 14 Koja apps, no expiry date", "Updates through the Kojalytics Launcher", "On up to 3 devices (Mac or Windows PC)", "No subscription: pay once, no renewal"],
   },
-  note: (plan: Plan, months: number, vat: boolean) =>
-    plan === "monthly"
-      ? `Billed from the day you buy, cancel any month.${vat ? " Incl. VAT." : ""}`
-      : `Pay once, no expiry date.${vat ? " Incl. VAT." : ""} Pays for itself from month ${months}.`,
-  cta: (plan: Plan, price: string) => (plan === "monthly" ? `Subscribe for ${price} a month` : `Buy for ${price}`),
-  ctaReduced: (plan: Plan, price: string) => (plan === "lifetime" ? `Buy for ${price}` : `Subscribe for ${price}`),
+  note: (vat: boolean) => `Pay once, no expiry date. Nothing to cancel.${vat ? " Incl. VAT." : ""}`,
+  cta: (price: string) => `Buy for ${price}`,
   busy: "Opening secure checkout…",
-  firstMonths: (months: number) => `for the first ${months} months`,
-  firstMonth: "for the first month",
-  thenMonthly: (price: string, vat: boolean) => `Then ${price} a month, cancel any month.${vat ? " Incl. VAT." : ""}`,
-  recommended: "Recommended",
   compare: "For comparison: Adobe Creative Cloud Pro costs €77.99 a month, Microsoft 365 Single €99 a year.",
   applied: ["Discount code ", " applied:"],
   remove: " Remove",
@@ -85,13 +63,9 @@ const en: typeof de = {
   trialApp: (name: string) => `Try ${name} free in your browser, with no installation and no payment details.`,
   download: "Try in your browser",
   tryApp: (name: string) => `Try ${name} in your browser`,
-  choose: "Choose your option",
   haveCode: "Redeem a discount code",
   included_title: "What you get",
 };
-
-// The one-time purchase is the plan we recommend; it comes first and gets the dark button.
-const ORDER: Plan[] = ["lifetime", "monthly"];
 
 /** On an app page `app` is that app: the "Erst testen?" box then opens it right in the browser, if it has a browser version. */
 export default function PricingCards({ source, app }: { source: string; app?: { slug: string; name: string } }) {
@@ -105,7 +79,6 @@ export default function PricingCards({ source, app }: { source: string; app?: { 
   const [code, setCode] = useState("");
   const [checking, setChecking] = useState(false);
   const [codeError, setCodeError] = useState<string | null>(null);
-  const [selected, setSelected] = useState<Plan>("lifetime");
   const [codeOpen, setCodeOpen] = useState(false);
   // Shared with the other buy buttons; an ad link (?code=X) fills it on its own.
   const discount = useDiscount();
@@ -167,74 +140,26 @@ export default function PricingCards({ source, app }: { source: string; app?: { 
     }
   }
 
-  const plan = selected;
+  const plan: Plan = "lifetime";
   const p = planText(plan, lang, cur, prices);
-  const recommended = plan === "lifetime";
   const reduced = discount?.prices[plan];
-  const firstMonthOnly = plan === "monthly" && reduced !== undefined && discount?.duration !== "forever";
 
   return (
     <div className="grid gap-6">
-      {/* Apple-store style: both options side by side as selectable tiles (both prices visible on phones too), then the
-          details and one buy button for the chosen one. */}
-      <div className="grid border border-border lg:grid-cols-[0.95fr_1.05fr]">
-        <div className="border-b border-border p-4 sm:p-8 lg:border-b-0 lg:border-r">
-          <p className="hud mb-4" id="plan-choice">
-            {t.choose}
-          </p>
-          <div role="radiogroup" aria-labelledby="plan-choice" className="grid grid-cols-2 gap-3 lg:grid-cols-1">
-            {ORDER.map((option, i) => {
-              const o = planText(option, lang, cur, prices);
-              const on = option === selected;
-              const r = discount?.prices[option];
-              return (
-                <button
-                  key={option}
-                  type="button"
-                  role="radio"
-                  aria-checked={on}
-                  onClick={() => setSelected(option)}
-                  className={`relative flex flex-col items-start p-3.5 text-left transition-colors sm:p-5 ${
-                    on ? "bg-[color-mix(in_srgb,var(--color-buy)_5%,#fff)] outline outline-2 -outline-offset-2 outline-buy" : "border border-border-strong hover:border-foreground"
-                  }`}
-                >
-                  <span
-                    aria-hidden
-                    className={`absolute right-3 top-3 grid h-5 w-5 place-items-center border sm:right-4 sm:top-4 ${on ? "border-buy bg-buy text-white" : "border-border-strong bg-white"}`}
-                  >
-                    {on && <Check size={13} strokeWidth={3} />}
-                  </span>
-                  <span className="hud pr-7">
-                    <span className="text-faint max-sm:hidden">{String(i + 1).padStart(2, "0")}</span>
-                    <span className="mx-1.5 text-faint max-sm:hidden">/</span>
-                    <span className="text-foreground">{o.name}</span>
-                  </span>
-                  <span className="mt-4 flex flex-wrap items-baseline gap-x-2">
-                    {r !== undefined && <span className="display whitespace-nowrap text-lg text-faint line-through decoration-2">{o.label}</span>}
-                    <span className="display whitespace-nowrap text-[clamp(1.65rem,7vw,2.6rem)] leading-none">{r !== undefined ? money(r, cur, lang) : o.label}</span>
-                  </span>
-                  <span className="hud mt-2">{o.per}</span>
-                  {option === "lifetime" && (
-                    <span className="tag mt-3 !border-buy bg-buy !text-white">{t.recommended}</span>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* The chosen option */}
+      {/* The one-time purchase (the only plan since December 2026): price, what's in it, one buy button. */}
+      <div className="grid max-w-3xl border border-border">
         <div className="flex flex-col p-5 sm:p-8">
+          <p className="hud mb-3 text-foreground">{p.name}</p>
           <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
             {reduced !== undefined && <span className="display whitespace-nowrap text-2xl text-faint line-through decoration-2">{p.label}</span>}
             <span className="display whitespace-nowrap text-5xl sm:text-6xl">{reduced !== undefined ? money(reduced, cur, lang) : p.label}</span>
-            <span className="hud">{firstMonthOnly ? (discount?.duration === "repeating" && discount.months ? t.firstMonths(discount.months) : t.firstMonth) : p.per}</span>
+            <span className="hud">{p.per}</span>
           </p>
           <p className="mt-2 text-sm text-muted">
-            {firstMonthOnly ? t.thenMonthly(p.label, vat) : t.note(plan, breakEven(reduced ?? p.cents, MONTHLY[cur]), vat)}
+            {t.note(vat)}
           </p>
           {/* German list prices of Adobe and Microsoft: only next to euro prices */}
-          {recommended && cur === "EUR" && (
+          {cur === "EUR" && (
             <p className="mt-3 border-l-2 border-buy pl-3 text-sm leading-relaxed text-foreground">
               {t.compare}
             </p>
@@ -249,9 +174,9 @@ export default function PricingCards({ source, app }: { source: string; app?: { 
             ))}
           </ul>
           <div className="mt-auto grid gap-3">
-            <button onClick={() => checkout(plan)} disabled={busy !== null} className={`w-full ${recommended ? "btn-buy" : "btn-primary"}`}>
+            <button onClick={() => checkout(plan)} disabled={busy !== null} className="w-full btn-buy">
               <ShoppingBag size={15} strokeWidth={2.2} aria-hidden />
-              {busy === plan ? t.busy : reduced !== undefined ? t.ctaReduced(plan, money(reduced, cur, lang)) : t.cta(plan, p.label)}
+              {busy === plan ? t.busy : t.cta(reduced !== undefined ? money(reduced, cur, lang) : p.label)}
             </button>
             {error?.plan === plan && busy === null && (
               <p className="text-sm font-medium text-red-700" role="alert">

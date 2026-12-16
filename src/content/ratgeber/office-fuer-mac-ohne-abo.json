@@ -29,7 +29,7 @@
             ["Microsoft 365 für das Web", "kostenlos", "Word, Excel und PowerPoint im Browser, 5 GB OneDrive", "Microsoft-Konto nötig, keine installierten Apps"],
             ["Pages, Numbers, Keynote", "kostenlos", "Apples Office-Apps mit Export als .docx, .xlsx und .pptx", "Andere Bedienung, Layout kann abweichen"],
             ["LibreOffice", "kostenlos", "Sechs quelloffene Programme, lädt und speichert .docx, .xlsx und .pptx", "Komplexe Office-Dateien brauchen oft Nacharbeit"],
-            ["Koja Write, Koja Tables, Koja Present", "19,99 € pro Monat oder 49 € einmalig", "Office-ähnliches Menüband, .docx, .xlsx und .pptx, 14 Apps auf bis zu 3 Geräten", "Nicht jede Office-Funktion, teils englische Oberfläche"]
+            ["Koja Write, Koja Tables, Koja Present", "49 € einmalig", "Office-ähnliches Menüband, .docx, .xlsx und .pptx, 14 Apps auf bis zu 3 Geräten", "Nicht jede Office-Funktion, teils englische Oberfläche"]
           ],
           "caption": "Preise inkl. MwSt., Stand 7. November 2026."
         }
@@ -167,7 +167,7 @@
     },
     {
       "id": "koja-apps",
-      "h2": "Koja Write, Koja Tables und Koja Present: Office-Dateien für 19,99 € im Monat",
+      "h2": "Koja Write, Koja Tables und Koja Present: Office-Dateien für 49 € einmalig",
       "blocks": [
         {
           "type": "p",
@@ -210,7 +210,7 @@
         },
         {
           "type": "p",
-          "text": "Koja Write, Koja Tables und Koja Present testest du kostenlos [im Browser](/web), ohne Installation. Danach kosten alle 14 Apps zusammen 19,99 € pro Monat inkl. MwSt. Kündigen kannst du jederzeit online auf [kojalytics.com/kuendigen](/kuendigen), ohne Gebühr. Alternativ zahlst du 49 € einmalig für eine dauerhafte Lizenz. Beides gilt auf bis zu 3 Geräten (Mac oder Windows-PC). Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig. Zum Arbeiten gibt es sie für macOS und Windows, im Browser testest du sie nur. Alle Details stehen auf der [Preisseite](/preise)."
+          "text": "Koja Write, Koja Tables und Koja Present testest du kostenlos [im Browser](/web), ohne Installation. Danach kosten alle 14 Apps zusammen 49 € einmalig für eine dauerhafte Lizenz inkl. MwSt., ohne Abo. Sie gilt auf bis zu 3 Geräten (Mac oder Windows-PC). Du brauchst kein Konto, und die Apps laufen offline. Internet ist nur für Download und Aktivierung nötig. Zum Arbeiten gibt es sie für macOS und Windows, im Browser testest du sie nur. Alle Details stehen auf der [Preisseite](/preise)."
         },
         {
           "type": "p",
@@ -266,7 +266,6 @@
             ["Microsoft 365 Family (Jahresabo)", "129 € pro Jahr", "387 €", "645 €", "bis zu 6 Personen"],
             ["Office Home 2024", "149 € einmalig", "149 €", "149 € plus Nachfolger*", "1 Mac"],
             ["Office Home & Business 2024", "299 € einmalig", "299 €", "299 € plus Nachfolger*", "1 Mac"],
-            ["Koja-Apps (monatlich)", "19,99 € pro Monat", "719,64 €", "1.199,40 €", "bis zu 3 Geräte"],
             ["Koja-Apps (Dauerlizenz)", "49 € einmalig", "49 €", "49 €", "bis zu 3 Geräte"],
             ["Pages, Numbers, Keynote, LibreOffice, Microsoft 365 für das Web", "kostenlos", "0 €", "0 €", "je nach Angebot"]
           ],
@@ -322,7 +321,7 @@
     },
     {
       "q": "Ersetzen Koja Write, Koja Tables und Koja Present Microsoft Office?",
-      "a": "Nicht vollständig. Die drei Apps arbeiten mit .docx, .xlsx und .pptx, Layout und Formatierung können aber abweichen. Koja Write hat zum Beispiel keine deutsche Rechtschreibprüfung. Die Apps werden laufend weiterentwickelt, Updates bekommst du kostenlos. Du kannst die drei Apps kostenlos im Browser testen und danach alle 14 Apps für 19,99 € im Monat nutzen, jederzeit ohne Gebühr kündbar."
+      "a": "Nicht vollständig. Die drei Apps arbeiten mit .docx, .xlsx und .pptx, Layout und Formatierung können aber abweichen. Koja Write hat zum Beispiel keine deutsche Rechtschreibprüfung. Die Apps werden laufend weiterentwickelt, Updates bekommst du kostenlos. Du kannst die drei Apps kostenlos im Browser testen und danach alle 14 Apps für 49 € einmalig kaufen, ohne Abo."
     }
   ],
   "apps": ["word-koja", "grid-koja", "deck-koja", "mail-koja", "pdf-koja"],

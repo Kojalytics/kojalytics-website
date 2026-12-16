@@ -3,8 +3,8 @@ import type { Lang } from "@/lib/i18n";
 import "./kbox.css";
 
 const BOX_LABEL = {
-  de: "Die Verpackung von Koja Office 2026 mit den 14 App-Symbolen",
-  en: "The Koja Office 2026 box with the 14 app icons",
+  de: "Die Verpackung von Koja Office 2027 mit den 14 App-Symbolen",
+  en: "The Koja Office 2027 box with the 14 app icons",
 };
 
 /**

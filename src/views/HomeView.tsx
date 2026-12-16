@@ -24,7 +24,7 @@ import { getPrices } from "@/lib/price-store";
 import { chargedIn, type PriceSettings } from "@/lib/price-settings";
 import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
-import { MONTHLY, currencyFor, money, type Currency } from "@/lib/currency";
+import { currencyFor, money, type Currency } from "@/lib/currency";
 import { YEAR_PRICES } from "@/lib/subscription-prices";
 
 const de = {
@@ -71,14 +71,8 @@ const de = {
       14 Apps. Ein <span className="text-highlight">Preis</span>.
     </>
   ),
-  s1Text: (monthly: string, once: string) => (
-    <>
-      Vom schnellen PDF bis zum fertigen Film: Installiere nur die Apps, die du brauchst. Alle sind enthalten, ob für{" "}
-      <span className="whitespace-nowrap">{monthly}</span> im Monat oder einmalig <span className="whitespace-nowrap">{once}</span>.
-    </>
-  ),
   webApps: "Apps im Browser testen",
-  s1Hud: "Für macOS und Windows · Kojalytics Launcher · ohne Konto · jederzeit online kündbar",
+  s1Hud: "Für macOS und Windows · Kojalytics Launcher · ohne Konto · kein Abo",
   s1Launcher: (
     <>
       <span className="text-foreground">Empfohlen:</span> Der Kojalytics Launcher installiert jede App, die du brauchst, und hält alle aktuell.
@@ -86,7 +80,6 @@ const de = {
   ),
   allApps: "Alle 14 Apps",
   onePrice: "14 Apps · 1 Preis",
-  priceLine: (monthly: string, once: string) => `${monthly} / Monat · ${once} einmalig`,
   s4Label: "Die Apps",
   s4Meta: "Wähle eine App",
   more: (name: string) => `Mehr zu ${name}`,
@@ -139,14 +132,8 @@ const en: typeof de = {
       14 apps. One <span className="text-highlight">price</span>.
     </>
   ),
-  s1Text: (monthly: string, once: string) => (
-    <>
-      From a quick PDF to a finished film: install only the apps you need. All of them are included, whether for{" "}
-      <span className="whitespace-nowrap">{monthly}</span> a month or <span className="whitespace-nowrap">{once}</span> once.
-    </>
-  ),
   webApps: "Try the apps in your browser",
-  s1Hud: "For macOS and Windows · Kojalytics Launcher · no account · cancel online any time",
+  s1Hud: "For macOS and Windows · Kojalytics Launcher · no account · no subscription",
   s1Launcher: (
     <>
       <span className="text-foreground">Recommended:</span> the Kojalytics Launcher installs every app you need and keeps them all up to date.
@@ -154,7 +141,6 @@ const en: typeof de = {
   ),
   allApps: "All 14 apps",
   onePrice: "14 apps · 1 price",
-  priceLine: (monthly: string, once: string) => `${monthly} / month · ${once} once`,
   s4Label: "The apps",
   s4Meta: "Pick an app",
   more: (name: string) => `More about ${name}`,
@@ -183,15 +169,6 @@ const productJsonLd = (lang: Lang, reviews: ReviewSummary | null, cur: Currency,
   description: T[lang].ldDescription,
   publisher: ORGANIZATION_REF,
   offers: [
-    {
-      "@type": "Offer",
-      name: planText("monthly", lang, cur, prices).name,
-      price: (MONTHLY[cur] / 100).toFixed(2),
-      priceCurrency: cur,
-      url: `${SITE_URL}${href(lang, "/preise")}`,
-      availability: "https://schema.org/InStock",
-      priceSpecification: { "@type": "UnitPriceSpecification", price: (MONTHLY[cur] / 100).toFixed(2), priceCurrency: cur, billingDuration: "P1M", unitCode: "MON" },
-    },
     {
       "@type": "Offer",
       name: planText("lifetime", lang, cur, prices).name,
