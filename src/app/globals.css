@@ -1467,32 +1467,30 @@ html:not([data-offer-over]) .offer-over {
 .hh-assure em {
   font-style: normal;
 }
-/* The 3-day trial under the buy and browser buttons: a quiet text line (TrialLink), never a third button. */
-.trial-note {
-  margin-top: 14px;
-  font-size: 14px;
-  line-height: 1.5;
-  color: #5a5a62;
-}
-.trial-note .trial-link {
-  padding: 0;
-  border: 0;
-  background: none;
-  font: inherit;
+/* The 3-day trial (TrialButton): a button of its own, quieter than buy (.hh-buy) and the browser test (.hh-try). */
+.trial-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: 1px solid #e3e3e1;
+  background: #f4f4f2;
   color: #2b2b31;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   cursor: pointer;
 }
-.trial-note .trial-link:hover {
-  color: #0e0e10;
+.trial-btn:hover {
+  background: #ececea;
+  border-color: #d4d4d0;
 }
-.trial-note.on-dark,
-.trial-note.on-dark .trial-link {
-  color: rgba(255, 255, 255, 0.72);
-}
-.trial-note.on-dark .trial-link:hover {
-  color: #fff;
+.trial-btn svg {
+  color: #5a5a62;
+  flex: none;
 }
 
 .hh-pay {

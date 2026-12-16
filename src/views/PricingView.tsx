@@ -6,7 +6,7 @@ import SectionBar from "@/components/instrument/SectionBar";
 import OfferDiscount from "@/components/software/OfferDiscount";
 import BuyButton from "@/components/software/BuyButton";
 import WebTestButton from "@/components/software/WebTestButton";
-import TrialLink from "@/components/software/TrialLink";
+import TrialButton from "@/components/software/TrialButton";
 import LifetimePrice from "@/components/software/LifetimePrice";
 import TrackView from "@/components/software/TrackView";
 import Faq, { faqJsonLd } from "@/components/software/Faq";
@@ -311,8 +311,8 @@ export default async function PricingView({ lang }: { lang: Lang }) {
             <div className="pr-try rise-in [--i:5]">
               <span>{t.tryFirst}</span>
               <WebTestButton />
+              <TrialButton source="pricing" />
             </div>
-            <TrialLink source="pricing" className="text-center" />
           </div>
         </section>
 
@@ -507,7 +507,6 @@ export default async function PricingView({ lang }: { lang: Lang }) {
                 <BuyButton source="pricing-final" base="hh-buy" />
                 <WebTestButton />
               </div>
-              <TrialLink source="pricing-final" className="on-dark" />
             </div>
           </div>
         </section>
