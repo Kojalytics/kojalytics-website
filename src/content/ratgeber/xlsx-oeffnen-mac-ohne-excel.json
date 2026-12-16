@@ -1,0 +1,384 @@
+{
+  "slug": "xlsx-oeffnen-mac-ohne-excel",
+  "navTitle": "XLSX öffnen am Mac ohne Excel",
+  "h1": "XLSX öffnen am Mac ohne Excel: 5 Wege, alle kostenlos",
+  "metaTitle": "XLSX öffnen am Mac ohne Excel: 5 kostenlose Wege",
+  "metaDescription": "XLSX öffnen am Mac ohne Excel: mit Numbers, Übersicht, LibreOffice, Excel im Web oder Google Tabellen. Schritt für Schritt, mit Preisen und typischen Fehlern.",
+  "primaryKeyword": "xlsx öffnen mac ohne excel",
+  "updated": "2026-12-16",
+  "readingMinutes": 9,
+  "intro": [
+    "Eine XLSX-Datei öffnest du am Mac ohne Excel am einfachsten mit Numbers: Apples Tabellenkalkulation ist auf jedem neuen Mac vorinstalliert und kostenlos. Klicke die .xlsx-Datei im Finder bei gedrückter Control-Taste an und wähle „Öffnen mit“ > „Numbers“. Du kannst die Tabelle dann bearbeiten und über „Ablage“ > „Exportieren“ > „Excel“ wieder als Excel-Datei sichern. Willst du nur kurz hineinschauen, markierst du die Datei im Finder und drückst die Leertaste.",
+    "Hier findest du alle Wege Schritt für Schritt: Numbers, die Übersicht im Finder, LibreOffice Calc, Excel im Web und Google Tabellen. Dazu kommt, was mit Formeln, Pivot-Tabellen und Makros passiert, wann sich ein eigenes Programm lohnt und wie du Excel-Dateien dauerhaft mit der App deiner Wahl öffnest."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "XLSX öffnen am Mac ohne Excel: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welcher Weg passt, hängt davon ab, ob du die Tabelle nur ansehen, bearbeiten oder überarbeitet zurückschicken willst."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Programm",
+            "Kosten",
+            "Bearbeiten?",
+            "Als .xlsx speichern?",
+            "Gut für"
+          ],
+          "rows": [
+            [
+              "Übersicht (Leertaste im Finder)",
+              "kostenlos, in macOS enthalten",
+              "nein",
+              "nein",
+              "schnell hineinschauen"
+            ],
+            [
+              "Numbers",
+              "kostenlos, auf neuen Macs vorinstalliert",
+              "ja",
+              "ja, per Export",
+              "die meisten Listen, Budgets und Auswertungen"
+            ],
+            [
+              "LibreOffice Calc",
+              "kostenlos, quelloffen",
+              "ja",
+              "ja",
+              "viele Funktionen, offline, ohne Konto"
+            ],
+            [
+              "Excel im Web",
+              "kostenlos mit Microsoft-Konto",
+              "ja",
+              "ja",
+              "Excel im Browser, nur online über OneDrive"
+            ],
+            [
+              "Google Tabellen",
+              "kostenlos mit Google-Konto",
+              "ja",
+              "ja, per Download",
+              "gemeinsam online bearbeiten"
+            ],
+            [
+              "Koja Tables",
+              "19,99 € im Monat für alle 14 Koja-Apps oder 49 € einmalig",
+              "ja",
+              "ja, direkt",
+              "regelmäßige Arbeit mit .xlsx, offline und ohne Konto"
+            ],
+            [
+              "Microsoft 365 Single",
+              "99 € im Jahr oder 10 € im Monat",
+              "ja",
+              "ja",
+              "das Original im Abo"
+            ],
+            [
+              "Office Home 2024",
+              "149 € einmalig für 1 PC oder Mac",
+              "ja",
+              "ja",
+              "Excel ohne Abo"
+            ]
+          ],
+          "caption": "Preise inkl. MwSt., reguläre Preise ohne Aktionsrabatte, Stand: 16. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Für die meisten Fälle reicht Numbers. Hängt viel an Formeln, Pivot-Tabellen oder Makros, lohnt der Blick auf die weiteren Wege weiter unten."
+        }
+      ]
+    },
+    {
+      "id": "uebersicht",
+      "h2": "Nur ansehen: XLSX in der Übersicht öffnen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Übersicht (Quick Look) zeigt laut Apple für nahezu jeden Dateityp eine schnelle Vorschau, ohne dass du die Datei öffnen musst. Für einen kurzen Blick auf eine Preisliste im E-Mail-Anhang oder eine Tabelle im Downloads-Ordner ist das der schnellste Weg."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Markiere die .xlsx-Datei im Finder, auf dem Schreibtisch oder als Anhang in einer E-Mail.",
+            "Drück die Leertaste. Das Fenster „Übersicht“ öffnet sich.",
+            "Zieh an den Ecken, um das Fenster zu vergrößern, oder vergrößere die Ansicht mit ⌘ und Plus.",
+            "Drück erneut die Leertaste, um die Vorschau zu schließen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Werte ändern oder Formeln prüfen kannst du in der Übersicht nicht. Dafür nimmst du eine der folgenden Apps."
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "h2": "Mit Numbers: Excel-Dateien öffnen, bearbeiten und zurück als .xlsx",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Numbers ist Apples Tabellenkalkulation. Laut Apple öffnet Numbers Microsoft-Excel-Dateien im Format XLSX sowie CSV- und Textdateien und exportiert Tabellen wieder als XLSX, PDF, CSV oder TSV. Numbers ist auf jedem neuen Mac bereits installiert. Das Abo Apple Creator Studio schaltet in Numbers nur Premium-Inhalte und Intelligence-Funktionen frei. Zum Öffnen und Bearbeiten von Excel-Dateien brauchst du es nicht."
+        },
+        {
+          "type": "h3",
+          "text": "XLSX in Numbers öffnen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Zieh die .xlsx-Datei auf das Numbers-Symbol im Dock oder im Ordner „Programme“.",
+            "Alternativ: Klicke die Datei im Finder bei gedrückter Control-Taste an und wähle „Öffnen mit“ > „Numbers“. Oder öffne Numbers und wähle „Ablage“ > „Öffnen“.",
+            "Erscheint ein Hinweis, dass Schriften fehlen oder die Datei anders dargestellt wird, lies ihn kurz. Numbers zeigt so an, was beim Umwandeln nicht eins zu eins übernommen wurde.",
+            "Bearbeite die Tabelle wie gewohnt. Numbers wandelt sie dabei in eine Numbers-Tabellenkalkulation um. Die Original-XLSX-Datei bleibt laut Apple unverändert."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Wieder als Excel-Datei sichern"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Wähle „Ablage“ > „Exportieren“ > „Excel“.",
+            "Leg fest, ob Numbers ein Arbeitsblatt pro Tabelle oder pro Blatt anlegen soll.",
+            "Klicke auf „Sichern“ und gib einen Namen ein. Die Endung .xlsx hängt Numbers selbst an.",
+            "Wähle unter „Ort“ einen Speicherort und klicke auf „Exportieren“."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Gib der exportierten Datei einen neuen Namen, etwa mit „_bearbeitet“ am Ende. So verwechselst du die Fassungen nicht und hast das Original noch, falls nach dem Export eine Formel oder ein Diagramm anders aussieht."
+        },
+        {
+          "type": "p",
+          "text": "Gut zu wissen: Hat die Originaldatei ein Passwort, gilt es laut Apple auch für die exportierte Excel-Kopie. Du kannst es beim Export ändern oder entfernen. Alte .xls-Dateien führt Apple bei Numbers nicht als Format auf, das sich öffnen lässt. Dafür nimmst du LibreOffice Calc."
+        }
+      ]
+    },
+    {
+      "id": "libreoffice-web",
+      "h2": "Kostenlose Programme: LibreOffice Calc, Excel im Web und Google Tabellen",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "LibreOffice Calc"
+        },
+        {
+          "type": "p",
+          "text": "LibreOffice ist ein freies, quelloffenes Office-Paket. Laut LibreOffice-Hilfe laden und speichern die aktuellen Versionen das Excel-Format .xlsx und öffnen auch ältere Dokumente aus Microsoft Office 97, 2000 und XP. Auf dem Mac braucht LibreOffice mindestens macOS 11 und läuft auf Macs mit Intel- und Apple-Chip. Ein Konto brauchst du nicht."
+        },
+        {
+          "type": "p",
+          "text": "Die LibreOffice-Hilfe nennt selbst, wo es bei Excel-Dateien hakt: AutoFormen, OLE-Objekte, manche Steuerelemente, Pivot-Tabellen, neue Diagrammtypen, bedingte Formatierung und einige Funktionen und Formeln. Je komplexer die Arbeitsmappe, desto mehr Nacharbeit. Einige Excel-Makros (VBA) kann Calc ausführen, wenn du das in den Einstellungen unter „Laden/Speichern“ > „VBA-Eigenschaften“ einschaltest."
+        },
+        {
+          "type": "h3",
+          "text": "Excel im Web"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft bietet Excel, Word und PowerPoint kostenlos im Browser an. Du brauchst dafür ein Microsoft-Konto, dazu gibt es 5 GB Speicher in OneDrive. Die Dateien müssen laut Microsoft auf OneDrive gespeichert sein: Du lädst die .xlsx-Datei also hoch und öffnest sie im Browser. Das funktioniert nur online, und deine Tabelle liegt danach in der Cloud."
+        },
+        {
+          "type": "h3",
+          "text": "Google Tabellen"
+        },
+        {
+          "type": "p",
+          "text": "Auch Google Tabellen bearbeitet Excel-Dateien laut Google direkt, wenn du sie in Google Drive hochlädst, und lädt sie wieder als Office-Datei herunter. Makros werden dabei nicht unterstützt, verknüpfte Tabellen in Excel-Dateien ebenfalls nicht. Achtung bei geschützten Blättern: Gesperrte und ausgeblendete Zellen sind in Google Tabellen sichtbar und lassen sich bearbeiten. Du brauchst ein Google-Konto."
+        },
+        {
+          "type": "p",
+          "text": "Bei Gehaltslisten, Steuerunterlagen oder Kundendaten sind Numbers oder LibreOffice die bessere Wahl als Online-Dienste: Die Datei bleibt auf deinem Mac."
+        }
+      ]
+    },
+    {
+      "id": "koja-tables",
+      "h2": "Für regelmäßige Arbeit mit .xlsx: Koja Tables",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bekommst du ständig Excel-Dateien und musst sie überarbeitet zurückschicken, nervt der Umweg über Import und Export. [Koja Tables](/software/grid-koja) öffnet und speichert .xlsx direkt, XLSX ist das Standardformat der App. Sie läuft als Universal-App auf Macs mit Apple-Chip und mit Intel, offline und ohne Konto."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Vertraute Bedienung:** Menüband, Bearbeitungsleiste, Namenfeld, Blattregister und Ausfüllkästchen sitzen an den gewohnten Stellen.",
+            "**Über 500 Funktionen:** dazu dynamische Arrays, strukturierte Tabellenbezüge sowie LET und LAMBDA.",
+            "**Pivot-Tabellen mit Feldliste:** werden in der XLSX-Datei gespeichert und beim Öffnen wieder eingelesen.",
+            "**Bleibt beim Speichern erhalten:** Formatvorlagen, Formeln, Tabellen, bedingte Formate, Datenüberprüfung, Kommentare, Bilder, Sparklines und Druckeinstellungen."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "grid-koja",
+          "text": "Excel-Dateien direkt öffnen, mit Formeln und Pivot-Tabellen bearbeiten und wieder als .xlsx speichern, offline und ohne Konto. Dafür ist Koja Tables gemacht."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Auch Koja Tables ist nicht Excel. Layout und Umbrüche können abweichen, und bei Diagrammen können Typ und Optionen beim Speichern verloren gehen. Makros (VBA) laufen nicht, Power Query und das Datenmodell gibt es nur in Ansätzen, und Arbeitsmappen um 100 MB öffnen nicht. Formeln schreibst du mit englischen Funktionsnamen, also SUM statt SUMME. Ältere .xls-Dateien öffnet Koja Tables mit Werten, Formeln und Zahlenformaten, aber ohne weitere Formatierung. Teste wichtige Dateien deshalb zuerst mit einer Kopie."
+        },
+        {
+          "type": "p",
+          "text": "Koja Tables gehört zu den 14 Koja-Apps für macOS und Windows. Du testest Koja Tables kostenlos [im Browser](/web/grid-koja), ohne Installation und ohne Konto. Danach zahlst du 19,99 € im Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise). Öffnest du nur ab und zu eine Excel-Datei, reicht Numbers völlig."
+        }
+      ]
+    },
+    {
+      "id": "standard-app",
+      "h2": "Excel-Dateien dauerhaft mit einer anderen App öffnen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Öffnet ein Doppelklick die falsche App oder passiert gar nichts, legst du fest, womit .xlsx-Dateien künftig starten. So beschreibt es Apple im Mac-Benutzerhandbuch:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Markiere eine .xlsx-Datei im Finder und wähle „Ablage“ > „Informationen“. Alternativ: bei gedrückter Control-Taste klicken und „Informationen“ wählen.",
+            "Klapp im Informationsfenster den Bereich „Öffnen mit“ auf.",
+            "Wähle im Einblendmenü die gewünschte App, zum Beispiel Numbers.",
+            "Klicke auf „Alle ändern“. Ab jetzt öffnen sich alle .xlsx-Dateien mit dieser App."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Willst du nur diese eine Datei anders öffnen, klick nicht auf „Alle ändern“. Nimm stattdessen „Ablage“ > „Öffnen mit“."
+        }
+      ]
+    },
+    {
+      "id": "probleme",
+      "h2": "Häufige Probleme beim Öffnen von XLSX-Dateien",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Problem",
+            "Ursache",
+            "Lösung"
+          ],
+          "rows": [
+            [
+              "Doppelklick öffnet nichts oder die falsche App",
+              "Für .xlsx ist keine oder eine unpassende Standard-App festgelegt.",
+              "Datei auf das Numbers-Symbol ziehen oder die Standard-App wie oben beschrieben ändern."
+            ],
+            [
+              "Datei ist in Numbers ausgegraut",
+              "Laut Apple liegt die Datei dann nicht in einem kompatiblen Format vor, etwa als altes .xls.",
+              "Mit LibreOffice Calc öffnen oder den Absender um eine .xlsx-Datei bitten."
+            ],
+            [
+              "Formel zeigt einen Fehler oder ein anderes Ergebnis",
+              "Nicht jedes Programm kennt jede Excel-Funktion oder rechnet sie gleich.",
+              "Wichtige Ergebnisse mit dem Original vergleichen, Formel bei Bedarf umschreiben."
+            ],
+            [
+              "Pivot-Tabelle oder Diagramm sieht anders aus",
+              "Pivot-Tabellen und neue Diagrammtypen werden nicht überall gleich übernommen.",
+              "Vor dem Zurückschicken prüfen und bei Bedarf zusätzlich ein PDF mitschicken."
+            ],
+            [
+              "Makros laufen nicht",
+              "Google Tabellen und Koja Tables führen keine VBA-Makros aus.",
+              "LibreOffice Calc mit eingeschalteten VBA-Eigenschaften versuchen oder die Datei in Excel bearbeiten."
+            ],
+            [
+              "Datei ist passwortgeschützt",
+              "Der Absender hat die Datei verschlüsselt.",
+              "Passwort beim Absender erfragen."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Für gelegentliche Excel-Dateien brauchst du am Mac kein Excel. Numbers öffnet, bearbeitet und exportiert .xlsx kostenlos, die Übersicht hilft beim schnellen Hineinschauen. LibreOffice Calc, Excel im Web und Google Tabellen sind weitere kostenlose Wege. Wer regelmäßig mit .xlsx arbeitet, kann Koja Tables ausprobieren oder Excel kaufen. Welche Lösungen es dafür ohne Abo gibt, zeigt der Ratgeber [Excel-Alternative für Mac ohne Abo](/ratgeber/excel-alternative-mac-ohne-abo)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie öffne ich eine XLSX-Datei am Mac ohne Excel?",
+      "a": "Am einfachsten mit Numbers: Zieh die Datei auf das Numbers-Symbol im Dock oder klicke sie bei gedrückter Control-Taste an und wähle „Öffnen mit“ > „Numbers“. Numbers ist auf neuen Macs vorinstalliert und kostenlos. Zum reinen Ansehen reicht es, die Datei im Finder zu markieren und die Leertaste zu drücken."
+    },
+    {
+      "q": "Ist Numbers wirklich kostenlos?",
+      "a": "Ja. Numbers ist auf jedem neuen Mac bereits installiert. Das Abo Apple Creator Studio schaltet nur zusätzliche Premium-Inhalte und Intelligence-Funktionen frei. Zum Öffnen, Bearbeiten und Exportieren von Excel-Dateien brauchst du es nicht."
+    },
+    {
+      "q": "Wie speichere ich eine Tabelle aus Numbers wieder als Excel-Datei?",
+      "a": "Wähle in Numbers „Ablage“ > „Exportieren“ > „Excel“, leg fest, ob ein Arbeitsblatt pro Tabelle oder pro Blatt entstehen soll, klicke auf „Sichern“, gib einen Namen ein und klicke auf „Exportieren“. Numbers legt dabei eine neue .xlsx-Datei an. Änderungen an der exportierten Datei wirken sich laut Apple nicht auf das Original aus."
+    },
+    {
+      "q": "Kann ich am Mac auch alte XLS-Dateien ohne Excel öffnen?",
+      "a": "Ja, mit LibreOffice Calc: Laut LibreOffice-Hilfe öffnet es auch ältere Dokumente aus Microsoft Office 97, 2000 und XP. Numbers führt .xls nicht als Format auf, das sich öffnen lässt. Koja Tables öffnet .xls mit Werten, Formeln und Zahlenformaten, aber ohne weitere Formatierung."
+    },
+    {
+      "q": "Funktionieren Makros in Excel-Dateien am Mac ohne Excel?",
+      "a": "Meist nicht. Google Tabellen unterstützt laut Google keine Makros, Koja Tables führt keine VBA-Makros aus. LibreOffice Calc kann einige Excel-Makros ausführen, wenn du das in den Einstellungen einschaltest. Hängt deine Arbeit an Makros, brauchst du in der Regel Excel selbst."
+    },
+    {
+      "q": "Kann ich Excel am Mac ohne Abo bekommen?",
+      "a": "Ja. Office Home 2024 kostet einmalig 149 € für einen PC oder Mac und enthält Excel, Word, PowerPoint und OneNote. Microsoft 365 Single kostet regulär 99 € im Jahr oder 10 € im Monat. Kostenlos gibt es Excel im Browser mit einem Microsoft-Konto."
+    }
+  ],
+  "apps": [
+    "grid-koja"
+  ],
+  "sources": [
+    {
+      "label": "Apple Numbers-Handbuch: Excel- oder Textdatei importieren",
+      "url": "https://support.apple.com/de-de/guide/numbers/tan9f3c54bdc/mac"
+    },
+    {
+      "label": "Apple Numbers-Handbuch: In andere Dateiformate exportieren",
+      "url": "https://support.apple.com/de-de/guide/numbers/tan3b922d4ad/mac"
+    },
+    {
+      "label": "Apple Support: Office-Dateien mit Pages, Numbers und Keynote umwandeln",
+      "url": "https://support.apple.com/de-de/105050"
+    },
+    {
+      "label": "Apple Support: Apple Creator Studio",
+      "url": "https://support.apple.com/de-de/125029"
+    },
+    {
+      "label": "Apple Mac-Benutzerhandbuch: Dateien mit der Übersicht anzeigen",
+      "url": "https://support.apple.com/de-de/guide/mac-help/mh14119/mac"
+    },
+    {
+      "label": "Apple Mac-Benutzerhandbuch: App zum Öffnen eines Dokuments auswählen",
+      "url": "https://support.apple.com/de-de/guide/mac-help/mh35597/mac"
+    },
+    {
+      "label": "LibreOffice-Hilfe: Konvertierung von Microsoft Office-Dokumenten",
+      "url": "https://help.libreoffice.org/latest/de/text/shared/guide/ms_import_export_limitations.html"
+    },
+    {
+      "label": "LibreOffice: Systemanforderungen",
+      "url": "https://de.libreoffice.org/get-help/system-requirements/"
+    },
+    {
+      "label": "Microsoft: Microsoft 365 kostenlos im Web",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web"
+    },
+    {
+      "label": "Microsoft: Alle Microsoft 365-Pläne und Preise vergleichen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+      "label": "Google Docs-Hilfe: Mit Office-Dateien arbeiten",
+      "url": "https://support.google.com/docs/answer/6055139?hl=de"
+    }
+  ]
+}
