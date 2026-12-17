@@ -1,0 +1,238 @@
+{
+  "slug": "pdf-schwaerzen-mac",
+  "navTitle": "PDF schwärzen am Mac",
+  "h1": "PDF schwärzen am Mac: Text dauerhaft entfernen, kostenlos und ohne Upload",
+  "metaTitle": "PDF schwärzen am Mac: kostenlos und sicher mit Vorschau",
+  "metaDescription": "PDF schwärzen am Mac: So entfernst du Text mit Vorschau dauerhaft, kostenlos und ohne Upload. Plus: Warum schwarze Balken nicht reichen und wie du es prüfst.",
+  "primaryKeyword": "pdf schwärzen mac",
+  "updated": "2026-12-17",
+  "readingMinutes": 9,
+  "intro": [
+    "Ein PDF schwärzen kannst du am Mac kostenlos mit der vorinstallierten App Vorschau: Öffne eine Kopie des PDFs, blende die Werkzeugleiste ein, wähle das Werkzeug „Auswahl des zu redigierenden Texts“ und markiere die vertraulichen Stellen. Sobald du das Dokument schließt, ist die Schwärzung laut Apple dauerhaft. Du brauchst kein Abo und musst nichts hochladen.",
+    "Wichtig ist der Unterschied zwischen Schwärzen und Abdecken: Ein schwarzes Rechteck aus dem Werkzeug „Formen“ versteckt den Text nur, er bleibt in der Datei. Hier findest du die Schritte, eine Prüfung danach, die Grenzen von Vorschau und die Alternativen LibreOffice und Adobe Acrobat Pro mit aktuellen Preisen."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "PDF schwärzen am Mac: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Für Kontoauszüge, Gehaltsnachweise oder Ausweiskopien, aus denen einzelne Zahlen verschwinden sollen, reicht meist Vorschau. Welcher Weg zu dir passt, hängt davon ab, ob sich der Text im PDF markieren lässt und ob du das Originaldokument noch hast."
+        },
+        {
+          "type": "table",
+          "head": ["Methode", "Kosten", "Upload?", "Was wird entfernt", "Grenzen"],
+          "rows": [
+            ["Vorschau: „Auswahl des zu redigierenden Texts“", "kostenlos, in macOS enthalten", "nein", "markierbarer Text", "Einträge im Inhaltsverzeichnis bleiben, Apple beschreibt nur Text"],
+            ["Vorschau: schwarzes Rechteck aus „Formen“", "kostenlos", "nein", "nichts, der Text bleibt in der Datei", "nur eine bearbeitbare Anmerkung, kein Schwärzen"],
+            ["LibreOffice: „Extras“ > „Redigieren“", "kostenlos", "nein", "Inhalte aus Text-, Tabellen- oder Präsentationsdokumenten", "braucht das Original, Ergebnis ist ein pixeliertes PDF"],
+            ["Adobe Acrobat Pro: „PDF-Datei schwärzen“", "23,79 € pro Monat im Jahres-Abo mit monatlicher Abrechnung, 35,69 € im Monats-Abo", "nein, Desktop-App", "Text und Bilder, auf Wunsch ausgeblendete Informationen", "Abo, nicht in Acrobat Standard aufgeführt"],
+            ["Koja PDF", "49 € einmalig oder 19,99 € pro Monat für alle 14 Koja-Apps", "nein", "kein eigenes Werkzeug zum Schwärzen", "zum Prüfen, Ordnen und mit Passwort Schützen nach dem Schwärzen"]
+          ],
+          "caption": "Preise inkl. MwSt., Stand: 17. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Lässt sich der Text in deinem PDF markieren, nimm Vorschau. Hast du die Word- oder Writer-Datei noch, aus der das PDF entstanden ist, ist LibreOffice der gründlichere Weg. Acrobat Pro lohnt sich, wenn du regelmäßig Bilder oder ganze Bereiche schwärzen musst."
+        }
+      ]
+    },
+    {
+      "id": "vorschau",
+      "h2": "Methode 1: PDF mit Vorschau schwärzen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vorschau ist auf jedem Mac vorinstalliert. Apple nennt das Werkzeug zum Schwärzen „Auswahl des zu redigierenden Texts“. Laut Apples Vorschau-Handbuch entfernt es den markierten Text aus der Ansicht. Solange das Dokument offen ist, kannst du die Schwärzung noch ändern. Sobald du es schließt, bleibt sie dauerhaft."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne das PDF in Vorschau und wähle „Ablage“ > „Duplizieren“. Sichere die Kopie mit „Ablage“ > „Sichern“ unter einem neuen Namen. Arbeite ab jetzt nur in der Kopie, denn nach dem Schließen gibt es kein Zurück.",
+            "Ist keine Werkzeugleiste zu sehen, klicke auf die Taste „Werkzeugleiste einblenden“.",
+            "Wähle in der Werkzeugleiste das Werkzeug „Auswahl des zu redigierenden Texts“.",
+            "Markiere jede Stelle, die verschwinden soll: Namen, Kontonummern, Adressen, Geburtsdaten. Denk auch an Kopf- und Fußzeilen und an Wiederholungen auf späteren Seiten.",
+            "Prüfe alle Seiten noch einmal, solange das Dokument offen ist. Jetzt kannst du Schwärzungen noch korrigieren.",
+            "Schließe das Dokument. Ab diesem Moment sind die Schwärzungen dauerhaft."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Eine Lücke nennt Apple ausdrücklich: Enthält das PDF ein Inhaltsverzeichnis, werden Einträge darin, die auf geschwärzten Text verweisen, nicht entfernt. Steht in einem Lesezeichen also etwa der Name, den du geschwärzt hast, bleibt er dort sichtbar."
+        },
+        {
+          "type": "tip",
+          "text": "Ein schwarzes Rechteck aus dem Werkzeug „Formen“ ist kein Schwärzen. Laut Apple sichert Vorschau PDFs mit bearbeitbaren Anmerkungen, auch beim automatischen Sichern. Wer die Datei bekommt, kann das Rechteck also verschieben oder löschen, und der Text darunter ist wieder da. Für vertrauliche Inhalte nimmst du deshalb immer das Werkzeug „Auswahl des zu redigierenden Texts“."
+        }
+      ]
+    },
+    {
+      "id": "pruefen",
+      "h2": "Prüfen, ob der Text wirklich weg ist",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bevor du das geschwärzte PDF verschickst, prüfst du es. Das dauert zwei Minuten und erspart dir eine Datenpanne."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne die geschwärzte Kopie nach dem Schließen erneut.",
+            "Suche im Dokument nach jedem geschwärzten Begriff, etwa nach dem Namen oder den ersten Ziffern der Kontonummer. Es darf keinen Treffer mehr geben.",
+            "Wähle das Werkzeug „Textauswahl“ und versuche, Text an den geschwärzten Stellen zu markieren und zu kopieren. Füge die Zwischenablage zur Kontrolle in eine leere Notiz ein.",
+            "Öffne die Seitenleiste und prüfe das Inhaltsverzeichnis auf Einträge mit geschwärzten Begriffen.",
+            "Öffne die Datei zur Gegenprobe in einem zweiten PDF-Programm, zum Beispiel im Browser oder in Koja PDF, und suche dort noch einmal."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Findest du noch Treffer, fang mit einer neuen Kopie des Originals an. Ist der Text nur noch als schwarzer Balken da, ist die Datei bereit zum Versand."
+        }
+      ]
+    },
+    {
+      "id": "grenzen",
+      "h2": "Wenn sich der Text nicht markieren lässt",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Das Werkzeug in Vorschau arbeitet laut Apple mit ausgewähltem Text. Lässt sich in deinem PDF kein Text auswählen, nennt Apple zwei Gründe: Das Werkzeug „Textauswahl“ ist nicht aktiv, oder das PDF verlangt ein Passwort, bevor du Text auswählen oder kopieren darfst. Das Passwort gibst du über „Werkzeuge“ > „Informationen einblenden“ und die Taste „Verschlüsselungsinformationen“ ein."
+        },
+        {
+          "type": "p",
+          "text": "Häufig ist ein PDF aber einfach ein Scan, also ein Foto der Seite ohne Textebene. Dann gibt es nichts zu markieren. Für solche Dateien hast du drei Möglichkeiten:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Seiten weglassen:** Stehen die vertraulichen Angaben auf eigenen Seiten, schickst du nur die Seiten, die der Empfänger wirklich braucht.",
+            "**Neu aus dem Original erzeugen:** Hast du das Dokument als Word-, Writer- oder Tabellendatei, schwärzt du es dort mit LibreOffice (Methode 2).",
+            "**Acrobat Pro:** Das Werkzeug zum Schwärzen deckt laut Adobe Text und Bilder ab, also auch Bereiche eines Scans (Methode 3)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libreoffice",
+      "h2": "Methode 2: Schwärzen mit LibreOffice, wenn du das Original hast",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LibreOffice ist kostenlos und läuft auf dem Mac. Es hat eine eigene Funktion zum Schwärzen, die LibreOffice „Redigieren“ nennt. Sie arbeitet mit Text-, Tabellen- und Präsentationsdokumenten, also etwa mit einer DOCX-Datei, aus der dein PDF entstanden ist."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne das Originaldokument in LibreOffice.",
+            "Wähle „Extras“ > „Redigieren“. LibreOffice exportiert das Dokument in ein Zeichnungsdokument und öffnet es in LibreOffice Draw. Dein Original bleibt unverändert.",
+            "Zeichne mit dem Werkzeug „Rechteck-Redigierung“ Rechtecke über die vertraulichen Stellen, oder umrande sie mit der „Freiform-Redigierung“. Die Formen sind beim Arbeiten grau und durchsichtig, damit du siehst, was darunter liegt.",
+            "Klicke auf „Redigierter Export (schwarz)“ oder „Redigierter Export (weiß)“. LibreOffice macht die Formen undurchsichtig und exportiert eine pixelierte PDF-Datei."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Laut LibreOffice-Hilfe wird der geschwärzte Inhalt dabei aus dem Zeichnungsdokument entfernt und durch gepixelte Flächen ersetzt, damit er sich weder wiederherstellen noch kopieren lässt. Der Preis dafür: Das fertige PDF ist pixeliert. Rechne damit, dass sich Text darin nicht mehr durchsuchen oder kopieren lässt, auch der nicht geschwärzte. Für Behörden oder Bewerbungen ist das meist kein Problem. Daneben nennt die LibreOffice-Hilfe eine „Automatische Redigierung“."
+        }
+      ]
+    },
+    {
+      "id": "acrobat",
+      "h2": "Methode 3: Adobe Acrobat Pro für Bilder und Scans",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In Acrobat Pro wählst du laut Adobe „Alle Werkzeuge“ > „PDF-Datei schwärzen“ und dann „Text und Bilder schwärzen“. Du ziehst den Cursor über Text oder Bilder, wählst „Anwenden“ und entscheidest im Dialog, ob ausgeblendete Informationen bereinigt und entfernt werden sollen. Gespeichert wird das Ergebnis als bereinigtes Dokument unter neuem Namen. Adobe beschreibt außerdem, wie du Text gezielt suchst und schwärzt."
+        },
+        {
+          "type": "p",
+          "text": "Schwärzen führt Adobe auf der Preisseite nur bei Acrobat Pro und Acrobat Studio auf, nicht bei Acrobat Standard. Acrobat Pro kostet 23,79 € pro Monat im Jahres-Abo mit monatlicher Abrechnung, 284,03 € im Jahres-Abo mit Vorauszahlung oder 35,69 € im Monats-Abo, jeweils inkl. MwSt. Acrobat Studio mit KI-Assistent kostet 29,99 € pro Monat im Jahres-Abo. Beachte: Kündigst du ein Jahres-Abo mit monatlicher Abrechnung nach 14 Tagen, verlangt Adobe laut Preisseite 50 % des verbleibenden Betrags."
+        },
+        {
+          "type": "p",
+          "text": "Musst du nur einmal etwas schwärzen, reicht Vorschau. Arbeitest du regelmäßig mit Scans, Akten oder Bildern, die geschwärzt werden müssen, ist Acrobat Pro das passende Werkzeug. Einen Überblick über Programme ohne Acrobat-Abo gibt der Ratgeber [Acrobat-Pro-Alternative ohne Abo](/ratgeber/acrobat-pro-alternative-ohne-abo)."
+        }
+      ]
+    },
+    {
+      "id": "koja-pdf",
+      "h2": "Nach dem Schwärzen: PDF prüfen, ordnen und schützen mit Koja PDF",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Koja PDF](/software/pdf-koja) ist die PDF-App unter den Koja-Apps für Mac und Windows. Ein eigenes Werkzeug zum Schwärzen hat sie nicht, dafür nimmst du Vorschau, LibreOffice oder Acrobat Pro. Koja PDF hilft dir bei den Schritten danach: Sie durchsucht das ganze Dokument schon während du tippst, was die Gegenprobe beschleunigt. In den Dokumenteigenschaften siehst du Titel, Autor und weitere Angaben, die mit der Datei mitreisen. Und mit einem Passwort, verschlüsselt bis AES-256, schützt du die geschwärzte Datei, bevor du sie per Mail verschickst."
+        },
+        {
+          "type": "app",
+          "app": "pdf-koja",
+          "text": "PDFs durchsuchen, ordnen, zusammenfügen und mit Passwort schützen, offline und ohne Konto, auf Mac und Windows-PC."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Koja PDF speichert Änderungen inkrementell, die ursprünglichen Daten einer Datei bleiben also erhalten. Das schützt vor Datenverlust, heißt aber auch: Seiten in Koja PDF zu löschen ersetzt kein Schwärzen. Vertrauliche Inhalte entfernst du immer mit einem Werkzeug zum Schwärzen und prüfst das Ergebnis wie oben beschrieben."
+        },
+        {
+          "type": "p",
+          "text": "Koja PDF gehört zu den 14 Koja-Apps für macOS und Windows. Du testest Koja PDF kostenlos [im Browser](/web/pdf-koja), ohne Installation und ohne Konto. Danach zahlst du 19,99 € im Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise). Schwärzt du nur ab und zu ein Dokument, reicht Vorschau völlig."
+        }
+      ]
+    },
+    {
+      "id": "fehler",
+      "h2": "Häufige Fehler beim Schwärzen und wie du sie vermeidest",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Fehler", "Folge", "Besser"],
+          "rows": [
+            ["Schwarzes Rechteck aus „Formen“ statt Schwärzen", "Der Text bleibt in der Datei und lässt sich kopieren.", "Werkzeug „Auswahl des zu redigierenden Texts“ nehmen."],
+            ["Im Original statt in einer Kopie geschwärzt", "Nach dem Schließen ist die ungeschwärzte Fassung weg.", "Vorher „Ablage“ > „Duplizieren“."],
+            ["Nicht geprüft", "Übersehene Stellen, etwa in Kopfzeilen, gehen mit raus.", "Suche nach jedem Begriff und Kopiertest."],
+            ["Inhaltsverzeichnis vergessen", "Geschwärzte Namen stehen weiter in den Lesezeichen.", "Seitenleiste prüfen, sonst Seiten neu aus dem Original erzeugen."],
+            ["Scan mit Vorschau geschwärzt", "Ohne Textebene gibt es nichts zu markieren.", "Original mit LibreOffice schwärzen oder Acrobat Pro nehmen."],
+            ["Datei bei einem unbekannten Onlinedienst hochgeladen", "Die vertraulichen Daten liegen auf fremden Servern.", "Lokal am Mac schwärzen, das geht mit allen Methoden hier."]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Für das Schwärzen von PDFs am Mac reicht in den meisten Fällen Vorschau, kostenlos und ohne Upload. Entscheidend sind die Kopie vorher und die Prüfung danach. Was Vorschau sonst noch mit PDFs kann, zeigt der Ratgeber [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie kann ich ein PDF am Mac kostenlos schwärzen?",
+      "a": "Mit der vorinstallierten App Vorschau. Öffne eine Kopie des PDFs, blende die Werkzeugleiste ein, wähle „Auswahl des zu redigierenden Texts“ und markiere die Stellen. Nach dem Schließen des Dokuments ist die Schwärzung laut Apple dauerhaft."
+    },
+    {
+      "q": "Reicht ein schwarzer Balken über dem Text?",
+      "a": "Nein. Ein Rechteck aus dem Werkzeug „Formen“ ist eine bearbeitbare Anmerkung. Der Text darunter bleibt in der Datei und lässt sich wieder sichtbar machen oder kopieren. Nimm immer ein echtes Werkzeug zum Schwärzen."
+    },
+    {
+      "q": "Kann ich eine Schwärzung in Vorschau rückgängig machen?",
+      "a": "Nur solange das Dokument offen ist. Sobald du es schließt, bleibt die Schwärzung laut Apple dauerhaft erhalten. Arbeite deshalb immer in einer Kopie, die du mit „Ablage“ > „Duplizieren“ anlegst."
+    },
+    {
+      "q": "Kann Vorschau auch Bilder oder Scans schwärzen?",
+      "a": "Apple beschreibt das Werkzeug nur für ausgewählten Text. Hat ein Scan keine Textebene, gibt es nichts zu markieren. Dann schwärzt du das Originaldokument mit LibreOffice oder nimmst Acrobat Pro, das laut Adobe Text und Bilder schwärzt."
+    },
+    {
+      "q": "Muss ich ein PDF zum Schwärzen hochladen?",
+      "a": "Nein. Vorschau, LibreOffice und Acrobat Pro arbeiten auf deinem Mac. Gerade bei Ausweiskopien, Kontoauszügen oder Gehaltsnachweisen solltest du auf einen Upload zu Onlinediensten verzichten."
+    },
+    {
+      "q": "Wie prüfe ich, ob die Schwärzung funktioniert hat?",
+      "a": "Öffne die Datei nach dem Schließen erneut, suche nach jedem geschwärzten Begriff und versuche, Text an den geschwärzten Stellen zu kopieren. Kontrolliere zusätzlich das Inhaltsverzeichnis in der Seitenleiste und öffne die Datei zur Gegenprobe in einem zweiten PDF-Programm."
+    }
+  ],
+  "apps": ["pdf-koja"],
+  "sources": [
+    { "label": "Apple Vorschau-Handbuch: Anmerkungen zu einer PDF-Datei hinzufügen (Werkzeug zum Redigieren)", "url": "https://support.apple.com/de-de/guide/preview/prvw11580/mac" },
+    { "label": "Apple Vorschau-Handbuch: Text in einer PDF-Datei lässt sich nicht auswählen oder kopieren", "url": "https://support.apple.com/de-de/guide/preview/prvw1499/mac" },
+    { "label": "Apple Vorschau-Handbuch: PDFs und Bilder kopieren", "url": "https://support.apple.com/de-de/guide/preview/prvw98091ede/mac" },
+    { "label": "LibreOffice-Hilfe: Redigierung", "url": "https://help.libreoffice.org/latest/de/text/shared/guide/redaction.html" },
+    { "label": "Adobe Hilfe: Vertraulichen Inhalt in Acrobat Pro schwärzen", "url": "https://helpx.adobe.com/de/acrobat/desktop/protect-documents/redact-pdfs/redact.html" },
+    { "label": "Adobe: Acrobat-Tarife und Preise", "url": "https://www.adobe.com/de/acrobat/plans.html" }
+  ]
+}
