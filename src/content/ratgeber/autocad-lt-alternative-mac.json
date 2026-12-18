@@ -1,0 +1,237 @@
+{
+  "slug": "autocad-lt-alternative-mac",
+  "navTitle": "AutoCAD LT Alternative für Mac",
+  "h1": "AutoCAD LT Alternative für Mac: 2D-CAD ohne Abo, mit DWG und DXF",
+  "metaTitle": "AutoCAD LT Alternative für Mac: 2D-CAD ohne Abo",
+  "metaDescription": "AutoCAD LT Alternative für Mac: QCAD, LibreCAD und Koja CAD im Vergleich mit AutoCAD LT, mit Preisen, DWG- und DXF-Unterstützung und klaren Grenzen.",
+  "primaryKeyword": "autocad lt alternative mac",
+  "updated": "2026-12-18",
+  "readingMinutes": 9,
+  "intro": [
+    "Eine AutoCAD LT Alternative für den Mac findest du kostenlos mit QCAD Community Edition und LibreCAD, für 49,98 € einmalig mit QCAD Professional oder für 49 € einmalig mit Koja CAD. AutoCAD LT selbst läuft auch auf dem Mac, kostet bei Autodesk aber 578 € im Jahr oder 72 € im Monat, jeweils inkl. geschätzter MwSt. Für Grundrisse, Möbelpläne und einfache technische Zeichnungen in 2D reicht oft eine der Alternativen.",
+    "Der wichtigste Unterschied liegt bei DWG, dem Dateiformat von AutoCAD. Nicht jede Alternative öffnet DWG, und keine speichert es so wie AutoCAD selbst: Layout und Inhalte können abweichen. Hier findest du die Programme im Vergleich, die Preise von heute, einen Test in 20 Minuten und eine ehrliche Entscheidungshilfe."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "AutoCAD LT Alternative für Mac: alle Programme im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Alle Programme in der Tabelle sind 2D-CAD-Programme, laufen auf dem Mac und arbeiten mit Layern, Blöcken und Bemaßung. Sie unterscheiden sich vor allem im Preis und darin, wie gut sie mit DWG- und DXF-Dateien umgehen."
+        },
+        {
+          "type": "table",
+          "head": ["Programm", "Preis", "DWG", "DXF", "Gut für"],
+          "rows": [
+            ["AutoCAD LT for Mac", "578 € im Jahr oder 72 € im Monat (Abo)", "Originalformat", "ja", "regelmäßigen DWG-Austausch mit Büros, die AutoCAD nutzen"],
+            ["QCAD Community Edition", "kostenlos, Open Source", "nein, erst in QCAD Professional", "ja, grundlegend", "einfache Zeichnungen ohne DWG"],
+            ["QCAD Professional", "49,98 € einmalig, Updates ein Jahr inklusive", "lesen und schreiben", "lesen und schreiben, erweitert", "günstige Dauerlizenz mit DWG"],
+            ["LibreCAD", "kostenlos, Open Source (GPLv2)", "nur grundlegender Import", "R12, R14, 2000, 2004 und 2007", "Lernen und private Projekte mit DXF"],
+            ["Koja CAD", "49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps", "öffnen R13 bis 2018, speichern als R2000", "öffnen R12 bis 2018, speichern als R2000", "Zeichnen mit Befehlszeile und CAD-Kurzbefehlen, Plot als PDF"]
+          ],
+          "caption": "Preise inkl. MwSt. laut Hersteller, Stand: 18. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Tauschst du jede Woche DWG-Dateien mit Architekten oder Ingenieuren aus, bleibt AutoCAD LT die sichere Wahl. Zeichnest du vor allem selbst und gibst Pläne als PDF weiter, kommst du mit einer der Alternativen deutlich günstiger weg."
+        }
+      ]
+    },
+    {
+      "id": "autocad-lt-mac",
+      "h2": "Was AutoCAD LT am Mac kostet und kann",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "AutoCAD LT ist laut Autodesk eine CAD-Software für präzises 2D-Zeichnen, Entwerfen und Dokumentieren. Sie läuft unter Windows und macOS. Jedes Abo enthält laut Autodesk ein Installationsprogramm für Windows und Mac, dazu AutoCAD im Web und auf Mobilgeräten."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Preis:** 578 € im Jahr für einen Benutzer oder 72 € im Monatsabo, jeweils inkl. geschätzter MwSt. Daneben bietet Autodesk eine 3-Jahres-Laufzeit an.",
+            "**Rückgabe:** Autodesk nennt 30 Tage für Jahres- und Mehrjahres-Abos und 15 Tage für Monatsabos.",
+            "**Testversion:** AutoCAD LT kannst du 15 Tage kostenlos ausprobieren.",
+            "**Installation:** Du darfst AutoCAD LT auf mehreren Computern installieren, aktiv nutzen kannst du es aber nur auf einem Computer gleichzeitig.",
+            "**Versionen:** Mit dem Abo nutzt du die aktuelle Version und drei Vorgängerversionen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Für AutoCAD LT 2027 for Mac nennt Autodesk macOS Sonoma 14, Sequoia 15 und Tahoe 26, für macOS 27 ist das Update 2027.1 nötig. Der Mac braucht einen 64-Bit-Intel-Prozessor oder einen Apple-Chip der M-Serie, mindestens 8 GB Arbeitsspeicher (empfohlen 16 GB) und 8 GB freien Speicherplatz. Ältere Macs, die nicht mehr auf macOS Sonoma aktualisiert werden, fallen damit raus."
+        },
+        {
+          "type": "p",
+          "text": "Der Vorteil von AutoCAD LT ist das Original-DWG: Was du speicherst, öffnet dein Gegenüber in AutoCAD ohne Umweg. Der Nachteil ist das Abo. Über drei Jahre zahlst du beim Jahresabo zum heutigen Preis 1.734 €."
+        }
+      ]
+    },
+    {
+      "id": "kostenlos",
+      "h2": "Kostenlose Alternativen: QCAD Community Edition und LibreCAD",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "QCAD Community Edition"
+        },
+        {
+          "type": "p",
+          "text": "QCAD läuft laut Hersteller unter Windows, macOS und Linux, auf Intel-Macs und auf Macs mit Apple-Chip. Die Community Edition ist das Open-Source-Grundsystem. DWG-Unterstützung und erweiterte DXF-Funktionen gibt es laut QCAD-FAQ erst in QCAD Professional. So kommst du an die kostenlose Version:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne die Download-Seite auf qcad.org und wähle macOS sowie deinen Prozessor aus.",
+            "Lade das Paket herunter und installiere es. Es enthält QCAD mit einer Testversion von QCAD Professional.",
+            "Die Testversion läuft jeweils 15 Minuten und lässt sich danach neu starten. Möchtest du dauerhaft kostenlos arbeiten, entfernst du laut QCAD die Professional-Testversion und nutzt die Community Edition mit den Grundfunktionen."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "LibreCAD"
+        },
+        {
+          "type": "p",
+          "text": "LibreCAD ist ein kostenloses Open-Source-Programm für 2D-CAD unter der GPLv2, für macOS, Windows und Linux und in über 30 Sprachen. Die DMG-Pakete für den Mac lädst du von der Release-Seite des Projekts auf GitHub. Auf der eigenen Website schreibt das Team offen, dass es für die macOS-Pakete Hilfe sucht. Rechne also damit, dass Mac-Versionen manchmal später erscheinen."
+        },
+        {
+          "type": "p",
+          "text": "Bei den Dateien ist LibreCAD auf DXF ausgerichtet: Laut FAQ unterstützt es die DXF-Versionen R12, R14, 2000, 2004 und 2007, aber nicht alle Funktionen des Formats. Die DWG-Unterstützung nennt das Team selbst grundlegend. Scheitert der Import einer DWG-Datei, empfiehlt die FAQ, sie vorher in DXF umzuwandeln, zum Beispiel mit dem kostenlosen ODA File Converter."
+        },
+        {
+          "type": "tip",
+          "text": "Öffne in jedem neuen CAD-Programm immer zuerst eine Kopie deiner Zeichnung, nie das Original. Speicherst du eine DWG- oder DXF-Datei in einem anderen Programm, können Elemente, Schriften oder Bemaßungen anders aussehen oder fehlen. Gibst du Pläne an andere weiter, ist ein PDF der sicherste Weg."
+        }
+      ]
+    },
+    {
+      "id": "qcad-professional",
+      "h2": "Günstige Dauerlizenz mit DWG: QCAD Professional",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "QCAD Professional kostet im Shop des Herstellers 49,98 € inkl. MwSt. als Download. Die Lizenz ist zeitlich unbegrenzt und gilt für Windows, macOS und Linux. Ein Jahr Updates ist enthalten. Danach kannst du die Updates um ein Jahr verlängern und zahlst dafür 70 % des Vollpreises, oder du nutzt einfach die Version weiter, die du hast."
+        },
+        {
+          "type": "p",
+          "text": "Laut QCAD-FAQ ist eine Lizenz an den Benutzer gebunden, nicht an das Gerät: Du darfst QCAD auf mehreren Computern und Betriebssystemen installieren, solange nur du es nutzt. Gespeichert wird standardmäßig im Format DWG beziehungsweise DXF 2013. Im Dialog „Speichern unter“ wählst du laut FAQ bei Bedarf eine ältere Version, falls dein Gegenüber eine ältere AutoCAD-Version nutzt."
+        },
+        {
+          "type": "p",
+          "text": "QCAD Professional passt zu dir, wenn du DWG-Dateien öffnen und speichern willst, aber kein Abo möchtest. Vor dem Kauf probierst du mit der 15-Minuten-Testversion aus, ob deine eigenen Zeichnungen sauber ankommen."
+        }
+      ]
+    },
+    {
+      "id": "koja-cad",
+      "h2": "Koja CAD: 2D-Zeichnen mit Befehlszeile am Mac und PC",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Koja CAD](/software/cad-koja) ist die 2D-CAD-App unter den Koja-Apps für macOS und Windows. Wer von AutoCAD LT kommt, findet vieles wieder: Du arbeitest mit der Befehlszeile und englischen Befehlsnamen samt Aliasen, etwa LINE, OFFSET, TRIM, FILLET, DIMSTYLE, MLEADER, BLOCK und PLOT. Dazu kommen 11 Objektfang-Arten, polare Spur, Ortho, Griffe, Layereigenschaften-Manager und die Register für Modell und Layouts."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Zeichnen und Ändern:** 14 Zeichenbefehle von LINE, PLINE, CIRCLE und ARC bis TEXT und MTEXT, dazu MOVE, COPY, ROTATE, MIRROR, STRETCH, OFFSET, TRIM, EXTEND, FILLET, CHAMFER und ARRAY.",
+            "**Bemaßung und Schraffur:** lineare, ausgerichtete, Winkel- und Radiusbemaßungen, die sich mit der Geometrie anpassen, Schraffuren per Klick in eine Fläche.",
+            "**Blöcke und Tabellen:** Blöcke mit Attributen, auch verschachtelt, Hinweise mit MLEADER und Raumlisten mit TABLE.",
+            "**Layouts und Plot:** Layoutblätter mit Ansichtsfenstern im Papierbereich, maßstabsgetreue Ausgabe als PDF mit PLOT und EXPORTPDF.",
+            "**Dateien:** DWG von R13 bis 2018 und DXF von R12 bis 2018 öffnen, speichern in DWG und DXF im Format R2000, Export als PDF, SVG und PNG."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "cad-koja",
+          "text": "Grundrisse und technische 2D-Zeichnungen am Mac oder PC erstellen, mit Befehlszeile, gängigen CAD-Kurzbefehlen und DWG-Import."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Koja CAD ist ein 2D-Programm, 3D ist kaum enthalten. Externe Referenzen (Xrefs), Blockeditor, dynamische Blöcke und AutoLISP gibt es nicht, ebenso wenig automatisches Speichern und Wiederherstellen. SHX-Schriften erscheinen in einer Ersatzschrift. Beim Speichern als DWG gehen Elemente verloren, die Koja CAD nicht kennt. Layout und Inhalte können also abweichen. Arbeite deshalb mit Kopien und prüfe gespeicherte DWG-Dateien in AutoCAD, bevor du sie weitergibst. Die deutsche Oberfläche ist teilweise übersetzt."
+        },
+        {
+          "type": "p",
+          "text": "Koja CAD testest du kostenlos [im Browser](/web/cad-koja), ohne Installation und ohne Konto. Passt es, zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen unter [Preise](/preise)."
+        }
+      ]
+    },
+    {
+      "id": "testen",
+      "h2": "In 20 Minuten herausfinden, welches Programm zu dir passt",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ein Programm passt nur dann, wenn es mit deinen eigenen Zeichnungen klarkommt. Mit diesem Test findest du das schnell heraus, egal ob du QCAD, LibreCAD oder Koja CAD ausprobierst."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Lege Kopien von zwei oder drei typischen Zeichnungen aus deinem Alltag an, als DWG und, wenn vorhanden, als DXF.",
+            "Öffne die Kopien im neuen Programm und vergleiche sie mit einem PDF aus AutoCAD: Sind alle Layer da, stimmen Schriften, Bemaßungen und Schraffuren?",
+            "Zeichne einen Raum oder ein Bauteil nach. Achte darauf, wie schnell du mit Objektfang, Versatz und Stutzen vorankommst.",
+            "Lege ein Layout an und gib den Plan maßstabsgetreu als PDF aus.",
+            "Speichere die Zeichnung als DWG oder DXF und öffne sie zur Kontrolle erneut, am besten auch bei jemandem mit AutoCAD.",
+            "Notiere, was gefehlt hat. Fehlt etwas, das du jeden Tag brauchst, etwa Xrefs oder dynamische Blöcke, ist AutoCAD LT für dich die bessere Wahl."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entscheidung",
+      "h2": "Entscheidungshilfe: welche AutoCAD-LT-Alternative für wen",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Du zeichnest selten und brauchst kein DWG:** QCAD Community Edition oder LibreCAD, beide kostenlos.",
+            "**Du bekommst DXF-Dateien und lernst gerade CAD:** LibreCAD, DWG-Dateien wandelst du bei Bedarf vorher in DXF um.",
+            "**Du willst DWG öffnen und speichern, aber kein Abo:** QCAD Professional für 49,98 € einmalig.",
+            "**Du kennst AutoCAD-Befehle und willst damit am Mac oder PC weiterarbeiten:** Koja CAD, kostenlos im Browser testen, dann 49 € einmalig, zusammen mit 13 weiteren Apps.",
+            "**Du tauschst täglich DWG mit AutoCAD-Büros aus oder brauchst Xrefs, dynamische Blöcke oder AutoLISP:** AutoCAD LT bleibt die sichere Lösung."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Eine AutoCAD LT Alternative für den Mac lohnt sich vor allem, wenn du selbst zeichnest und Pläne als PDF weitergibst. Dann sparst du das Abo von 578 € im Jahr. Teste mit Kopien deiner echten Zeichnungen und kündige ein bestehendes AutoCAD-Abo erst, wenn alles Wichtige funktioniert. Wenn du auch andere Abos ersetzen willst, hilft der Ratgeber [Adobe-Alternative für Mac](/ratgeber/adobe-alternative-mac)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es AutoCAD LT für den Mac?",
+      "a": "Ja. Jedes AutoCAD-LT-Abo enthält laut Autodesk ein Installationsprogramm für Windows und Mac. AutoCAD LT 2027 for Mac setzt macOS Sonoma 14 oder neuer voraus und läuft auf Intel-Macs und Macs mit Apple-Chip der M-Serie."
+    },
+    {
+      "q": "Was kostet AutoCAD LT in Deutschland?",
+      "a": "Bei Autodesk kostet AutoCAD LT 578 € im Jahr oder 72 € im Monatsabo, jeweils inkl. geschätzter MwSt. (Stand: 18. Dezember 2026)."
+    },
+    {
+      "q": "Welche kostenlose AutoCAD-LT-Alternative läuft auf dem Mac?",
+      "a": "QCAD Community Edition und LibreCAD sind kostenlos, Open Source und laufen auf dem Mac. Beide sind 2D-Programme. DWG-Dateien öffnet QCAD erst in der kostenpflichtigen Professional-Version, LibreCAD nur grundlegend, deshalb arbeitest du mit beiden am besten mit DXF."
+    },
+    {
+      "q": "Kann ich DWG-Dateien am Mac ohne AutoCAD öffnen?",
+      "a": "Ja, zum Beispiel mit QCAD Professional oder Koja CAD, eingeschränkt auch mit LibreCAD. Koja CAD öffnet DWG von R13 bis 2018 und speichert als R2000. Layout und Inhalte können dabei abweichen. Prüfe deshalb mit Kopien und gib Pläne an andere als PDF weiter."
+    },
+    {
+      "q": "Kann ich Koja CAD vor dem Kauf testen?",
+      "a": "Ja, kostenlos [im Browser](/web/cad-koja), ohne Installation und ohne Konto. Passt es, kaufst du direkt: 49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps auf bis zu 3 Geräten. Für jeden Kauf gilt ein Widerrufsrecht von 14 Tagen."
+    },
+    {
+      "q": "Kann eine Alternative AutoCAD LT komplett ersetzen?",
+      "a": "Für das eigene Zeichnen in 2D oft ja, für den täglichen DWG-Austausch mit AutoCAD-Büros nicht immer. Brauchst du Xrefs, dynamische Blöcke oder AutoLISP, oder muss jede gespeicherte DWG-Datei exakt wie in AutoCAD aussehen, bleibt AutoCAD LT die sichere Wahl."
+    }
+  ],
+  "apps": ["cad-koja"],
+  "sources": [
+    { "label": "Autodesk: AutoCAD LT kaufen (Preise und Rückgabe)", "url": "https://www.autodesk.com/de/products/autocad-lt/buy" },
+    { "label": "Autodesk: AutoCAD LT Überblick und FAQ", "url": "https://www.autodesk.com/de/products/autocad-lt/overview" },
+    { "label": "Autodesk: Systemanforderungen für AutoCAD LT 2027", "url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-AutoCAD-LT-2027.html" },
+    { "label": "QCAD: Startseite (Plattformen und Formate)", "url": "https://www.qcad.org/en/" },
+    { "label": "QCAD: Häufige Fragen (Editionen und Lizenz)", "url": "https://www.qcad.org/en/faq/" },
+    { "label": "QCAD-Shop: QCAD Professional", "url": "https://qcad.org/prestashop/de/qcad/20-qcad-professional.html" },
+    { "label": "LibreCAD: Startseite und Download", "url": "https://librecad.org/" },
+    { "label": "LibreCAD-Wiki: Häufige Fragen (DWG und DXF)", "url": "https://dokuwiki.librecad.org/doku.php/usage:faq" }
+  ]
+}
