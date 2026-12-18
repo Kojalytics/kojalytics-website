@@ -1,4 +1,5 @@
 // Order of the Ratgeber articles. Each entry is one JSON file in this folder.
+import autocadLtAlternativeMac from "./autocad-lt-alternative-mac.json";
 import pdfSchwaerzenMac from "./pdf-schwaerzen-mac.json";
 import xlsxOeffnenMac from "./xlsx-oeffnen-mac-ohne-excel.json";
 import rawFotosOhneLightroom from "./raw-fotos-bearbeiten-ohne-lightroom.json";
@@ -26,6 +27,7 @@ import pdfZusammenfuegen from "./pdf-zusammenfuegen-mac.json";
 import lightroomAlternative from "./lightroom-alternative-ohne-abo.json";
 
 export const ARTICLE_FILES: unknown[] = [
+  autocadLtAlternativeMac,
   pdfSchwaerzenMac,
   xlsxOeffnenMac,
   rawFotosOhneLightroom,
