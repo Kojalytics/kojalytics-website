@@ -1,0 +1,278 @@
+{
+  "slug": "creative-cloud-kuendigungsgebuehr",
+  "navTitle": "Creative-Cloud-Kündigungsgebühr",
+  "h1": "Creative Cloud Kündigungsgebühr: so hoch ist sie und so vermeidest du sie",
+  "metaTitle": "Creative Cloud Kündigungsgebühr: Höhe, Beispiele, Tipps",
+  "metaDescription": "Creative Cloud Kündigungsgebühr: wann Adobe 50 % des restlichen Vertragswerts verlangt, was das bei Photoshop und CC Pro kostet und wie du sie vermeidest.",
+  "primaryKeyword": "creative cloud kündigungsgebühr",
+  "updated": "2026-12-20",
+  "readingMinutes": 9,
+  "intro": [
+    "Die Creative Cloud Kündigungsgebühr fällt nur bei einer Abo-Art an: dem Jahres-Abo mit monatlicher Zahlung. Kündigst du es später als 14 Tage nach dem ursprünglichen Kauf, verlangt Adobe laut seinen Abonnementbedingungen „eine einmalige Kündigungsgebühr in Höhe von 50 % des restlichen Vertragswerts“. Beim Monats-Abo und beim vorausbezahlten Jahres-Abo gibt es keine Gebühr, dafür aber auch kein Geld zurück. Innerhalb der ersten 14 Tage erstattet Adobe bei allen drei Abo-Arten die Zahlungen vollständig.",
+    "Hier erfährst du, wie viel die Gebühr bei Photoshop und Creative Cloud Pro ungefähr ausmacht, wann sie am kleinsten ist, was beim Abo-Wechsel passiert und was das deutsche Verbraucherrecht zur automatischen Verlängerung sagt. Alle Angaben zu Adobe stammen von Adobes eigenen Seiten, Stand: 20. Dezember 2026. Rechtsberatung ist das nicht."
+  ],
+  "sections": [
+    {
+      "id": "abo-arten",
+      "h2": "Wann die Creative Cloud Kündigungsgebühr anfällt",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ob du beim Kündigen zahlst, hängt nur davon ab, welche Abo-Art du abgeschlossen hast. Adobe bietet Einzel-Apps wie Photoshop und das Komplettpaket Creative Cloud Pro jeweils in drei Varianten an:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Abo-Art",
+            "Photoshop",
+            "Creative Cloud Pro",
+            "Kündigung nach 14 Tagen",
+            "Zugriff endet"
+          ],
+          "rows": [
+            [
+              "Monats-Abo",
+              "38,98 € pro Monat",
+              "116,99 € pro Monat",
+              "keine Gebühr, keine Rückerstattung",
+              "am Ende des Abrechnungsmonats"
+            ],
+            [
+              "Jahres-Abo, monatliche Zahlung",
+              "25,99 € pro Monat",
+              "77,99 € pro Monat",
+              "einmalige Gebühr: 50 % des restlichen Vertragswerts",
+              "am Ende des Abrechnungsmonats"
+            ],
+            [
+              "Jahres-Abo, Zahlung im Voraus",
+              "311,73 € pro Jahr",
+              "905,92 € pro Jahr",
+              "keine Gebühr, keine Rückerstattung",
+              "am Ende der Vertragslaufzeit"
+            ]
+          ],
+          "caption": "Quelle: Adobe-Abonnementbedingungen und Adobe-Preisseiten, reguläre Preise inkl. MwSt., Stand: 20. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Adobe schreibt das auch direkt auf die Preisseite: Beim Monats-Abo steht dort „Kündigung jederzeit ohne Zusatzgebühren möglich“, beim Jahres-Abo mit monatlicher Abrechnung „Bei Kündigung nach 14 Tagen oder später fallen Gebühren an“. Gerade diese mittlere Variante wirkt auf den ersten Blick am günstigsten, weil der Monatspreis deutlich unter dem des Monats-Abos liegt. Der Preis dafür ist die Bindung für ein ganzes Jahr."
+        },
+        {
+          "type": "h3",
+          "text": "Welche Abo-Art hast du?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Im Adobe-Konto nachsehen:** Unter „Abo-Optionen und Zahlung“ wählst du bei deinem Abo „Abo verwalten“. Dort stehen die Details deiner Abo-Option.",
+            "**Am Betrag erkennen:** Zahlst du für Photoshop regulär 25,99 € im Monat, ist das nach Adobes aktueller Preisliste das Jahres-Abo mit monatlicher Zahlung. 38,98 € im Monat entsprechen dem Monats-Abo.",
+            "**Vorsicht bei Aktionspreisen:** Adobe bietet derzeit für das Jahres-Abo mit monatlicher Zahlung 50 % Rabatt in den ersten 3 Monaten an, Photoshop kostet dann 12,99 €, Creative Cloud Pro 38,98 € im Monat. Danach gilt der reguläre Preis. Ein niedriger Betrag in den ersten Monaten heißt also nicht, dass du kein Jahres-Abo hast."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beispielrechnung",
+      "h2": "So viel kostet die Gebühr: Beispiele für Photoshop und Creative Cloud Pro",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Wie Adobe den „restlichen Vertragswert“ genau berechnet, steht nicht in den Bedingungen. Für eine Überschlagsrechnung nimmst du den Monatspreis mal die Monate, die nach dem laufenden Abrechnungsmonat noch übrig sind, und halbierst das Ergebnis. Den laufenden Monat zahlst du ohnehin, denn das Abo läuft laut Adobe bis zum Ende des Abrechnungsmonats weiter."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Abo (regulärer Monatspreis)",
+            "noch 11 Monate",
+            "noch 6 Monate",
+            "noch 3 Monate",
+            "noch 1 Monat"
+          ],
+          "rows": [
+            [
+              "Photoshop oder andere Einzel-App für 25,99 €",
+              "ca. 142,95 €",
+              "ca. 77,97 €",
+              "ca. 38,99 €",
+              "ca. 13,00 €"
+            ],
+            [
+              "Creative Cloud Pro für 77,99 €",
+              "ca. 428,95 €",
+              "ca. 233,97 €",
+              "ca. 116,99 €",
+              "ca. 39,00 €"
+            ]
+          ],
+          "caption": "Eigene Beispielrechnung mit den regulären Adobe-Preisen im Jahres-Abo mit monatlicher Zahlung, inkl. MwSt., Stand: 20. Dezember 2026. Maßgeblich ist der Betrag, den Adobe dir berechnet."
+        },
+        {
+          "type": "p",
+          "text": "Die Rechnung zeigt zweierlei. Erstens: Je früher im Vertragsjahr du kündigst, desto teurer wird es. Zweitens: Nach dieser Rechnung ist die Gebühr nur halb so hoch wie die restlichen Monatsraten. Brauchst du Photoshop wirklich nicht mehr und hast noch 6 Monate vor dir, stehen rund 78 € Gebühr 155,94 € an Raten gegenüber. Kündigen spart dann rund 78 €. Nutzt du die Apps bis zum Schluss, wartest du besser bis kurz vor der Verlängerung."
+        },
+        {
+          "type": "p",
+          "text": "Hattest du einen Aktionspreis, etwa die vergünstigten ersten 3 Monate, kann der Restwert anders ausfallen. Wie Adobe Rabattmonate einrechnet, nennen die Bedingungen nicht. Prüfe deshalb die Angaben, die Adobe dir im Kündigungsablauf anzeigt, bevor du die Kündigung abschließt."
+        }
+      ]
+    },
+    {
+      "id": "gebuehr-vermeiden",
+      "h2": "Kündigungsgebühr vermeiden: diese Wege gibt es",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "**Innerhalb von 14 Tagen kündigen:** Kündigst du deine ursprüngliche Bestellung innerhalb von 14 Tagen, erstattet Adobe laut Abonnementbedingungen alle Zahlungen. Hast du gerade abgeschlossen und es bereut, warte nicht ab.",
+            "**Probe-Abo rechtzeitig beenden:** Kündigst du vor Ablauf des kostenlosen Testzeitraums, wird laut Adobe nichts berechnet. Danach startet automatisch das bezahlte Abo.",
+            "**Kurz vor der Verlängerung kündigen:** Sind nur noch ein oder zwei Monate übrig, ist die Gebühr am kleinsten. Notiere dir den Abschlusstag und plane ein paar Tage Puffer ein.",
+            "**Beim nächsten Mal anders abschließen:** Willst du flexibel bleiben, nimm das Monats-Abo. Weißt du sicher, dass du ein Jahr lang arbeitest, ist das vorausbezahlte Jahres-Abo die Variante ohne Gebühr. Es ist pro Jahr günstiger als zwölf Raten im Jahres-Abo mit monatlicher Zahlung (311,73 € statt 311,88 € bei Photoshop), du zahlst aber alles auf einmal und bekommst nach 14 Tagen nichts zurück.",
+            "**Über einen App Store gekauft:** Abos aus einem App Store verwaltest du laut Adobe direkt in dem Store, in dem du sie gekauft hast. Dort kündigst du dann auch, und es gelten die Regeln des Stores."
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Mach vor dem letzten Klick im Kündigungsablauf einen Screenshot der angezeigten Details und hebe die Bestätigung von Adobe auf. Taucht danach eine Abbuchung auf, die du nicht erwartet hast, hast du einen Beleg. Wie du Schritt für Schritt kündigst und was mit deinen Dateien passiert, steht im Ratgeber [Adobe-Abo kündigen](/ratgeber/adobe-abo-kuendigen)."
+        }
+      ]
+    },
+    {
+      "id": "abo-wechseln",
+      "h2": "Abo wechseln statt kündigen: Vorsicht bei der Laufzeit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Im selben Menü bietet Adobe „Abo wechseln“ an, etwa um von Creative Cloud Pro auf eine günstigere Einzel-App umzusteigen oder die Abrechnungsverpflichtung zu ändern. Laut Adobe-Hilfe passiert dabei Folgendes:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Dein aktuelles Abo wird gekündigt, je nach Abo-Art bekommst du eine Rückerstattung für nicht genutzte Zeit.",
+            "Das neue Abo beginnt sofort und wird sofort berechnet.",
+            "Das Abrechnungsdatum springt auf den Tag des Wechsels. Bei Jahres-Abos beginnt ein neues Vertragsjahr: Wechselst du am 14. März 2026, verlängert sich das neue Abo am 14. März 2027.",
+            "Rückgängig machen lässt sich ein Wechsel nicht."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ob beim Wechsel aus einem Jahres-Abo mit monatlicher Zahlung eine Kündigungsgebühr berechnet wird, nennt Adobe auf der Hilfeseite nicht. Prüfe deshalb die Zusammenfassung genau, bevor du auf „Zustimmen und abonnieren“ klickst. Willst du Adobe ganz verlassen, bringt dir ein Wechsel in ein anderes Jahres-Abo wenig: Er bindet dich für weitere zwölf Monate."
+        }
+      ]
+    },
+    {
+      "id": "verbraucherrecht",
+      "h2": "Automatische Verlängerung und deutsches Verbraucherrecht",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Laut Adobes Abonnementbedingungen verlängert sich das Jahres-Abo mit monatlicher Zahlung für Kunden außerhalb der USA nach dem ersten Jahr automatisch um ein weiteres Jahr, bis du kündigst. Eine Verlängerungsbenachrichtigung gibt es, „sofern dies gesetzlich erforderlich ist“. Den Preis darf Adobe zur Verlängerung ändern, informiert dich vorher und gibt dir dabei die Möglichkeit zu kündigen."
+        },
+        {
+          "type": "p",
+          "text": "Das deutsche Recht setzt solchen Klauseln in allgemeinen Geschäftsbedingungen Grenzen. Nach § 309 Nr. 9 BGB ist bei Verträgen über regelmäßige Leistungen eine stillschweigende Verlängerung unwirksam, es sei denn, der Vertrag verlängert sich nur auf unbestimmte Zeit und du kannst ihn danach jederzeit mit einer Frist von höchstens einem Monat kündigen. Diese Fassung gilt laut Art. 229 § 60 EGBGB für Verträge, die ab dem 1. März 2022 entstanden sind."
+        },
+        {
+          "type": "p",
+          "text": "Ob und wie sich das auf eine Kündigungsgebühr im zweiten oder späteren Vertragsjahr auswirkt, ist eine Rechtsfrage, die wir hier nicht beantworten können. Verlangt Adobe von dir im Verlängerungsjahr eine Gebühr und bist du unsicher, lass dich bei einer Verbraucherzentrale oder einem Anwalt beraten. Das hier ist eine allgemeine Information zur Rechtslage, keine Rechtsberatung."
+        }
+      ]
+    },
+    {
+      "id": "alternativen",
+      "h2": "Nach der Kündigung: Programme ohne Jahresbindung",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ob du nach Adobe überhaupt ein neues Programm kaufen musst, hängt davon ab, was du machst. Für viele Aufgaben gibt es kostenlose Optionen:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**GIMP:** kostenlose, freie Bildbearbeitung (Open Source) für macOS, Windows und Linux, aktuell in Version 3.2.8.",
+            "**Affinity:** laut Hersteller kostenlos, eine App für Vektorgrafik, Bildbearbeitung und Layout für Mac, Windows und iPad. Zum Herunterladen brauchst du ein kostenloses Canva-Konto.",
+            "**Koja-Apps:** 14 Apps für macOS und Windows, darunter Bildbearbeitung, Vektorgrafik, Layout, Videoschnitt und PDF. Kostet Geld, bindet dich aber nicht für ein Jahr."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Die Koja-Apps bieten wir selbst an, deshalb ganz offen: Sie decken viele Adobe-Bereiche ab, aber nicht jede Adobe-Funktion. Du zahlst 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar. Beides gilt für alle 14 Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen unter [Preise](/preise)."
+        },
+        {
+          "type": "app",
+          "app": "photo-koja",
+          "text": "Koja Photo öffnet und speichert Photoshop-Dateien (PSD/PSB) mit Ebenen und bringt 16 Einstellungsebenen, Ebenenstile und Masken mit, offline und ohne Konto. Nicht enthalten sind 15 Photoshop-Werkzeuge, generative KI und Plug-ins. Teste es kostenlos [im Browser](/web/photo-koja) mit deinen eigenen Dateien."
+        },
+        {
+          "type": "p",
+          "text": "Für Vektorgrafik gibt es [Koja Vector](/software/vector-koja) mit Zeichenstift, Pathfinder und Ebenen. Es öffnet SVG, PDF und PDF-kompatibel gespeicherte .ai-Dateien, bei Illustrator-Dateien kommt die Ebenenstruktur aber nicht vollständig an. [Koja Video](/software/film-koja) übernimmt Premiere-Schnittfolgen per XML oder AAF, öffnet .prproj-Dateien aber nicht direkt. Dateien öffnen sich, Layout und Darstellung können aber abweichen. Prüfe deine wichtigsten Dateien deshalb vorher."
+        },
+        {
+          "type": "p",
+          "text": "Elf der 14 Apps testest du kostenlos [im Browser](/web), ohne Installation und ohne Konto. Koja Video, Koja Motion und Koja RAW laufen nur auf dem Desktop. Passt es, kaufst du direkt, für jeden Kauf gilt ein Widerrufsrecht von 14 Tagen. Am besten testest du, solange dein Adobe-Abo noch läuft, und vergleichst deine Dateien in beiden Programmen. Mehr Optionen findest du im Ratgeber [Adobe-Alternativen](/ratgeber/adobe-alternative)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie hoch ist die Kündigungsgebühr bei Adobe Creative Cloud?",
+      "a": "Beim Jahres-Abo mit monatlicher Zahlung verlangt Adobe nach den ersten 14 Tagen einmalig 50 % des restlichen Vertragswerts. Bei Creative Cloud Pro für 77,99 € im Monat und 6 verbleibenden Monaten sind das grob gerechnet rund 234 €, bei Photoshop für 25,99 € rund 78 €. Maßgeblich ist der Betrag, den Adobe dir berechnet."
+    },
+    {
+      "q": "Kann ich Creative Cloud ohne Gebühr kündigen?",
+      "a": "Ja, in diesen Fällen: innerhalb von 14 Tagen nach dem ursprünglichen Kauf (dann gibt es sogar das Geld zurück), vor dem Ende eines kostenlosen Probe-Abos sowie jederzeit beim Monats-Abo und beim vorausbezahlten Jahres-Abo. Bei den letzten beiden bekommst du nach 14 Tagen allerdings kein Geld zurück, das Abo läuft bis zum Ende des bezahlten Zeitraums."
+    },
+    {
+      "q": "Wann ist der beste Zeitpunkt, um Creative Cloud zu kündigen?",
+      "a": "Beim Jahres-Abo mit monatlicher Zahlung kurz vor der jährlichen Verlängerung, dann ist der restliche Vertragswert und damit die Gebühr am kleinsten. Brauchst du die Apps gar nicht mehr, kann sich auch eine frühere Kündigung lohnen, denn die Gebühr ist nur halb so hoch wie die restlichen Raten."
+    },
+    {
+      "q": "Fällt die Gebühr auch an, wenn ich das Abo wechsle?",
+      "a": "Das nennt Adobe auf seiner Hilfeseite zum Abo-Wechsel nicht. Dort steht nur, dass das alte Abo gekündigt wird, du je nach Abo-Art eine Rückerstattung bekommst und das neue Abo sofort beginnt. Bei Jahres-Abos startet damit ein neues Vertragsjahr. Prüf die Zusammenfassung, bevor du zustimmst."
+    },
+    {
+      "q": "Verlängert sich das Creative-Cloud-Jahresabo automatisch?",
+      "a": "Ja. Laut Adobes Bedingungen verlängert es sich für Kunden außerhalb der USA nach dem ersten Jahr um ein weiteres Jahr, bis du kündigst. Für Verbraucherverträge in Deutschland, die ab dem 1. März 2022 entstanden sind, gilt aber § 309 Nr. 9 BGB: Eine stillschweigende Verlängerung ist danach nur auf unbestimmte Zeit mit höchstens einem Monat Kündigungsfrist zulässig. Was das im Einzelfall bedeutet, klärt eine Verbraucherzentrale."
+    }
+  ],
+  "apps": [
+    "photo-koja",
+    "vector-koja",
+    "film-koja"
+  ],
+  "sources": [
+    {
+      "label": "Adobe: Vertrags- und Kündigungsbedingungen für Adobe-Abos",
+      "url": "https://www.adobe.com/de/legal/subscription-terms.html"
+    },
+    {
+      "label": "Adobe-Hilfe: Wechseln eines Adobe-Abos",
+      "url": "https://helpx.adobe.com/de/account/individual/subscriptions-and-plans/plan-changes-and-upgrades/change-adobe-plan.html"
+    },
+    {
+      "label": "Adobe: Photoshop, Abo-Arten und Preise",
+      "url": "https://www.adobe.com/de/plans-fragments/modals/individual/modals-content-rich/photoshop/master.modal.html"
+    },
+    {
+      "label": "Adobe: Creative Cloud Pro, Abo-Arten und Preise",
+      "url": "https://www.adobe.com/de/plans-fragments/modals/individual/modals-content-rich/all-apps/master.modal.html"
+    },
+    {
+      "label": "§ 309 BGB: Klauselverbote ohne Wertungsmöglichkeit",
+      "url": "https://www.gesetze-im-internet.de/bgb/__309.html"
+    },
+    {
+      "label": "Art. 229 § 60 EGBGB: Übergangsvorschrift zum Gesetz für faire Verbraucherverträge",
+      "url": "https://www.gesetze-im-internet.de/bgbeg/art_229__60.html"
+    },
+    {
+      "label": "GIMP: Startseite",
+      "url": "https://www.gimp.org/"
+    },
+    {
+      "label": "Affinity: Get Affinity",
+      "url": "https://www.affinity.studio/get-affinity"
+    }
+  ]
+}
