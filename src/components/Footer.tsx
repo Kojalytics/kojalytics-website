@@ -39,8 +39,6 @@ const T = {
     ],
     help: [
       { href: "/support", label: "Hilfe & Support" },
-      { href: "/kuendigen", label: "Verträge hier kündigen" },
-      { href: "/widerrufen", label: "Vertrag widerrufen" },
       { href: "/agb", label: "AGB" },
       { href: "/impressum", label: "Impressum" },
       { href: "/datenschutz", label: "Datenschutz" },
@@ -52,7 +50,10 @@ const T = {
     note: "Koja Office ist ein Angebot von Kojalytics. Genannte Produktnamen anderer Unternehmen sind Marken ihrer Inhaber.",
     language: "Sprache",
     follow: "Kojalytics auf",
-    pay: "Sichere Zahlung über Stripe: Karte, PayPal oder Klarna. 14 Tage Widerrufsrecht.",
+    pay: "Sichere Zahlung über Stripe: Karte, PayPal oder Klarna.",
+    withdrawTitle: "14 Tage Widerrufsrecht",
+    withdrawText: "Einmal gekauft, kein Abo. Nicht zufrieden? Widerrufe innerhalb von 14 Tagen und bekomm dein Geld zurück.",
+    withdraw: "Vertrag widerrufen",
   },
   en: {
     office: [
@@ -64,8 +65,6 @@ const T = {
     ],
     help: [
       { href: "/support", label: "Help & support" },
-      { href: "/kuendigen", label: "Cancel contracts here" },
-      { href: "/widerrufen", label: "Withdraw from a contract" },
       { href: "/agb", label: "Terms" },
       { href: "/impressum", label: "Imprint" },
       { href: "/datenschutz", label: "Privacy" },
@@ -77,7 +76,10 @@ const T = {
     note: "Koja Office is offered by Kojalytics. Product names of other companies are trademarks of their owners.",
     language: "Language",
     follow: "Kojalytics on",
-    pay: "Secure payment through Stripe: card, PayPal or Klarna. 14-day right of withdrawal.",
+    pay: "Secure payment through Stripe: card, PayPal or Klarna.",
+    withdrawTitle: "14-day right of withdrawal",
+    withdrawText: "One purchase, no subscription. Not happy? Withdraw within 14 days and get your money back.",
+    withdraw: "Withdraw from a contract",
   },
 };
 
@@ -177,6 +179,18 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
               </ul>
               </div>
             </div>
+          </div>
+
+          {/* The withdrawal function (§ 356a BGB) must be on every page, highlighted and apart from the legal links, and
+              labelled "Vertrag widerrufen": a button of its own, with a sentence that says it is no subscription. */}
+          <div className="flex flex-col gap-4 border-b border-border px-5 py-6 sm:flex-row sm:items-center sm:justify-between md:px-10">
+            <p className="max-w-2xl text-sm leading-relaxed text-muted">
+              <strong className="block text-[15px] font-semibold text-foreground">{t.withdrawTitle}</strong>
+              {t.withdrawText}
+            </p>
+            <Link href={href(lang, "/widerrufen")} className="btn-secondary w-full shrink-0 sm:w-auto">
+              {t.withdraw}
+            </Link>
           </div>
 
           <div className="flex flex-col gap-3 px-5 py-6 text-xs leading-relaxed text-muted md:flex-row md:justify-between md:px-10">

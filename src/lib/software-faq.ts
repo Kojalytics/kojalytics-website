@@ -39,7 +39,7 @@ export const SOFTWARE_FAQ: FaqItem[] = [
   },
   {
     q: "Ist das ein Abo? Muss ich etwas kündigen?",
-    a: "Nein. Koja Office ist ein Einmalkauf: Du zahlst einmal 49 €, es verlängert sich nichts und du musst nichts kündigen. Hast du noch ein Monatsabo aus der Zeit vor Dezember 2026, kündigst du es jederzeit online unter [Verträge hier kündigen](/kuendigen), ohne Gebühr. Es läuft bis zum Ende des bereits bezahlten Monats.",
+    a: "Nein. Koja Office ist ein Einmalkauf: Du zahlst einmal 49 €, es verlängert sich nichts und du musst nichts kündigen.",
   },
   replaces,
   {
@@ -91,7 +91,7 @@ const SOFTWARE_FAQ_EN: FaqItem[] = [
   },
   {
     q: "Is it a subscription? Do I have to cancel anything?",
-    a: "No. Koja Office is a one-time purchase: you pay €49 once, nothing renews and there's nothing to cancel. If you still have a monthly subscription from before December 2026, cancel it online any time at [Cancel contracts here](/en/cancel), with no fee. It runs until the end of the month you have already paid for.",
+    a: "No. Koja Office is a one-time purchase: you pay €49 once, nothing renews and there's nothing to cancel.",
   },
   {
     q: "Do the Koja apps replace Adobe Creative Cloud or Microsoft Office?",

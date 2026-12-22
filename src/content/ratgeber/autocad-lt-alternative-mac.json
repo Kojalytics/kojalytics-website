@@ -28,7 +28,7 @@
             ["QCAD Community Edition", "kostenlos, Open Source", "nein, erst in QCAD Professional", "ja, grundlegend", "einfache Zeichnungen ohne DWG"],
             ["QCAD Professional", "49,98 € einmalig, Updates ein Jahr inklusive", "lesen und schreiben", "lesen und schreiben, erweitert", "günstige Dauerlizenz mit DWG"],
             ["LibreCAD", "kostenlos, Open Source (GPLv2)", "nur grundlegender Import", "R12, R14, 2000, 2004 und 2007", "Lernen und private Projekte mit DXF"],
-            ["Koja CAD", "49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps", "öffnen R13 bis 2018, speichern als R2000", "öffnen R12 bis 2018, speichern als R2000", "Zeichnen mit Befehlszeile und CAD-Kurzbefehlen, Plot als PDF"]
+            ["Koja CAD", "49 € einmalig für alle 14 Koja-Apps, kein Abo", "öffnen R13 bis 2018, speichern als R2000", "öffnen R12 bis 2018, speichern als R2000", "Zeichnen mit Befehlszeile und CAD-Kurzbefehlen, Plot als PDF"]
           ],
           "caption": "Preise inkl. MwSt. laut Hersteller, Stand: 18. Dezember 2026."
         },
@@ -151,7 +151,7 @@
         },
         {
           "type": "p",
-          "text": "Koja CAD testest du kostenlos [im Browser](/web/cad-koja), ohne Installation und ohne Konto. Passt es, zahlst du 49 € einmalig für eine dauerhafte Lizenz oder 19,99 € im Monat, jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen unter [Preise](/preise)."
+          "text": "Koja CAD testest du kostenlos [im Browser](/web/cad-koja), ohne Installation und ohne Konto. Passt es, zahlst du 49 € einmalig für eine dauerhafte Lizenz, ohne Abo. Sie gilt für alle 14 Koja-Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen unter [Preise](/preise)."
         }
       ]
     },
@@ -216,7 +216,7 @@
     },
     {
       "q": "Kann ich Koja CAD vor dem Kauf testen?",
-      "a": "Ja, kostenlos [im Browser](/web/cad-koja), ohne Installation und ohne Konto. Passt es, kaufst du direkt: 49 € einmalig oder 19,99 € im Monat für alle 14 Koja-Apps auf bis zu 3 Geräten. Für jeden Kauf gilt ein Widerrufsrecht von 14 Tagen."
+      "a": "Ja, kostenlos [im Browser](/web/cad-koja), ohne Installation und ohne Konto. Passt es, kaufst du direkt: 49 € einmalig für alle 14 Koja-Apps auf bis zu 3 Geräten. Für jeden Kauf gilt ein Widerrufsrecht von 14 Tagen."
     },
     {
       "q": "Kann eine Alternative AutoCAD LT komplett ersetzen?",

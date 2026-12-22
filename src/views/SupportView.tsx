@@ -21,7 +21,7 @@ const de = {
   formNote: "Für ausführliche Anfragen",
   formLink: "Zur Kontaktseite →",
   kojaLabel: "Koja-Apps",
-  kojaMeta: "Lizenz · Abo · Schlüssel",
+  kojaMeta: "Lizenz · Schlüssel · Widerruf",
   kojaTitle: (
     <>
       Koja-<span className="text-highlight">Apps</span>
@@ -38,8 +38,8 @@ const de = {
       a: "Das ist bei neuen Programmen normal: Der Launcher ist signiert, Windows kennt ihn nur noch nicht oft genug. Unsere [Anleitung für Windows](/support/windows-installation) zeigt dir jeden Schritt und wie du prüfst, dass die Datei echt ist.",
     },
     {
-      q: "Wie kündige ich mein Koja-Abo?",
-      a: "Unter [Verträge hier kündigen](/kuendigen), ohne Login und ohne Gebühr. Das Abo endet zum Ende des bezahlten Monats, die Bestätigung kommt sofort per E-Mail.",
+      q: "Kann ich meinen Kauf zurückgeben?",
+      a: "Ja, du hast 14 Tage Widerrufsrecht, ohne Begründung. Erkläre den Widerruf [online](/widerrufen) oder schreib an support@kojalytics.com, dann bekommst du dein Geld zurück. Kündigen musst du nichts: Koja Office ist ein Einmalkauf, kein Abo.",
     },
     {
       q: "Ich habe meinen Lizenzschlüssel verloren.",
@@ -89,7 +89,7 @@ const en: typeof de = {
   formNote: "For detailed questions",
   formLink: "Go to the contact page →",
   kojaLabel: "Koja apps",
-  kojaMeta: "License · Subscription · Key",
+  kojaMeta: "License · Key · Withdrawal",
   kojaTitle: (
     <>
       Koja <span className="text-highlight">apps</span>
@@ -106,8 +106,8 @@ const en: typeof de = {
       a: `That's normal for new programs: the launcher is signed, but Windows hasn't seen it often enough yet. Our [Windows guide](${href("en", "/support/windows-installation")}) shows you every step and how to check that the file is genuine.`,
     },
     {
-      q: "How do I cancel my Koja subscription?",
-      a: `At [Cancel contracts here](${href("en", "/kuendigen")}), with no login and no fee. The subscription ends at the end of the paid month, and the confirmation arrives by email right away.`,
+      q: "Can I return my purchase?",
+      a: `Yes, you have a 14-day right of withdrawal, no reason needed. Withdraw [online](${href("en", "/widerrufen")}) or write to support@kojalytics.com and you get your money back. There's nothing to cancel: Koja Office is a one-time purchase, not a subscription.`,
     },
     {
       q: "I've lost my license key.",
