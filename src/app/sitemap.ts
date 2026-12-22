@@ -41,7 +41,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...both('/kontakt', 0.5),
     ...both('/support', 0.4),
     ...both('/support/windows-installation', 0.4),
-    ...both('/kuendigen', 0.3, 'yearly'),
     ...both('/impressum', 0.2, 'yearly'),
     ...both('/datenschutz', 0.2, 'yearly'),
   ];

@@ -11,7 +11,7 @@ import { DEFAULT_OG_IMAGE, OG_BASE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Terms and conditions for the Koja apps",
   description:
-    "General terms and conditions (AGB) for the Koja apps: monthly subscription, one-time license, cancellation and right of withdrawal.",
+    "General terms and conditions (AGB) for the Koja apps: one-time purchase, license without an expiry date and right of withdrawal.",
   alternates: alternates("en", "/agb"),
   openGraph: { ...OG_BASE, locale: ogLocale("en"), url: "/en/terms", images: [{ ...DEFAULT_OG_IMAGE, alt: "Koja Office on a Mac" }] },
   robots: { index: false },
@@ -35,7 +35,7 @@ export default async function TermsPage() {
             <h1 className="display rise-in text-[clamp(2rem,4vw,3.2rem)]">
               Terms and conditions for the <span className="text-highlight">Koja apps</span>
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Last updated: 13 November 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Last updated: 23 December 2026</p>
             <p className="rise-in mt-8 max-w-3xl border border-border border-t-2 border-t-foreground p-4 text-sm leading-relaxed text-muted [--i:2]">
               This English version is a courtesy translation. Only the{" "}
               <Link href="/agb" className="text-foreground underline underline-offset-4">
@@ -51,9 +51,9 @@ export default async function TermsPage() {
           </div>
         </section>
 
-        {/* 02 Sections 1 to 8 */}
+        {/* 02 Sections 1 to 7 */}
         <section className="rail crosshairs">
-          <SectionBar index="02" label="Terms" meta="Sections 1–8" />
+          <SectionBar index="02" label="Terms" meta="Sections 1–7" />
           <div className="divide-y divide-border">
             <Section title="1. Scope and provider">
               <P>
@@ -87,8 +87,7 @@ export default async function TermsPage() {
               </P>
               <P>
                 <strong className="text-foreground">Further development:</strong> We continuously develop the Koja apps.
-                You receive updates and new features at no extra charge via the Kojalytics Launcher, with both the
-                monthly subscription and the one-time license. The product pages on kojalytics.com describe the features
+                You receive updates and new features at no extra charge via the Kojalytics Launcher. The product pages on kojalytics.com describe the features
                 of each app. Back up your files regularly.
               </P>
             </Section>
@@ -100,7 +99,7 @@ export default async function TermsPage() {
               </P>
               <ol>
                 <li>
-                  On kojalytics.com, you choose the monthly subscription or the one-time license and, if you have one, enter
+                  On kojalytics.com, you choose the one-time license and, if you have one, enter
                   a discount code. The discounted price is shown to you before you buy.
                 </li>
                 <li>
@@ -134,51 +133,32 @@ export default async function TermsPage() {
               <P>
                 All prices are final prices. Prices in euros include statutory VAT. On the English-language website we show prices in
                 US dollars; the amount shown on the website and in Stripe Checkout in US dollars then applies, without German VAT. You pay via Stripe by credit or debit card or with another
-                payment method shown in Stripe Checkout. The monthly subscription is billed monthly in advance from the
-                date of purchase; the one-time license is billed once at purchase.
+                payment method shown in Stripe Checkout. You pay once, at purchase.
               </P>
             </Section>
 
-            <Section title="5. Monthly subscription: term and cancellation">
-              <P>
-                The monthly subscription costs {planText("monthly", "en", "EUR", prices).label} {planText("monthly", "en", "EUR", prices).per} (in other currencies, the amount shown). It runs
-                for one month at a time and renews automatically for a further month unless you cancel it.
-              </P>
-              <P>
-                You can cancel at any time, free of charge, with effect from the end of the paid month: using the button{" "}
-                <Link href={href("en", "/kuendigen")}>
-                  “Cancel contracts here”
-                </Link>{" "}
-                (kojalytics.com/en/cancel) or by email to support@kojalytics.com. We confirm the cancellation to you by
-                email. Your right to extraordinary termination for good cause (außerordentliche Kündigung aus wichtigem
-                Grund) remains unaffected.
-              </P>
-              <P>When the subscription ends, your right of use ends and we deactivate your license key.</P>
-            </Section>
-
-            <Section title="6. One-time license (dauerhafte Lizenz)">
+            <Section title="5. One-time license (dauerhafte Lizenz), no subscription">
               <P>
                 The one-time license costs {planText("lifetime", "en", "EUR", prices).label} (in other currencies, the amount shown), paid once. It has no expiry date and does
                 not renew; no further payments are due.
               </P>
             </Section>
 
-            <Section title="7. Warranty and updates">
+            <Section title="6. Warranty and updates">
               <P>
                 The statutory rights in the event of defects for digital products apply (§§ 327 et seq. BGB), taking into
                 account the services described in section 2.
               </P>
               <P>
                 We provide you with updates, including security updates, that are necessary to keep the apps in conformity
-                with the contract (§ 327f BGB): for the monthly subscription throughout its entire term, for the one-time
-                license for the period you can reasonably expect given the type and purpose of the apps and the
+                with the contract (§ 327f BGB), for the period you can reasonably expect given the type and purpose of the apps and the
                 circumstances of the contract. You receive updates via the Kojalytics Launcher. If you do not install an
                 update within a reasonable period, although we have informed you about it and about the consequences of not
                 installing it, we are not liable for a defect that results solely from this (§ 327f (2) BGB).
               </P>
             </Section>
 
-            <Section title="8. Liability">
+            <Section title="7. Liability">
               <P>
                 We are liable without limitation for intent and gross negligence, for injury to life, body or health, under
                 the German Product Liability Act (Produkthaftungsgesetz) and insofar as we have given a guarantee. In cases
@@ -190,7 +170,7 @@ export default async function TermsPage() {
               <P>
                 In the event of data loss, we are liable only for the effort that would also have been required if the data
                 had been backed up regularly and in a manner appropriate to the risk. The statutory rights in the event of
-                defects (section 7) remain unaffected.
+                defects (section 6) remain unaffected.
               </P>
             </Section>
           </div>
@@ -198,8 +178,8 @@ export default async function TermsPage() {
 
         {/* 03 Withdrawal instructions (id kept from the German page, so links to /agb#widerruf work in both languages) */}
         <section id="widerruf" className="rail crosshairs scroll-mt-12">
-          <SectionBar index="03" label="Withdrawal instructions" meta="Section 9" />
-          <Section title="9. Withdrawal instructions (Widerrufsbelehrung)">
+          <SectionBar index="03" label="Withdrawal instructions" meta="Section 8" />
+          <Section title="8. Withdrawal instructions (Widerrufsbelehrung)">
             <P>Consumers have a right of withdrawal in accordance with the following provisions.</P>
 
             <h3 className="text-[1.0625rem]">Right of withdrawal (Widerrufsrecht)</h3>
@@ -237,8 +217,8 @@ export default async function TermsPage() {
 
         {/* 04 Model withdrawal form */}
         <section className="rail crosshairs">
-          <SectionBar index="04" label="Model withdrawal form" meta="Section 10" />
-          <Section title="10. Model withdrawal form (Muster-Widerrufsformular)">
+          <SectionBar index="04" label="Model withdrawal form" meta="Section 9" />
+          <Section title="9. Model withdrawal form (Muster-Widerrufsformular)">
             <P>(If you want to withdraw from the contract, please complete this form and return it.)</P>
             <div className="my-6 border border-border-strong p-5 sm:p-6">
               <ul className="m-0 list-none p-0">
@@ -260,16 +240,16 @@ export default async function TermsPage() {
 
         {/* 05 Third-party components and final provisions */}
         <section className="rail crosshairs">
-          <SectionBar index="05" label="Final provisions" meta="Sections 11–12" />
+          <SectionBar index="05" label="Final provisions" meta="Sections 10–11" />
           <div className="divide-y divide-border">
-            <Section title="11. Third-party components">
+            <Section title="10. Third-party components">
               <P>
                 The software may contain third-party components; their license terms are included with the respective app
                 and remain unaffected.
               </P>
             </Section>
 
-            <Section title="12. Dispute resolution and final provisions">
+            <Section title="11. Dispute resolution and final provisions">
               <P>
                 We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer
                 arbitration board (Verbraucherschlichtungsstelle).

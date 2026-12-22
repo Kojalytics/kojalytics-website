@@ -195,8 +195,8 @@ Write, Tables, Present, PDF, Photo, Video, Audio, Layout, Interface, Vector, RAW
   60px, 18px bold) for an older audience on phones. Its styles live in `src/app/office/office.css` (prefix `ko-`); the box's own
   styles in `src/components/office/kbox.css` (imported by `OfficeBox` and `OfficeBoxStatic`).
 - No gradients, glass, blur effects (the header's backdrop blur is the only one).
-- Do not change copy, prices, claims, legal text, metadata, JSON-LD or links when restyling. Legal
-  wording ("jederzeit online kündbar") is deliberate.
+- Do not change copy, prices, claims, legal text, metadata, JSON-LD or links when restyling. The footer's
+  "Vertrag widerrufen" button (label, own row, on every page) is required by § 356a BGB.
 - No Alpha, Pre-Alpha or "frühe Version" wording and no maturity estimates anywhere (owner decision, Nov 2026).
   Say instead that the apps are continuously developed and that updates and new features are free
   ("werden laufend weiterentwickelt", "Updates und neue Funktionen bekommst du automatisch und kostenlos").

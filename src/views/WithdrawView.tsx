@@ -17,13 +17,14 @@ const de = {
   ),
   intro: (
     <>
-      Hier erklärst du den Widerruf deines Kaufs. Ob dir das Widerrufsrecht noch zusteht, steht in unserer{" "}
+      Koja Office ist ein Einmalkauf, kein Abo: Es verlängert sich nichts. Passt es nicht zu dir, widerrufst du hier
+      innerhalb von 14 Tagen ohne Begründung und bekommst dein Geld zurück. Eine E-Mail an{" "}
+      <a href="mailto:support@kojalytics.com" className={link}>
+        support@kojalytics.com
+      </a>{" "}
+      genügt auch. Die Einzelheiten stehen in unserer{" "}
       <Link href="/agb#widerruf" className={link}>
         Widerrufsbelehrung
-      </Link>
-      . Du willst nur dein Abo beenden?{" "}
-      <Link href="/kuendigen" className={link}>
-        Dann kündige es hier
       </Link>
       .
     </>
@@ -39,13 +40,14 @@ const en: typeof de = {
   ),
   intro: (
     <>
-      Use this page to withdraw from your purchase. Whether you still have the right of withdrawal is set out in our{" "}
+      Koja Office is a one-time purchase, not a subscription: nothing renews. If it isn&apos;t right for you, withdraw here
+      within 14 days without giving a reason and get your money back. An email to{" "}
+      <a href="mailto:support@kojalytics.com" className={link}>
+        support@kojalytics.com
+      </a>{" "}
+      is enough, too. The details are in our{" "}
       <Link href={href("en", "/agb#widerruf")} className={link}>
         withdrawal instructions
-      </Link>
-      . Only want to end your subscription?{" "}
-      <Link href={href("en", "/kuendigen")} className={link}>
-        Then cancel it here
       </Link>
       .
     </>

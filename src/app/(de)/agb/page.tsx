@@ -9,7 +9,7 @@ import { alternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "AGB für die Koja-Apps",
-  description: "Allgemeine Geschäftsbedingungen für die Koja-Apps: Monatsabo, dauerhafte Lizenz, Kündigung und Widerrufsrecht.",
+  description: "Allgemeine Geschäftsbedingungen für die Koja-Apps: Einmalkauf, dauerhafte Lizenz und Widerrufsrecht.",
   alternates: alternates("de", "/agb"),
   robots: { index: false },
 };
@@ -32,7 +32,7 @@ export default async function TermsPage() {
             <h1 className="display rise-in text-[clamp(2rem,4vw,3.2rem)]">
               AGB für die <span className="text-highlight">Koja-Apps</span>
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Stand: 13. November 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Stand: 23. Dezember 2026</p>
             {preview && (
               <p className="rise-in mt-8 max-w-3xl border border-dashed border-accent p-4 text-sm text-accent [--i:2]">
                 [Nur in der Vorschau sichtbar] Vor dem Livegang von einem Anwalt prüfen lassen.
@@ -41,9 +41,9 @@ export default async function TermsPage() {
           </div>
         </section>
 
-        {/* 02 Sections 1 to 8 */}
+        {/* 02 Sections 1 to 7 */}
         <section className="rail crosshairs">
-          <SectionBar index="02" label="Bedingungen" meta="Abschnitte 1–8" />
+          <SectionBar index="02" label="Bedingungen" meta="Abschnitte 1–7" />
           <div className="divide-y divide-border">
             <Section title="1. Geltungsbereich und Anbieter">
               <P>
@@ -76,8 +76,7 @@ export default async function TermsPage() {
               </P>
               <P>
                 <strong className="text-foreground">Weiterentwicklung:</strong> Wir entwickeln die Koja-Apps laufend weiter.
-                Updates und neue Funktionen erhältst du ohne Aufpreis über den Kojalytics Launcher, beim Monatsabo und bei der
-                dauerhaften Lizenz. Den Funktionsumfang der einzelnen Apps beschreiben die Produktseiten auf kojalytics.com.
+                Updates und neue Funktionen erhältst du ohne Aufpreis über den Kojalytics Launcher. Den Funktionsumfang der einzelnen Apps beschreiben die Produktseiten auf kojalytics.com.
                 Sichere deine Dateien regelmäßig.
               </P>
             </Section>
@@ -88,8 +87,7 @@ export default async function TermsPage() {
               </P>
               <ol>
                 <li>
-                  Du wählst auf kojalytics.com das Monatsabo oder die dauerhafte Lizenz und gibst, wenn du einen hast, einen
-                  Rabattcode ein. Der Preis mit Rabatt wird dir vor dem Kauf angezeigt.
+                  Du wählst auf kojalytics.com die dauerhafte Lizenz und gibst, wenn du einen hast, einen Rabattcode ein. Der Preis mit Rabatt wird dir vor dem Kauf angezeigt.
                 </li>
                 <li>
                   Du wirst zu Stripe Checkout weitergeleitet, der Bezahlseite unseres Zahlungsdienstleisters Stripe. Dort gibst
@@ -123,50 +121,32 @@ export default async function TermsPage() {
                 Alle Preise sind Endpreise. Preise in Euro enthalten die gesetzliche Mehrwertsteuer. Auf der englischsprachigen Website zeigen wir die
                 Preise in US-Dollar an; dann gilt der auf der Website und im Stripe Checkout angezeigte Betrag in US-Dollar, ohne deutsche
                 Mehrwertsteuer. Du zahlst über Stripe per Kredit- oder Debitkarte oder mit
-                einer anderen im Stripe Checkout angezeigten Zahlungsart. Das Monatsabo wird ab dem Kauf monatlich im Voraus abgerechnet, die dauerhafte
-                Lizenz einmalig beim Kauf.
+                einer anderen im Stripe Checkout angezeigten Zahlungsart. Du zahlst einmalig beim Kauf.
               </P>
             </Section>
 
-            <Section title="5. Monatsabo: Laufzeit und Kündigung">
-              <P>
-                Das Monatsabo kostet {planText("monthly", "de", "EUR", prices).label} pro Monat (in anderen Währungen den angezeigten Betrag). Es läuft jeweils einen Monat und verlängert sich
-                automatisch um einen weiteren Monat, wenn du nicht kündigst.
-              </P>
-              <P>
-                Du kannst jederzeit ohne Gebühr zum Ende des bezahlten Monats kündigen: über den Button{" "}
-                <Link href="/kuendigen">
-                  „Verträge hier kündigen“
-                </Link>{" "}
-                (kojalytics.com/kuendigen) oder per E-Mail an support@kojalytics.com. Wir bestätigen dir die
-                Kündigung per E-Mail. Dein Recht zur außerordentlichen Kündigung aus wichtigem Grund bleibt unberührt.
-              </P>
-              <P>Mit dem Ende des Abos endet dein Nutzungsrecht, und wir sperren deinen Lizenzschlüssel.</P>
-            </Section>
-
-            <Section title="6. Dauerhafte Lizenz">
+            <Section title="5. Dauerhafte Lizenz, kein Abo">
               <P>
                 Die dauerhafte Lizenz kostet einmalig {planText("lifetime", "de", "EUR", prices).label} (in anderen Währungen den angezeigten Betrag). Sie hat kein Ablaufdatum und verlängert sich
                 nicht; weitere Zahlungen fallen nicht an.
               </P>
             </Section>
 
-            <Section title="7. Gewährleistung und Aktualisierungen">
+            <Section title="6. Gewährleistung und Aktualisierungen">
               <P>
                 Es gelten die gesetzlichen Mängelrechte für digitale Produkte (§§ 327 ff. BGB), unter Berücksichtigung der in
                 Abschnitt 2 beschriebenen Leistungen.
               </P>
               <P>
                 Wir stellen dir Aktualisierungen bereit, einschließlich Sicherheitsaktualisierungen, die für den Erhalt der
-                Vertragsmäßigkeit erforderlich sind (§ 327f BGB): beim Monatsabo während der gesamten Laufzeit, bei der dauerhaften
-                Lizenz für den Zeitraum, den du nach Art und Zweck der Apps und den Umständen des Vertrags erwarten kannst.
+                Vertragsmäßigkeit erforderlich sind (§ 327f BGB), für den Zeitraum, den du nach Art und Zweck der Apps und den Umständen des Vertrags erwarten kannst.
                 Aktualisierungen erhältst du über den Kojalytics Launcher. Installierst du eine Aktualisierung nicht innerhalb
                 einer angemessenen Frist, obwohl wir dich über sie und die Folgen einer unterlassenen Installation informiert
                 haben, haften wir nicht für einen Mangel, der allein darauf beruht (§ 327f Abs. 2 BGB).
               </P>
             </Section>
 
-            <Section title="8. Haftung">
+            <Section title="7. Haftung">
               <P>
                 Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit,
                 nach dem Produkthaftungsgesetz und soweit wir eine Garantie übernommen haben. Bei leichter Fahrlässigkeit haften
@@ -176,7 +156,7 @@ export default async function TermsPage() {
               </P>
               <P>
                 Bei Datenverlust haften wir nur für den Aufwand, der auch bei regelmäßiger, dem Risiko angemessener
-                Datensicherung entstanden wäre. Die gesetzlichen Mängelrechte (Abschnitt 7) bleiben unberührt.
+                Datensicherung entstanden wäre. Die gesetzlichen Mängelrechte (Abschnitt 6) bleiben unberührt.
               </P>
             </Section>
           </div>
@@ -184,8 +164,8 @@ export default async function TermsPage() {
 
         {/* 03 Withdrawal instructions */}
         <section id="widerruf" className="rail crosshairs scroll-mt-12">
-          <SectionBar index="03" label="Widerrufsbelehrung" meta="Abschnitt 9" />
-          <Section title="9. Widerrufsbelehrung">
+          <SectionBar index="03" label="Widerrufsbelehrung" meta="Abschnitt 8" />
+          <Section title="8. Widerrufsbelehrung">
             <P>Verbrauchern steht ein Widerrufsrecht nach folgender Maßgabe zu.</P>
 
             <h3 className="text-[1.0625rem]">Widerrufsrecht</h3>
@@ -223,8 +203,8 @@ export default async function TermsPage() {
 
         {/* 04 Model withdrawal form */}
         <section className="rail crosshairs">
-          <SectionBar index="04" label="Muster-Widerrufsformular" meta="Abschnitt 10" />
-          <Section title="10. Muster-Widerrufsformular">
+          <SectionBar index="04" label="Muster-Widerrufsformular" meta="Abschnitt 9" />
+          <Section title="9. Muster-Widerrufsformular">
             <P>
               (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
             </P>
@@ -248,16 +228,16 @@ export default async function TermsPage() {
 
         {/* 05 Third-party components and final provisions */}
         <section className="rail crosshairs">
-          <SectionBar index="05" label="Schlussbestimmungen" meta="Abschnitte 11–12" />
+          <SectionBar index="05" label="Schlussbestimmungen" meta="Abschnitte 10–11" />
           <div className="divide-y divide-border">
-            <Section title="11. Komponenten Dritter">
+            <Section title="10. Komponenten Dritter">
               <P>
                 Die Software kann Komponenten Dritter enthalten; deren Lizenzbedingungen liegen der jeweiligen App bei und
                 bleiben unberührt.
               </P>
             </Section>
 
-            <Section title="12. Streitbeilegung und Schlussbestimmungen">
+            <Section title="11. Streitbeilegung und Schlussbestimmungen">
               <P>
                 Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle
                 teilzunehmen.

@@ -49,7 +49,7 @@ export async function GET() {
     "## Help",
     "",
     `- [FAQ](${url("/fragen")}): price, license, installation and every app (English: ${url("/en/faq")})`,
-    `- [Support](${url("/support")}): activating the license, cancelling a subscription from before December 2026, installing on Windows (English: ${url("/en/support")})`,
+    `- [Support](${url("/support")}): activating the license, lost license key, 14-day withdrawal, installing on Windows (English: ${url("/en/support")})`,
     `- [Guides](${url("/ratgeber")}): German articles on alternatives to Adobe and Microsoft software and how-tos`,
     "",
     "## Guides (German)",

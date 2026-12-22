@@ -5,14 +5,9 @@ import { HONEYPOT, MIN_FILL_MS } from "@/lib/form-guard";
 import type { Lang } from "@/lib/i18n";
 
 type Done = { receivedAt: string; emailSent: boolean };
-type Contract = "monthly" | "lifetime" | "unknown";
 
 const de = {
-  contract: {
-    monthly: "Koja Office · Monatlich (Abo)",
-    lifetime: "Koja Office · Einmalkauf",
-    unknown: "Weiß ich nicht genau",
-  } as Record<Contract, string>,
+  contract: "Koja Office · Einmalkauf",
   failed: "Das hat nicht geklappt. Bitte versuche es erneut.",
   locale: "de-DE",
   received: "Widerruf eingegangen",
@@ -26,7 +21,6 @@ const de = {
   print: "Seite drucken oder speichern",
   name: "Vor- und Nachname",
   email: "E-Mail-Adresse deines Kaufs (dorthin schicken wir die Bestätigung)",
-  which: "Welchen Vertrag widerrufst du?",
   key: "Dein Lizenzschlüssel, falls zur Hand ",
   optional: "(optional)",
   keyHint: "Er steht in der E-Mail zu deinem Kauf. Ohne ihn finden wir deinen Vertrag über deine E-Mail-Adresse.",
@@ -34,11 +28,7 @@ const de = {
   submit: "Widerruf bestätigen",
 };
 const en: typeof de = {
-  contract: {
-    monthly: "Koja Office · Monthly (subscription)",
-    lifetime: "Koja Office · One-time purchase",
-    unknown: "I'm not sure",
-  },
+  contract: "Koja Office · One-time purchase",
   failed: "That didn't work. Please try again.",
   locale: "en-GB",
   received: "Withdrawal received",
@@ -52,7 +42,6 @@ const en: typeof de = {
   print: "Print or save this page",
   name: "First and last name",
   email: "Email address you used for your purchase (we will send the confirmation there)",
-  which: "Which contract are you withdrawing from?",
   key: "Your license key, if you have it to hand ",
   optional: "(optional)",
   keyHint: "You will find it in the email about your purchase. Without it, we will find your contract using your email address.",
@@ -66,7 +55,6 @@ export default function WithdrawForm({ lang = "de" }: { lang?: Lang }) {
   const t = T[lang];
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [contract, setContract] = useState<Contract>("monthly");
   const [reference, setReference] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -92,7 +80,7 @@ export default function WithdrawForm({ lang = "de" }: { lang?: Lang }) {
       const res = await fetch("/api/withdraw", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, contract, reference, lang, [HONEYPOT]: trap, fillMs }),
+        body: JSON.stringify({ name, email, contract: "lifetime", reference, lang, [HONEYPOT]: trap, fillMs }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || t.failed);
@@ -115,7 +103,7 @@ export default function WithdrawForm({ lang = "de" }: { lang?: Lang }) {
         <dl className="mt-5 border-t border-border text-[15px]">
           <div className="grid grid-cols-[5.5rem_minmax(0,1fr)] gap-3 border-b border-border py-2.5">
             <dt className="hud pt-[3px]">{t.contractLabel}</dt>
-            <dd className="break-words text-foreground">{t.contract[contract]}</dd>
+            <dd className="break-words text-foreground">{t.contract}</dd>
           </div>
           <div className="grid grid-cols-[5.5rem_minmax(0,1fr)] gap-3 border-b border-border py-2.5">
             <dt className="hud pt-[3px]">{t.nameShort}</dt>
@@ -164,17 +152,6 @@ export default function WithdrawForm({ lang = "de" }: { lang?: Lang }) {
         </label>
         <input id="withdraw-email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} className={field} autoComplete="email" />
       </div>
-      <fieldset>
-        <legend className="mb-3 text-sm font-semibold">{t.which}</legend>
-        <div className="cells border border-border">
-          {(Object.keys(t.contract) as Contract[]).map((c) => (
-            <label key={c} className="flex min-h-12 cursor-pointer items-start gap-3 px-4 py-3.5 text-sm leading-snug text-muted has-[:checked]:text-foreground">
-              <input type="radio" name="contract" checked={contract === c} onChange={() => setContract(c)} className="mt-0.5 h-4 w-4 shrink-0 accent-foreground" />
-              {t.contract[c]}
-            </label>
-          ))}
-        </div>
-      </fieldset>
       <div className="grid gap-2">
         <label htmlFor="withdraw-reference" className="text-sm font-semibold">
           {t.key}<span className="font-normal text-muted">{t.optional}</span>
