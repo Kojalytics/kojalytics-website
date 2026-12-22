@@ -1,0 +1,461 @@
+{
+  "slug": "pptx-oeffnen-ohne-powerpoint",
+  "navTitle": "PPTX öffnen ohne PowerPoint",
+  "h1": "PPTX öffnen ohne PowerPoint: 6 kostenlose Wege für Mac und Windows",
+  "metaTitle": "PPTX öffnen ohne PowerPoint: 6 kostenlose Wege",
+  "metaDescription": "PPTX öffnen ohne PowerPoint: mit Keynote, LibreOffice Impress, Google Präsentationen oder PowerPoint im Web. Schritt für Schritt für Mac und Windows-PC.",
+  "primaryKeyword": "pptx öffnen ohne powerpoint",
+  "updated": "2026-12-22",
+  "readingMinutes": 9,
+  "intro": [
+    "PPTX öffnen ohne PowerPoint geht kostenlos: Am Mac nimmst du Keynote, das auf jedem neuen Mac vorinstalliert ist. Am Windows-PC installierst du LibreOffice Impress oder öffnest die Datei mit einem Microsoft-Konto in PowerPoint im Browser. Alle drei zeigen die Folien nicht nur an, du kannst sie auch bearbeiten und wieder als PPTX sichern. Willst du am Mac nur kurz hineinschauen, markierst du die Datei im Finder und drückst die Leertaste.",
+    "Hier findest du alle Wege Schritt für Schritt, getrennt nach Mac, Windows und Browser. Dazu kommt, was aus Schriften, Animationen und Videos wird, was bei alten PPT-Dateien und Passwörtern hilft und wann sich ein eigenes Programm lohnt."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "PPTX öffnen ohne PowerPoint: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welcher Weg passt, hängt davon ab, welchen Computer du hast und ob du die Präsentation nur ansehen, bearbeiten oder selbst vorführen willst."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Programm",
+            "Läuft auf",
+            "Kosten",
+            "Als PPTX speichern?",
+            "Gut für"
+          ],
+          "rows": [
+            [
+              "Übersicht (Leertaste im Finder)",
+              "Mac",
+              "kostenlos, in macOS enthalten",
+              "nein, nur Vorschau",
+              "schnell hineinschauen"
+            ],
+            [
+              "Keynote",
+              "Mac, iPhone, iPad",
+              "kostenlos, auf neuen Macs vorinstalliert",
+              "ja, per Export",
+              "ansehen, bearbeiten und vorführen am Mac"
+            ],
+            [
+              "Keynote für iCloud",
+              "Browser, auch am PC",
+              "kostenlos mit Apple Account",
+              "ja, per „Kopie laden“",
+              "Keynote ohne Mac"
+            ],
+            [
+              "LibreOffice Impress",
+              "Windows, Mac",
+              "kostenlos, quelloffen",
+              "ja",
+              "offline und ohne Konto, auch für alte PPT-Dateien"
+            ],
+            [
+              "PowerPoint im Web",
+              "Browser",
+              "kostenlos mit Microsoft-Konto",
+              "ja",
+              "PowerPoint selbst, online über OneDrive"
+            ],
+            [
+              "Google Präsentationen",
+              "Browser",
+              "kostenlos mit Google-Konto",
+              "ja",
+              "gemeinsam online bearbeiten"
+            ],
+            [
+              "Koja Present",
+              "Mac, Windows",
+              "19,99 € im Monat für alle 14 Koja-Apps oder 49 € einmalig",
+              "ja, direkt",
+              "regelmäßige Arbeit mit PPTX, offline und ohne Konto"
+            ],
+            [
+              "Microsoft 365 Single",
+              "Mac, Windows",
+              "99 € im Jahr oder 10 € im Monat",
+              "ja",
+              "das Original im Abo"
+            ],
+            [
+              "Office Home 2024",
+              "Mac oder Windows",
+              "149 € einmalig für 1 PC oder Mac",
+              "ja",
+              "PowerPoint ohne Abo"
+            ]
+          ],
+          "caption": "Preise inkl. MwSt., reguläre Preise ohne Aktionsrabatte, Stand: 22. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Den früheren PowerPoint Viewer gibt es nicht mehr: Microsoft hat ihn am 30. April 2018 eingestellt und bietet ihn nicht mehr zum Download an. Findest du ihn noch auf einer fremden Download-Seite, lass die Finger davon. Als Ersatz nennt Microsoft PowerPoint für das Web und die mobilen Apps."
+        }
+      ]
+    },
+    {
+      "id": "mac",
+      "h2": "Am Mac: PPTX mit der Übersicht oder Keynote öffnen",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Nur ansehen mit der Übersicht"
+        },
+        {
+          "type": "p",
+          "text": "Die Übersicht zeigt laut Apple für nahezu jeden Dateityp eine schnelle Vorschau, ohne dass du die Datei öffnen musst. Das klappt im Finder, auf dem Schreibtisch und bei Anhängen in E-Mails."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Markiere die .pptx-Datei.",
+            "Drück die Leertaste. Das Fenster „Übersicht“ öffnet sich.",
+            "Zieh an den Ecken, um das Fenster zu vergrößern.",
+            "Drück erneut die Leertaste, um die Vorschau zu schließen."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Öffnen und bearbeiten mit Keynote"
+        },
+        {
+          "type": "p",
+          "text": "Keynote ist Apples Präsentationsprogramm. Laut Apple öffnet es PowerPoint-Dateien im Format PPTX und wandelt eigene Präsentationen wieder in PPTX um. Das Abo Apple Creator Studio schaltet in Keynote nur Premium-Inhalte und Intelligence-Funktionen frei, zum Öffnen von PPTX brauchst du es nicht. Die aktuelle Keynote-Version setzt macOS 26 oder neuer voraus."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Klicke die .pptx-Datei im Finder bei gedrückter Control-Taste an.",
+            "Wähle „Öffnen mit“ und dann „Keynote“. Alternativ öffnest du Keynote und wählst „Ablage“ > „Öffnen“.",
+            "Erscheint eine Meldung zu fehlenden Schriften oder einer anderen Darstellung, lies sie kurz. Sie verrät dir, welche Stellen du prüfen solltest.",
+            "Bearbeite die Folien oder führ sie vor. Die ursprüngliche PPTX-Datei bleibt laut Apple beim Umwandeln unverändert."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Aus Keynote wieder eine PPTX-Datei machen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Wähle „Ablage“ > „Exportieren“ > „PowerPoint“.",
+            "Klicke auf „Sichern“ und gib einen Namen ein. Die Dateiendung hängt Keynote selbst an.",
+            "Wähle unter „Ort“ einen Speicherort und klicke auf „Exportieren“."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libreoffice",
+      "h2": "Am Windows-PC und Mac: PPTX mit LibreOffice Impress öffnen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "LibreOffice ist ein freies, quelloffenes Office-Paket, Impress ist darin das Präsentationsprogramm. Es läuft unter Windows 10 und 11 sowie ab macOS 11 auf Macs mit Intel- und Apple-Chip. Du brauchst kein Konto, und deine Datei bleibt auf dem Rechner. Laut LibreOffice-Hilfe öffnet Impress neben .pptx auch die alten Formate .ppt und .pps."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Lade LibreOffice von der offiziellen Seite libreoffice.org und installiere es.",
+            "Starte LibreOffice und wähle „Datei“ > „Öffnen“.",
+            "Wähle deine .pptx-Datei aus. Sie öffnet sich automatisch in Impress.",
+            "Nach dem Bearbeiten wählst du „Datei“ > „Speichern unter“ und als Dateityp das PowerPoint-Format."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Die LibreOffice-Hilfe nennt selbst, was bei der Umwandlung von PowerPoint-Dateien Probleme machen kann:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "AutoFormen",
+            "Abstände von Tabulatoren, Zeilen und Absätzen",
+            "Hintergrundgrafiken im Folienmaster",
+            "gruppierte Objekte",
+            "einige Multimediaeffekte"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Einfache Folien mit Text und Bildern sind meist unkritisch. Bei Firmenvorlagen mit vielen Formen und Gruppen solltest du jede Folie einmal durchsehen."
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "h2": "Im Browser: PowerPoint im Web, Google Präsentationen und Keynote für iCloud",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "PowerPoint im Web"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft bietet PowerPoint kostenlos im Browser an, mit einem Microsoft-Konto und 5 GB Speicher in OneDrive. Das ist der naheliegende Weg, wenn die Folien möglichst so aussehen sollen wie beim Absender."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Melde dich mit deinem Microsoft-Konto bei OneDrive an. Ein Konto erstellst du kostenlos.",
+            "Lade die .pptx-Datei in OneDrive hoch.",
+            "Öffne sie dort mit PowerPoint für das Web. Änderungen speichert PowerPoint automatisch.",
+            "Brauchst du die Datei auf deinem Computer, lade sie über das Menü „Datei“ als .pptx oder PDF herunter."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Laut Microsoft öffnet PowerPoint im Web Dateien bis 2 GB. Präsentationen mit Makros kannst du ansehen, aber nicht bearbeiten, und die Makros laufen nicht. Dateien mit Kennwort öffnet nur die Desktop-Version. Für Smartphone und Tablet nennt Microsoft außerdem kostenlose mobile PowerPoint-Apps, mit denen du Präsentationen öffnest."
+        },
+        {
+          "type": "h3",
+          "text": "Google Präsentationen"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Lade die .pptx-Datei in Google Drive hoch.",
+            "Klicke doppelt auf die Datei. Erscheint nur eine Vorschau, klicke oben auf „Mit Google Präsentationen öffnen“.",
+            "Bearbeite die Folien. Laut Google werden die Änderungen in der Microsoft-Office-Datei gespeichert."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Achte auf zwei Punkte aus der Google-Hilfe: Eingebettete Diagramme und Videos aus PowerPoint-Dateien werden in Bilder konvertiert, SmartArt wird zu Google-Zeichnungen. Makros werden nicht unterstützt. Für einen Vortrag mit Videos ist dieser Weg deshalb keine gute Wahl."
+        },
+        {
+          "type": "h3",
+          "text": "Keynote für iCloud"
+        },
+        {
+          "type": "p",
+          "text": "Keynote gibt es auch im Browser, laut Apple auf einem Mac oder PC. Melde dich bei iCloud.com mit deinem Apple Account an, öffne Keynote, zieh die PPTX-Datei in das Browserfenster und klicke sie doppelt an. Über die Mehr-Taste und „Kopie laden“ bekommst du sie wieder als PowerPoint-Datei."
+        },
+        {
+          "type": "p",
+          "text": "Bei allen drei Diensten liegt deine Präsentation danach in der Cloud. Bei vertraulichen Folien, etwa mit Umsatzzahlen oder Kundendaten, sind Keynote auf dem Mac oder LibreOffice die bessere Wahl."
+        }
+      ]
+    },
+    {
+      "id": "koja-present",
+      "h2": "Für regelmäßige Arbeit mit PPTX: Koja Present",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bekommst du ständig PowerPoint-Dateien und musst sie überarbeitet zurückschicken, nervt der Umweg über Import und Export. [Koja Present](/software/deck-koja) ist unser Präsentationsprogramm für macOS und Windows. Es öffnet PPTX direkt und speichert auch wieder als PPTX, offline und ohne Konto."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Vertrauter Aufbau:** Menüband mit Registern, Folienleiste mit Abschnitten, Notizleiste und Formatbereich.",
+            "**Gestalten:** Folienmaster mit elf Layouts, über 150 Formen, Diagramme, Tabellen sowie eingebettetes Audio und Video.",
+            "**Vorführen:** Übergänge inklusive Morph und eine Referentenansicht mit Notizen, Vorschau und verstrichener Zeit.",
+            "**Weitergeben:** Export als PDF, PNG, JPEG und animiertes GIF."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "deck-koja",
+          "text": "PPTX-Dateien direkt öffnen, bearbeiten, mit Referentenansicht vorführen und wieder als PPTX speichern, offline und ohne Konto. Dafür ist Koja Present gemacht."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Auch Koja Present ist nicht PowerPoint. Layout und Umbrüche können abweichen, und beim Speichern gehen die Wiedergabeoptionen von Audio und Video verloren. Alte PPT-Dateien, ODP und Präsentationen mit Makros (PPTM) öffnet es nicht. Drucken und ein Videoexport fehlen, die Oberfläche ist auf Englisch. Schließt du eine geänderte Präsentation, werden die Änderungen ohne Nachfrage verworfen, speichere also regelmäßig."
+        },
+        {
+          "type": "p",
+          "text": "Du testest Koja Present kostenlos [im Browser](/web/deck-koja), ohne Installation und ohne Konto, am besten gleich mit einer Kopie deiner eigenen PPTX-Datei. Danach zahlst du 19,99 € im Monat (inkl. MwSt.), jederzeit online auf [kojalytics.com/kuendigen](/kuendigen) kündbar, oder 49 € einmalig für eine dauerhafte Lizenz. Beides gilt für alle 14 Koja-Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates bekommst du kostenlos. Details stehen in der [Preisübersicht](/preise). Öffnest du nur ab und zu eine Präsentation, reichen Keynote oder LibreOffice völlig."
+        }
+      ]
+    },
+    {
+      "id": "standard-app",
+      "h2": "PPTX-Dateien immer mit der richtigen App öffnen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Startet ein Doppelklick das falsche Programm oder passiert gar nichts, legst du die Standard-App für .pptx fest."
+        },
+        {
+          "type": "h3",
+          "text": "Am Mac"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Markiere eine .pptx-Datei im Finder und wähle „Ablage“ > „Informationen“.",
+            "Klapp den Bereich „Öffnen mit“ auf und wähle die gewünschte App, zum Beispiel Keynote.",
+            "Klicke auf „Alle ändern“. Soll nur diese eine Datei anders geöffnet werden, lässt du diesen Schritt weg."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Unter Windows"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne die Einstellungen und wähle „Apps“ > „Standard-Apps“.",
+            "Gib in der Suchleiste .pptx ein und wähle den passenden Eintrag.",
+            "Wähle die App aus, die diese Dateien künftig öffnen soll."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probleme",
+      "h2": "Häufige Probleme beim Öffnen von PPTX-Dateien",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Problem",
+            "Ursache",
+            "Lösung"
+          ],
+          "rows": [
+            [
+              "Text läuft über den Rand oder bricht anders um",
+              "Die Schrift der Präsentation fehlt auf deinem Computer.",
+              "Schrift installieren, falls du sie nutzen darfst, oder den Absender um ein PDF bitten."
+            ],
+            [
+              "Datei ist in Keynote ausgegraut",
+              "Laut Apple liegt sie nicht in einem kompatiblen Format vor, etwa als altes .ppt.",
+              "Mit LibreOffice Impress öffnen und als .pptx speichern."
+            ],
+            [
+              "Video oder Diagramm ist nur noch ein Bild",
+              "Google Präsentationen konvertiert eingebettete Videos und Diagramme in Bilder.",
+              "Die Originaldatei in Keynote, LibreOffice oder PowerPoint im Web öffnen."
+            ],
+            [
+              "Datei verlangt ein Passwort",
+              "Der Absender hat die Präsentation geschützt.",
+              "Passwort erfragen. Google Präsentationen öffnet geschützte .pptx-Dateien nach Eingabe des Passworts, PowerPoint im Web laut Microsoft nicht."
+            ],
+            [
+              "Makros laufen nicht",
+              "PowerPoint im Web, Google Präsentationen und Koja Present führen keine Makros aus.",
+              "Die Datei in der Desktop-Version von PowerPoint öffnen."
+            ],
+            [
+              "Formen oder Abstände sind verrutscht",
+              "AutoFormen, Gruppen und Abstände werden nicht überall gleich übernommen.",
+              "Folien vor dem Vortrag durchsehen und mit einem PDF des Absenders vergleichen."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "text": "Musst du fremde Folien nur zeigen und nicht ändern, bitte den Absender zusätzlich um ein PDF. Darin bleiben Schriften und Layout, wie sie gedacht waren. Animationen und Videos spielt das PDF allerdings in der Regel nicht ab."
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Um eine PPTX-Datei zu öffnen, brauchst du kein PowerPoint. Am Mac nimmst du Keynote, am Windows-PC LibreOffice Impress oder PowerPoint im Web. Wer regelmäßig mit PPTX arbeitet, kann Koja Present ausprobieren oder PowerPoint kaufen. Einen ausführlichen Vergleich findest du im Ratgeber [PowerPoint-Alternative ohne Abo](/ratgeber/powerpoint-alternative-ohne-abo). Für die anderen Office-Formate gibt es eigene Anleitungen: [DOCX öffnen am Mac ohne Word](/ratgeber/docx-oeffnen-mac-ohne-word) und [XLSX öffnen am Mac ohne Excel](/ratgeber/xlsx-oeffnen-mac-ohne-excel)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie kann ich eine PPTX-Datei ohne PowerPoint öffnen?",
+      "a": "Am Mac klickst du die Datei bei gedrückter Control-Taste an und wählst „Öffnen mit“ > „Keynote“. Am Windows-PC öffnest du sie mit LibreOffice Impress oder lädst sie in OneDrive hoch und nutzt PowerPoint im Browser. Alle drei Wege sind kostenlos, für PowerPoint im Browser brauchst du ein Microsoft-Konto."
+    },
+    {
+      "q": "Gibt es den kostenlosen PowerPoint Viewer noch?",
+      "a": "Nein. Microsoft hat den PowerPoint Viewer am 30. April 2018 eingestellt, er steht nicht mehr zum Download. Microsoft verweist stattdessen auf PowerPoint für das Web und die kostenlosen mobilen Apps."
+    },
+    {
+      "q": "Kann ich eine PPTX-Datei ohne Konto und ohne Upload öffnen?",
+      "a": "Ja. Keynote auf dem Mac und LibreOffice Impress auf Mac und Windows öffnen die Datei direkt auf deinem Computer. PowerPoint im Web, Google Präsentationen und Keynote für iCloud brauchen dagegen ein Konto, und die Datei liegt in der Cloud."
+    },
+    {
+      "q": "Wie öffne ich alte PPT-Dateien ohne PowerPoint?",
+      "a": "Mit LibreOffice Impress, das laut LibreOffice-Hilfe neben .pptx auch .ppt und .pps öffnet. PowerPoint im Web zeigt .ppt-Dateien an und legt zum Bearbeiten eine Kopie als .pptx an. Keynote und Koja Present sind nur für das neuere PPTX-Format gedacht."
+    },
+    {
+      "q": "Bleiben Animationen und Videos ohne PowerPoint erhalten?",
+      "a": "Nicht immer. LibreOffice nennt einige Multimediaeffekte als mögliche Problemstelle, Google Präsentationen wandelt eingebettete Videos in Bilder um, und Koja Present verliert beim Speichern die Wiedergabeoptionen von Audio und Video. Spiel die Präsentation vor einem wichtigen Termin einmal komplett durch."
+    },
+    {
+      "q": "Was kostet PowerPoint ohne Abo?",
+      "a": "Office Home 2024 kostet bei Microsoft einmalig 149 € für einen PC oder Mac und enthält PowerPoint, Word, Excel und OneNote. Microsoft 365 Single kostet regulär 99 € im Jahr oder 10 € im Monat. Kostenlos gibt es PowerPoint im Browser mit einem Microsoft-Konto."
+    }
+  ],
+  "apps": [
+    "deck-koja"
+  ],
+  "sources": [
+    {
+      "label": "Microsoft Support: Anzeigen einer Präsentation ohne PowerPoint",
+      "url": "https://support.microsoft.com/de-de/powerpoint/view-a-presentation-without-powerpoint"
+    },
+    {
+      "label": "Microsoft Support: Funktionen in PowerPoint für das Web",
+      "url": "https://support.microsoft.com/de-de/powerpoint/how-certain-features-behave-in-web-based-powerpoint"
+    },
+    {
+      "label": "Microsoft: Alle Microsoft 365-Pläne und Preise vergleichen",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+      "label": "Apple Support: Office-Dateien mit Pages, Numbers und Keynote umwandeln",
+      "url": "https://support.apple.com/de-de/105050"
+    },
+    {
+      "label": "Apple Keynote-Handbuch: Als PowerPoint-Datei exportieren",
+      "url": "https://support.apple.com/de-de/guide/keynote/tana0d19882a/mac"
+    },
+    {
+      "label": "LibreOffice-Hilfe: Arbeiten mit Microsoft Office und LibreOffice",
+      "url": "https://help.libreoffice.org/latest/de/text/shared/guide/ms_user.html"
+    },
+    {
+      "label": "LibreOffice-Hilfe: Konvertierung von Microsoft Office-Dokumenten",
+      "url": "https://help.libreoffice.org/latest/de/text/shared/guide/ms_import_export_limitations.html"
+    },
+    {
+      "label": "Google Docs-Hilfe: Mit Office-Dateien arbeiten",
+      "url": "https://support.google.com/docs/answer/6055139?hl=de"
+    },
+    {
+      "label": "Microsoft: Microsoft 365 kostenlos im Web",
+      "url": "https://www.microsoft.com/de-de/microsoft-365/free-office-online-for-the-web"
+    },
+    {
+      "label": "Microsoft Support: Standard-Apps in Windows ändern",
+      "url": "https://support.microsoft.com/de-de/windows/apps/change-default-apps-in-windows"
+    },
+    {
+      "label": "Apple Support: Apple Creator Studio",
+      "url": "https://support.apple.com/de-de/125029"
+    },
+    {
+      "label": "Apple Mac-Benutzerhandbuch: Dateien mit der Übersicht anzeigen",
+      "url": "https://support.apple.com/de-de/guide/mac-help/mh14119/mac"
+    },
+    {
+      "label": "Apple Mac-Benutzerhandbuch: App zum Öffnen eines Dokuments auswählen",
+      "url": "https://support.apple.com/de-de/guide/mac-help/mh35597/mac"
+    },
+    {
+      "label": "LibreOffice: Systemanforderungen",
+      "url": "https://www.libreoffice.org/system-requirements/"
+    },
+    {
+      "label": "Google Docs-Hilfe: Von PowerPoint zu Google Präsentationen wechseln",
+      "url": "https://support.google.com/docs/answer/9310378?hl=de"
+    }
+  ]
+}
