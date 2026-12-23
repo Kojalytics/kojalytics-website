@@ -139,8 +139,8 @@ const de = {
   step4: "Lizenz aktivieren und Apps installieren",
   step4Text: (
     <>
-      Der <strong className="text-foreground">Kojalytics Launcher</strong> öffnet sich. Öffne{" "}
-      <Key>Einstellungen › Lizenz</Key>, füge deinen Schlüssel aus der Kauf-E-Mail ein und klicke auf{" "}
+      Der <strong className="text-foreground">Kojalytics Launcher</strong> öffnet sich. Klicke oben rechts auf das
+      Zahnrad (<Key>Einstellungen › Lizenz</Key>), füge deinen Schlüssel aus der Kauf-E-Mail ein und klicke auf{" "}
       <Key>Aktivieren</Key>. Dann wählst du, welche der 14 Apps du installieren möchtest. Fertig.
     </>
   ),
@@ -273,7 +273,7 @@ const en: typeof de = {
   step4: "Activate your license and install the apps",
   step4Text: (
     <>
-      The <strong className="text-foreground">Kojalytics Launcher</strong> opens. Open <Key>Settings › License</Key>, paste the key from
+      The <strong className="text-foreground">Kojalytics Launcher</strong> opens. Click the gear at the top right (<Key>Settings › License</Key>), paste the key from
       your purchase email and click <Key>Activate</Key>. Then choose which of the 14 apps you want to install. Done.
     </>
   ),

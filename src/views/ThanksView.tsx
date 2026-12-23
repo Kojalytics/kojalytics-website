@@ -39,7 +39,7 @@ const de = {
   setupMeta: (n: number) => `${n} Schritte · Kojalytics Launcher`,
   steps: [
     "Öffne die geladene Datei. Mac: Ziehe den Kojalytics Launcher in den Ordner „Programme“. Windows: Folge dem Installations-Assistenten.",
-    "Starte den Launcher und gehe zu Einstellungen › Lizenz.",
+    "Starte den Launcher und klicke oben rechts auf das Zahnrad (Einstellungen › Lizenz).",
     "Füge deinen Schlüssel ein und klicke auf „Aktivieren“.",
     "Installiere die Koja-Apps, die du brauchst, direkt im Launcher.",
   ],
@@ -65,7 +65,7 @@ const en: typeof de = {
   setupMeta: (n: number) => `${n} steps · Kojalytics Launcher`,
   steps: [
     "Open the downloaded file. Mac: drag the Kojalytics Launcher into the Applications folder. Windows: follow the setup wizard.",
-    "Start the launcher and go to Settings › License.",
+    "Start the launcher and click the gear at the top right (Settings › License).",
     "Paste your key and click “Activate”.",
     "Install the Koja apps you need, right in the launcher.",
   ],
