@@ -5,7 +5,7 @@ import { DEFAULT_OG_IMAGE, OG_BASE } from "@/lib/site";
 
 const title = "Help & support";
 const description =
-  "Help with the Koja apps and AI Headshot: activate your license, license key, withdrawal, privacy. Write to support@kojalytics.com.";
+  "Help with the Koja apps and AI Headshot: activate your license, set up Koja Mail, install on Windows, withdrawal. Write to support@kojalytics.com.";
 
 export const metadata: Metadata = {
   title,

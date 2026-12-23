@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Mail, MailCheck, MessageCircle, MonitorDown, Undo2 } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Faq, { type FaqItem } from "@/components/software/Faq";
@@ -15,6 +15,26 @@ const de = {
     </>
   ),
   lead: "Antworten auf häufige Fragen zu den Koja-Apps und AI Headshot. Oder schreib uns direkt.",
+  guides: [
+    {
+      title: "Koja Mail einrichten",
+      text: "Gmail, Outlook, GMX, WEB.DE, iCloud oder eigene Adresse: Schritt für Schritt zu deinem Postfach.",
+      link: "Zur Anleitung",
+      path: "/support/koja-mail",
+    },
+    {
+      title: "Unter Windows installieren",
+      text: "Windows zeigt eine Warnung? So installierst du die Koja-Apps trotzdem sicher.",
+      link: "Zur Anleitung",
+      path: "/support/windows-installation",
+    },
+    {
+      title: "14 Tage Widerrufsrecht",
+      text: "Einmal gekauft, kein Abo. Nicht zufrieden? Du bekommst dein Geld zurück.",
+      link: "Kauf widerrufen",
+      path: "/widerrufen",
+    },
+  ],
   mailTitle: "E-Mail-Support",
   mailNote: "Antwort in der Regel innerhalb von 24 Stunden",
   formTitle: "Kontaktformular",
@@ -87,6 +107,26 @@ const en: typeof de = {
     </>
   ),
   lead: "Answers to common questions about the Koja apps and AI Headshot. Or write to us directly.",
+  guides: [
+    {
+      title: "Set up Koja Mail",
+      text: "Gmail, Outlook, iCloud, Yahoo, GMX or your own address: step by step to your mailbox.",
+      link: "Open the guide",
+      path: "/support/koja-mail",
+    },
+    {
+      title: "Install on Windows",
+      text: "Windows shows a warning? Here's how to install the Koja apps safely.",
+      link: "Open the guide",
+      path: "/support/windows-installation",
+    },
+    {
+      title: "14-day right of withdrawal",
+      text: "One purchase, no subscription. Not happy? You get your money back.",
+      link: "Withdraw from purchase",
+      path: "/widerrufen",
+    },
+  ],
   mailTitle: "Email support",
   mailNote: "We usually reply within 24 hours, in English or German",
   formTitle: "Contact form",
@@ -156,6 +196,7 @@ const T = { de, en };
 export const supportFaq = (lang: Lang): FaqItem[] => T[lang].kojaFaq;
 
 const pad = "px-5 md:px-10";
+const GUIDE_ICONS = [MailCheck, MonitorDown, Undo2];
 
 export default function SupportView({ lang }: { lang: Lang }) {
   const t = T[lang];
@@ -171,7 +212,32 @@ export default function SupportView({ lang }: { lang: Lang }) {
             <p className="rise-in mt-6 max-w-xl text-lg leading-relaxed text-muted [--i:1]">{t.lead}</p>
           </div>
 
-          <div className="cells rise-in border-t border-border md:grid-cols-2 [--i:2]">
+          {/* The guides first: most people come here with one of these three */}
+          <div className="cells rise-in border-t border-border md:grid-cols-3 [--i:2]">
+            {t.guides.map((g, i) => {
+              const Icon = GUIDE_ICONS[i];
+              return (
+                <Link
+                  key={g.path}
+                  href={href(lang, g.path)}
+                  className="group flex items-start gap-4 p-6 transition-colors hover:bg-surface md:p-8"
+                >
+                  <span className="icon-box shrink-0">
+                    <Icon size={18} aria-hidden />
+                  </span>
+                  <div className="min-w-0">
+                    <h2 className="text-lg font-semibold leading-snug">{g.title}</h2>
+                    <p className="mt-2 text-sm leading-relaxed text-muted">{g.text}</p>
+                    <span className="mt-3 inline-flex items-center gap-1 font-semibold text-accent group-hover:underline">
+                      {g.link} <ArrowUpRight size={14} aria-hidden />
+                    </span>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+
+          <div className="cells rise-in border-t border-border md:grid-cols-2 [--i:3]">
             <div className="flex items-start gap-4 p-6 md:p-8">
               <span className="icon-box shrink-0">
                 <Mail size={18} aria-hidden />

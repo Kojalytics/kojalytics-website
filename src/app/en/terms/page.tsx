@@ -191,7 +191,7 @@ export default async function TermsPage() {
               model withdrawal form, but this is not mandatory. You can also declare your withdrawal using the withdrawal
               function on our website:{" "}
               <Link href={href("en", "/widerrufen")}>
-                “Withdraw from a contract”
+                “Withdraw from purchase”
               </Link>{" "}
               (kojalytics.com/en/withdrawal).
             </P>

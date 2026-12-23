@@ -12,7 +12,7 @@ const de = {
   meta: "Widerrufsfunktion · Eingangsbestätigung per E-Mail",
   title: (
     <>
-      Vertrag <span className="text-highlight">widerrufen</span>
+      Kauf <span className="text-highlight">widerrufen</span>
     </>
   ),
   intro: (
@@ -35,7 +35,7 @@ const en: typeof de = {
   meta: "Withdrawal function · Acknowledgement of receipt by email",
   title: (
     <>
-      Withdraw from a <span className="text-highlight">contract</span>
+      Withdraw from your <span className="text-highlight">purchase</span>
     </>
   ),
   intro: (

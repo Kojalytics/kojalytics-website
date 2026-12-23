@@ -53,7 +53,7 @@ const T = {
     pay: "Sichere Zahlung über Stripe: Karte, PayPal oder Klarna.",
     withdrawTitle: "14 Tage Widerrufsrecht",
     withdrawText: "Einmal gekauft, kein Abo. Nicht zufrieden? Widerrufe innerhalb von 14 Tagen und bekomm dein Geld zurück.",
-    withdraw: "Vertrag widerrufen",
+    withdraw: "Kauf widerrufen (14 Tage)",
   },
   en: {
     office: [
@@ -79,7 +79,7 @@ const T = {
     pay: "Secure payment through Stripe: card, PayPal or Klarna.",
     withdrawTitle: "14-day right of withdrawal",
     withdrawText: "One purchase, no subscription. Not happy? Withdraw within 14 days and get your money back.",
-    withdraw: "Withdraw from a contract",
+    withdraw: "Withdraw from purchase (14 days)",
   },
 };
 
@@ -182,7 +182,8 @@ export default function Footer({ legalOnly = false, offer = true, lang = "de" }:
           </div>
 
           {/* The withdrawal function (§ 356a BGB) must be on every page, highlighted and apart from the legal links, and
-              labelled "Vertrag widerrufen": a button of its own, with a sentence that says it is no subscription. */}
+              labelled "Vertrag widerrufen" or with an equivalent, unambiguous wording. "Kauf widerrufen", because
+              "Vertrag" makes visitors think of a subscription; the word "widerrufen" has to stay. */}
           <div className="flex flex-col gap-4 border-b border-border px-5 py-6 sm:flex-row sm:items-center sm:justify-between md:px-10">
             <p className="max-w-2xl text-sm leading-relaxed text-muted">
               <strong className="block text-[15px] font-semibold text-foreground">{t.withdrawTitle}</strong>
