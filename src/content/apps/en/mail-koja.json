@@ -7,7 +7,7 @@
   "h1": "Outlook alternative for Mac and Windows, with a calendar and .pst import",
   "hook": "Feels like Outlook. Minus the Office subscription.",
   "lead": "Mail, calendar, contacts and tasks in one window, with .pst import for Microsoft 365, Outlook.com and IMAP. Pay for Koja Office once instead of every year.",
-  "status": "Where things stand: Koja Mail is our newest app. You can try it in your browser today, and it arrives in the Kojalytics Launcher with the next update, free for everyone who bought. We are putting the finishing touches on it right now: with the update you sign in to Outlook.com and Microsoft 365 directly with your account, and Koja Mail is complete.",
+  "status": "New: Koja Mail is now in the Kojalytics Launcher, for Mac and Windows and free for everyone who bought. You sign in to Outlook.com, Hotmail and Microsoft 365 directly with your account; at work, your IT team may have to approve the app first. For Gmail you still need an app password from Google for now, and Koja Mail shows you the steps.",
   "highlights": [
     "Mail, calendar, contacts, tasks",
     "Imports Outlook .pst files",
