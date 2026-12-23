@@ -31,7 +31,7 @@ const de = {
   kojaFaq: [
     {
       q: "Wie aktiviere ich meine Koja-Lizenz?",
-      a: "Starte den Kojalytics Launcher, öffne Einstellungen › Lizenz, füge deinen Schlüssel aus der Kauf-E-Mail ein und klicke auf „Aktivieren“. Eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
+      a: "Starte den Kojalytics Launcher, klicke oben rechts auf das Zahnrad (Einstellungen › Lizenz), füge deinen Schlüssel aus der Kauf-E-Mail ein und klicke auf „Aktivieren“. Eine Lizenz gilt für bis zu 3 Geräte, Mac und Windows-PC gemischt.",
     },
     {
       q: "Windows zeigt bei der Installation eine Warnung. Was tun?",
@@ -99,7 +99,7 @@ const en: typeof de = {
   kojaFaq: [
     {
       q: "How do I activate my Koja license?",
-      a: "Open the Kojalytics Launcher, go to Settings › License, paste the key from your purchase email and click “Activate”. One license covers up to 3 devices, any mix of Mac and Windows PC.",
+      a: "Open the Kojalytics Launcher, click the gear at the top right (Settings › License), paste the key from your purchase email and click “Activate”. One license covers up to 3 devices, any mix of Mac and Windows PC.",
     },
     {
       q: "Windows shows a warning during installation. What should I do?",

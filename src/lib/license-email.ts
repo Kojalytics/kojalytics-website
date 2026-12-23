@@ -123,7 +123,7 @@ const de = {
   ],
   windowsHelp: (guide: string) =>
     `${B('Windows fragt nach?')} Das ist bei neuen Programmen normal. Bei „Der Computer wurde durch Windows geschützt“ klickst du auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. ${link(guide, 'Anleitung mit allen Schritten')}`,
-  step3: ['Schlüssel aktivieren', `Starte den Launcher, öffne ${B('Einstellungen › Lizenz')}, füge deinen Schlüssel ein und klicke auf ${B('„Aktivieren“')}.`],
+  step3: ['Schlüssel aktivieren', `Starte den Launcher, klicke oben rechts auf das ${B('Zahnrad')} (${B('Einstellungen › Lizenz')}), füge deinen Schlüssel ein und klicke auf ${B('„Aktivieren“')}.`],
   sketchPath: 'Einstellungen &rsaquo; Lizenz',
   sketchField: 'Lizenzschlüssel',
   sketchButton: 'Aktivieren',
@@ -157,7 +157,7 @@ const de = {
     step1: '1. Lade den Kojalytics Launcher:',
     step2: '2. Mac: Öffne die Datei und ziehe den Launcher in den Ordner „Programme“. Windows: Öffne die Datei und folge dem Installations-Assistenten.',
     windows: (guide: string) => `   Windows fragt nach? Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Anleitung: ${guide}`,
-    step3: '3. Starte den Launcher, öffne Einstellungen › Lizenz, füge den Schlüssel ein und klicke auf „Aktivieren“.',
+    step3: '3. Starte den Launcher, klicke oben rechts auf das Zahnrad (Einstellungen › Lizenz), füge den Schlüssel ein und klicke auf „Aktivieren“.',
     step4: '4. Installiere deine Koja-Apps direkt im Launcher.',
     order: 'Deine Bestellung',
     plan: (sub: boolean, label: string, vat = true) =>
@@ -200,7 +200,7 @@ const en: typeof de = {
   ],
   windowsHelp: (guide: string) =>
     `${B('Windows asks for confirmation?')} That's normal for new programs. If you see “Windows protected your PC”, click “More info” and then “Run anyway”. ${link(guide, 'Step-by-step guide')}`,
-  step3: ['Activate your key', `Open the launcher, go to ${B('Settings › License')}, paste your key and click ${B('“Activate”')}.`],
+  step3: ['Activate your key', `Open the launcher, click the ${B('gear')} at the top right (${B('Settings › License')}), paste your key and click ${B('“Activate”')}.`],
   sketchPath: 'Settings &rsaquo; License',
   sketchField: 'License key',
   sketchButton: 'Activate',
@@ -234,7 +234,7 @@ const en: typeof de = {
     step1: '1. Download the Kojalytics Launcher:',
     step2: '2. Mac: Open the file and drag the launcher into the Applications folder. Windows: Open the file and follow the setup wizard.',
     windows: (guide: string) => `   Windows asks for confirmation? Click “More info” and then “Run anyway”. Guide: ${guide}`,
-    step3: '3. Open the launcher, go to Settings › License, paste the key and click “Activate”.',
+    step3: '3. Open the launcher, click the gear at the top right (Settings › License), paste the key and click “Activate”.',
     step4: '4. Install your Koja apps right in the launcher.',
     order: 'Your order',
     plan: (sub: boolean, label: string, vat = true) =>

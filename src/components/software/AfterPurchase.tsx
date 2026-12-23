@@ -31,7 +31,7 @@ const de = {
     },
     {
       title: "Schlüssel einfügen",
-      text: "Im Launcher unter Einstellungen › Lizenz den Schlüssel einfügen und auf „Aktivieren“ klicken.",
+      text: "Im Launcher oben rechts auf das Zahnrad klicken (Einstellungen › Lizenz), den Schlüssel einfügen und auf „Aktivieren“ klicken.",
     },
     {
       title: "Apps installieren, loslegen",
@@ -65,7 +65,7 @@ const en: typeof de = {
     },
     {
       title: "Paste in your key",
-      text: "In the launcher, go to Settings › License, paste your key and click “Activate”.",
+      text: "In the launcher, click the gear at the top right (Settings › License), paste your key and click “Activate”.",
     },
     {
       title: "Install the apps, get started",
