@@ -21,7 +21,7 @@ const de = {
   formNote: "Für ausführliche Anfragen",
   formLink: "Zur Kontaktseite →",
   kojaLabel: "Koja-Apps",
-  kojaMeta: "Lizenz · Schlüssel · Widerruf",
+  kojaMeta: "Lizenz · Koja Mail · Widerruf",
   kojaTitle: (
     <>
       Koja-<span className="text-highlight">Apps</span>
@@ -36,6 +36,10 @@ const de = {
     {
       q: "Windows zeigt bei der Installation eine Warnung. Was tun?",
       a: "Das ist bei neuen Programmen normal: Der Launcher ist signiert, Windows kennt ihn nur noch nicht oft genug. Unsere [Anleitung für Windows](/support/windows-installation) zeigt dir jeden Schritt und wie du prüfst, dass die Datei echt ist.",
+    },
+    {
+      q: "Wie richte ich mein Postfach in Koja Mail ein?",
+      a: "Unsere [Anleitung für Koja Mail](/support/koja-mail) zeigt dir die Schritte für Gmail, Outlook und Hotmail, GMX, WEB.DE, iCloud, T-Online und eigene Adressen, und was hilft, wenn die Anmeldung nicht klappt.",
     },
     {
       q: "Kann ich meinen Kauf zurückgeben?",
@@ -89,7 +93,7 @@ const en: typeof de = {
   formNote: "For detailed questions",
   formLink: "Go to the contact page →",
   kojaLabel: "Koja apps",
-  kojaMeta: "License · Key · Withdrawal",
+  kojaMeta: "License · Koja Mail · Withdrawal",
   kojaTitle: (
     <>
       Koja <span className="text-highlight">apps</span>
@@ -104,6 +108,10 @@ const en: typeof de = {
     {
       q: "Windows shows a warning during installation. What should I do?",
       a: `That's normal for new programs: the launcher is signed, but Windows hasn't seen it often enough yet. Our [Windows guide](${href("en", "/support/windows-installation")}) shows you every step and how to check that the file is genuine.`,
+    },
+    {
+      q: "How do I set up my mailbox in Koja Mail?",
+      a: `Our [Koja Mail guide](${href("en", "/support/koja-mail")}) shows you the steps for Gmail, Outlook and Hotmail, iCloud, Yahoo, GMX and your own address, and what helps if signing in doesn't work.`,
     },
     {
       q: "Can I return my purchase?",

@@ -402,7 +402,9 @@ export default async function AppView({ slug, lang }: { slug: string; lang: Lang
                 {app.status && (
                   <p className="rise-in mt-5 flex max-w-xl gap-2.5 rounded-xl border border-[#cfd9f3] bg-[#f3f6fd] px-4 py-3 text-[15px] leading-relaxed text-foreground [--i:5]">
                     <Info size={18} strokeWidth={2.2} className="mt-0.5 flex-none text-[#2a66d8]" aria-hidden />
-                    <span>{app.status}</span>
+                    <span>
+                      <RichText text={app.status} />
+                    </span>
                   </p>
                 )}
                 <ul className="rise-in mt-6 flex flex-wrap gap-2 [--i:6] max-sm:order-2" aria-label={t.keyPoints}>

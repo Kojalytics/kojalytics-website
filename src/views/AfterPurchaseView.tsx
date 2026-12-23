@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
@@ -24,6 +24,9 @@ const T = {
     meta: "Lizenzschlüssel sofort per E-Mail",
     web: "Apps im Browser testen",
     faq: "Alle Fragen und Antworten",
+    mail: "Koja Mail: Postfach einrichten",
+    mailText: "Gmail, Outlook, GMX, WEB.DE, iCloud oder eigene Adresse: Wähle deinen Anbieter und folge den Schritten.",
+    mailLink: "Zur Anleitung",
   },
   en: {
     hud: "After you buy",
@@ -37,6 +40,9 @@ const T = {
     meta: "License key by email right away",
     web: "Try the apps in your browser",
     faq: "All questions and answers",
+    mail: "Koja Mail: set up your mailbox",
+    mailText: "Gmail, Outlook, iCloud, Yahoo, GMX or your own address: choose your provider and follow the steps.",
+    mailLink: "Open the guide",
   },
 };
 
@@ -58,7 +64,22 @@ export default function AfterPurchaseView({ lang }: { lang: Lang }) {
           <div className="px-5 py-12 md:px-10 md:py-16">
             <h2 className="sr-only">{t.label}</h2>
             <AfterPurchase lang={lang} film filmLast />
-            <div className="mt-12 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Link
+              href={href(lang, "/support/koja-mail")}
+              className="group mt-12 flex items-start gap-4 border border-border bg-surface p-5 transition-colors hover:border-foreground md:p-6"
+            >
+              <span className="icon-box shrink-0 bg-white">
+                <Mail size={18} aria-hidden />
+              </span>
+              <span className="min-w-0">
+                <span className="block text-lg font-semibold">{t.mail}</span>
+                <span className="mt-1 block leading-relaxed text-muted">{t.mailText}</span>
+                <span className="mt-2 inline-flex items-center gap-1 font-semibold text-accent group-hover:underline">
+                  {t.mailLink} <ArrowUpRight size={14} aria-hidden />
+                </span>
+              </span>
+            </Link>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <BuyButton source="after-purchase" base="hh-buy" />
               <WebTestButton label={t.web} />
               <Link href={href(lang, "/fragen")} className="link-hud sm:ml-4">

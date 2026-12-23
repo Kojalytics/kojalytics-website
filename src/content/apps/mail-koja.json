@@ -7,7 +7,7 @@
   "h1": "Outlook-Alternative für Mac und Windows, mit Kalender und .pst-Import",
   "hook": "Wie Outlook. Nur ohne Office-Abo.",
   "lead": "Mail, Kalender, Kontakte und Aufgaben in einem Fenster, mit .pst-Import für Microsoft 365, Outlook.com und IMAP. Koja Office zahlst du einmal statt jedes Jahr.",
-  "status": "Neu dabei: Koja Mail ist jetzt im Kojalytics Launcher, für Mac und Windows und für alle Käufer kostenlos. Bei Outlook.com, Hotmail und Microsoft 365 meldest du dich direkt mit deinem Konto an, in Firmen muss die IT die App manchmal erst freigeben. Für Gmail brauchst du im Moment noch ein App-Passwort von Google, Koja Mail zeigt dir die Schritte.",
+  "status": "Neu dabei: Koja Mail ist jetzt im Kojalytics Launcher, für Mac und Windows und für alle Käufer kostenlos. Bei Outlook.com, Hotmail und Microsoft 365 meldest du dich direkt mit deinem Konto an, in Firmen muss die IT die App manchmal erst freigeben. Für Gmail brauchst du im Moment noch ein App-Passwort von Google. Die [Anleitung für alle Anbieter](/support/koja-mail) zeigt dir jeden Schritt.",
   "highlights": [
     "Mail, Kalender, Kontakte, Aufgaben",
     "Importiert Outlook-.pst-Dateien",
@@ -159,7 +159,7 @@
     },
     {
       "q": "Funktioniert Koja Mail mit Gmail und anderen Anbietern?",
-      "a": "Ja, über IMAP und SMTP, immer verschlüsselt per TLS oder STARTTLS. Ein Gmail-Konto richtest du mit einem App-Passwort von Google ein, Koja Mail zeigt dir die Schritte dafür, und Gmails Labels erscheinen an den Nachrichten. JMAP-Server gehen ebenfalls. Reine POP-Postfächer kann Koja Mail noch nicht einrichten, und Kalender und Kontakte per CalDAV oder CardDAV gleicht es noch nicht ab. Einen Kalender aus dem Internet kannst du aber als Internetkalender abonnieren."
+      "a": "Ja, über IMAP und SMTP, immer verschlüsselt per TLS oder STARTTLS. Ein Gmail-Konto richtest du mit einem App-Passwort von Google ein, und Gmails Labels erscheinen an den Nachrichten. Alle Schritte für Gmail, GMX, WEB.DE, iCloud und eigene Adressen findest du unter [Koja Mail einrichten](/support/koja-mail). JMAP-Server gehen ebenfalls. Reine POP-Postfächer kann Koja Mail noch nicht einrichten, und Kalender und Kontakte per CalDAV oder CardDAV gleicht es noch nicht ab. Einen Kalender aus dem Internet kannst du aber als Internetkalender abonnieren."
     },
     {
       "q": "Hat Koja Mail eine deutsche Rechtschreibprüfung?",
