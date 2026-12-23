@@ -40,7 +40,7 @@ const de = {
   ],
   trustHud: "Sicher kaufen",
   trust: [
-    { title: "14 Tage Widerrufsrecht", text: "Ohne Begründung, online erklärt. Du bekommst dein Geld zurück.", link: "Vertrag widerrufen", path: "/widerrufen" },
+    { title: "14 Tage Widerrufsrecht", text: "Ohne Begründung, online erklärt. Du bekommst dein Geld zurück.", link: "Kauf widerrufen", path: "/widerrufen" },
     { title: "Echtes Unternehmen aus Hamburg", text: "Kojalytics, Am Diggen 40i, 21077 Hamburg.", link: "Impressum", path: "/impressum" },
     { title: "Persönlicher Support", text: "Per E-Mail und Telefon, wir antworten selbst." },
     { title: "Keine versteckten Kosten", text: "Der angezeigte Preis ist der Endpreis. Der Einmalkauf ist kein Abo, es verlängert sich nichts." },
@@ -74,7 +74,7 @@ const en: typeof de = {
   ],
   trustHud: "Buy with confidence",
   trust: [
-    { title: "14-day right of withdrawal", text: "No reason needed, declared online. You get your money back.", link: "Withdraw from a contract", path: "/widerrufen" },
+    { title: "14-day right of withdrawal", text: "No reason needed, declared online. You get your money back.", link: "Withdraw from purchase", path: "/widerrufen" },
     { title: "A real company in Hamburg", text: "Kojalytics, Am Diggen 40i, 21077 Hamburg, Germany.", link: "Imprint", path: "/impressum" },
     { title: "Personal support", text: "By email and phone. We answer ourselves." },
     { title: "No hidden costs", text: "The price you see is the final price. The one-time purchase is no subscription, nothing renews." },

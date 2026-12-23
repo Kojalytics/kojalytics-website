@@ -177,7 +177,7 @@ export default async function TermsPage() {
               können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können
               den Widerruf auch über die Widerrufsfunktion auf unserer Website erklären:{" "}
               <Link href="/widerrufen">
-                „Vertrag widerrufen“
+                „Kauf widerrufen“
               </Link>{" "}
               (kojalytics.com/widerrufen).
             </P>
