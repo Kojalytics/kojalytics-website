@@ -1,4 +1,5 @@
 // Order of the Ratgeber articles. Each entry is one JSON file in this folder.
+import pdfVerkleinernMac from "./pdf-verkleinern-mac-ohne-upload.json";
 import pptxOeffnen from "./pptx-oeffnen-ohne-powerpoint.json";
 import creativeCloudKuendigungsgebuehr from "./creative-cloud-kuendigungsgebuehr.json";
 import autocadLtAlternativeMac from "./autocad-lt-alternative-mac.json";
@@ -29,6 +30,7 @@ import pdfZusammenfuegen from "./pdf-zusammenfuegen-mac.json";
 import lightroomAlternative from "./lightroom-alternative-ohne-abo.json";
 
 export const ARTICLE_FILES: unknown[] = [
+  pdfVerkleinernMac,
   pptxOeffnen,
   creativeCloudKuendigungsgebuehr,
   autocadLtAlternativeMac,

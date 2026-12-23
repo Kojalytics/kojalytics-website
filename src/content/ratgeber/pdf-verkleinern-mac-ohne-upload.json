@@ -1,0 +1,368 @@
+{
+  "slug": "pdf-verkleinern-mac-ohne-upload",
+  "navTitle": "PDF verkleinern am Mac",
+  "h1": "PDF verkleinern am Mac ohne Upload: kostenlos mit Vorschau",
+  "metaTitle": "PDF verkleinern am Mac ohne Upload: so geht es kostenlos",
+  "metaDescription": "PDF verkleinern am Mac ohne Upload: So reduzierst du die Dateigröße kostenlos mit Vorschau, steuerst die Bildqualität und bekommst Anhänge unter 25 MB.",
+  "primaryKeyword": "pdf verkleinern mac ohne upload",
+  "updated": "2026-12-23",
+  "readingMinutes": 8,
+  "intro": [
+    "Ein PDF verkleinern kannst du am Mac ohne Upload mit der vorinstallierten App Vorschau: Öffne die Datei, wähle „Ablage“ > „Exportieren“, stelle im Einblendmenü „Quartz-Filter“ die Option „Dateigröße reduzieren“ ein und sichere das Ergebnis unter einem neuen Namen. Das kostet nichts, und die Datei bleibt auf deinem Mac.",
+    "Der Haken: Laut Apple kann das komprimierte PDF schlechter aussehen als das Original. Deshalb findest du hier auch Wege, bei denen du die Bildqualität selbst steuerst, dazu Lösungen für den Fall, dass die Datei kaum kleiner wird, und einen Vergleich mit Adobe Acrobat zu aktuellen Preisen."
+  ],
+  "sections": [
+    {
+      "id": "ueberblick",
+      "h2": "PDF verkleinern am Mac ohne Upload: alle Wege im Überblick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Welcher Weg passt, hängt vor allem davon ab, ob du nur das fertige PDF hast oder auch das Originaldokument. Alle Methoden in dieser Tabelle arbeiten lokal auf deinem Mac."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Methode",
+            "Kosten",
+            "Qualität steuerbar?",
+            "Passt für"
+          ],
+          "rows": [
+            [
+              "Vorschau: Quartz-Filter „Dateigröße reduzieren“",
+              "kostenlos, in macOS enthalten",
+              "nein, ein fester Filter",
+              "schnell ein einzelnes PDF verkleinern"
+            ],
+            [
+              "Vorschau: Optionen für Bilder beim Export",
+              "kostenlos, in macOS enthalten",
+              "teilweise, über zwei Optionen für Bilder",
+              "wenn der Filter zu grob ist"
+            ],
+            [
+              "ColorSync-Dienstprogramm: eigener Quartz-Filter",
+              "kostenlos, in macOS enthalten",
+              "ja, Größe und Komprimierung der Bilder",
+              "wiederkehrende Aufgaben mit fester Qualität"
+            ],
+            [
+              "LibreOffice: PDF neu exportieren",
+              "kostenlos",
+              "ja, JPEG-Qualität und Bildauflösung",
+              "wenn du das Originaldokument noch hast"
+            ],
+            [
+              "Ghostscript im Terminal",
+              "kostenlos, Open Source",
+              "ja, über Voreinstellungen",
+              "Fortgeschrittene, die das Terminal nutzen"
+            ],
+            [
+              "Adobe Acrobat: „PDF mit reduzierter Größe“",
+              "Acrobat Pro: 23,79 € pro Monat im Jahres-Abo mit monatlicher Abrechnung",
+              "ja, mit „Optimiertes PDF“",
+              "viele PDFs auf einmal, genaue Kontrolle"
+            ],
+            [
+              "Koja PDF: „Dateigröße reduzieren“",
+              "49 € einmalig für alle 14 Koja-Apps, kein Abo",
+              "ja, mit „Erweiterte Optimierung“: Auflösung und JPEG-Qualität",
+              "PDFs verkleinern oder in kleinere Dateien teilen, auf Mac und Windows"
+            ]
+          ],
+          "caption": "Preise inkl. MwSt., Stand: 23. Dezember 2026."
+        },
+        {
+          "type": "p",
+          "text": "Fang mit Vorschau an. Reicht das Ergebnis nicht, nimm als Nächstes das Originaldokument und exportiere es mit kleineren Bildern neu. So behältst du die Kontrolle darüber, wie stark die Bilder komprimiert werden."
+        }
+      ]
+    },
+    {
+      "id": "vorschau",
+      "h2": "Methode 1: PDF mit Vorschau verkleinern",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vorschau ist auf jedem Mac vorinstalliert und braucht für diese Aufgabe keine Internetverbindung. So beschreibt Apple den Weg im Vorschau-Handbuch:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne das PDF in der App Vorschau.",
+            "Wähle „Ablage“ > „Exportieren“.",
+            "Wähle im Einblendmenü „Quartz-Filter“ die Option „Dateigröße reduzieren“.",
+            "Gib im Feld „Exportieren als“ einen neuen Namen ein, zum Beispiel „Vertrag-klein“. So bleibt dein Original erhalten.",
+            "Klicke auf „Sichern“."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Vergleiche danach beide Dateien: Markiere sie im Finder und wähle „Ablage“ > „Informationen“, dort steht die Größe. Öffne die kleine Fassung außerdem einmal bei 100 % Zoom und schau dir Fotos, Stempel und kleine Schrift in Scans an."
+        },
+        {
+          "type": "tip",
+          "text": "Überschreibe nie das Original. Was beim Komprimieren an Bildqualität verloren geht, holst du aus der kleinen Datei nicht zurück. Fragt Vorschau, ob die vorhandene Datei ersetzt werden soll, klicke auf „Abbrechen“ und vergib einen anderen Namen."
+        }
+      ]
+    },
+    {
+      "id": "qualitaet",
+      "h2": "Wenn die Qualität leidet: Bilder gezielt komprimieren",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Optionen im Exportdialog von Vorschau"
+        },
+        {
+          "type": "p",
+          "text": "Im selben Dialog bietet Vorschau drei Felder, die du statt des Filters nutzen kannst. Öffne dafür wieder „Ablage“ > „Exportieren“:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Bilder als JPEG sichern:** wandelt Bilder ins JPEG-Format um, das Bilddaten komprimiert.",
+            "**Bilder für Bildschirm optimieren:** passt Bilder für die Anzeige auf Bildschirmen an, um die Datei zu verkleinern. Für den Druck ist das eher nicht gedacht.",
+            "**Linearisiertes PDF erstellen:** sorgt dafür, dass das PDF im Browser schnell lädt. Zum Verkleinern ist diese Option nicht da."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Probiere zuerst „Bilder als JPEG sichern“ allein. Ist die Datei noch zu groß, nimm „Bilder für Bildschirm optimieren“ dazu. Dateigröße und Bildqualität hängen laut Apple von den gewählten Optionen ab."
+        },
+        {
+          "type": "h3",
+          "text": "Eigener Filter im ColorSync-Dienstprogramm"
+        },
+        {
+          "type": "p",
+          "text": "Brauchst du öfter dieselbe Qualität, legst du dir einen eigenen Quartz-Filter an. Das ColorSync-Dienstprogramm gehört zu macOS."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne das ColorSync-Dienstprogramm, am schnellsten über die Spotlight-Suche.",
+            "Klicke in der Symbolleiste auf „Filter“ und unten links auf die Taste zum Hinzufügen. Gib dem Filter einen Namen, zum Beispiel „PDF mittel“.",
+            "Klicke rechts neben dem Namen auf das Einblendmenü und wähle im Untermenü „Komponente für Bildeffekte hinzufügen“ eine Option. Hier stellst du Größe und Komprimierung der Bilder ein.",
+            "Öffne dein PDF im ColorSync-Dienstprogramm über „Ablage“ > „Öffnen“ und wähle unten im Einblendmenü „Filter“ deinen neuen Filter. Du siehst die Wirkung zuerst nur als Vorschau.",
+            "Arbeite mit einer Kopie des PDFs und klicke auf „Anwenden“, um die Änderung zu sichern."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "original",
+      "h2": "Methode 2: Aus dem Originaldokument neu exportieren",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hast du das PDF selbst aus einem Text-, Tabellen- oder Präsentationsdokument erstellt, setzt du am besten dort an. Das kostenlose LibreOffice zeigt beim PDF-Export eigene Einstellungen für Bilder:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne das Originaldokument in LibreOffice. Bei Word-, Excel- und PowerPoint-Dateien können Layout und Umbrüche abweichen, prüfe sie also vor dem Export.",
+            "Wähle „Datei“ > „Exportieren als“ > „Als PDF exportieren“.",
+            "Wähle im Register „Allgemein“ im Bereich „Bilder“ die „JPEG-Komprimierung“ und stelle die Qualität ein.",
+            "Aktiviere „Bildauflösung ändern“ und wähle eine niedrigere Auflösung.",
+            "Exportiere das PDF unter einem neuen Namen."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Zwei Angaben aus der LibreOffice-Hilfe helfen beim Einstellen: Bei hoher JPEG-Qualität bleiben nahezu alle Pixel erhalten, bei niedriger entstehen sichtbare Artefakte, dafür wird die Datei kleiner. Und die Option „Indiziertes PDF“, die die Dokumentstruktur mitspeichert, kann die Datei stark vergrößern. Schalte sie aber nicht leichtfertig ab: Diese Struktur hilft Menschen, die das Dokument mit einem Screenreader lesen."
+        }
+      ]
+    },
+    {
+      "id": "ghostscript-acrobat",
+      "h2": "Weitere Programme: Ghostscript und Adobe Acrobat",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Ghostscript: kostenlos, aber im Terminal"
+        },
+        {
+          "type": "p",
+          "text": "Ghostscript ist ein Open-Source-Programm ohne eigene Oberfläche. Nutzt du den Paketmanager Homebrew, installierst du es mit „brew install ghostscript“. Danach erzeugst du im Terminal eine kleinere Kopie: gs -o klein.pdf -sDEVICE=pdfwrite -dPDFSETTINGS=/ebook original.pdf"
+        },
+        {
+          "type": "p",
+          "text": "Die Voreinstellung bestimmt, wie stark verkleinert wird: „/screen“ rechnet Farbbilder laut Dokumentation auf 72 dpi herunter, „/ebook“ auf 150 dpi. Die Entwickler warnen selbst, dass diese Voreinstellungen die Datei auf mehrere Arten verändern und die Qualität schlechter sein kann als beim Original. Behalte also auch hier das Original."
+        },
+        {
+          "type": "h3",
+          "text": "Adobe Acrobat: genaue Kontrolle im Abo"
+        },
+        {
+          "type": "p",
+          "text": "In Acrobat wählst du am Mac „Datei“ > „Speichern unter“ > „PDF mit reduzierter Größe“. Über „Auf mehrere Dateien anwenden“ verkleinerst du mehrere PDFs in einem Durchgang. Mehr Einfluss hast du mit „Datei“ > „Speichern unter“ > „Optimiertes PDF“: Dort stellst du Bilder und Schriften einzeln ein und entfernst Elemente wie eingebettete Miniaturansichten. Den Weg „Optimiertes PDF“ ordnet Adobe in der Hilfe Acrobat Pro zu."
+        },
+        {
+          "type": "p",
+          "text": "Acrobat Standard kostet 17,99 € und Acrobat Pro 23,79 € pro Monat im Jahres-Abo mit monatlicher Abrechnung. Im Monats-Abo sind es 29,99 € und 35,69 €, jeweils inkl. MwSt. Kündigst du das Jahres-Abo mit monatlicher Abrechnung nach 14 Tagen, verlangt Adobe laut Preisseite 50 % des verbleibenden Betrags. Nur um ab und zu ein PDF zu verkleinern, lohnt sich das Abo nicht. Andere Programme vergleicht der Ratgeber [Acrobat-Pro-Alternative ohne Abo](/ratgeber/acrobat-pro-alternative-ohne-abo)."
+        }
+      ]
+    },
+    {
+      "id": "koja-pdf",
+      "h2": "PDF verkleinern oder aufteilen mit Koja PDF",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Koja PDF](/software/pdf-koja) ist die PDF-App unter den Koja-Apps für Mac und Windows. Sie arbeitet offline und ohne Konto, deine Dokumente werden nirgendwo hochgeladen. So verkleinerst du damit ein PDF:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne das PDF und klicke links unter „Alle Werkzeuge“ auf „PDF komprimieren“.",
+            "Wähle „Dateigröße reduzieren“. Koja PDF erstellt eine verkleinerte Kopie.",
+            "Willst du die Qualität selbst bestimmen, wähle stattdessen „Erweiterte Optimierung“. Dort stellst du für Farb- und Graustufenbilder die Auflösung und die JPEG-Qualität ein. Ein Bild wird nur ersetzt, wenn das Ergebnis kleiner ist.",
+            "Öffne die Kopie und prüfe Bilder und kleine Schrift."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "pdf-koja",
+          "text": "PDFs verkleinern, aufteilen, zusammenfügen und mit Passwort schützen, offline und ohne Konto, auf Mac und Windows-PC."
+        },
+        {
+          "type": "p",
+          "text": "Manchmal ist Komprimieren der falsche Hebel, etwa wenn Fotos oder Pläne scharf bleiben müssen. Dann schickst du nur die Seiten, die der Empfänger braucht: In Koja PDF speicherst du ausgewählte Seiten als neue Datei oder teilst ein Dokument in gleich große Abschnitte oder vor bestimmten Seiten."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Seiten nur zu löschen und zu speichern macht eine Datei in Koja PDF nicht unbedingt kleiner. Beim normalen Speichern hängt die App Änderungen an und lässt die ursprünglichen Daten unverändert. Speichere die gewünschten Seiten deshalb als neue Datei."
+        },
+        {
+          "type": "p",
+          "text": "Du testest Koja PDF kostenlos [im Browser](/web/pdf-koja), ohne Installation und ohne Konto. Danach zahlst du 49 € einmalig (inkl. MwSt.) für eine dauerhafte Lizenz, ohne Abo. Sie gilt für alle 14 Koja-Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates sind kostenlos. Details stehen in der [Preisübersicht](/preise). Willst du nur einmal ein PDF verkleinern, reicht Vorschau völlig."
+        }
+      ]
+    },
+    {
+      "id": "email",
+      "h2": "PDF für E-Mail verkleinern: diese Grenzen gelten",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Oft geht es nur darum, dass ein Anhang durchgeht. Bei privaten Gmail-Konten dürfen alle Anhänge einer Nachricht zusammen höchstens 25 MB groß sein. Größere Dateien ersetzt Gmail automatisch durch einen Link zu Google Drive. Auch die Grenze beim Empfänger zählt, und die kann niedriger sein."
+        },
+        {
+          "type": "p",
+          "text": "In Apple Mail gibt es für große Anhänge Mail Drop mit bis zu 5 GB pro Nachricht. Der Empfänger hat 30 Tage Zeit, die Datei herunterzuladen. Beachte aber: Mail Drop sendet die Datei über iCloud, ebenso wie der Drive-Link über Google läuft. Beides ist also ein Upload. Willst du das bei vertraulichen Unterlagen vermeiden, verkleinere das PDF lokal oder teile es auf mehrere Mails auf."
+        }
+      ]
+    },
+    {
+      "id": "probleme",
+      "h2": "Häufige Probleme beim Verkleinern und ihre Lösung",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Problem",
+            "Mögliche Ursache",
+            "Lösung"
+          ],
+          "rows": [
+            [
+              "Die Datei wird kaum kleiner",
+              "Das PDF enthält vor allem Text, oder die Bilder sind schon stark komprimiert.",
+              "Nur die nötigen Seiten verschicken oder das Dokument aufteilen."
+            ],
+            [
+              "Bilder oder Scans sind unscharf",
+              "Der Filter hat die Bilder zu stark verkleinert.",
+              "Vom Original neu starten und nur „Bilder als JPEG sichern“ wählen oder einen eigenen Filter anlegen."
+            ],
+            [
+              "Die neue Datei ist größer als vorher",
+              "Beim Export wurden Bilder neu gespeichert, die vorher besser komprimiert waren.",
+              "Original behalten und eine andere Methode testen."
+            ],
+            [
+              "Das Original ist überschrieben",
+              "Beim Export wurde derselbe Name verwendet.",
+              "Fassung aus dem Backup holen, künftig immer einen neuen Namen vergeben."
+            ],
+            [
+              "Der Mailanbieter lehnt den Anhang ab",
+              "Die Nachricht überschreitet die Grenze beim Versand oder beim Empfänger.",
+              "PDF aufteilen und in mehreren Mails senden."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Um ein PDF am Mac ohne Upload zu verkleinern, reicht meist der Export mit Vorschau. Leidet die Qualität, steuerst du die Bilder über die Exportoptionen, einen eigenen Filter oder den Neuexport aus dem Original. Was Vorschau sonst noch kann, zeigt der Ratgeber [PDF bearbeiten am Mac](/ratgeber/pdf-bearbeiten-mac). Willst du mehrere Dateien erst kombinieren, hilft dir [PDF zusammenfügen am Mac](/ratgeber/pdf-zusammenfuegen-mac)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie kann ich ein PDF am Mac kostenlos verkleinern?",
+      "a": "Öffne es in der App Vorschau, wähle „Ablage“ > „Exportieren“ und im Einblendmenü „Quartz-Filter“ die Option „Dateigröße reduzieren“. Sichere das Ergebnis unter einem neuen Namen, damit dein Original erhalten bleibt."
+    },
+    {
+      "q": "Wird mein PDF dabei irgendwo hochgeladen?",
+      "a": "Nein. Vorschau, das ColorSync-Dienstprogramm, LibreOffice und Ghostscript arbeiten auf deinem Mac. Hochgeladen wird eine Datei erst, wenn du einen Onlinedienst nutzt oder sie per Mail Drop oder als Google-Drive-Link verschickst."
+    },
+    {
+      "q": "Kann ich ein PDF ohne Qualitätsverlust verkleinern?",
+      "a": "Beim Komprimieren von Bildern musst du mit Verlusten rechnen, darauf weist auch Apple hin. Ohne Verluste bei den Bildern geht es, wenn du nur die benötigten Seiten als neue Datei speicherst oder das Dokument aufteilst."
+    },
+    {
+      "q": "Warum wird mein PDF mit Vorschau nicht kleiner?",
+      "a": "Meist enthält es vor allem Text oder Bilder, die schon stark komprimiert sind. Dann gibt es wenig zu sparen. Verschicke nur die nötigen Seiten, teile das Dokument auf oder exportiere es aus dem Original neu."
+    },
+    {
+      "q": "Wie groß darf ein PDF als E-Mail-Anhang sein?",
+      "a": "Das hängt vom Anbieter ab. Bei privaten Gmail-Konten sind es 25 MB für alle Anhänge einer Nachricht zusammen. Der Anbieter des Empfängers kann eine niedrigere Grenze haben."
+    },
+    {
+      "q": "Brauche ich Adobe Acrobat, um PDFs zu verkleinern?",
+      "a": "Nein, für einzelne Dateien reicht Vorschau. Acrobat ist sinnvoll, wenn du regelmäßig viele PDFs in einem Durchgang verkleinerst oder Bilder und Schriften einzeln einstellen willst. Acrobat Pro kostet 23,79 € pro Monat im Jahres-Abo mit monatlicher Abrechnung."
+    }
+  ],
+  "apps": [
+    "pdf-koja"
+  ],
+  "sources": [
+    {
+      "label": "Apple Vorschau-Handbuch: Größe einer PDF-Datei reduzieren",
+      "url": "https://support.apple.com/de-de/guide/preview/prvw1509/mac"
+    },
+    {
+      "label": "Apple ColorSync-Dienstprogramm: Quartz-Filter hinzufügen oder ändern",
+      "url": "https://support.apple.com/de-de/guide/colorsync-utility/csync006/mac"
+    },
+    {
+      "label": "LibreOffice-Hilfe: PDF-Export, Register Allgemein",
+      "url": "https://help.libreoffice.org/latest/de/text/shared/01/ref_pdf_export_general.html"
+    },
+    {
+      "label": "Ghostscript-Dokumentation: PDF-Ausgabe und Voreinstellungen (Englisch)",
+      "url": "https://ghostscript.readthedocs.io/en/latest/VectorDevices.html"
+    },
+    {
+      "label": "Adobe Hilfe: PDF-Dateigröße reduzieren",
+      "url": "https://helpx.adobe.com/de/acrobat/desktop/create-documents/optimize-pdfs/reduce-file-size.html"
+    },
+    {
+      "label": "Adobe: Acrobat-Tarife und Preise",
+      "url": "https://www.adobe.com/de/acrobat/plans.html"
+    },
+    {
+      "label": "Gmail-Hilfe: Größenbeschränkung für Anhänge",
+      "url": "https://support.google.com/mail/answer/6584?hl=de"
+    },
+    {
+      "label": "Apple Support: Mail Drop-Grenzwerte",
+      "url": "https://support.apple.com/de-de/108329"
+    }
+  ]
+}
