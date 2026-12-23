@@ -20,6 +20,8 @@ export async function GET() {
   const once = (cur: "EUR" | "USD") => planText("lifetime", "en", cur, today).label;
   const sale = isSaleOn(prices) ? ` (${saleLabel(prices, "en")} price; regular price ${planText("lifetime", "en", "EUR", prices).label})` : "";
   const url = (path: string) => `${SITE_URL}${path}`;
+  // The copy links within the site ("[guide](/en/support/…)"); outside of it those need the domain.
+  const absolute = (text: string) => text.replaceAll("](/", `](${SITE_URL}/`);
   const webApps = apps.filter((a) => WEB_APPS.includes(a.slug));
 
   const lines = [
@@ -38,7 +40,7 @@ export async function GET() {
     "",
     "## Apps",
     "",
-    ...apps.map((a) => `- [${a.name}](${url(`/software/${a.slug}`)}): ${a.kind}, an alternative to ${a.familiar.product}. ${a.benefit}${a.status ? ` ${a.status}` : ""}`),
+    ...apps.map((a) => `- [${a.name}](${url(`/software/${a.slug}`)}): ${a.kind}, an alternative to ${a.familiar.product}. ${a.benefit}${a.status ? ` ${absolute(a.status)}` : ""}`),
     "",
     "## Prices and test",
     "",
@@ -50,6 +52,7 @@ export async function GET() {
     "",
     `- [FAQ](${url("/fragen")}): price, license, installation and every app (English: ${url("/en/faq")})`,
     `- [Support](${url("/support")}): activating the license, lost license key, 14-day withdrawal, installing on Windows (English: ${url("/en/support")})`,
+    `- [Set up Koja Mail](${url("/support/koja-mail")}): steps for Gmail (app password), Outlook.com and Microsoft 365, GMX, WEB.DE, iCloud, T-Online, Yahoo, AOL and own domains (English: ${url("/en/support/koja-mail")})`,
     `- [Guides](${url("/ratgeber")}): German articles on alternatives to Adobe and Microsoft software and how-tos`,
     "",
     "## Guides (German)",

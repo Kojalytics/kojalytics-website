@@ -24,7 +24,6 @@ const de = {
   again: 'Hier ist noch einmal dein Link. Öffne diese E-Mail an deinem Computer und lade den Kojalytics Launcher.',
   mac: 'Für Mac laden',
   windows: 'Für Windows laden',
-  wizard: null as string | null,
   warning: 'Windows warnt beim Installieren?',
   warningLink: 'So geht es weiter',
   newTitle: 'Noch nicht gekauft?',
@@ -49,10 +48,6 @@ const en: typeof de = {
   again: "Here's your link once more. Open this email on your computer and download the Kojalytics Launcher.",
   mac: 'Download for Mac',
   windows: 'Download for Windows',
-  // The Windows setup wizard is built in German only (the launcher's packaging/windows); the launcher itself follows
-  // the system language. Remove this line once the wizard comes in English.
-  wizard:
-    'The Windows setup wizard is in German for now: click Weiter, Weiter, Installieren and Fertig stellen. The launcher and the apps then follow your system language, so they are in English on an English PC.',
   warning: 'Windows shows a warning when you install?',
   warningLink: "Here's what to do",
   newTitle: "Haven't bought yet?",
@@ -130,8 +125,7 @@ a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important
 <td class="stack stack-gap" width="50%" valign="top" style="padding-right:6px;">${button(SITE + DOWNLOAD_PATH, t.mac)}</td>
 <td class="stack" width="50%" valign="top" style="padding-left:6px;">${button(SITE + DOWNLOAD_PATH_WINDOWS, t.windows)}</td>
 </tr></table>
-${t.wizard ? `<p style="margin:14px 0 0 0;font-size:14px;line-height:1.6;color:${MUTED};">${t.wizard}</p>` : ''}
-<p style="margin:${t.wizard ? 8 : 14}px 0 0 0;font-size:14px;line-height:1.6;color:${MUTED};">${t.warning} ${link(guide, t.warningLink)}.</p>
+<p style="margin:14px 0 0 0;font-size:14px;line-height:1.6;color:${MUTED};">${t.warning} ${link(guide, t.warningLink)}.</p>
 </td></tr>
 
 <tr><td class="px" style="padding:28px 32px 0 32px;">
@@ -167,7 +161,6 @@ ${block(t.newTitle, t.newText(once))}
     '',
     'Windows:',
     `${SITE}${DOWNLOAD_PATH_WINDOWS}`,
-    ...(t.wizard ? ['', t.wizard] : []),
     '',
     `${t.warning} ${t.warningLink}: ${guide}`,
     '',
