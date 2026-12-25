@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import AppIcon from "@/components/ui/app-icon";
 import SectionBar from "@/components/instrument/SectionBar";
 import { appsFor } from "@/lib/apps";
-import { hasWebApp } from "@/lib/web-apps";
+import { hasWebApp, WEB_APPS_ORIGIN } from "@/lib/web-apps";
 import { href, type Lang } from "@/lib/i18n";
 import { currencyFor } from "@/lib/currency";
 import { getPrices } from "@/lib/price-store";
@@ -52,6 +52,8 @@ export default async function WebView({ lang }: { lang: Lang }) {
   const apps = appsFor(lang, cur, prices);
   return (
     <CurrencyProvider currency={cur}>
+      {/* The apps' files come from here: connected ahead, an app starts loading right on the tap. */}
+      <link rel="preconnect" href={WEB_APPS_ORIGIN} crossOrigin="anonymous" />
       <Navigation />
       <main className="pt-12">
         <section className="rail">
