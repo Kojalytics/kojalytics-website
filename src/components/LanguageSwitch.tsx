@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { href, switchPath, type Lang } from "@/lib/i18n";
+import { useSitePath } from "@/lib/use-lang";
 
 const NAMES: Record<Lang, { short: string; title: string }> = {
   de: { short: "DE", title: "Diese Seite auf Deutsch" },
@@ -15,7 +15,7 @@ const NAMES: Record<Lang, { short: string; title: string }> = {
  */
 export default function LanguageSwitch({ lang, label }: { lang: Lang; label: string }) {
   // The prerendered homepage reports "/index" ("/en/index" in English): that is / (/en), not a page of its own.
-  const pathname = (usePathname() ?? "/").replace(/^(\/en)?\/index$/, (_, en: string | undefined) => en || "/");
+  const pathname = useSitePath();
   return (
     <nav aria-label={label} className="flex items-center gap-3">
       <span className="hud">{label}</span>

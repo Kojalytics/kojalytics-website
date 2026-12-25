@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import { TRIAL_DAYS, planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
+import { legalCurrency } from "@/lib/page-market";
 import { alternates, href, ogLocale } from "@/lib/i18n";
 import { DEFAULT_OG_IMAGE, OG_BASE } from "@/lib/site";
 
@@ -35,7 +36,7 @@ export default async function TermsPage() {
             <h1 className="display rise-in text-[clamp(2rem,4vw,3.2rem)]">
               Terms and conditions for the <span className="text-highlight">Koja apps</span>
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Last updated: 23 December 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Last updated: 25 December 2026</p>
             <p className="rise-in mt-8 max-w-3xl border border-border border-t-2 border-t-foreground p-4 text-sm leading-relaxed text-muted [--i:2]">
               This English version is a courtesy translation. Only the{" "}
               <Link href="/agb" className="text-foreground underline underline-offset-4">
@@ -132,14 +133,15 @@ export default async function TermsPage() {
             <Section title="4. Prices and payment">
               <P>
                 All prices are final prices. Prices in euros include statutory VAT. On the English-language website we show prices in
-                US dollars; the amount shown on the website and in Stripe Checkout in US dollars then applies, without German VAT. You pay via Stripe by credit or debit card or with another
+                US dollars, and to visitors from Switzerland in Swiss francs in either language; the amount shown on the website and in Stripe
+                Checkout in that currency then applies, without German VAT. You pay via Stripe by credit or debit card or with another
                 payment method shown in Stripe Checkout. You pay once, at purchase.
               </P>
             </Section>
 
             <Section title="5. One-time license (dauerhafte Lizenz), no subscription">
               <P>
-                The one-time license costs {planText("lifetime", "en", "EUR", prices).label} (in other currencies, the amount shown), paid once. It has no expiry date and does
+                The one-time license costs {planText("lifetime", "en", legalCurrency(), prices).label} (in other currencies, the amount shown), paid once. It has no expiry date and does
                 not renew; no further payments are due.
               </P>
             </Section>

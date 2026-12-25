@@ -5,6 +5,7 @@ import { OG_BASE } from "@/lib/site";
 import { alternates } from "@/lib/i18n";
 import { localizePrices } from "@/lib/currency";
 import { getPrices } from "@/lib/price-store";
+import { pageCurrency } from "@/lib/page-market";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -18,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const slug = (await params).slug;
   const app = appsFor("en").find((a) => a.slug === slug);
   if (!app) return {};
-  // The English pages sell in US dollars (src/lib/currency.ts).
-  const description = localizePrices(app.metaDescription, "en", "USD", await getPrices());
+  // The English pages sell in US dollars, in Switzerland in Swiss francs (src/lib/market.ts).
+  const description = localizePrices(app.metaDescription, "en", pageCurrency("en"), await getPrices());
   return {
     title: app.metaTitle,
     description,

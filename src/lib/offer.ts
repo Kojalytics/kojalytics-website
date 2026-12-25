@@ -43,6 +43,10 @@ export const isSaleCode = (code: string | null | undefined, prices: PriceSetting
   (code.trim().toUpperCase() === prices.saleCode.toUpperCase() ||
     (prices.saleCode.toUpperCase() === CYBER_WEEK.code && isCyberWeekCode(code.trim().toUpperCase())));
 
+/** A code of a public campaign that is not the running sale's: refused, it would undercut the price (in Switzerland CYBER38 too). */
+export const isRefusedCode = (code: string, prices: PriceSettings) =>
+  isOldOfferCode(code) || (OLD_OFFER_CODES.includes(code.trim().toUpperCase()) && !isSaleCode(code, prices));
+
 /** Whether the sale is on at `now` (ms since 1970). */
 export const isOfferRunning = (prices: PriceSettings, now: number = Date.now()) => isSaleOn(prices, now);
 
