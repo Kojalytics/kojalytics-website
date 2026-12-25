@@ -1,0 +1,245 @@
+{
+  "slug": "audition-alternative-ohne-abo",
+  "navTitle": "Adobe-Audition-Alternative ohne Abo",
+  "h1": "Adobe-Audition-Alternative ohne Abo: 6 Programme im Vergleich",
+  "metaTitle": "Adobe-Audition-Alternative ohne Abo: 6 Programme",
+  "metaDescription": "Adobe-Audition-Alternative ohne Abo gesucht? Audacity, GarageBand, DaVinci Resolve, REAPER, Logic Pro und Koja Audio im Vergleich, mit Preisen und Grenzen.",
+  "primaryKeyword": "adobe audition alternative ohne abo",
+  "updated": "2026-12-25",
+  "readingMinutes": 8,
+  "intro": [
+    "Eine Adobe-Audition-Alternative ohne Abo bekommst du kostenlos oder als Einmalkauf: Audacity, GarageBand und DaVinci Resolve kosten nichts, REAPER gibt es ab 60 US-$ plus Steuern, Logic Pro für 229,99 € und Koja Audio mit allen 14 Koja-Apps für 49 € einmalig. Audition selbst bietet Adobe auf seiner Produktseite nur im Abo an, als Einzel-App für 26,99 € im Monat.",
+    "Für einen Podcast oder eine Sprachaufnahme reicht oft schon Audacity. Hier liest du, welches Programm zu welcher Aufgabe passt, was es kostet und wie du deine Audition-Projekte rettest, bevor du kündigst. Alle Preise haben wir am 25. Dezember 2026 auf den Seiten der Anbieter geprüft."
+  ],
+  "sections": [
+    {
+      "id": "kurze-antwort",
+      "h2": "Adobe-Audition-Alternative ohne Abo: die kurze Antwort",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Audition vereint laut Adobe einen Wellenform-Editor für einzelne Dateien, einen Multitrack-Editor zum Mischen und eine Spektralfrequenz-Anzeige zum Reparieren. Überleg dir zuerst, welchen dieser Teile du wirklich brauchst."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Sprache schneiden und Rauschen mindern:** Audacity ist kostenlos und läuft auf Mac, Windows und Linux.",
+            "**Musik am Mac aufnehmen:** GarageBand kostet nichts. Wer mehr braucht, findet in Logic Pro einen Einmalkauf.",
+            "**Ton zum Video:** DaVinci Resolve enthält mit Fairlight ein eigenes Audiomodul, auch in der kostenlosen Version.",
+            "**Viele Spuren und viele Plugins:** REAPER testest du 60 Tage in vollem Umfang und kaufst danach eine Lizenz.",
+            "**Vorhandene Aufnahmen schneiden und mischen, auf Mac und Windows:** Koja Audio bietet ein Edit- und ein Mix-Fenster und gehört zu einem Paket aus 14 Apps."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vergleich",
+      "h2": "Preise und Plattformen im Vergleich",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Die Tabelle zeigt alle sechs Programme, mit Audition als Bezugspunkt."
+        },
+        {
+          "type": "table",
+          "head": ["Programm", "Preis", "Plattformen", "Stark bei", "Haken"],
+          "rows": [
+            ["Adobe Audition", "26,99 € im Monat (Jahres-Abo, monatliche Abrechnung)", "macOS, Windows", "Reparatur, Mehrspur, Zusammenspiel mit Premiere", "nur im Abo"],
+            ["Audacity", "kostenlos, Open Source", "macOS (ab 13), Windows, Linux", "Sprache, Podcast, schnelle Schnitte", "kein MIDI-Editor, keine virtuellen Instrumente"],
+            ["GarageBand", "kostenlos", "nur macOS (ab 15.6)", "Musik, Songideen, Instrumente", "kein Windows"],
+            ["DaVinci Resolve (Fairlight)", "kostenlos, Studio 305 € einmalig", "macOS, Windows, Linux", "Ton zum Video", "großes Schnittprogramm, für reine Audiodateien viel Ballast"],
+            ["REAPER", "60 US-$ (vergünstigte Lizenz) oder 225 US-$ (kommerziell), zzgl. Steuern", "macOS, Windows, Linux", "Mehrspur, Plugins, eigene Anpassungen", "Preis in US-Dollar, umfangreiche Oberfläche"],
+            ["Logic Pro", "229,99 € einmalig", "nur macOS (ab 26.1)", "Musikproduktion", "kein Windows"],
+            ["Koja Audio", "49 € einmalig für alle 14 Koja-Apps", "macOS, Windows", "Schneiden und Mischen mit Edit- und Mix-Fenster", "Oberfläche auf Englisch, kein MP3-Export"]
+          ],
+          "caption": "Preise laut Hersteller inkl. MwSt., bei REAPER in US-Dollar ohne Steuern. Reguläre Preise ohne Aktionsrabatte, Stand: 25. Dezember 2026."
+        }
+      ]
+    },
+    {
+      "id": "audition-kosten",
+      "h2": "Was Audition im Abo kostet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Adobe verlangt für Audition als Einzel-App 26,99 € im Monat inkl. MwSt., im Jahres-Abo mit monatlicher Abrechnung. Das sind 323,88 € im Jahr und 971,64 € in drei Jahren, solange der Preis gleich bleibt. In Creative Cloud Pro mit mehr als 20 Programmen ist Audition ebenfalls enthalten, regulär für 77,99 € im Monat."
+        },
+        {
+          "type": "p",
+          "text": "Ein solches Jahres-Abo kannst du nur innerhalb der ersten 14 Tage kostenlos kündigen. Was danach gilt, erklärt der Ratgeber [Creative-Cloud-Kündigungsgebühr](/ratgeber/creative-cloud-kuendigungsgebuehr)."
+        },
+        {
+          "type": "p",
+          "text": "Bleib bei Audition, wenn du täglich mit Premiere arbeitest und Ton zwischen beiden Programmen austauschst oder wenn du Aufnahmen regelmäßig in der Spektralansicht reparierst. Dann bezahlst du für Funktionen, die du nutzt."
+        }
+      ]
+    },
+    {
+      "id": "kostenlos",
+      "h2": "Kostenlos: Audacity, GarageBand und DaVinci Resolve",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "Audacity: für Sprache und Podcasts"
+        },
+        {
+          "type": "p",
+          "text": "Audacity ist frei, quelloffen und laut Hersteller dauerhaft kostenlos. Du nimmst mit dem Mikrofon auf, schneidest, minderst Rauschen und passt Frequenzen mit einem Equalizer an. Eine Spektrogramm-Ansicht zeigt dir die Frequenzen einer Aufnahme. Importieren und exportieren kannst du unter anderem MP3, M4A, AIFF, FLAC und WAV."
+        },
+        {
+          "type": "p",
+          "text": "Audacity 4 unterstützt VST3- und Nyquist-Plugins auf allen Systemen, dazu Audio Units am Mac. Am Mac brauchst du macOS 13 (Ventura) oder neuer. Was fehlt, sagt das Team offen: MIDI-Bearbeitung und virtuelle Instrumente gibt es nicht."
+        },
+        {
+          "type": "h3",
+          "text": "GarageBand: für Musik am Mac"
+        },
+        {
+          "type": "p",
+          "text": "GarageBand bekommst du kostenlos im Mac App Store, auf Deutsch und ab macOS 15.6. Du legst bis zu 255 Spuren an, nimmst mehrere Takes auf und korrigierst das Timing mit Flex Time. Dazu kommen virtuelle Schlagzeuger, Verstärker und Instrumente. Für Songs ist das ein guter Einstieg, für die gezielte Reparatur einer verrauschten Aufnahme ist die App nicht in erster Linie gedacht."
+        },
+        {
+          "type": "h3",
+          "text": "DaVinci Resolve: für Ton zum Video"
+        },
+        {
+          "type": "p",
+          "text": "In DaVinci Resolve steckt Fairlight, ein Modul für die Tonbearbeitung direkt neben dem Videoschnitt. Blackmagic Design nennt einen Mixer mit 6-Band-Equalizer pro Spur, Mehrspur-Aufnahmen, Lautheitsmessung und Plugins gegen Rauschen, Brummen und Zischlaute. Auch automatisches Ducking ist dabei: Die Musik wird leiser, sobald jemand spricht. Die Studio-Version für 305 € einmalig bringt weitere Audio-Plugins und 3D-Audioformate mit. Mehr zum Schnitt selbst steht im Ratgeber [Premiere-Pro-Alternative ohne Abo](/ratgeber/premiere-pro-alternative-ohne-abo)."
+        }
+      ]
+    },
+    {
+      "id": "einmalkauf",
+      "h2": "Einmal kaufen: REAPER und Logic Pro",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "REAPER: viel Umfang für wenig Geld"
+        },
+        {
+          "type": "p",
+          "text": "REAPER ist ein vollständiges Programm für Aufnahme, Schnitt, Mix und Mastering auf mehreren Spuren. Es unterstützt Plugins in den Formaten VST, VST3, LV2, AU und CLAP und lässt sich mit Skripten und eigenen Oberflächen stark anpassen. Es gibt nur eine Version, der Preis hängt von der Nutzung ab."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**60 US-$** zahlst du bei rein privater Nutzung, als gemeinnützige oder Bildungseinrichtung oder bei gewerblicher Nutzung mit höchstens 20.000 US-$ Umsatz im Jahr.",
+            "**225 US-$** kostet die kommerzielle Lizenz für alle anderen.",
+            "**Updates** sind bis einschließlich Version 8.99 enthalten, aktuell ist Version 7.86.",
+            "**Testen** kannst du 60 Tage kostenlos mit allen Funktionen. Danach ist der Kauf laut Hersteller endgültig, probiere REAPER also vorher aus."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Logic Pro: für Musikproduktion am Mac"
+        },
+        {
+          "type": "p",
+          "text": "Logic Pro kostet im Mac App Store 229,99 € einmalig und setzt macOS 26.1 oder neuer voraus. Apple bietet das Programm auch im Abo an, der Einmalkauf bleibt aber möglich. Enthalten sind unter anderem Software-Instrumente, eine Mastering-Assistenz und die Stem-Aufteilung, die eine fertige Aufnahme in Bereiche wie Gesang, Bass und Schlagzeug trennt. Für reine Sprachaufnahmen ist das mehr, als die meisten brauchen."
+        }
+      ]
+    },
+    {
+      "id": "koja-audio",
+      "h2": "Koja Audio: schneiden und mischen auf Mac und Windows",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Koja Audio](/software/sound-koja) ist eine Mehrspur-App mit Edit- und Mix-Fenster. Der Aufbau erinnert eher an Pro Tools als an Audition: Im Edit-Fenster schneidest du alle Spuren auf einer Zeitleiste, im Mix-Fenster regelst du Pegel, Panorama und Effekte. Die App arbeitet offline und ohne Konto."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Schnitt:** Trennen an Auswahl, Raster oder Transienten, Strip Silence, Clip-Gain und Fades direkt an den Clip-Ecken.",
+            "**Mix:** zehn Inserts und zehn Sends pro Spur, Busse und Automation, die du live mit den Fadern schreibst.",
+            "**Eingebaute Plugins:** unter anderem 7-Band-EQ, Kompressor, Gate, De-Esser, Maximizer und Hall. In der Desktop-App nutzt du dazu eigene Plugins als CLAP, VST3 oder Audio Units.",
+            "**Export:** WAV, AIFF oder FLAC in 16 Bit, 24 Bit oder 32 Bit Float, mit Anzeige von True Peak und Lautheit in LUFS."
+          ]
+        },
+        {
+          "type": "app",
+          "app": "sound-koja",
+          "text": "Vorhandene Aufnahmen, Songs oder Podcasts auf mehreren Spuren schneiden und mischen, am Mac oder PC und ohne Abo. Dafür ist Koja Audio gemacht."
+        },
+        {
+          "type": "p",
+          "text": "**Ehrlich gesagt:** Koja Audio ersetzt nicht jede Funktion von Audition. Die Oberfläche ist auf Englisch. MP3 und AAC liest die App nur ein, exportieren kannst du beides nicht. Austauschdateien im Format OMF oder AAF öffnet sie nicht. Aufgenommen wird über das Standard-Audiogerät deines Macs, ein Audio-Interface wählst du in der App nicht aus. Musst du vor allem Rauschen entfernen, fang mit Audacity an."
+        },
+        {
+          "type": "p",
+          "text": "Du testest Koja Audio kostenlos [im Browser](/web/sound-koja), ohne Installation und ohne Konto. Passt es, zahlst du 49 € einmalig (inkl. MwSt.) für eine dauerhafte Lizenz, ohne Abo und mit 14 Tagen Widerrufsrecht. Sie gilt für alle 14 Koja-Apps auf bis zu 3 Geräten (Mac oder Windows-PC), Updates sind kostenlos. Details stehen in der [Preisübersicht](/preise)."
+        }
+      ]
+    },
+    {
+      "id": "umstieg",
+      "h2": "So nimmst du deine Audition-Projekte mit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Audition speichert Mehrspur-Projekte im eigenen Format SESX. Eine solche Datei enthält laut Adobe selbst keinen Ton, sondern nur Verweise auf die Audiodateien, dazu Hüllkurven und Effekte. Exportiere deshalb alles Wichtige als Audiodatei, solange dein Abo läuft:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Öffne die Sitzung im Multitrack-Editor von Audition.",
+            "Wähle „Datei“ > „Exportieren“ > „Multitrack-Abmischung“ > „Gesamte Session“.",
+            "Gib Name und Speicherort an und nimm WAV als Format, damit nichts komprimiert wird.",
+            "Klicke bei den Abmischungsoptionen auf „Ändern“ und lass die Spuren als separate Dateien abmischen.",
+            "Exportiere zusätzlich die fertige Mischung als eine Datei. So hast du eine Referenz zum Vergleichen.",
+            "Importiere die einzelnen Spuren im neuen Programm, richte sie am selben Startpunkt aus und hör das Ergebnis gegen die Referenz ab."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Audition kann Sitzungen auch als OMF oder im XML-Format von Final Cut Pro weitergeben. Beim XML-Export gehen laut Adobe aber unter anderem Effekte, Track-EQ, Sends und Busse verloren. Einzelne WAV-Spuren sind der einfachere Weg, weil sie nicht an ein bestimmtes Projektformat gebunden sind."
+        },
+        {
+          "type": "tip",
+          "text": "Bewahre neben den abgemischten Spuren auch die unbearbeiteten Originalaufnahmen auf. In Audition geht das über „Datei“ > „Exportieren“ > „Sitzung“ mit der Option „Kopien der zugehörigen Dateien speichern“. Dann kannst du später neu schneiden, auch ohne Audition."
+        },
+        {
+          "type": "p",
+          "text": "**Fazit:** Für Sprache und Podcasts probierst du zuerst Audacity, für Musik am Mac GarageBand, für Ton zum Video DaVinci Resolve. Alle drei kosten nichts. Willst du mehr Umfang ohne Abo, sind REAPER und Logic Pro die Wahl für Musik und große Mehrspur-Projekte. Koja Audio lohnt sich vor allem, wenn du neben dem Ton auch andere Apps aus dem Paket brauchst, etwa für Fotos, Videos oder Dokumente. Einen Überblick gibt der Ratgeber [Alternative zu Adobe](/ratgeber/adobe-alternative)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es Adobe Audition ohne Abo?",
+      "a": "Auf der deutschen Produktseite bietet Adobe Audition nur im Abo an: als Einzel-App für 26,99 € im Monat im Jahres-Abo mit monatlicher Abrechnung oder in Creative Cloud Pro. Einen Einmalkauf nennt Adobe dort nicht (Stand: 25. Dezember 2026)."
+    },
+    {
+      "q": "Welche kostenlose Alternative zu Adobe Audition gibt es?",
+      "a": "Für Sprache und Podcasts eignet sich Audacity, kostenlos für Mac, Windows und Linux. Am Mac bekommst du außerdem GarageBand für Musik. Bearbeitest du Ton für Videos, enthält die kostenlose Version von DaVinci Resolve das Audiomodul Fairlight."
+    },
+    {
+      "q": "Kann ich SESX-Dateien aus Audition in einem anderen Programm öffnen?",
+      "a": "Verlass dich nicht darauf. SESX ist das eigene Sitzungsformat von Audition und enthält selbst keinen Ton. Exportiere deine Spuren in Audition als einzelne WAV-Dateien und importiere sie im neuen Programm. Effekte und Automation stellst du dort neu ein."
+    },
+    {
+      "q": "Womit entferne ich Rauschen ohne Audition?",
+      "a": "Audacity bringt Werkzeuge zur Rauschminderung kostenlos mit. Auch Fairlight in DaVinci Resolve hat ein Plugin dafür: Du markierst eine Stelle, an der nur Rauschen zu hören ist, und das Plugin lernt daraus. Am besten klingt es, wenn schon die Aufnahme leise und sauber ist."
+    },
+    {
+      "q": "Was kostet REAPER für private Nutzung?",
+      "a": "Die vergünstigte Lizenz kostet 60 US-$ zuzüglich Steuern und gilt für private Nutzung sowie für Gewerbe mit höchstens 20.000 US-$ Umsatz im Jahr. Vorher testest du REAPER 60 Tage kostenlos in vollem Umfang."
+    },
+    {
+      "q": "Kann ich mit Koja Audio einen Podcast als MP3 exportieren?",
+      "a": "Nein. Koja Audio exportiert WAV, AIFF und FLAC, MP3-Dateien liest es nur ein. Brauchst du am Ende eine MP3, exportiere eine WAV-Datei und wandle sie zum Beispiel mit dem kostenlosen Audacity um."
+    }
+  ],
+  "apps": ["sound-koja"],
+  "sources": [
+    { "label": "Adobe: Audition, Funktionen und Preise", "url": "https://www.adobe.com/de/products/audition.html" },
+    { "label": "Adobe-Hilfe: Speichern und Exportieren von Audiodateien in Audition", "url": "https://helpx.adobe.com/de/audition/desktop/saving-and-exporting/saving-exporting-files1.html" },
+    { "label": "Audacity: Häufige Fragen (englisch)", "url": "https://www.audacityteam.org/FAQ/" },
+    { "label": "Mac App Store: GarageBand", "url": "https://apps.apple.com/de/app/garageband/id682658836?mt=12" },
+    { "label": "Mac App Store: Logic Pro", "url": "https://apps.apple.com/de/app/logic-pro/id634148309?mt=12" },
+    { "label": "Blackmagic Design: DaVinci Resolve – Fairlight", "url": "https://www.blackmagicdesign.com/de/products/davinciresolve/fairlight" },
+    { "label": "REAPER: Funktionen (englisch)", "url": "https://www.reaper.fm/index.php" },
+    { "label": "REAPER: Lizenzen und Preise (englisch)", "url": "https://www.reaper.fm/purchase.php" }
+  ]
+}
