@@ -18,4 +18,7 @@ export const WEB_APPS = [
   "cad-koja",
 ];
 
+/** Where the apps' WebAssembly files are served from. */
+export const WEB_APPS_ORIGIN = "https://apps.kojalytics.com";
+
 export const hasWebApp = (slug: string) => WEB_APPS.includes(slug);

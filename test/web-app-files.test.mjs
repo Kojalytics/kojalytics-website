@@ -18,5 +18,8 @@ for (const slug of pages) {
     assert.ok(page.includes(`<link rel="modulepreload" href="${js}" crossorigin="anonymous" integrity="sha384-`));
     assert.ok(page.includes(`<link rel="preload" href="${wasm}" crossorigin="anonymous" integrity="sha384-`));
     assert.doesNotMatch(page, /sslip\.io/);
+    // Links stay on the site the page is opened on, so a preview deployment never leads to the live site.
+    assert.doesNotMatch(page, /https:\/\/www\.kojalytics\.com/);
+    assert.ok(page.includes('class="kj-back" href="/web"'));
   });
 }
