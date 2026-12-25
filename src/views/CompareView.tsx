@@ -10,7 +10,8 @@ import RunNumbers from "@/components/software/RunNumbers";
 import { ARTICLES } from "@/lib/ratgeber";
 import { planText, textPrices } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
-import { currencyFor, localizeAll } from "@/lib/currency";
+import { localizeAll } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
 import { href, type Lang } from "@/lib/i18n";
 import compareDe from "@/content/software-compare.json";
 import compareEn from "@/content/software-compare.en.json";
@@ -96,7 +97,7 @@ const pad = "px-5 md:px-10";
 
 export default async function CompareView({ lang }: { lang: Lang }) {
   const t = T[lang];
-  const cur = currencyFor(lang);
+  const cur = pageCurrency(lang);
   const prices = await getPrices();
   // In running text the price a buyer pays today: the sale price while a sale is on (textPrices).
   const once = planText("lifetime", lang, cur, textPrices(prices)).label;

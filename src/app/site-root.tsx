@@ -7,6 +7,8 @@ import type { Lang } from "@/lib/i18n";
 import { offerEndsMs } from "@/lib/offer";
 import { getPrices } from "@/lib/price-store";
 import { PricesProvider } from "@/lib/use-prices";
+import { CurrencyProvider } from "@/lib/use-currency";
+import { pageCurrency, pageMarket } from "@/lib/page-market";
 
 /*
  * The <html> of every page, shared by the two root layouts: src/app/(de)/layout.tsx (German pages) and
@@ -48,6 +50,16 @@ export const siteViewport: Viewport = {
 export default async function SiteRoot({ lang, children }: { lang: Lang; children: React.ReactNode }) {
   // The prices from /admin/preise (src/lib/price-store.ts), for every price on every page.
   const prices = await getPrices();
+  // The copies for Canada (src/app/ca): Canadian dollars for every price below, whatever the language.
+  const canada = pageMarket() === "CA";
+  const content = (
+    <>
+      {children}
+      {/* After the page in the HTML (it is position: fixed, so the order changes nothing on screen): crawlers read
+          the page's own heading and text first, not the cookie dialog's. */}
+      <Consent />
+    </>
+  );
   return (
     // suppressHydrationWarning: the inline script below adds "js", data-kj-consent and data-offer-over to <html> before hydration.
     <html lang={lang} className={`${heading.variable} ${body.variable} ${mono.variable}`} suppressHydrationWarning>
@@ -75,10 +87,7 @@ export default async function SiteRoot({ lang, children }: { lang: Lang; childre
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(ORGANIZATION_JSON_LD)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(WEBSITE_JSON_LD)} />
         <PricesProvider prices={prices}>
-          {children}
-          {/* After the page in the HTML (it is position: fixed, so the order changes nothing on screen): crawlers read
-              the page's own heading and text first, not the cookie dialog's. */}
-          <Consent />
+          {canada ? <CurrencyProvider currency={pageCurrency(lang)}>{content}</CurrencyProvider> : content}
         </PricesProvider>
       </body>
     </html>

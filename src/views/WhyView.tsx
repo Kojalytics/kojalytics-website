@@ -23,7 +23,7 @@ import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import BuyButton from "@/components/software/BuyButton";
 import { planText } from "@/lib/pricing";
-import { currencyFor } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
 import { getPrices } from "@/lib/price-store";
 import { href, type Lang } from "@/lib/i18n";
 import "@/components/why/why.css";
@@ -179,7 +179,7 @@ const FILES = [
 
 export default async function WhyView({ lang }: { lang: Lang }) {
   const t = lang === "de" ? de : en;
-  const cur = currencyFor(lang);
+  const cur = pageCurrency(lang);
   const once = planText("lifetime", lang, cur, await getPrices()).label;
 
   return (

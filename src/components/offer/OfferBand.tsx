@@ -6,7 +6,7 @@ import { BandOfferPrice, BandRegularPrice } from "@/components/offer/BandPrice";
 import { isOfferRunning, offerText, percentText } from "@/lib/offer";
 import { getPrices } from "@/lib/price-store";
 import SaleCoupon from "@/components/offer/SaleCoupon";
-import { currencyFor } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
 import { href, type Lang } from "@/lib/i18n";
 
 const T = {
@@ -65,7 +65,7 @@ const T = {
 export default async function OfferBand({ lang = "de" }: { lang?: Lang }) {
   const t = T[lang];
   const prices = await getPrices();
-  const offer = offerText(lang, currencyFor(lang), prices);
+  const offer = offerText(lang, pageCurrency(lang), prices);
   const running = isOfferRunning(prices);
   const over = running ? "offer-over" : "";
 

@@ -20,7 +20,8 @@ export const planCents = (plan: Plan, cur: Currency, prices: PriceSettings) => (
 
 /**
  * The currency of a page: the German pages (Germany, Austria, Switzerland) sell in euros, the English pages (everyone
- * else) in US dollars. The other currencies stay defined for orders placed in them before November 2026.
+ * else) in US dollars. Visitors from Canada pay in Canadian dollars instead, in either language (currencyIn in
+ * src/lib/market.ts). The other currencies stay defined for orders placed in them before November 2026.
  */
 export const currencyFor = (lang: Lang): Currency => (lang === "en" ? "USD" : "EUR");
 
@@ -62,7 +63,9 @@ export function localizePrices(text: string, lang: Lang, cur: Currency, prices: 
           [/[€$]19\.99(?!\d)/g, MONTHLY[cur]],
           [/[€$]49(?!\d|[.,]\d)/g, lifetime],
         ];
-  return swap.reduce((t, [re, cents]) => t.replace(re, money(cents, cur, lang)), text);
+  const own = swap.reduce((t, [re, cents]) => t.replace(re, () => money(cents, cur, lang)), text);
+  // Next to Canadian dollars a plain "$" would be read as one: other manufacturers' US prices say so ("US$69.99").
+  return cur === "CAD" ? own.replace(/(?<![A-Z])\$(?=\d)/g, "US$") : own;
 }
 
 /** localizePrices for every string in a JSON-like value (the app copy). */

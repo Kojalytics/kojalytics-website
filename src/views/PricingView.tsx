@@ -21,8 +21,9 @@ import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
 import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
-import { currencyFor, money } from "@/lib/currency";
-import { YEAR_PRICES } from "@/lib/subscription-prices";
+import { money } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
+import { YEAR_PRICES, listCurrency } from "@/lib/subscription-prices";
 import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
 import "@/components/pricing/pricing.css";
@@ -212,12 +213,12 @@ const pad = "px-5 md:px-10";
  */
 export default async function PricingView({ lang }: { lang: Lang }) {
   const t = T[lang];
-  const cur = currencyFor(lang);
+  const cur = pageCurrency(lang);
   const prices = await getPrices();
   const reviews = configured() ? await publishedSummary().catch(() => null) : null;
   const apps = appsFor(lang, cur, prices);
   // Competitors' list prices: euros on German pages, dollars on English ones (src/lib/subscription-prices.ts).
-  const list = YEAR_PRICES[cur === "USD" ? "USD" : "EUR"];
+  const list = YEAR_PRICES[listCurrency(cur)];
   const both = list.adobe + list.ms;
   const lifetime = planText("lifetime", lang, cur, prices).cents;
   const faq = (() => {

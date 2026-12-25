@@ -1,12 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { usePathname } from "next/navigation";
 import { ArrowRight, Monitor } from "lucide-react";
 import { BASE } from "@/lib/app-base";
 import { hasWebApp } from "@/lib/web-apps";
 import { href } from "@/lib/i18n";
-import { useLang } from "@/lib/use-lang";
+import { useLang, useSitePath } from "@/lib/use-lang";
 import { AppName } from "@/components/ui/app-name";
 
 const de = {
@@ -48,7 +47,7 @@ function Dots() {
 export default function AppLauncher() {
   const lang = useLang();
   const t = lang === "de" ? de : en;
-  const pathname = usePathname();
+  const pathname = useSitePath();
   const [openFor, setOpenFor] = useState<string | null>(null);
   const open = openFor === pathname;
   const root = useRef<HTMLDivElement>(null);

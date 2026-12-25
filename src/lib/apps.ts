@@ -191,8 +191,9 @@ export function appsFor(lang: Lang, cur: Currency = "EUR", prices?: PriceSetting
   const lifetime = prices ? regularIn(prices, cur) : BASE_LIFETIME[cur];
   if (!prices || (cur === "EUR" && lifetime === BASE_LIFETIME.EUR)) return apps;
   const key = `${lang}-${cur}-${lifetime}`;
-  // Competitors' prices in the copy are German list prices in euros: the comparison says so.
-  const note = lang === "de" ? " Die Preise der anderen Hersteller sind deutsche Listenpreise in Euro." : " Other manufacturers' prices are German list prices in euros.";
+  // Competitors' prices in the copy are German list prices in euros: the comparison says so. (Canada: US prices, marked
+  // "US$" by localizePrices and named as such in the note itself.)
+  const note = lang === "en" && cur === "CAD" ? "" : lang === "de" ? " Die Preise der anderen Hersteller sind deutsche Listenpreise in Euro." : " Other manufacturers' prices are German list prices in euros.";
   if (!LOCALIZED.has(key)) {
     LOCALIZED.set(
       key,

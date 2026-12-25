@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { defaultLocale, type Locale } from './i18n/config';
 import { href, isEnglishPath } from './lib/i18n';
+import { MARKET_TEST_COOKIE, MARKET_TEST_PARAM, canadianPath, marketTestAllowed, requestMarket, visiblePath } from './lib/market';
 
 const localeMap: Record<string, Locale> = {
   'de': 'de', 'de-de': 'de', 'de-at': 'de', 'de-ch': 'de',
@@ -95,6 +96,15 @@ function switchedToGerman(request: NextRequest): boolean {
   return isEnglishPath(new URL(referer!).pathname) && request.cookies.get(LANG_COOKIE)?.value !== 'de';
 }
 
+/** The page asked for; for a visitor in Canada its copy with the Canadian price, under the same address (src/lib/market.ts). */
+function page(request: NextRequest): NextResponse {
+  const copy = requestMarket(request) === 'CA' ? canadianPath(request.nextUrl.pathname) : null;
+  if (!copy) return NextResponse.next();
+  const url = request.nextUrl.clone();
+  url.pathname = copy;
+  return NextResponse.rewrite(url);
+}
+
 export function middleware(request: NextRequest): NextResponse {
   const { pathname } = request.nextUrl;
 
@@ -105,11 +115,29 @@ export function middleware(request: NextRequest): NextResponse {
     return NextResponse.redirect(url, 308);
   }
 
+  // Test copies only: ?land=ca looks at the site as from Canada, ?land=aus ends that.
+  const test = marketTestAllowed() ? request.nextUrl.searchParams.get(MARKET_TEST_PARAM) : null;
+  if (test !== null) {
+    const url = request.nextUrl.clone();
+    url.searchParams.delete(MARKET_TEST_PARAM);
+    const res = NextResponse.redirect(url, 307);
+    if (test === 'ca') res.cookies.set(MARKET_TEST_COOKIE, 'ca', { path: '/', sameSite: 'lax' });
+    else res.cookies.delete(MARKET_TEST_COOKIE);
+    return res;
+  }
+
+  // The copies for Canada have no address of their own (rewrites don't come through here again).
+  if (visiblePath(pathname) !== pathname) {
+    const url = request.nextUrl.clone();
+    url.pathname = visiblePath(pathname);
+    return NextResponse.redirect(url, 307);
+  }
+
   // Koja Office pages: visitors whose browser is not set to German see the English page.
   const english = englishFirst(request);
   if (english) return NextResponse.redirect(new URL(english, request.url), 307);
   if (switchedToGerman(request)) {
-    const res = NextResponse.next();
+    const res = page(request);
     res.cookies.set(LANG_COOKIE, 'de', { path: '/', maxAge: 60 * 60 * 24 * 365, sameSite: 'lax' });
     return res;
   }
@@ -128,7 +156,7 @@ export function middleware(request: NextRequest): NextResponse {
     return NextResponse.next();
   }
 
-  return NextResponse.next();
+  return page(request);
 }
 
 export const config = {
@@ -141,7 +169,7 @@ export const config = {
     '/Software/:path*',
     '/SOFTWARE',
     '/SOFTWARE/:path*',
-    // All pages (currency cookie; English redirect on the German Koja Office entry pages, see englishFirst), not
+    // All pages (the Canadian price; English redirect on the German Koja Office entry pages, see englishFirst), not
     // API routes, Next's own files or files with an extension.
     '/((?!api|_next|.*\\..*).*)',
   ],

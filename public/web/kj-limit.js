@@ -128,9 +128,11 @@
     var r = s % 60;
     return Math.floor(s / 60) + ":" + (r < 10 ? "0" : "") + r;
   }
-  function money(cents) {
+  // `cur`: "CAD" for a visitor in Canada (/api/web/offer says so), otherwise the language's currency.
+  function money(cents, cur) {
     var n = cents / 100;
     var s = n % 1 ? n.toFixed(2) : String(n);
+    if (cur === "CAD") return en ? "CA$" + s : s.replace(".", ",") + " CA$";
     return en ? "$" + s : s.replace(".", ",") + " €";
   }
   function el(tag, cls, html) {
@@ -312,9 +314,9 @@
     clearInterval(offerTimer);
     if (!hasOffer) {
       o.appendChild(el("p", "kjl-hud", T.buyHud));
-      o.appendChild(el("h3", "", data && data.regular ? money(data.regular) : "Koja Office"));
+      o.appendChild(el("h3", "", data && data.regular ? money(data.regular, data.currency) : "Koja Office"));
       o.appendChild(el("p", "kjl-t", T.buyText));
-      var b = el("a", "kjl-btn kjl-green", data && data.regular ? T.buy(money(data.regular)) : T.buy("Koja Office"));
+      var b = el("a", "kjl-btn kjl-green", data && data.regular ? T.buy(money(data.regular, data.currency)) : T.buy("Koja Office"));
       b.href = checkout;
       b.rel = "nofollow";
       b.addEventListener("click", function () { send("buy"); });
@@ -323,7 +325,7 @@
     }
     o.className = "kjl-opt kjl-offer";
     o.appendChild(el("p", "kjl-hud", "<span class=\"kjl-tag\">" + T.now + "</span>" + T.offerHud));
-    o.appendChild(el("h3", "", "<s>" + money(data.regular) + "</s>" + money(data.cents)));
+    o.appendChild(el("h3", "", "<s>" + money(data.regular, data.currency) + "</s>" + money(data.cents)));
     var left = function () { return (data.endsAt - Date.now()) / 1000; };
     var text = el("p", "kjl-t", T.offerText(clock(left())));
     o.appendChild(text);
@@ -342,7 +344,7 @@
           fetch("/api/web/offer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "decline", lang: lang }), keepalive: true });
         } catch (e) {}
       }
-      if (o.parentNode) o.parentNode.replaceChild(buyOption({ offer: false, regular: data.regular }), o);
+      if (o.parentNode) o.parentNode.replaceChild(buyOption({ offer: false, regular: data.regular, currency: data.currency }), o);
     };
     no.addEventListener("click", function () { end(true); });
     o.appendChild(no);

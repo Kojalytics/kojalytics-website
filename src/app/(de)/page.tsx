@@ -4,13 +4,14 @@ import { OG_BASE } from "@/lib/site";
 import { alternates } from "@/lib/i18n";
 import { planText, textPrices } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
+import { pageCurrency } from "@/lib/page-market";
 
 // Rebuilt at least hourly and right after the admin changes a review (src/app/api/admin/reviews).
 export const revalidate = 3600;
 
 export async function generateMetadata(): Promise<Metadata> {
   // The one-time price a buyer pays today (the sale price while a sale is on), as in the ads.
-  const once = planText("lifetime", "de", "EUR", textPrices(await getPrices())).label;
+  const once = planText("lifetime", "de", pageCurrency("de"), textPrices(await getPrices())).label;
   return {
   // The search people type ("Alternative zu Adobe", "Alternative zu Microsoft Office") first, the brand last.
   title: { absolute: "Alternative zu Adobe & Microsoft Office ohne Abo | Koja Office" },

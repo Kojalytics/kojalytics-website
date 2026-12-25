@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import { TRIAL_DAYS, planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
+import { legalCurrency } from "@/lib/page-market";
 import { alternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
@@ -32,7 +33,7 @@ export default async function TermsPage() {
             <h1 className="display rise-in text-[clamp(2rem,4vw,3.2rem)]">
               AGB für die <span className="text-highlight">Koja-Apps</span>
             </h1>
-            <p className="hud rise-in mt-5 [--i:1]">Stand: 23. Dezember 2026</p>
+            <p className="hud rise-in mt-5 [--i:1]">Stand: 25. Dezember 2026</p>
             {preview && (
               <p className="rise-in mt-8 max-w-3xl border border-dashed border-accent p-4 text-sm text-accent [--i:2]">
                 [Nur in der Vorschau sichtbar] Vor dem Livegang von einem Anwalt prüfen lassen.
@@ -119,7 +120,8 @@ export default async function TermsPage() {
             <Section title="4. Preise und Zahlung">
               <P>
                 Alle Preise sind Endpreise. Preise in Euro enthalten die gesetzliche Mehrwertsteuer. Auf der englischsprachigen Website zeigen wir die
-                Preise in US-Dollar an; dann gilt der auf der Website und im Stripe Checkout angezeigte Betrag in US-Dollar, ohne deutsche
+                Preise in US-Dollar an, Besuchern aus Kanada in beiden Sprachen in kanadischen Dollar; dann gilt der auf der Website und im
+                Stripe Checkout angezeigte Betrag in dieser Währung, ohne deutsche
                 Mehrwertsteuer. Du zahlst über Stripe per Kredit- oder Debitkarte oder mit
                 einer anderen im Stripe Checkout angezeigten Zahlungsart. Du zahlst einmalig beim Kauf.
               </P>
@@ -127,7 +129,7 @@ export default async function TermsPage() {
 
             <Section title="5. Dauerhafte Lizenz, kein Abo">
               <P>
-                Die dauerhafte Lizenz kostet einmalig {planText("lifetime", "de", "EUR", prices).label} (in anderen Währungen den angezeigten Betrag). Sie hat kein Ablaufdatum und verlängert sich
+                Die dauerhafte Lizenz kostet einmalig {planText("lifetime", "de", legalCurrency(), prices).label} (in anderen Währungen den angezeigten Betrag). Sie hat kein Ablaufdatum und verlängert sich
                 nicht; weitere Zahlungen fallen nicht an.
               </P>
             </Section>
