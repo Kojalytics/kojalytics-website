@@ -1,6 +1,8 @@
 import { cache } from 'react';
 import { revalidateTag, unstable_cache } from 'next/cache';
 import { configured, db } from '@/lib/reviews';
+import { pricesIn } from '@/lib/market';
+import { pageMarket } from '@/lib/page-market';
 import { CYBER_WEEK, DEFAULT_PRICES, cyberWeekPrices, type PriceHistoryEntry, type PriceSettings } from '@/lib/price-settings';
 
 /**
@@ -63,11 +65,12 @@ export async function getFreshPrices(): Promise<PriceSettings> {
 
 /**
  * The prices that apply now, for pages. Cached across requests (5 minutes at most, and marked stale on every save in
- * the panel); once per request on top.
+ * the panel); once per request on top. On the pages built for Switzerland (src/app/ch): the Swiss price.
  */
-export const getPrices = cache(
+const cachedPrices = cache(
   unstable_cache(getFreshPrices, ['koja-prices-current'], { tags: [PRICES_TAG], revalidate: 300 }),
 );
+export const getPrices = async (): Promise<PriceSettings> => pricesIn(pageMarket(), await cachedPrices());
 
 /** Saves a new state (the newest row is what applies) and rebuilds every page with it. */
 export async function savePrices(next: PriceSettings, note: string): Promise<PriceHistoryEntry> {

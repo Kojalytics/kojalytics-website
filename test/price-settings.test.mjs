@@ -2,6 +2,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  BASE_LIFETIME,
+  SWITZERLAND_LIFETIME,
   DEFAULT_PRICES,
   chargedIn,
   checkPrices,
@@ -38,6 +40,14 @@ test('every currency moves by the same amount: 49 € is $49, 10 € cheaper is 
   // Currencies no longer sold keep their own level and move by the same difference.
   assert.equal(regularIn(state({ standard: 5900 }), 'GBP'), 7900);
   assert.equal(saleIn(p, 'GBP'), 5900);
+});
+
+test('Switzerland has one plain price of its own, without a sale', () => {
+  // The settings pricesIn('CH') in src/lib/market.ts gives.
+  const swiss = state({ standard: BASE_LIFETIME.EUR, sale: null });
+  assert.equal(regularIn(swiss, 'CHF'), SWITZERLAND_LIFETIME);
+  assert.equal(chargedIn(swiss, 'CHF'), SWITZERLAND_LIFETIME);
+  assert.equal(isSaleOn(swiss), false);
 });
 
 test('the percentage is rounded up, and an exact one stays exact', () => {

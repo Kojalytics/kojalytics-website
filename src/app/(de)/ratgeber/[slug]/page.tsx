@@ -13,6 +13,7 @@ import { ARTICLES, getArticle, type Block } from "@/lib/ratgeber";
 import { getApp, shotFor } from "@/lib/apps";
 import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
+import { pageCurrency } from "@/lib/page-market";
 import { localizeAll } from "@/lib/currency";
 import { OG_BASE, SITE_URL, jsonLd } from "@/lib/site";
 import { AppName } from "@/components/ui/app-name";
@@ -28,7 +29,7 @@ export function generateStaticParams() {
 /** The article with Koja's prices in its text ("49 €", "19,99 €") at the prices from /admin/preise. */
 async function articleFor(slug: string) {
   const article = getArticle(slug);
-  return article && localizeAll(article, "de", "EUR", await getPrices());
+  return article && localizeAll(article, "de", pageCurrency("de"), await getPrices());
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -321,7 +322,7 @@ export default async function ArticlePage({ params }: Props) {
                     Die <span className="whitespace-nowrap">Koja-Apps</span> <span className="text-highlight">kostenlos</span> im Browser testen
                   </p>
                   <p className="mt-4 leading-relaxed text-muted">
-                    Ohne Installation und ohne Konto. Passt es, kaufst du alle 14 Apps einmalig für {planText("lifetime", "de", "EUR", prices).label}, ohne Abo. Für macOS und Windows.
+                    Ohne Installation und ohne Konto. Passt es, kaufst du alle 14 Apps einmalig für {planText("lifetime", "de", pageCurrency("de"), prices).label}, ohne Abo. Für macOS und Windows.
                   </p>
                   <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                     <Link href="/web" className="btn-primary">

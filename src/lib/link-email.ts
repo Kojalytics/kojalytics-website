@@ -1,4 +1,4 @@
-import { currencyFor } from '@/lib/currency';
+import { currencyFor, type Currency } from '@/lib/currency';
 import { href, type Lang } from '@/lib/i18n';
 import { FAINT, GREEN, HUD, INK, LINE, MUTED, SANS, SITE, SURFACE, TABLE, button, link } from '@/lib/license-email';
 import { DOWNLOAD_PATH, DOWNLOAD_PATH_WINDOWS, planText, textPrices } from '@/lib/pricing';
@@ -63,9 +63,9 @@ const en: typeof de = {
 };
 
 /** `reminder`: the email a day later. `remind`: the first email announces that reminder. */
-export function linkEmail(o: { lang: Lang; prices: PriceSettings; reminder?: boolean; remind?: boolean; now?: number }): { subject: string; html: string; text: string } {
+export function linkEmail(o: { lang: Lang; cur?: Currency; prices: PriceSettings; reminder?: boolean; remind?: boolean; now?: number }): { subject: string; html: string; text: string } {
   const t = o.lang === 'de' ? de : en;
-  const cur = currencyFor(o.lang);
+  const cur = o.cur ?? currencyFor(o.lang);
   const prices = textPrices(o.prices, o.now);
   const once = planText('lifetime', o.lang, cur, prices).label;
   const subject = o.reminder ? t.reminderSubject : t.subject;

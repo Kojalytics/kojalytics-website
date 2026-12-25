@@ -7,7 +7,8 @@ import { SITE_URL } from '@/lib/site';
 import { CHECKOUT_BACK_PARAM, CHECKOUT_BACK_VALUE } from '@/lib/checkout-help';
 import { discountError } from '@/lib/discount-text';
 import { href, type Lang } from '@/lib/i18n';
-import { MONTHLY, currencyFor } from '@/lib/currency';
+import { MONTHLY } from '@/lib/currency';
+import { currencyIn, pricesIn, requestMarket } from '@/lib/market';
 import { chargedIn, isSaleOn, regularIn } from '@/lib/price-settings';
 import { isSaleCode } from '@/lib/offer';
 import { getFreshPrices } from '@/lib/price-store';
@@ -84,13 +85,15 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
   const plan = 'lifetime' as Plan;
   // From the English pages (/en …): Checkout, its texts, the return pages and the license email in English.
   const lang: Lang = body?.lang === 'en' ? 'en' : 'de';
-  // The currency of the page the visitor bought on: euros on the German pages, US dollars on the English ones.
-  const cur = currencyFor(lang);
+  // The currency of the page the visitor bought on: euros on the German pages, US dollars on the English ones;
+  // Swiss francs for a visitor in Switzerland (src/lib/market.ts), decided by the same header as the page they saw.
+  const market = requestMarket(request);
+  const cur = currencyIn(market, lang);
 
   try {
     // The price from /admin/preise, straight from the database (a page may still show the price from just before a
     // change; Stripe's page shows the amount before anyone pays): the sale price while a sale is on.
-    const prices = await getFreshPrices();
+    const prices = pricesIn(market, await getFreshPrices());
     const now = Date.now();
     let amount = plan === 'monthly' ? MONTHLY[cur] : chargedIn(prices, cur, now);
     const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
@@ -99,8 +102,8 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
     // A sale with its own code (Cyber Week, CYBER38): Stripe's page shows the standard price with the code taken off.
     // If the code can't bring it exactly to the sale price, the sale price is charged without it, never the standard price.
     const saleCode = isSaleCode(body?.code, prices) || !body?.code;
-    // The one-time offer of the browser apps (src/lib/web-limit.ts): its own price, no code on top.
-    const webOffer = webOfferApplies({ plan, offer: body?.offer, amount, cookie: request.cookies.get(WEB_OFFER_COOKIE)?.value, now });
+    // The one-time offer of the browser apps (src/lib/web-limit.ts): its own price, no code on top. Not in Switzerland.
+    const webOffer = market === null && webOfferApplies({ plan, offer: body?.offer, amount, cookie: request.cookies.get(WEB_OFFER_COOKIE)?.value, now });
     if (webOffer) {
       amount = WEB_OFFER_CENTS;
     } else if (plan === 'lifetime' && isSaleOn(prices, now) && prices.saleCode && saleCode) {
@@ -158,12 +161,15 @@ async function checkout(request: NextRequest, body: { plan?: string; lang?: stri
       ],
       ...(plan === 'monthly' ? { subscription_data: { metadata } } : {}),
       // A code from our page is attached here; otherwise Stripe's page shows its own discount code field.
+      // Switzerland: no code field on Stripe's page, or the public sale code (CYBER38) would take 38 % off the Swiss price.
       // The offer price stands alone: no code field, and the session ends soon (Stripe's minimum is 30 minutes).
       ...(webOffer
         ? { expires_at: Math.floor(now / 1000) + 31 * 60 }
         : discount
           ? { discounts: [{ promotion_code: discount.promotionCodeId }] }
-          : { allow_promotion_codes: true }),
+          : market === 'CH'
+            ? {}
+            : { allow_promotion_codes: true }),
       // English: /en/thanks/start moves the session id into a cookie for /en/thanks, as /software/danke/start does.
       success_url: `${origin}${href(lang, '/software/danke')}/start?session_id={CHECKOUT_SESSION_ID}`,
       // "Zurück" on Stripe's page: the marker shows the "Noch unsicher?" box at the top (src/lib/checkout-help.ts).

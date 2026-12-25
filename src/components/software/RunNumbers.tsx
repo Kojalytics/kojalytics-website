@@ -8,7 +8,7 @@ import { regularIn } from "@/lib/price-settings";
 import { usePrices } from "@/lib/use-prices";
 import { useCurrency } from "@/lib/use-currency";
 import { useLang } from "@/lib/use-lang";
-import { YEAR_PRICES } from "@/lib/subscription-prices";
+import { YEAR_PRICES, listCurrency } from "@/lib/subscription-prices";
 import "./run-numbers.css";
 
 /*
@@ -28,6 +28,8 @@ const de = {
     { name: "Microsoft 365 Single", note: "99 € im Jahr" },
     { name: "Koja Office", note: "einmal zahlen, kein Abo" },
   ],
+  // The notes of the first two rows next to YEAR_PRICES.CHF.
+  swiss: ["CHF 76.75 im Monat, Jahres-Abo", "CHF 99.95 im Jahr"],
   once: "einmal",
   after: (n: number) => `nach ${n} ${n === 1 ? "Jahr" : "Jahren"}`,
   save: (adobe: string, ms: string) => (
@@ -51,6 +53,7 @@ const en: typeof de = {
     { name: "Microsoft 365 Personal", note: "$99.99 a year" },
     { name: "Koja Office", note: "pay once, no subscription" },
   ],
+  swiss: ["CHF 76.75 a month, annual plan", "CHF 99.95 a year"],
   once: "once",
   after: (n: number) => `after ${n} ${n === 1 ? "year" : "years"}`,
   save: (adobe: string, ms: string) => (
@@ -85,7 +88,7 @@ export default function RunNumbers({ details }: { details: React.ReactNode }) {
   const discount = useDiscount();
   const prices = usePrices();
   const koja = discount?.prices.lifetime ?? regularIn(prices, cur);
-  const listCur = cur === "USD" ? "USD" : "EUR";
+  const listCur = listCurrency(cur);
   const { adobe: ADOBE_YEAR, ms: MS_YEAR } = YEAR_PRICES[listCur];
   const eur = (c: number) => money(c, listCur, lang);
 
@@ -141,7 +144,7 @@ export default function RunNumbers({ details }: { details: React.ReactNode }) {
             <div key={row.name} className={`rn-row ${isKoja ? "rn-row--koja" : ""}`}>
               <p className="rn-label">
                 <b>{row.name}</b>
-                <span>{row.note}</span>
+                <span>{(listCur === "CHF" && t.swiss[i]) || row.note}</span>
                 <small>{t.apps[i === 2 ? 0 : i === 0 ? 1 : 2]}</small>
               </p>
               <div className="rn-track" aria-hidden>

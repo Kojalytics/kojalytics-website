@@ -1,14 +1,14 @@
 "use client";
 
 import { useEffect } from "react";
-import { usePathname } from "next/navigation";
+import { useSitePath } from "@/lib/use-lang";
 
 /**
  * Lets every element marked `data-reveal` rise in when it scrolls into view (styles in globals.css).
  * Mounted once in the navigation; re-scans after each client-side navigation.
  */
 export default function RevealManager() {
-  const pathname = usePathname();
+  const pathname = useSitePath();
 
   useEffect(() => {
     const items = document.querySelectorAll<HTMLElement>("[data-reveal]:not(.is-in)");

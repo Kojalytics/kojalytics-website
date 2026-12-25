@@ -7,7 +7,7 @@ import OfferDiscount from "@/components/software/OfferDiscount";
 import BuyButton from "@/components/software/BuyButton";
 import WebTestButton from "@/components/software/WebTestButton";
 import AfterPurchase from "@/components/software/AfterPurchase";
-import { currencyFor } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
 import { href, type Lang } from "@/lib/i18n";
 
 /** What happens after you buy (/nach-dem-kauf, /en/after-purchase): the film, the five steps and the facts that make buying safe. */
@@ -49,7 +49,7 @@ const T = {
 export default function AfterPurchaseView({ lang }: { lang: Lang }) {
   const t = T[lang];
   return (
-    <OfferDiscount currency={currencyFor(lang)}>
+    <OfferDiscount currency={pageCurrency(lang)}>
       <Navigation cta="buy" />
       <main className="koja-office pt-12">
         <section className="rail crosshairs">

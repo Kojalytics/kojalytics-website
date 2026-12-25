@@ -3,7 +3,7 @@ import Stripe from 'stripe';
 import { findDiscount } from '@/lib/discounts';
 import { discountError } from '@/lib/discount-text';
 import { clientIp, limiter } from '@/lib/form-guard';
-import { currencyFor } from '@/lib/currency';
+import { currencyIn, pricesIn, requestMarket } from '@/lib/market';
 import { getFreshPrices } from '@/lib/price-store';
 
 // Against guessing codes: at most 20 tries per IP address and hour (per server instance).
@@ -22,7 +22,9 @@ export async function POST(request: NextRequest) {
   }
   try {
     // Prices in the visitor's currency, as on the page and in Checkout.
-    const result = await findDiscount(new Stripe(process.env.STRIPE_SECRET_KEY), body?.code, currencyFor(body?.lang === 'en' ? 'en' : 'de'), await getFreshPrices());
+    const market = requestMarket(request);
+    const cur = currencyIn(market, body?.lang === 'en' ? 'en' : 'de');
+    const result = await findDiscount(new Stripe(process.env.STRIPE_SECRET_KEY), body?.code, cur, pricesIn(market, await getFreshPrices()));
     if (!result.ok) return NextResponse.json({ error: t(result.error) }, { status: result.status });
     const { code, label, duration, months, prices } = result.discount;
     return NextResponse.json({ code, label, duration, months, prices });

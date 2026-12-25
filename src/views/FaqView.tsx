@@ -8,7 +8,7 @@ import BuyButton from "@/components/software/BuyButton";
 import { AppName } from "@/components/ui/app-name";
 import { purchaseFaq, softwareFaq } from "@/lib/software-faq";
 import { appsFor } from "@/lib/apps";
-import { currencyFor } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
 import { getPrices } from "@/lib/price-store";
 import { jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
@@ -76,7 +76,7 @@ type Group = { id: string; label: string; items: FaqItem[]; app?: { slug: string
 
 export default async function FaqView({ lang }: { lang: Lang }) {
   const t = T[lang];
-  const cur = currencyFor(lang);
+  const cur = pageCurrency(lang);
   const prices = await getPrices();
   // softwareFaq: 0 what you get, 1 trial, 2 subscription, 3 replaces, 4 computers, 5 updates, 6 account, 7 data (both languages).
   const general = softwareFaq(lang, cur, prices);

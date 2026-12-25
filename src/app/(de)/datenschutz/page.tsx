@@ -5,6 +5,9 @@ import Footer from "@/components/Footer";
 import SectionBar from "@/components/instrument/SectionBar";
 import type { Metadata } from "next";
 import { alternates } from "@/lib/i18n";
+import { localizePrices } from "@/lib/currency";
+import { legalCurrency } from "@/lib/page-market";
+import { DEFAULT_PRICES as PRICE } from "@/lib/price-settings";
 
 export const metadata: Metadata = {
   title: "Datenschutzerklärung",
@@ -294,7 +297,7 @@ export default function DatenschutzPage() {
 
             <Section title="7. Kauf der Koja-Apps">
               <P>
-                Wenn du ein Monatsabo (19,99 €) oder eine dauerhafte Lizenz (49 €)
+                Wenn du ein Monatsabo ({localizePrices("19,99 €", "de", legalCurrency(), PRICE)}) oder eine dauerhafte Lizenz ({localizePrices("49 €", "de", legalCurrency(), PRICE)})
                 kaufst, verarbeiten wir die Daten, die für Vertragsschluss,
                 Zahlung und Lieferung deines Lizenzschlüssels nötig sind.
               </P>

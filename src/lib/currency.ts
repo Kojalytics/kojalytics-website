@@ -19,8 +19,9 @@ export const MONTHLY: Record<Currency, number> = { EUR: 1999, USD: 1999, GBP: 16
 export const planCents = (plan: Plan, cur: Currency, prices: PriceSettings) => (plan === "monthly" ? MONTHLY[cur] : regularIn(prices, cur));
 
 /**
- * The currency of a page: the German pages (Germany, Austria, Switzerland) sell in euros, the English pages (everyone
- * else) in US dollars. The other currencies stay defined for orders placed in them before November 2026.
+ * The currency of a page: the German pages (Germany, Austria) sell in euros, the English pages (everyone
+ * else) in US dollars. Visitors from Switzerland pay in Swiss francs instead, in either language (currencyIn in
+ * src/lib/market.ts). The other currencies stay defined for orders placed in them before November 2026.
  */
 export const currencyFor = (lang: Lang): Currency => (lang === "en" ? "USD" : "EUR");
 
@@ -40,7 +41,9 @@ export function money(cents: number, cur: Currency, lang: Lang, withCents = fals
     return lang === "de" ? `${n} €` : `€${n}`;
   }
   const locale = cur === "CHF" ? "de-CH" : lang === "de" ? "de-DE" : cur === "GBP" ? "en-GB" : "en-US";
-  return new Intl.NumberFormat(locale, { style: "currency", currency: cur, minimumFractionDigits: digits, maximumFractionDigits: 2 }).format(cents / 100);
+  const text = new Intl.NumberFormat(locale, { style: "currency", currency: cur, minimumFractionDigits: digits, maximumFractionDigits: 2 }).format(cents / 100);
+  // Node writes the Swiss thousands separator as ’, some browsers as ': one spelling, so server and browser render the same.
+  return cur === "CHF" ? text.replace(/'/g, "’") : text;
 }
 
 /**
@@ -62,7 +65,7 @@ export function localizePrices(text: string, lang: Lang, cur: Currency, prices: 
           [/[€$]19\.99(?!\d)/g, MONTHLY[cur]],
           [/[€$]49(?!\d|[.,]\d)/g, lifetime],
         ];
-  return swap.reduce((t, [re, cents]) => t.replace(re, money(cents, cur, lang)), text);
+  return swap.reduce((t, [re, cents]) => t.replace(re, () => money(cents, cur, lang)), text);
 }
 
 /** localizePrices for every string in a JSON-like value (the app copy). */

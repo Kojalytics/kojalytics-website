@@ -3,12 +3,11 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Script from "next/script";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { GOOGLE_ADS_ID } from "@/lib/gtag";
 import { META_PIXEL_ID } from "@/lib/meta-pixel";
 import { TIKTOK_PIXEL_ID } from "@/lib/tiktok-pixel";
 import { href } from "@/lib/i18n";
-import { useLang } from "@/lib/use-lang";
+import { useLang, useSitePath } from "@/lib/use-lang";
 
 /**
  * true: "Ablehnen" on the first layer rejects at once, as German courts (LG München I, 2022) and the DSK require.
@@ -346,7 +345,7 @@ function Group({
 
 /** Google Ads, Meta Pixel and TikTok Pixel: only with consent to marketing. */
 function AdTags({ stats }: { stats: boolean }) {
-  const pathname = usePathname();
+  const pathname = useSitePath();
   const first = useRef(true);
 
   // Client-side navigation: report each new page once the tags are loaded.
