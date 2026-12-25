@@ -206,8 +206,8 @@
    "apps": [
     "sound-koja"
    ],
-   "done": false,
-   "published": null
+   "done": true,
+   "published": "2026-12-25"
   },
   {
    "slug": "figma-alternative-offline",
