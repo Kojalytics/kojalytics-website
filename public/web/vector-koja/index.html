@@ -12,9 +12,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/vector-koja/icon.png">
   
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/vectorkoja/vectorcraft-web-b4cef7e01c276dfe.js';
+import init, * as bindings from 'https://apps.kojalytics.com/vectorkoja/vectorcraft-web-b4cef7e01c276dfe.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/vectorkoja/vectorcraft-web-f509e92c02611b16_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://apps.kojalytics.com/vectorkoja/vectorcraft-web-f509e92c02611b16_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -37,7 +37,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #vectorcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       color: #b8b8b8; font: 14px system-ui, sans-serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/vectorkoja/vectorcraft-web-b4cef7e01c276dfe.js" crossorigin="anonymous" integrity="sha384-kJguMI5Mh3db2zgGsHCAkN5r0PoW0sq798LaI8TjrTBcnhu3GigPp0AqkF5zqLW6"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/vectorkoja/vectorcraft-web-f509e92c02611b16_bg.wasm" crossorigin="anonymous" integrity="sha384-rb10ZS71PKOsB5ibzFqO9hSwKiYGnwUwN7KZiWBey74vmQ9M6+XRe30e5Phr+7kd" as="fetch" type="application/wasm"><style>
+<link rel="modulepreload" href="https://apps.kojalytics.com/vectorkoja/vectorcraft-web-b4cef7e01c276dfe.js" crossorigin="anonymous" integrity="sha384-kJguMI5Mh3db2zgGsHCAkN5r0PoW0sq798LaI8TjrTBcnhu3GigPp0AqkF5zqLW6"><link rel="preload" href="https://apps.kojalytics.com/vectorkoja/vectorcraft-web-f509e92c02611b16_bg.wasm" crossorigin="anonymous" integrity="sha384-rb10ZS71PKOsB5ibzFqO9hSwKiYGnwUwN7KZiWBey74vmQ9M6+XRe30e5Phr+7kd" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;

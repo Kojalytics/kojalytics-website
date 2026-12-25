@@ -7,9 +7,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/photo-koja/icon.png">
   
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/photokoja/photocraft-web-e40659450e2d7120.js';
+import init, * as bindings from 'https://apps.kojalytics.com/photokoja/photocraft-web-e40659450e2d7120.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/photokoja/photocraft-web-5ca3e2853980fb3b_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://apps.kojalytics.com/photokoja/photocraft-web-5ca3e2853980fb3b_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -30,7 +30,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #photocraft_stalled { color: #8c8c8c; visibility: hidden; animation: photocraft-stalled 0s 20s forwards; }
     @keyframes photocraft-stalled { to { visibility: visible; } }
   </style>
-<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/photokoja/photocraft-web-e40659450e2d7120.js" crossorigin="anonymous" integrity="sha384-1VGFSzGjc/c2TCOp0IGI9qs4YumLNmDlrgK3pk4l1sJGUoB9Mzr69j5s8tdQPinc"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/photokoja/photocraft-web-5ca3e2853980fb3b_bg.wasm" crossorigin="anonymous" integrity="sha384-hTBy2LH8JEsJG0brk3GnntTMWWUQuL42/4Z2IDCpvpGvMgeitLB8PrUZtNtpJxrE" as="fetch" type="application/wasm"><style>
+<link rel="modulepreload" href="https://apps.kojalytics.com/photokoja/photocraft-web-e40659450e2d7120.js" crossorigin="anonymous" integrity="sha384-1VGFSzGjc/c2TCOp0IGI9qs4YumLNmDlrgK3pk4l1sJGUoB9Mzr69j5s8tdQPinc"><link rel="preload" href="https://apps.kojalytics.com/photokoja/photocraft-web-5ca3e2853980fb3b_bg.wasm" crossorigin="anonymous" integrity="sha384-hTBy2LH8JEsJG0brk3GnntTMWWUQuL42/4Z2IDCpvpGvMgeitLB8PrUZtNtpJxrE" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;

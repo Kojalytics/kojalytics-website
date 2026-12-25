@@ -8,9 +8,9 @@ Points one browser-app page (public/web/<slug>/index.html) at a new build of the
 
 Without <dist index.html> it only renews the page's own blocks below (#kj-phone, #kj-kbd, #kj-applang).
 
-<dist index.html> is what `trunk build --release --public-url https://koja-web.46-224-238-203.sslip.io/<id>koja/` wrote
-next to the hashed .js/.wasm; those files go to the server first (new names, the old ones stay, so the live page keeps
-working until this page is deployed). The script also
+<dist index.html> is what `trunk build --release --public-url https://apps.kojalytics.com/<id>koja/` wrote
+next to the hashed .js/.wasm; those files go online first, in the project koja-web-apps (add.mjs there; new names, the
+old ones stay, so the live page keeps working until this page is deployed). The script also
   - links the Koja icon (public/web/<slug>/icon.png, drawn from koja-brand's icons/<id>.svg with --icon) instead of
     the icon the build links;
   - adds the phone rules once (#kj-phone): the canvas takes every touch, so a pinch or a double tap zooms the app
@@ -25,6 +25,9 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+
+# Where the apps' .js/.wasm are served from (the Vercel project koja-web-apps).
+APPS = "https://apps.kojalytics.com/"
 
 PHONE = """<style id="kj-phone">
   /* Phones: every touch on the canvas goes to the app (pinch, double tap, drag); the page never pans or zooms. */
@@ -121,6 +124,8 @@ def main():
 def point_at_build(page, page_path, dist):
     js = re.search(r"import init, \* as bindings from '([^']+)'", dist).group(1)
     wasm = re.search(r"module_or_path: '([^']+)'", dist).group(1)
+    for url in (js, wasm):
+        assert url.startswith(APPS), f"{url}: build with --public-url {APPS}<id>koja/"
     preload = re.search(r'<link rel="modulepreload"[^>]*><link rel="preload"[^>]*>', dist).group(0)
 
     page, n1 = re.subn(r"(import init, \* as bindings from ')[^']+(')", lambda m: m.group(1) + js + m.group(2), page)

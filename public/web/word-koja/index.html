@@ -7,9 +7,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/word-koja/icon.png">
   
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-bc831cf23b7dd762.js';
+import init, * as bindings from 'https://apps.kojalytics.com/wordkoja/wordcraft-web-bc831cf23b7dd762.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-e23427c72c33c3f4_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://apps.kojalytics.com/wordkoja/wordcraft-web-e23427c72c33c3f4_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -24,7 +24,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #wordcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       color: #555; font: 14px system-ui, sans-serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-bc831cf23b7dd762.js" crossorigin="anonymous" integrity="sha384-2KyJex8sMCeq8DBx5hvg+SvIz/s72g0C+zhAhhyTJeEQoWQBsx5dogqoFTUy8Uy/"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/wordkoja/wordcraft-web-e23427c72c33c3f4_bg.wasm" crossorigin="anonymous" integrity="sha384-UeE/aDL7f9HPER7LwL/IUxr01KydG3e49LS0Qj7ikVFOB+pmBrm8wxEb6WjRsiYN" as="fetch" type="application/wasm"><style>
+<link rel="modulepreload" href="https://apps.kojalytics.com/wordkoja/wordcraft-web-bc831cf23b7dd762.js" crossorigin="anonymous" integrity="sha384-2KyJex8sMCeq8DBx5hvg+SvIz/s72g0C+zhAhhyTJeEQoWQBsx5dogqoFTUy8Uy/"><link rel="preload" href="https://apps.kojalytics.com/wordkoja/wordcraft-web-e23427c72c33c3f4_bg.wasm" crossorigin="anonymous" integrity="sha384-UeE/aDL7f9HPER7LwL/IUxr01KydG3e49LS0Qj7ikVFOB+pmBrm8wxEb6WjRsiYN" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;

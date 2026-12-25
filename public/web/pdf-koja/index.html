@@ -7,9 +7,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/pdf-koja/icon.png">
     
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-2c868350fb2f438b.js';
+import init, * as bindings from 'https://apps.kojalytics.com/pdfkoja/pdfcraft-web-2c868350fb2f438b.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-f9a099811a12a412_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://apps.kojalytics.com/pdfkoja/pdfcraft-web-f9a099811a12a412_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -23,7 +23,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       canvas { width: 100%; height: 100%; display: block; outline: none; }
       @media (prefers-color-scheme: dark) { html, body { background: #19191c; } }
     </style>
-  <link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-2c868350fb2f438b.js" crossorigin="anonymous" integrity="sha384-YXln+su1DJM6GVokI6luSMTdCf0xuepyaupBHUjznTZxSl+EraP5r7Tf61A/xLyN"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/pdfkoja/pdfcraft-web-f9a099811a12a412_bg.wasm" crossorigin="anonymous" integrity="sha384-dYJDbm5ZeJhlnXZGrtyTZ4zCnv7q+Ge3w4NyHZpZsMhNVq3N/nqs278SnxFFCRJu" as="fetch" type="application/wasm"><style>
+  <link rel="modulepreload" href="https://apps.kojalytics.com/pdfkoja/pdfcraft-web-2c868350fb2f438b.js" crossorigin="anonymous" integrity="sha384-YXln+su1DJM6GVokI6luSMTdCf0xuepyaupBHUjznTZxSl+EraP5r7Tf61A/xLyN"><link rel="preload" href="https://apps.kojalytics.com/pdfkoja/pdfcraft-web-f9a099811a12a412_bg.wasm" crossorigin="anonymous" integrity="sha384-dYJDbm5ZeJhlnXZGrtyTZ4zCnv7q+Ge3w4NyHZpZsMhNVq3N/nqs278SnxFFCRJu" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;

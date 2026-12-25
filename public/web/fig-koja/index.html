@@ -7,9 +7,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/fig-koja/icon.png">
   
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/figkoja/figcraft-web-2c390877afa36608.js';
+import init, * as bindings from 'https://apps.kojalytics.com/figkoja/figcraft-web-2c390877afa36608.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/figkoja/figcraft-web-b80634cce7d0a3d9_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://apps.kojalytics.com/figkoja/figcraft-web-b80634cce7d0a3d9_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -28,7 +28,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       #figcraft_loading { color: #b8b8b8; }
     }
   </style>
-<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/figkoja/figcraft-web-2c390877afa36608.js" crossorigin="anonymous" integrity="sha384-Kz7dTFEmrsfKktyjS48Ve6twLINKgq8RxcFukphj2F305TdAQRsnD2/25zGLn+2O"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/figkoja/figcraft-web-b80634cce7d0a3d9_bg.wasm" crossorigin="anonymous" integrity="sha384-KGUvLjVQWOFoeiBol+9BO42IgT00tVg/B+6cjl3kgdsl2SPJZ7cPd3PqgM8t2PwZ" as="fetch" type="application/wasm"><style>
+<link rel="modulepreload" href="https://apps.kojalytics.com/figkoja/figcraft-web-2c390877afa36608.js" crossorigin="anonymous" integrity="sha384-Kz7dTFEmrsfKktyjS48Ve6twLINKgq8RxcFukphj2F305TdAQRsnD2/25zGLn+2O"><link rel="preload" href="https://apps.kojalytics.com/figkoja/figcraft-web-b80634cce7d0a3d9_bg.wasm" crossorigin="anonymous" integrity="sha384-KGUvLjVQWOFoeiBol+9BO42IgT00tVg/B+6cjl3kgdsl2SPJZ7cPd3PqgM8t2PwZ" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;

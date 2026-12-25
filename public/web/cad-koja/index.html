@@ -7,9 +7,9 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/web/cad-koja/icon.png">
   
 <script type="module">
-import init, * as bindings from 'https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-b14d25ab4b553154.js';
+import init, * as bindings from 'https://apps.kojalytics.com/cadkoja/cadcraft-web-b14d25ab4b553154.js';
 
-const wasm = await init({ module_or_path: 'https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-832466e005205ff5_bg.wasm' });
+const wasm = await init({ module_or_path: 'https://apps.kojalytics.com/cadkoja/cadcraft-web-832466e005205ff5_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -24,7 +24,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #cadcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       color: #b8b8b8; font: 14px system-ui, sans-serif; pointer-events: none; }
   </style>
-<link rel="modulepreload" href="https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-b14d25ab4b553154.js" crossorigin="anonymous" integrity="sha384-i3Qm2LlKWzPzzSrRzm15J7GKc3MC4QCy8yuOqBLEf0Dv793D9HBYx2QDf4aYo8+b"><link rel="preload" href="https://koja-web.46-224-238-203.sslip.io/cadkoja/cadcraft-web-832466e005205ff5_bg.wasm" crossorigin="anonymous" integrity="sha384-vmcPi0+rw/+44l+DptTDpqObFUeYXfN8I1dwmm40fXSFFy04aVvAtGlzF2FYuxsq" as="fetch" type="application/wasm"><style>
+<link rel="modulepreload" href="https://apps.kojalytics.com/cadkoja/cadcraft-web-b14d25ab4b553154.js" crossorigin="anonymous" integrity="sha384-i3Qm2LlKWzPzzSrRzm15J7GKc3MC4QCy8yuOqBLEf0Dv793D9HBYx2QDf4aYo8+b"><link rel="preload" href="https://apps.kojalytics.com/cadkoja/cadcraft-web-832466e005205ff5_bg.wasm" crossorigin="anonymous" integrity="sha384-vmcPi0+rw/+44l+DptTDpqObFUeYXfN8I1dwmm40fXSFFy04aVvAtGlzF2FYuxsq" as="fetch" type="application/wasm"><style>
   :root { --kjbar: 44px; }
   body > canvas { top: var(--kjbar) !important; height: calc(100% - var(--kjbar)) !important; }
   #kj-bar { position: fixed; top: 0; left: 0; right: 0; height: var(--kjbar); z-index: 10; display: flex; align-items: center; gap: 14px;
