@@ -24,8 +24,9 @@ import { getPrices } from "@/lib/price-store";
 import { chargedIn, type PriceSettings } from "@/lib/price-settings";
 import { KOJA_OFFICE_ID, ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
-import { currencyFor, money, type Currency } from "@/lib/currency";
-import { YEAR_PRICES } from "@/lib/subscription-prices";
+import { money, type Currency } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
+import { YEAR_PRICES, listCurrency } from "@/lib/subscription-prices";
 
 const de = {
   ldDescription:
@@ -212,8 +213,8 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   const t = T[lang];
   // The published reviews, in the HTML and the structured data (the page is rebuilt when the admin changes them).
   const reviews = configured() ? await publishedSummary().catch(() => null) : null;
-  // Prices in the currency of the page's language: euros in German, US dollars in English.
-  const cur = currencyFor(lang);
+  // Prices in the currency of the page's language: euros in German, US dollars in English (Canada: CAD).
+  const cur = pageCurrency(lang);
   const prices = await getPrices();
   const APPS = appsFor(lang, cur, prices);
   // Section numbers run on without gaps.
@@ -225,7 +226,7 @@ export default async function HomeView({ lang }: { lang: Lang }) {
   // The hero's quote: a short five-star review in the page's language, from the published ones.
   const quote = reviews?.reviews.find((r) => r.lang === lang && r.rating === 5 && (r.title ?? "").length + r.body.length <= 150) ?? null;
   // Competitors' list prices: euros on German pages, dollars on English ones (src/lib/subscription-prices.ts).
-  const listCur = cur === "USD" ? "USD" : "EUR";
+  const listCur = listCurrency(cur);
 
   return (
     <>

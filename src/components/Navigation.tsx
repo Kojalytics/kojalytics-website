@@ -5,7 +5,6 @@ import { useCurrency } from "@/lib/use-currency";
 import { money } from "@/lib/currency";
 import { ArrowRight, Menu, X } from "lucide-react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import AppLauncher from "@/components/AppLauncher";
 import BuyButton from "@/components/software/BuyButton";
 import DigistoreBuyButton from "@/components/software/DigistoreBuyButton";
@@ -17,7 +16,7 @@ import { isOfferRunning, isSaleDiscount, offerText, percentText } from "@/lib/of
 import { roundedPercent } from "@/lib/price-settings";
 import { usePrices } from "@/lib/use-prices";
 import { href, type Lang } from "@/lib/i18n";
-import { useLang } from "@/lib/use-lang";
+import { useLang, useSitePath } from "@/lib/use-lang";
 
 // Links by their German address; href() turns them into the English ones. The guides are German only.
 const T = {
@@ -255,8 +254,7 @@ function useHeaderTint(header: React.RefObject<HTMLElement | null>) {
  * Digistore24 buy button, the browser test button on phones and no site links, so partner buyers stay on that page.
  */
 export default function Navigation({ cta = "download" }: { cta?: "download" | "contact" | "buy" | "buy-ds24" }) {
-  // The prerendered homepage reports "/index" ("/en/index" in English): that is / (/en).
-  const pathname = (usePathname() ?? "/").replace(/^(\/en)?\/index$/, (_, en: string | undefined) => en || "/");
+  const pathname = useSitePath();
   const lang = useLang();
   const t = T[lang];
   const prices = usePrices();

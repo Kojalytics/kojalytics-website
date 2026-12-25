@@ -1,6 +1,6 @@
 import type Stripe from 'stripe';
 import { PLANS, type Plan } from '@/lib/pricing';
-import { isOldOfferCode, isSaleCode } from '@/lib/offer';
+import { isRefusedCode, isSaleCode } from '@/lib/offer';
 import { MONTHLY, money, type Currency } from '@/lib/currency';
 import { chargedIn, isSaleOn, regularIn, saleIn, salePercentIn, type PriceSettings } from '@/lib/price-settings';
 
@@ -64,7 +64,7 @@ export async function findDiscount(stripe: Stripe, raw: unknown, cur: Currency, 
   const code = typeof raw === 'string' ? raw.trim() : '';
   if (!code || code.length > 64) return { ok: false, status: 400, error: 'Bitte gib einen Rabattcode ein.' };
   // Public offer codes from earlier campaigns would undercut today's prices (src/lib/offer.ts).
-  if (isOldOfferCode(code)) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
+  if (isRefusedCode(code, settings)) return { ok: false, status: 410, error: 'Dieser Rabattcode ist nicht mehr gültig.' };
   // The code of the running sale (Cyber Week): it is the sale itself, already on every price; the checkout attaches
   // it to the standard price by itself (salePromotionCode).
   if (isSaleCode(code, settings)) {

@@ -28,7 +28,7 @@ import { chargedIn } from "@/lib/price-settings";
 import { softwareFaq } from "@/lib/software-faq";
 import { ORGANIZATION_REF, SITE_URL, jsonLd } from "@/lib/site";
 import { href, type Lang } from "@/lib/i18n";
-import { currencyFor } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
 import { AppName } from "@/components/ui/app-name";
 
 const de = {
@@ -276,8 +276,8 @@ function Hook({ text }: { text: string }) {
 /** The page of one Koja app (/software/<slug> and /en/software/<slug>). */
 export default async function AppView({ slug, lang }: { slug: string; lang: Lang }) {
   const t = T[lang];
-  // Prices in the currency of the page's language: euros in German, US dollars in English.
-  const cur = currencyFor(lang);
+  // Prices in the currency of the page's language: euros in German, US dollars in English (Canada: CAD).
+  const cur = pageCurrency(lang);
   const prices = await getPrices();
   const APPS = appsFor(lang, cur, prices);
   const app = APPS.find((a) => a.slug === slug);

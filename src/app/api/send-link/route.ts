@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { botReason, clientIp, limiter } from '@/lib/form-guard';
 import { sendEmail } from '@/lib/license-sales';
 import { linkEmail } from '@/lib/link-email';
+import { currencyIn, pricesIn, requestMarket } from '@/lib/market';
 import { getPrices } from '@/lib/price-store';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -57,8 +58,10 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: t.unavailable }, { status: 503 });
   }
 
-  const prices = await getPrices();
-  const first = linkEmail({ lang, prices, remind });
+  const market = requestMarket(request);
+  const prices = pricesIn(market, await getPrices());
+  const cur = currencyIn(market, lang);
+  const first = linkEmail({ lang, cur, prices, remind });
   try {
     await sendEmail(email, first.subject, first.text, { html: first.html });
   } catch (e) {
@@ -67,7 +70,7 @@ export async function POST(request: NextRequest) {
   }
 
   if (remind) {
-    const reminder = linkEmail({ lang, prices, reminder: true });
+    const reminder = linkEmail({ lang, cur, prices, reminder: true });
     try {
       await sendEmail(email, reminder.subject, reminder.text, { html: reminder.html, scheduledAt: new Date(Date.now() + DAY).toISOString() });
     } catch (e) {

@@ -32,11 +32,18 @@ export type PriceSettings = {
 export type PriceHistoryEntry = PriceSettings & { id?: number; note?: string | null };
 
 /**
+ * The one-time price for visitors from Canada, in Canadian cents: 7900 is CA$79. To change it, change this number (and
+ * deploy): every page, the browser apps, the emails and the checkout follow (src/lib/market.ts).
+ */
+export const CANADA_LIFETIME = 7900;
+
+/**
  * The one-time price in each currency before the admin panel (src/lib/currency.ts kept it per currency). The admin sets
  * the euro price; every currency moves by the same amount ("10 € cheaper" is "$10 cheaper"), so 49 € stays $49.
- * Only euros and US dollars are sold today; the others stay for orders placed in them before November 2026.
+ * Sold today: euros, US dollars and, only in Canada, Canadian dollars. The others stay for orders placed in them before
+ * November 2026.
  */
-export const BASE_LIFETIME: Record<Currency, number> = { EUR: 4900, USD: 4900, GBP: 6900, CHF: 7900, CAD: 10900, AUD: 11900 };
+export const BASE_LIFETIME: Record<Currency, number> = { EUR: 4900, USD: 4900, GBP: 6900, CHF: 7900, CAD: CANADA_LIFETIME, AUD: 11900 };
 
 /** Without a database (local, before the migration) or if it can't be read: 49 € / $49, no sale. */
 export const DEFAULT_PRICES: PriceSettings = {

@@ -6,7 +6,7 @@ import SectionBar from "@/components/instrument/SectionBar";
 import { appsFor } from "@/lib/apps";
 import { hasWebApp } from "@/lib/web-apps";
 import { href, type Lang } from "@/lib/i18n";
-import { currencyFor } from "@/lib/currency";
+import { pageCurrency } from "@/lib/page-market";
 import { getPrices } from "@/lib/price-store";
 import { CurrencyProvider } from "@/lib/use-currency";
 import { AppName } from "@/components/ui/app-name";
@@ -47,7 +47,7 @@ const pad = "px-5 md:px-10";
  */
 export default async function WebView({ lang }: { lang: Lang }) {
   const t = T[lang];
-  const cur = currencyFor(lang);
+  const cur = pageCurrency(lang);
   const prices = await getPrices();
   const apps = appsFor(lang, cur, prices);
   return (

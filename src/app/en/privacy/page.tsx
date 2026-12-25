@@ -8,6 +8,7 @@ import { alternates, href, ogLocale } from "@/lib/i18n";
 import { DEFAULT_OG_IMAGE, OG_BASE } from "@/lib/site";
 import { planText } from "@/lib/pricing";
 import { getPrices } from "@/lib/price-store";
+import { legalCurrency } from "@/lib/page-market";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
@@ -290,8 +291,8 @@ export default async function PrivacyPage() {
 
             <Section title="7. Purchase of the Koja apps">
               <P>
-                When you buy a monthly subscription ({planText("monthly", "en", "EUR", prices).label}) or a one-time license (
-                {planText("lifetime", "en", "EUR", prices).label}), we process the data needed to conclude the contract, process the
+                When you buy a monthly subscription ({planText("monthly", "en", legalCurrency(), prices).label}) or a one-time license (
+                {planText("lifetime", "en", legalCurrency(), prices).label}), we process the data needed to conclude the contract, process the
                 payment and deliver your license key.
               </P>
               <P>
